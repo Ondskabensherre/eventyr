@@ -1,0 +1,5952 @@
+{
+  "boss.astraeon.death": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/astraeon/death1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/astraeon/death2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.astraeon.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/astraeon/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/astraeon/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/astraeon/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.astraeon.roar": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/astraeon/roar1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/astraeon/roar2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/astraeon/roar3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.astraeon.windup": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/astraeon/windup1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/astraeon/windup2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/astraeon/windup3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.gorrmoth.death": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/gorrmoth/death1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/gorrmoth/death2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.gorrmoth.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/gorrmoth/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/gorrmoth/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/gorrmoth/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.gorrmoth.roar": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/gorrmoth/roar1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/gorrmoth/roar2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/gorrmoth/roar3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.gorrmoth.windup": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/gorrmoth/windup1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/gorrmoth/windup2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/gorrmoth/windup3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.hrimgald.death": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/hrimgald/death1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/hrimgald/death2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.hrimgald.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/hrimgald/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/hrimgald/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/hrimgald/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.hrimgald.roar": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/hrimgald/roar1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/hrimgald/roar2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/hrimgald/roar3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.hrimgald.windup": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/hrimgald/windup1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/hrimgald/windup2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/hrimgald/windup3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.kaelthyr.death": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/kaelthyr/death1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/kaelthyr/death2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.kaelthyr.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/kaelthyr/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/kaelthyr/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/kaelthyr/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.kaelthyr.roar": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/kaelthyr/roar1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/kaelthyr/roar2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/kaelthyr/roar3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.kaelthyr.windup": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/kaelthyr/windup1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/kaelthyr/windup2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/kaelthyr/windup3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.kharzul.death": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/kharzul/death1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/kharzul/death2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.kharzul.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/kharzul/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/kharzul/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/kharzul/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.kharzul.roar": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/kharzul/roar1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/kharzul/roar2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/kharzul/roar3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.kharzul.windup": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/kharzul/windup1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/kharzul/windup2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/kharzul/windup3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.malgraven.death": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/malgraven/death1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/malgraven/death2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.malgraven.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/malgraven/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/malgraven/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/malgraven/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.malgraven.roar": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/malgraven/roar1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/malgraven/roar2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/malgraven/roar3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.malgraven.windup": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/malgraven/windup1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/malgraven/windup2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/malgraven/windup3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.murmurwake.death": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/murmurwake/death1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/murmurwake/death2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.murmurwake.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/murmurwake/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/murmurwake/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/murmurwake/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.murmurwake.roar": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/murmurwake/roar1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/murmurwake/roar2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/murmurwake/roar3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.murmurwake.windup": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/murmurwake/windup1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/murmurwake/windup2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/murmurwake/windup3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.nocthera.death": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/nocthera/death1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/nocthera/death2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.nocthera.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/nocthera/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/nocthera/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/nocthera/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.nocthera.roar": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/nocthera/roar1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/nocthera/roar2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/nocthera/roar3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.nocthera.windup": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/nocthera/windup1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/nocthera/windup2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/nocthera/windup3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.nyxareth.death": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/nyxareth/death1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/nyxareth/death2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.nyxareth.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/nyxareth/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/nyxareth/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/nyxareth/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.nyxareth.roar": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/nyxareth/roar1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/nyxareth/roar2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/nyxareth/roar3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.nyxareth.windup": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/nyxareth/windup1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/nyxareth/windup2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/nyxareth/windup3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.ostravar.death": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/ostravar/death1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/ostravar/death2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.ostravar.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/ostravar/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/ostravar/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/ostravar/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.ostravar.roar": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/ostravar/roar1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/ostravar/roar2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/ostravar/roar3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.ostravar.windup": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/ostravar/windup1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/ostravar/windup2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/ostravar/windup3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.ozrahl.death": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/ozrahl/death1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/ozrahl/death2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.ozrahl.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/ozrahl/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/ozrahl/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/ozrahl/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.ozrahl.roar": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/ozrahl/roar1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/ozrahl/roar2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/ozrahl/roar3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.ozrahl.windup": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/ozrahl/windup1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/ozrahl/windup2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/ozrahl/windup3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.skarnveil.death": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/skarnveil/death1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/skarnveil/death2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.skarnveil.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/skarnveil/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/skarnveil/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/skarnveil/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.skarnveil.roar": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/skarnveil/roar1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/skarnveil/roar2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/skarnveil/roar3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.skarnveil.windup": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/skarnveil/windup1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/skarnveil/windup2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/skarnveil/windup3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.sythrael.death": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/sythrael/death1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/sythrael/death2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.sythrael.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/sythrael/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/sythrael/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/sythrael/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.sythrael.roar": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/sythrael/roar1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/sythrael/roar2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/sythrael/roar3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.sythrael.windup": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/sythrael/windup1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/sythrael/windup2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/sythrael/windup3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.thalassor.death": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/thalassor/death1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/thalassor/death2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.thalassor.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/thalassor/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/thalassor/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/thalassor/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.thalassor.roar": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/thalassor/roar1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/thalassor/roar2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/thalassor/roar3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.thalassor.windup": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/thalassor/windup1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/thalassor/windup2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/thalassor/windup3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.vessaryn.death": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/vessaryn/death1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/vessaryn/death2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.vessaryn.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/vessaryn/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/vessaryn/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/vessaryn/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.vessaryn.roar": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/vessaryn/roar1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/vessaryn/roar2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/vessaryn/roar3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.vessaryn.windup": {
+    "sounds": [
+      {
+        "name": "eventyr:boss/vessaryn/windup1",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/vessaryn/windup2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      },
+      {
+        "name": "eventyr:boss/vessaryn/windup3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "mob.abyssal_lurker.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/abyssal_lurker/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/abyssal_lurker/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/abyssal_lurker/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.abyssal_lurker.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/abyssal_lurker/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/abyssal_lurker/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.abyssal_lurker.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/abyssal_lurker/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/abyssal_lurker/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/abyssal_lurker/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.arcane_sentry.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/arcane_sentry/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/arcane_sentry/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/arcane_sentry/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.arcane_sentry.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/arcane_sentry/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/arcane_sentry/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.arcane_sentry.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/arcane_sentry/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/arcane_sentry/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/arcane_sentry/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.archivist_unit.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/archivist_unit/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/archivist_unit/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/archivist_unit/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.archivist_unit.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/archivist_unit/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/archivist_unit/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.archivist_unit.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/archivist_unit/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/archivist_unit/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/archivist_unit/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.ashbound_knight.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/ashbound_knight/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/ashbound_knight/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/ashbound_knight/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.ashbound_knight.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/ashbound_knight/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/ashbound_knight/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.ashbound_knight.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/ashbound_knight/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/ashbound_knight/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/ashbound_knight/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.astral_sentinel.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/astral_sentinel/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/astral_sentinel/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/astral_sentinel/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.astral_sentinel.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/astral_sentinel/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/astral_sentinel/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.astral_sentinel.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/astral_sentinel/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/astral_sentinel/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/astral_sentinel/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.bandit_cutthroat.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/bandit_cutthroat/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/bandit_cutthroat/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/bandit_cutthroat/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.bandit_cutthroat.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/bandit_cutthroat/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/bandit_cutthroat/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.bandit_cutthroat.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/bandit_cutthroat/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/bandit_cutthroat/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/bandit_cutthroat/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.bloodbound_acolyte.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/bloodbound_acolyte/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/bloodbound_acolyte/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/bloodbound_acolyte/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.bloodbound_acolyte.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/bloodbound_acolyte/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/bloodbound_acolyte/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.bloodbound_acolyte.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/bloodbound_acolyte/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/bloodbound_acolyte/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/bloodbound_acolyte/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.bogwitch.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/bogwitch/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/bogwitch/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/bogwitch/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.bogwitch.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/bogwitch/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/bogwitch/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.bogwitch.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/bogwitch/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/bogwitch/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/bogwitch/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.briarling.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/briarling/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/briarling/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/briarling/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.briarling.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/briarling/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/briarling/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.briarling.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/briarling/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/briarling/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/briarling/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.brinewretch.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/brinewretch/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/brinewretch/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/brinewretch/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.brinewretch.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/brinewretch/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/brinewretch/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.brinewretch.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/brinewretch/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/brinewretch/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/brinewretch/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.cinderfiend.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/cinderfiend/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/cinderfiend/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/cinderfiend/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.cinderfiend.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/cinderfiend/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/cinderfiend/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.cinderfiend.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/cinderfiend/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/cinderfiend/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/cinderfiend/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.crimson_ravager.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/crimson_ravager/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/crimson_ravager/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/crimson_ravager/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.crimson_ravager.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/crimson_ravager/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/crimson_ravager/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.crimson_ravager.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/crimson_ravager/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/crimson_ravager/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/crimson_ravager/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.crypt_ghoul.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/crypt_ghoul/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/crypt_ghoul/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/crypt_ghoul/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.crypt_ghoul.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/crypt_ghoul/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/crypt_ghoul/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.crypt_ghoul.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/crypt_ghoul/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/crypt_ghoul/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/crypt_ghoul/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.deepbound_sentinel.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/deepbound_sentinel/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/deepbound_sentinel/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/deepbound_sentinel/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.deepbound_sentinel.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/deepbound_sentinel/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/deepbound_sentinel/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.deepbound_sentinel.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/deepbound_sentinel/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/deepbound_sentinel/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/deepbound_sentinel/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.drowned_corsair.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/drowned_corsair/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/drowned_corsair/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/drowned_corsair/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.drowned_corsair.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/drowned_corsair/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/drowned_corsair/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.drowned_corsair.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/drowned_corsair/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/drowned_corsair/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/drowned_corsair/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.dune_stalker.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/dune_stalker/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/dune_stalker/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/dune_stalker/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.dune_stalker.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/dune_stalker/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/dune_stalker/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.dune_stalker.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/dune_stalker/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/dune_stalker/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/dune_stalker/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.duskwing.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/duskwing/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/duskwing/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/duskwing/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.duskwing.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/duskwing/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/duskwing/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.duskwing.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/duskwing/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/duskwing/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/duskwing/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.foundry_sentinel.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/foundry_sentinel/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/foundry_sentinel/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/foundry_sentinel/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.foundry_sentinel.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/foundry_sentinel/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/foundry_sentinel/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.foundry_sentinel.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/foundry_sentinel/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/foundry_sentinel/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/foundry_sentinel/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.frostbitten_revenant.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/frostbitten_revenant/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/frostbitten_revenant/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/frostbitten_revenant/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.frostbitten_revenant.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/frostbitten_revenant/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/frostbitten_revenant/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.frostbitten_revenant.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/frostbitten_revenant/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/frostbitten_revenant/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/frostbitten_revenant/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.frostforged_ogre.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/frostforged_ogre/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/frostforged_ogre/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/frostforged_ogre/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.frostforged_ogre.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/frostforged_ogre/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/frostforged_ogre/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.frostforged_ogre.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/frostforged_ogre/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/frostforged_ogre/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/frostforged_ogre/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.galebound_harrier.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/galebound_harrier/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/galebound_harrier/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/galebound_harrier/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.galebound_harrier.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/galebound_harrier/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/galebound_harrier/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.galebound_harrier.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/galebound_harrier/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/galebound_harrier/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/galebound_harrier/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.gloamshade_archer.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/gloamshade_archer/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/gloamshade_archer/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/gloamshade_archer/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.gloamshade_archer.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/gloamshade_archer/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/gloamshade_archer/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.gloamshade_archer.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/gloamshade_archer/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/gloamshade_archer/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/gloamshade_archer/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.glowcap_slime.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/glowcap_slime/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/glowcap_slime/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/glowcap_slime/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.glowcap_slime.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/glowcap_slime/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/glowcap_slime/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.glowcap_slime.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/glowcap_slime/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/glowcap_slime/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/glowcap_slime/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.hollow_broodling.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/hollow_broodling/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/hollow_broodling/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/hollow_broodling/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.hollow_broodling.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/hollow_broodling/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/hollow_broodling/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.hollow_broodling.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/hollow_broodling/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/hollow_broodling/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/hollow_broodling/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.hushwing.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/hushwing/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/hushwing/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/hushwing/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.hushwing.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/hushwing/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/hushwing/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.hushwing.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/hushwing/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/hushwing/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/hushwing/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.lushroot_horror.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/lushroot_horror/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/lushroot_horror/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/lushroot_horror/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.lushroot_horror.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/lushroot_horror/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/lushroot_horror/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.lushroot_horror.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/lushroot_horror/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/lushroot_horror/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/lushroot_horror/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.magmaborn_brute.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/magmaborn_brute/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/magmaborn_brute/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/magmaborn_brute/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.magmaborn_brute.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/magmaborn_brute/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/magmaborn_brute/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.magmaborn_brute.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/magmaborn_brute/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/magmaborn_brute/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/magmaborn_brute/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.mesa_bonecaller.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/mesa_bonecaller/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/mesa_bonecaller/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/mesa_bonecaller/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.mesa_bonecaller.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/mesa_bonecaller/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/mesa_bonecaller/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.mesa_bonecaller.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/mesa_bonecaller/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/mesa_bonecaller/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/mesa_bonecaller/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.mire_lurker.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/mire_lurker/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/mire_lurker/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/mire_lurker/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.mire_lurker.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/mire_lurker/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/mire_lurker/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.mire_lurker.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/mire_lurker/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/mire_lurker/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/mire_lurker/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.pinefang_direwolf.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/pinefang_direwolf/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/pinefang_direwolf/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/pinefang_direwolf/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.pinefang_direwolf.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/pinefang_direwolf/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/pinefang_direwolf/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.pinefang_direwolf.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/pinefang_direwolf/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/pinefang_direwolf/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/pinefang_direwolf/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.plasma_turret.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/plasma_turret/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/plasma_turret/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/plasma_turret/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.plasma_turret.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/plasma_turret/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/plasma_turret/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.plasma_turret.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/plasma_turret/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/plasma_turret/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/plasma_turret/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.riftshell_sentinel.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/riftshell_sentinel/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/riftshell_sentinel/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/riftshell_sentinel/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.riftshell_sentinel.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/riftshell_sentinel/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/riftshell_sentinel/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.riftshell_sentinel.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/riftshell_sentinel/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/riftshell_sentinel/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/riftshell_sentinel/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.rustbound_miner.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/rustbound_miner/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/rustbound_miner/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/rustbound_miner/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.rustbound_miner.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/rustbound_miner/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/rustbound_miner/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.rustbound_miner.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/rustbound_miner/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/rustbound_miner/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/rustbound_miner/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.sandscour_mummy.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/sandscour_mummy/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/sandscour_mummy/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/sandscour_mummy/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.sandscour_mummy.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/sandscour_mummy/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/sandscour_mummy/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.sandscour_mummy.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/sandscour_mummy/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/sandscour_mummy/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/sandscour_mummy/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.scrap_crawler.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/scrap_crawler/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/scrap_crawler/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/scrap_crawler/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.scrap_crawler.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/scrap_crawler/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/scrap_crawler/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.scrap_crawler.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/scrap_crawler/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/scrap_crawler/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/scrap_crawler/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.sculk_revenant.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/sculk_revenant/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/sculk_revenant/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/sculk_revenant/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.sculk_revenant.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/sculk_revenant/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/sculk_revenant/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.sculk_revenant.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/sculk_revenant/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/sculk_revenant/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/sculk_revenant/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.shardling.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/shardling/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/shardling/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/shardling/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.shardling.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/shardling/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/shardling/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.shardling.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/shardling/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/shardling/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/shardling/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.shrine_spirit.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/shrine_spirit/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/shrine_spirit/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/shrine_spirit/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.shrine_spirit.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/shrine_spirit/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/shrine_spirit/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.shrine_spirit.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/shrine_spirit/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/shrine_spirit/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/shrine_spirit/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.sky_interceptor.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/sky_interceptor/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/sky_interceptor/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/sky_interceptor/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.sky_interceptor.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/sky_interceptor/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/sky_interceptor/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.sky_interceptor.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/sky_interceptor/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/sky_interceptor/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/sky_interceptor/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.stormcaller_harbinger.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/stormcaller_harbinger/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/stormcaller_harbinger/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/stormcaller_harbinger/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.stormcaller_harbinger.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/stormcaller_harbinger/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/stormcaller_harbinger/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.stormcaller_harbinger.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/stormcaller_harbinger/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/stormcaller_harbinger/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/stormcaller_harbinger/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.vinecoil_stalker.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/vinecoil_stalker/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/vinecoil_stalker/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/vinecoil_stalker/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.vinecoil_stalker.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/vinecoil_stalker/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/vinecoil_stalker/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.vinecoil_stalker.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/vinecoil_stalker/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/vinecoil_stalker/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/vinecoil_stalker/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.voidmite.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/voidmite/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/voidmite/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/voidmite/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.voidmite.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/voidmite/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/voidmite/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.voidmite.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/voidmite/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/voidmite/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/voidmite/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.voidstrider.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/voidstrider/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/voidstrider/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/voidstrider/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.voidstrider.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/voidstrider/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/voidstrider/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.voidstrider.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/voidstrider/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/voidstrider/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/voidstrider/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.wailing_soulghast.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/wailing_soulghast/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/wailing_soulghast/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/wailing_soulghast/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.wailing_soulghast.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/wailing_soulghast/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/wailing_soulghast/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.wailing_soulghast.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/wailing_soulghast/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/wailing_soulghast/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/wailing_soulghast/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.warpspore_stalker.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/warpspore_stalker/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/warpspore_stalker/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/warpspore_stalker/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.warpspore_stalker.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/warpspore_stalker/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/warpspore_stalker/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.warpspore_stalker.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/warpspore_stalker/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/warpspore_stalker/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/warpspore_stalker/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "mob.welder_drone.ambient": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/welder_drone/ambient1",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/welder_drone/ambient2",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "eventyr:mob/welder_drone/ambient3",
+        "volume": 1.0,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "mob.welder_drone.death": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/welder_drone/death1",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "eventyr:mob/welder_drone/death2",
+        "volume": 1.0,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "mob.welder_drone.hurt": {
+    "sounds": [
+      {
+        "name": "eventyr:mob/welder_drone/hurt1",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/welder_drone/hurt2",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      },
+      {
+        "name": "eventyr:mob/welder_drone/hurt3",
+        "volume": 1.0,
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "music.boss_final": {
+    "sounds": [
+      {
+        "name": "eventyr:music/boss_final",
+        "stream": true,
+        "volume": 1.0,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "music.boss_generic": {
+    "sounds": [
+      {
+        "name": "eventyr:music/boss_generic",
+        "stream": true,
+        "volume": 1.0,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "music.boss_hydra": {
+    "sounds": [
+      {
+        "name": "eventyr:music/boss_hydra",
+        "stream": true,
+        "volume": 1.0,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "music.boss_infernal": {
+    "sounds": [
+      {
+        "name": "eventyr:music/boss_infernal",
+        "stream": true,
+        "volume": 1.0,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "music.caves": {
+    "sounds": [
+      {
+        "name": "eventyr:music/caves",
+        "stream": true,
+        "volume": 1.0,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "music.colosseum": {
+    "sounds": [
+      {
+        "name": "eventyr:music/colosseum",
+        "stream": true,
+        "volume": 1.0,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "music.colosseum_high_waves": {
+    "sounds": [
+      {
+        "name": "eventyr:music/colosseum_high_waves",
+        "stream": true,
+        "volume": 1.0,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "music.end": {
+    "sounds": [
+      {
+        "name": "eventyr:music/end",
+        "stream": true,
+        "volume": 1.0,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "music.explore_day": {
+    "sounds": [
+      {
+        "name": "eventyr:music/explore_day",
+        "stream": true,
+        "volume": 1.0,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "music.explore_day_2": {
+    "sounds": [
+      {
+        "name": "eventyr:music/explore_day_2",
+        "stream": true,
+        "volume": 1.0,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "music.explore_night": {
+    "sounds": [
+      {
+        "name": "eventyr:music/explore_night",
+        "stream": true,
+        "volume": 1.0,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "music.explore_night_2": {
+    "sounds": [
+      {
+        "name": "eventyr:music/explore_night_2",
+        "stream": true,
+        "volume": 1.0,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "music.hydra_ambush": {
+    "sounds": [
+      {
+        "name": "eventyr:music/hydra_ambush",
+        "stream": true,
+        "volume": 1.0,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "music.lord_verity": {
+    "sounds": [
+      {
+        "name": "eventyr:music/lord_verity",
+        "stream": true,
+        "volume": 1.0,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "music.nether": {
+    "sounds": [
+      {
+        "name": "eventyr:music/nether",
+        "stream": true,
+        "volume": 1.0,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "music.tech": {
+    "sounds": [
+      {
+        "name": "eventyr:music/tech",
+        "stream": true,
+        "volume": 1.0,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "voice.astraeon.ascended_intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/astraeon/ascended_intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.astraeon.death": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/astraeon/death",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.astraeon.intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/astraeon/intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.astraeon.low_health": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/astraeon/low_health",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.astraeon.phase_2": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/astraeon/phase_2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.astraeon.phase_3": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/astraeon/phase_3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.astraeon.player_killed": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/astraeon/player_killed",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.astraeon.taunt": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/astraeon/taunt",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.gorrmoth.death": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/gorrmoth/death",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.gorrmoth.escape": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/gorrmoth/escape",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.gorrmoth.intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/gorrmoth/intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.gorrmoth.low_health": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/gorrmoth/low_health",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.gorrmoth.phase_2": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/gorrmoth/phase_2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.gorrmoth.phase_3": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/gorrmoth/phase_3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.gorrmoth.player_killed": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/gorrmoth/player_killed",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.gorrmoth.warning": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/gorrmoth/warning",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.hrimgald.ascended_intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/hrimgald/ascended_intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.hrimgald.death": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/hrimgald/death",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.hrimgald.intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/hrimgald/intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.hrimgald.low_health": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/hrimgald/low_health",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.hrimgald.phase_2": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/hrimgald/phase_2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.hrimgald.phase_3": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/hrimgald/phase_3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.hrimgald.player_killed": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/hrimgald/player_killed",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.hrimgald.taunt": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/hrimgald/taunt",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.kaelthyr.death": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/kaelthyr/death",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.kaelthyr.escape": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/kaelthyr/escape",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.kaelthyr.intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/kaelthyr/intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.kaelthyr.low_health": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/kaelthyr/low_health",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.kaelthyr.phase_2": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/kaelthyr/phase_2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.kaelthyr.phase_3": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/kaelthyr/phase_3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.kaelthyr.player_killed": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/kaelthyr/player_killed",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.kaelthyr.warning": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/kaelthyr/warning",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.kharzul.ascended_intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/kharzul/ascended_intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.kharzul.death": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/kharzul/death",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.kharzul.intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/kharzul/intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.kharzul.low_health": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/kharzul/low_health",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.kharzul.phase_2": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/kharzul/phase_2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.kharzul.phase_3": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/kharzul/phase_3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.kharzul.player_killed": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/kharzul/player_killed",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.kharzul.taunt": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/kharzul/taunt",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.malgraven.ascended_intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/malgraven/ascended_intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.malgraven.death": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/malgraven/death",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.malgraven.intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/malgraven/intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.malgraven.low_health": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/malgraven/low_health",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.malgraven.phase_2": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/malgraven/phase_2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.malgraven.phase_3": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/malgraven/phase_3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.malgraven.player_killed": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/malgraven/player_killed",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.malgraven.taunt": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/malgraven/taunt",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.murmurwake.ascended_intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/murmurwake/ascended_intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.murmurwake.death": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/murmurwake/death",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.murmurwake.intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/murmurwake/intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.murmurwake.low_health": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/murmurwake/low_health",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.murmurwake.phase_2": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/murmurwake/phase_2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.murmurwake.phase_3": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/murmurwake/phase_3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.murmurwake.player_killed": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/murmurwake/player_killed",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.murmurwake.taunt": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/murmurwake/taunt",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.nocthera.death": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/nocthera/death",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.nocthera.escape": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/nocthera/escape",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.nocthera.intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/nocthera/intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.nocthera.low_health": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/nocthera/low_health",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.nocthera.phase_2": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/nocthera/phase_2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.nocthera.phase_3": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/nocthera/phase_3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.nocthera.phase_4": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/nocthera/phase_4",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.nocthera.player_killed": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/nocthera/player_killed",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.nocthera.warning": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/nocthera/warning",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.nyxareth.ascended_intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/nyxareth/ascended_intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.nyxareth.death": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/nyxareth/death",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.nyxareth.intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/nyxareth/intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.nyxareth.low_health": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/nyxareth/low_health",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.nyxareth.phase_2": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/nyxareth/phase_2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.nyxareth.phase_3": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/nyxareth/phase_3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.nyxareth.player_killed": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/nyxareth/player_killed",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.nyxareth.taunt": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/nyxareth/taunt",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.ostravar.death": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/ostravar/death",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.ostravar.escape": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/ostravar/escape",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.ostravar.intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/ostravar/intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.ostravar.low_health": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/ostravar/low_health",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.ostravar.phase_2": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/ostravar/phase_2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.ostravar.phase_3": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/ostravar/phase_3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.ostravar.player_killed": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/ostravar/player_killed",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.ostravar.warning": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/ostravar/warning",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.ozrahl.ascended_intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/ozrahl/ascended_intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.ozrahl.death": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/ozrahl/death",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.ozrahl.intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/ozrahl/intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.ozrahl.low_health": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/ozrahl/low_health",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.ozrahl.phase_2": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/ozrahl/phase_2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.ozrahl.phase_3": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/ozrahl/phase_3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.ozrahl.player_killed": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/ozrahl/player_killed",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.ozrahl.taunt": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/ozrahl/taunt",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.skarnveil.ascended_intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/skarnveil/ascended_intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.skarnveil.death": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/skarnveil/death",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.skarnveil.intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/skarnveil/intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.skarnveil.low_health": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/skarnveil/low_health",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.skarnveil.phase_2": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/skarnveil/phase_2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.skarnveil.phase_3": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/skarnveil/phase_3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.skarnveil.player_killed": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/skarnveil/player_killed",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.skarnveil.taunt": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/skarnveil/taunt",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.sythrael.ascended_intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/sythrael/ascended_intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.sythrael.death": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/sythrael/death",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.sythrael.intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/sythrael/intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.sythrael.low_health": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/sythrael/low_health",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.sythrael.phase_2": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/sythrael/phase_2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.sythrael.phase_3": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/sythrael/phase_3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.sythrael.player_killed": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/sythrael/player_killed",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.sythrael.taunt": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/sythrael/taunt",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.thalassor.ascended_intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/thalassor/ascended_intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.thalassor.death": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/thalassor/death",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.thalassor.intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/thalassor/intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.thalassor.low_health": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/thalassor/low_health",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.thalassor.phase_2": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/thalassor/phase_2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.thalassor.phase_3": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/thalassor/phase_3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.thalassor.player_killed": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/thalassor/player_killed",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.thalassor.taunt": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/thalassor/taunt",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.vessaryn.ascended_intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/vessaryn/ascended_intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.vessaryn.death": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/vessaryn/death",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.vessaryn.intro": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/vessaryn/intro",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.vessaryn.low_health": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/vessaryn/low_health",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.vessaryn.phase_2": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/vessaryn/phase_2",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.vessaryn.phase_3": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/vessaryn/phase_3",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.vessaryn.player_killed": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/vessaryn/player_killed",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "voice.vessaryn.taunt": {
+    "sounds": [
+      {
+        "name": "eventyr:voice/vessaryn/taunt",
+        "volume": 1.0,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music.boss_hel": {
+    "sounds": [
+      {
+        "name": "minecraft:music.game.end",
+        "type": "event",
+        "volume": 0.7
+      }
+    ]
+  },
+  "music.boss_thor": {
+    "sounds": [
+      {
+        "name": "minecraft:music.game.end",
+        "type": "event",
+        "volume": 0.7
+      }
+    ]
+  },
+  "music.boss_poseidon": {
+    "sounds": [
+      {
+        "name": "minecraft:music.game.water",
+        "type": "event",
+        "volume": 0.7
+      }
+    ]
+  },
+  "music.boss_anubis": {
+    "sounds": [
+      {
+        "name": "minecraft:music.game.end",
+        "type": "event",
+        "volume": 0.7
+      }
+    ]
+  },
+  "music.boss_zeus": {
+    "sounds": [
+      {
+        "name": "minecraft:music.game.end",
+        "type": "event",
+        "volume": 0.7
+      }
+    ]
+  },
+  "music.boss_ra": {
+    "sounds": [
+      {
+        "name": "minecraft:music.game.end",
+        "type": "event",
+        "volume": 0.7
+      }
+    ]
+  },
+  "music.boss_steve": {
+    "sounds": [
+      {
+        "name": "minecraft:music.game",
+        "type": "event",
+        "volume": 0.7
+      }
+    ]
+  },
+  "music.boss_steve_feral": {
+    "sounds": [
+      {
+        "name": "minecraft:music.dragon",
+        "type": "event",
+        "volume": 0.7
+      }
+    ]
+  },
+  "music.pantheon_entry": {
+    "sounds": [
+      {
+        "name": "minecraft:block.end_portal.spawn",
+        "type": "event",
+        "volume": 0.7
+      }
+    ]
+  },
+  "music.region_glasswake_reef": {
+    "sounds": [
+      {
+        "name": "eventyr:music.end",
+        "type": "event"
+      }
+    ]
+  },
+  "music.region_sunken_firmament": {
+    "sounds": [
+      {
+        "name": "eventyr:music.end",
+        "type": "event"
+      }
+    ]
+  },
+  "music.region_hush_cathedral": {
+    "sounds": [
+      {
+        "name": "eventyr:music.end",
+        "type": "event"
+      }
+    ]
+  },
+  "music.boss_ender_dragon": {
+    "sounds": [
+      {
+        "name": "eventyr:music.boss_final",
+        "type": "event"
+      }
+    ]
+  },
+  "music.boss_keelwarden": {
+    "sounds": [
+      {
+        "name": "eventyr:music.lord_verity",
+        "type": "event"
+      }
+    ]
+  },
+  "music.boss_cantor_of_absence": {
+    "sounds": [
+      {
+        "name": "eventyr:music.boss_generic",
+        "type": "event"
+      }
+    ]
+  },
+  "mob.prism_skipper.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.chime",
+        "type": "event",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.eventyr.prism_skipper"
+  },
+  "mob.prism_skipper.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.chime",
+        "type": "event",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.eventyr.prism_skipper"
+  },
+  "mob.prism_skipper.death": {
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.chime",
+        "type": "event",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.eventyr.prism_skipper"
+  },
+  "mob.prism_skipper.windup": {
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.chime",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.prism_skipper"
+  },
+  "mob.reef_clasp.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.shulker.open",
+        "type": "event",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.eventyr.reef_clasp"
+  },
+  "mob.reef_clasp.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.shulker.open",
+        "type": "event",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.eventyr.reef_clasp"
+  },
+  "mob.reef_clasp.death": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.shulker.open",
+        "type": "event",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.eventyr.reef_clasp"
+  },
+  "mob.reef_clasp.windup": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.shulker.open",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.reef_clasp"
+  },
+  "mob.cinder_orbit.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:block.respawn_anchor.ambient",
+        "type": "event",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.eventyr.cinder_orbit"
+  },
+  "mob.cinder_orbit.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:block.respawn_anchor.ambient",
+        "type": "event",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.eventyr.cinder_orbit"
+  },
+  "mob.cinder_orbit.death": {
+    "sounds": [
+      {
+        "name": "minecraft:block.respawn_anchor.ambient",
+        "type": "event",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.eventyr.cinder_orbit"
+  },
+  "mob.cinder_orbit.windup": {
+    "sounds": [
+      {
+        "name": "minecraft:block.respawn_anchor.ambient",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.cinder_orbit"
+  },
+  "mob.hush_moth.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:block.sculk_sensor.clicking",
+        "type": "event",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.eventyr.hush_moth"
+  },
+  "mob.hush_moth.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:block.sculk_sensor.clicking",
+        "type": "event",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.eventyr.hush_moth"
+  },
+  "mob.hush_moth.death": {
+    "sounds": [
+      {
+        "name": "minecraft:block.sculk_sensor.clicking",
+        "type": "event",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.eventyr.hush_moth"
+  },
+  "mob.hush_moth.windup": {
+    "sounds": [
+      {
+        "name": "minecraft:block.sculk_sensor.clicking",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.hush_moth"
+  },
+  "mob.keelwarden.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.elder_guardian.ambient",
+        "type": "event",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.eventyr.keelwarden"
+  },
+  "mob.keelwarden.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.elder_guardian.ambient",
+        "type": "event",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.eventyr.keelwarden"
+  },
+  "mob.keelwarden.death": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.elder_guardian.ambient",
+        "type": "event",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.eventyr.keelwarden"
+  },
+  "mob.keelwarden.windup": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.elder_guardian.ambient",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.keelwarden"
+  },
+  "mob.cantor_of_absence.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:block.bell.resonate",
+        "type": "event",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.eventyr.cantor_of_absence"
+  },
+  "mob.cantor_of_absence.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:block.bell.resonate",
+        "type": "event",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.eventyr.cantor_of_absence"
+  },
+  "mob.cantor_of_absence.death": {
+    "sounds": [
+      {
+        "name": "minecraft:block.bell.resonate",
+        "type": "event",
+        "pitch": 1
+      }
+    ],
+    "subtitle": "subtitles.eventyr.cantor_of_absence"
+  },
+  "mob.cantor_of_absence.windup": {
+    "sounds": [
+      {
+        "name": "minecraft:block.bell.resonate",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.cantor_of_absence"
+  },
+  "steve.i_am_steve": {
+    "sounds": [
+      {
+        "name": "eventyr:steve/i_am_steve",
+        "volume": 1.0,
+        "stream": true,
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "music.boss_bellhart": {
+    "sounds": [
+      {
+        "name": "eventyr:music.boss_generic",
+        "type": "event"
+      }
+    ]
+  },
+  "mob.bellhart.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:block.bell.resonate",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.bellhart.ambient"
+  },
+  "mob.bellhart.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.iron_golem.hurt",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.bellhart.hurt"
+  },
+  "mob.bellhart.death": {
+    "sounds": [
+      {
+        "name": "minecraft:block.respawn_anchor.deplete",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.bellhart.death"
+  },
+  "mob.bellhart.windup": {
+    "sounds": [
+      {
+        "name": "minecraft:block.bell.use",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.bellhart.windup"
+  },
+  "mob.bellhart.roar": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.elder_guardian.curse",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.bellhart.roar"
+  },
+  "music.boss_cinderferryman": {
+    "sounds": [
+      {
+        "name": "eventyr:music.lord_verity",
+        "type": "event"
+      }
+    ]
+  },
+  "mob.cinderferryman.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:block.blastfurnace.fire_crackle",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.cinderferryman.ambient"
+  },
+  "mob.cinderferryman.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.iron_golem.hurt",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.cinderferryman.hurt"
+  },
+  "mob.cinderferryman.death": {
+    "sounds": [
+      {
+        "name": "minecraft:block.respawn_anchor.deplete",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.cinderferryman.death"
+  },
+  "mob.cinderferryman.windup": {
+    "sounds": [
+      {
+        "name": "minecraft:block.bell.use",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.cinderferryman.windup"
+  },
+  "mob.cinderferryman.roar": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.elder_guardian.curse",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.cinderferryman.roar"
+  },
+  "music.boss_palimpsest": {
+    "sounds": [
+      {
+        "name": "eventyr:music.boss_final",
+        "type": "event"
+      }
+    ]
+  },
+  "mob.palimpsest.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:block.sculk_shrieker.shriek",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.palimpsest.ambient"
+  },
+  "mob.palimpsest.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.iron_golem.hurt",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.palimpsest.hurt"
+  },
+  "mob.palimpsest.death": {
+    "sounds": [
+      {
+        "name": "minecraft:block.respawn_anchor.deplete",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.palimpsest.death"
+  },
+  "mob.palimpsest.windup": {
+    "sounds": [
+      {
+        "name": "minecraft:block.bell.use",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.palimpsest.windup"
+  },
+  "mob.palimpsest.roar": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.elder_guardian.curse",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.palimpsest.roar"
+  },
+  "boss.bellhart.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:block.bell.resonate",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.bellhart.ambient"
+  },
+  "boss.bellhart.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.iron_golem.hurt",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.bellhart.hurt"
+  },
+  "boss.bellhart.death": {
+    "sounds": [
+      {
+        "name": "minecraft:block.respawn_anchor.deplete",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.bellhart.death"
+  },
+  "boss.bellhart.windup": {
+    "sounds": [
+      {
+        "name": "minecraft:block.bell.use",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.bellhart.windup"
+  },
+  "boss.bellhart.roar": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.elder_guardian.curse",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.bellhart.roar"
+  },
+  "boss.cinderferryman.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:block.blastfurnace.fire_crackle",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.cinderferryman.ambient"
+  },
+  "boss.cinderferryman.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.iron_golem.hurt",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.cinderferryman.hurt"
+  },
+  "boss.cinderferryman.death": {
+    "sounds": [
+      {
+        "name": "minecraft:block.respawn_anchor.deplete",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.cinderferryman.death"
+  },
+  "boss.cinderferryman.windup": {
+    "sounds": [
+      {
+        "name": "minecraft:block.bell.use",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.cinderferryman.windup"
+  },
+  "boss.cinderferryman.roar": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.elder_guardian.curse",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.cinderferryman.roar"
+  },
+  "boss.palimpsest.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:block.sculk_shrieker.shriek",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.palimpsest.ambient"
+  },
+  "boss.palimpsest.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.iron_golem.hurt",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.palimpsest.hurt"
+  },
+  "boss.palimpsest.death": {
+    "sounds": [
+      {
+        "name": "minecraft:block.respawn_anchor.deplete",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.palimpsest.death"
+  },
+  "boss.palimpsest.windup": {
+    "sounds": [
+      {
+        "name": "minecraft:block.bell.use",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.palimpsest.windup"
+  },
+  "boss.palimpsest.roar": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.elder_guardian.curse",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.eventyr.palimpsest.roar"
+  },
+  "music.worldboss_tidewrought_leviathan": {
+    "sounds": [
+      {
+        "name": "eventyr:music.boss_generic",
+        "type": "event"
+      }
+    ]
+  },
+  "boss.tidewrought_leviathan.phase_1": {
+    "sounds": [
+      {
+        "name": "minecraft:item.trident.thunder",
+        "type": "event",
+        "pitch": 0.73
+      }
+    ],
+    "subtitle": "subtitles.eventyr.tidewrought_leviathan.phase_1"
+  },
+  "boss.tidewrought_leviathan.phase_2": {
+    "sounds": [
+      {
+        "name": "minecraft:item.trident.thunder",
+        "type": "event",
+        "pitch": 0.81
+      }
+    ],
+    "subtitle": "subtitles.eventyr.tidewrought_leviathan.phase_2"
+  },
+  "boss.tidewrought_leviathan.phase_3": {
+    "sounds": [
+      {
+        "name": "minecraft:item.trident.thunder",
+        "type": "event",
+        "pitch": 0.89
+      }
+    ],
+    "subtitle": "subtitles.eventyr.tidewrought_leviathan.phase_3"
+  },
+  "boss.tidewrought_leviathan.phase_4": {
+    "sounds": [
+      {
+        "name": "minecraft:item.trident.thunder",
+        "type": "event",
+        "pitch": 0.97
+      }
+    ],
+    "subtitle": "subtitles.eventyr.tidewrought_leviathan.phase_4"
+  },
+  "boss.tidewrought_leviathan.phase_5": {
+    "sounds": [
+      {
+        "name": "minecraft:item.trident.thunder",
+        "type": "event",
+        "pitch": 1.05
+      }
+    ],
+    "subtitle": "subtitles.eventyr.tidewrought_leviathan.phase_5"
+  },
+  "music.worldboss_ashen_colossus": {
+    "sounds": [
+      {
+        "name": "eventyr:music.boss_final",
+        "type": "event"
+      }
+    ]
+  },
+  "boss.ashen_colossus.phase_1": {
+    "sounds": [
+      {
+        "name": "minecraft:block.respawn_anchor.charge",
+        "type": "event",
+        "pitch": 0.73
+      }
+    ],
+    "subtitle": "subtitles.eventyr.ashen_colossus.phase_1"
+  },
+  "boss.ashen_colossus.phase_2": {
+    "sounds": [
+      {
+        "name": "minecraft:block.respawn_anchor.charge",
+        "type": "event",
+        "pitch": 0.81
+      }
+    ],
+    "subtitle": "subtitles.eventyr.ashen_colossus.phase_2"
+  },
+  "boss.ashen_colossus.phase_3": {
+    "sounds": [
+      {
+        "name": "minecraft:block.respawn_anchor.charge",
+        "type": "event",
+        "pitch": 0.89
+      }
+    ],
+    "subtitle": "subtitles.eventyr.ashen_colossus.phase_3"
+  },
+  "boss.ashen_colossus.phase_4": {
+    "sounds": [
+      {
+        "name": "minecraft:block.respawn_anchor.charge",
+        "type": "event",
+        "pitch": 0.97
+      }
+    ],
+    "subtitle": "subtitles.eventyr.ashen_colossus.phase_4"
+  },
+  "boss.ashen_colossus.phase_5": {
+    "sounds": [
+      {
+        "name": "minecraft:block.respawn_anchor.charge",
+        "type": "event",
+        "pitch": 1.05
+      }
+    ],
+    "subtitle": "subtitles.eventyr.ashen_colossus.phase_5"
+  },
+  "ascend.choir_swell": {
+    "subtitle": "subtitles.eventyr.ascend.choir_swell",
+    "sounds": [
+      {
+        "name": "eventyr:ascend/choir_swell",
+        "attenuation_distance": 48,
+        "preload": true
+      }
+    ]
+  },
+  "ascend.page_burn": {
+    "subtitle": "subtitles.eventyr.ascend.page_burn",
+    "sounds": [
+      {
+        "name": "eventyr:ascend/page_burn",
+        "attenuation_distance": 48,
+        "preload": true
+      }
+    ]
+  },
+  "ascend.forge_strike": {
+    "subtitle": "subtitles.eventyr.ascend.forge_strike",
+    "sounds": [
+      {
+        "name": "eventyr:ascend/forge_strike",
+        "attenuation_distance": 48,
+        "preload": true
+      }
+    ]
+  },
+  "ascend.radiant_release": {
+    "subtitle": "subtitles.eventyr.ascend.radiant_release",
+    "sounds": [
+      {
+        "name": "eventyr:ascend/radiant_release",
+        "attenuation_distance": 48,
+        "preload": true
+      }
+    ]
+  },
+  "hydra93.emerge": {
+    "subtitle": "subtitles.eventyr.hydra93.emerge",
+    "sounds": [
+      {
+        "name": "eventyr:hydra93/emerge",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "hydra93.warn": {
+    "subtitle": "subtitles.eventyr.hydra93.warn",
+    "sounds": [
+      {
+        "name": "eventyr:hydra93/warn",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "hydra93.fire": {
+    "subtitle": "subtitles.eventyr.hydra93.fire",
+    "sounds": [
+      {
+        "name": "eventyr:hydra93/fire",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "hydra93.frost": {
+    "subtitle": "subtitles.eventyr.hydra93.frost",
+    "sounds": [
+      {
+        "name": "eventyr:hydra93/frost",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "hydra93.void": {
+    "subtitle": "subtitles.eventyr.hydra93.void",
+    "sounds": [
+      {
+        "name": "eventyr:hydra93/void",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "hydra93.heart": {
+    "subtitle": "subtitles.eventyr.hydra93.heart",
+    "sounds": [
+      {
+        "name": "eventyr:hydra93/heart",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "hydra93.death": {
+    "subtitle": "subtitles.eventyr.hydra93.death",
+    "sounds": [
+      {
+        "name": "eventyr:hydra93/death",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "jet.idle.outside": {
+    "subtitle": "subtitles.eventyr.jet.idle",
+    "sounds": [
+      {
+        "name": "eventyr:jet94/idle_outside_0",
+        "weight": 1,
+        "attenuation_distance": 96
+      },
+      {
+        "name": "eventyr:jet94/idle_outside_1",
+        "weight": 1,
+        "attenuation_distance": 96
+      },
+      {
+        "name": "eventyr:jet94/idle_outside_2",
+        "weight": 1,
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "jet.idle.cockpit": {
+    "subtitle": "subtitles.eventyr.jet.idle",
+    "sounds": [
+      {
+        "name": "eventyr:jet94/idle_cockpit_0",
+        "weight": 1,
+        "attenuation_distance": 96
+      },
+      {
+        "name": "eventyr:jet94/idle_cockpit_1",
+        "weight": 1,
+        "attenuation_distance": 96
+      },
+      {
+        "name": "eventyr:jet94/idle_cockpit_2",
+        "weight": 1,
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "jet.cruise.outside": {
+    "subtitle": "subtitles.eventyr.jet.cruise",
+    "sounds": [
+      {
+        "name": "eventyr:jet94/cruise_outside_0",
+        "weight": 1,
+        "attenuation_distance": 96
+      },
+      {
+        "name": "eventyr:jet94/cruise_outside_1",
+        "weight": 1,
+        "attenuation_distance": 96
+      },
+      {
+        "name": "eventyr:jet94/cruise_outside_2",
+        "weight": 1,
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "jet.cruise.cockpit": {
+    "subtitle": "subtitles.eventyr.jet.cruise",
+    "sounds": [
+      {
+        "name": "eventyr:jet94/cruise_cockpit_0",
+        "weight": 1,
+        "attenuation_distance": 96
+      },
+      {
+        "name": "eventyr:jet94/cruise_cockpit_1",
+        "weight": 1,
+        "attenuation_distance": 96
+      },
+      {
+        "name": "eventyr:jet94/cruise_cockpit_2",
+        "weight": 1,
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "jet.high.outside": {
+    "subtitle": "subtitles.eventyr.jet.high",
+    "sounds": [
+      {
+        "name": "eventyr:jet94/high_outside_0",
+        "weight": 1,
+        "attenuation_distance": 96
+      },
+      {
+        "name": "eventyr:jet94/high_outside_1",
+        "weight": 1,
+        "attenuation_distance": 96
+      },
+      {
+        "name": "eventyr:jet94/high_outside_2",
+        "weight": 1,
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "jet.high.cockpit": {
+    "subtitle": "subtitles.eventyr.jet.high",
+    "sounds": [
+      {
+        "name": "eventyr:jet94/high_cockpit_0",
+        "weight": 1,
+        "attenuation_distance": 96
+      },
+      {
+        "name": "eventyr:jet94/high_cockpit_1",
+        "weight": 1,
+        "attenuation_distance": 96
+      },
+      {
+        "name": "eventyr:jet94/high_cockpit_2",
+        "weight": 1,
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "jet.burner.outside": {
+    "subtitle": "subtitles.eventyr.jet.burner",
+    "sounds": [
+      {
+        "name": "eventyr:jet94/burner_outside_0",
+        "weight": 1,
+        "attenuation_distance": 96
+      },
+      {
+        "name": "eventyr:jet94/burner_outside_1",
+        "weight": 1,
+        "attenuation_distance": 96
+      },
+      {
+        "name": "eventyr:jet94/burner_outside_2",
+        "weight": 1,
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "jet.burner.cockpit": {
+    "subtitle": "subtitles.eventyr.jet.burner",
+    "sounds": [
+      {
+        "name": "eventyr:jet94/burner_cockpit_0",
+        "weight": 1,
+        "attenuation_distance": 96
+      },
+      {
+        "name": "eventyr:jet94/burner_cockpit_1",
+        "weight": 1,
+        "attenuation_distance": 96
+      },
+      {
+        "name": "eventyr:jet94/burner_cockpit_2",
+        "weight": 1,
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "jet.startup": {
+    "subtitle": "subtitles.eventyr.jet.startup",
+    "sounds": [
+      {
+        "name": "eventyr:jet94/startup",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "jet.shutdown": {
+    "subtitle": "subtitles.eventyr.jet.shutdown",
+    "sounds": [
+      {
+        "name": "eventyr:jet94/shutdown",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "jet.sonic": {
+    "subtitle": "subtitles.eventyr.jet.sonic",
+    "sounds": [
+      {
+        "name": "eventyr:jet94/sonic",
+        "attenuation_distance": 128
+      }
+    ]
+  },
+  "machine95.helicopter.engine": {
+    "sounds": [
+      {
+        "name": "eventyr:machine95/helicopter_engine",
+        "attenuation_distance": 60,
+        "stream": false
+      }
+    ]
+  },
+  "machine95.helicopter.detail": {
+    "sounds": [
+      {
+        "name": "eventyr:machine95/helicopter_detail",
+        "attenuation_distance": 60,
+        "stream": false
+      }
+    ]
+  },
+  "machine95.speedboat.engine": {
+    "sounds": [
+      {
+        "name": "eventyr:machine95/speedboat_engine",
+        "attenuation_distance": 60,
+        "stream": false
+      }
+    ]
+  },
+  "machine95.speedboat.detail": {
+    "sounds": [
+      {
+        "name": "eventyr:machine95/speedboat_detail",
+        "attenuation_distance": 60,
+        "stream": false
+      }
+    ]
+  },
+  "machine95.submarine.engine": {
+    "sounds": [
+      {
+        "name": "eventyr:machine95/submarine_engine",
+        "attenuation_distance": 60,
+        "stream": false
+      }
+    ]
+  },
+  "machine95.submarine.detail": {
+    "sounds": [
+      {
+        "name": "eventyr:machine95/submarine_detail",
+        "attenuation_distance": 60,
+        "stream": false
+      }
+    ]
+  },
+  "machine95.balloon.engine": {
+    "sounds": [
+      {
+        "name": "eventyr:machine95/balloon_engine",
+        "attenuation_distance": 60,
+        "stream": false
+      }
+    ]
+  },
+  "machine95.balloon.detail": {
+    "sounds": [
+      {
+        "name": "eventyr:machine95/balloon_detail",
+        "attenuation_distance": 60,
+        "stream": false
+      }
+    ]
+  },
+  "machine95.motorbike.engine": {
+    "sounds": [
+      {
+        "name": "eventyr:machine95/motorbike_engine",
+        "attenuation_distance": 60,
+        "stream": false
+      }
+    ]
+  },
+  "machine95.motorbike.detail": {
+    "sounds": [
+      {
+        "name": "eventyr:machine95/motorbike_detail",
+        "attenuation_distance": 60,
+        "stream": false
+      }
+    ]
+  },
+  "machine95.sonar": {
+    "sounds": [
+      {
+        "name": "eventyr:machine95/sonar",
+        "attenuation_distance": 60,
+        "stream": false
+      }
+    ]
+  },
+  "nuke.whistle": {
+    "subtitle": "subtitles.eventyr.nuke.whistle",
+    "sounds": [
+      {
+        "name": "eventyr:nuke96/whistle",
+        "attenuation_distance": 250
+      }
+    ]
+  },
+  "nuke.warning": {
+    "subtitle": "subtitles.eventyr.nuke.warning",
+    "sounds": [
+      {
+        "name": "eventyr:nuke96/warning",
+        "attenuation_distance": 250
+      }
+    ]
+  },
+  "nuke.boom": {
+    "subtitle": "subtitles.eventyr.nuke.boom",
+    "sounds": [
+      {
+        "name": "eventyr:nuke96/boom",
+        "attenuation_distance": 250
+      }
+    ]
+  },
+  "nuke.rumble": {
+    "subtitle": "subtitles.eventyr.nuke.rumble",
+    "sounds": [
+      {
+        "name": "eventyr:nuke96/rumble",
+        "attenuation_distance": 250
+      }
+    ]
+  }
+}

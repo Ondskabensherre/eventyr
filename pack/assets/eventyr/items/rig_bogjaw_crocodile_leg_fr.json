@@ -1,0 +1,12 @@
+{
+ "model": {
+  "type": "minecraft:model",
+  "model": "eventyr:rig/bogjaw_crocodile/leg_fr",
+  "tints": [
+   {
+    "type": "minecraft:dye",
+    "default": -1
+   }
+  ]
+ }
+}

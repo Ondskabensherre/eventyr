@@ -1,0 +1,51 @@
+{
+ "block.firefly_bush.idle": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "block/firefly_bush/firefly_bush1",
+    "volume": 0.35
+   },
+   {
+    "name": "block/firefly_bush/firefly_bush2",
+    "volume": 0.35
+   },
+   {
+    "name": "block/firefly_bush/firefly_bush3",
+    "volume": 0.35
+   },
+   {
+    "name": "block/firefly_bush/firefly_bush4",
+    "volume": 0.35
+   },
+   {
+    "name": "block/firefly_bush/firefly_bush5",
+    "volume": 0.35
+   },
+   {
+    "name": "block/firefly_bush/firefly_bush6",
+    "volume": 0.35
+   },
+   {
+    "name": "block/firefly_bush/firefly_bush7",
+    "volume": 0.35
+   },
+   {
+    "name": "block/firefly_bush/firefly_bush8",
+    "volume": 0.35
+   },
+   {
+    "name": "block/firefly_bush/firefly_bush9",
+    "volume": 0.35
+   },
+   {
+    "name": "block/firefly_bush/firefly_bush10",
+    "volume": 0.35
+   },
+   {
+    "name": "block/firefly_bush/firefly_bush11",
+    "volume": 0.35
+   }
+  ]
+ }
+}

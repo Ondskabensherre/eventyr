@@ -1,0 +1,33 @@
+{
+  "recipe": "9107f321c6c9623ce03536133dd28a507157370683411a9cf532e2fdaa3f2aa1",
+  "files": [
+    {
+      "name": "whistle",
+      "seconds": 5.2,
+      "peak": 0.5860028862953186,
+      "rms": 0.2745235152052755,
+      "sha256": "2e01aa23baa097785dd1aaf80cdc07aa5de49d38e81baf94f28622dd38e8fa1e"
+    },
+    {
+      "name": "warning",
+      "seconds": 0.35,
+      "peak": 0.6952488422393799,
+      "rms": 0.3282290236218053,
+      "sha256": "5266b0e49ee8439d71dff53bde831271ce52f95483a9a0d9595154a3aaba98c6"
+    },
+    {
+      "name": "boom",
+      "seconds": 8.0,
+      "peak": 0.9860177636146545,
+      "rms": 0.14321636307689461,
+      "sha256": "f1cdab05f48509238531d3e3744d38f4d9af0eab79e16e2630d7cf0b96cd62aa"
+    },
+    {
+      "name": "rumble",
+      "seconds": 12.0,
+      "peak": 0.8570422530174255,
+      "rms": 0.19224733300536181,
+      "sha256": "4faecdabf1be47ffaf265da079441a0757b0e1cbc714a660e773c8f2529f7667"
+    }
+  ]
+}

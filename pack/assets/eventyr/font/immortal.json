@@ -1,0 +1,31 @@
+{
+ "providers": [
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/immortal_flash.png",
+   "height": 256,
+   "ascent": 125,
+   "chars": [
+    "\ue300"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/immortal_glitch.png",
+   "height": 256,
+   "ascent": 125,
+   "chars": [
+    "\ue301"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/immortal_warp.png",
+   "height": 256,
+   "ascent": 125,
+   "chars": [
+    "\ue302"
+   ]
+  }
+ ]
+}

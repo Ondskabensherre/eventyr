@@ -1,0 +1,107 @@
+{
+ "parent": "eventyr:item/fishing/held3d/rusted_tin_albino",
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    0.099219,
+    0.099219,
+    0.099219
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    -90,
+    25
+   ],
+   "translation": [
+    2,
+    -1,
+    -2
+   ],
+   "scale": [
+    0.099219,
+    0.099219,
+    0.099219
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    2.79375,
+    0
+   ],
+   "scale": [
+    0.099219,
+    0.099219,
+    0.099219
+   ]
+  },
+  "head": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    13,
+    7
+   ],
+   "scale": [
+    0.099219,
+    0.099219,
+    0.099219
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    0.099219,
+    0.099219,
+    0.099219
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    -90,
+    25
+   ],
+   "translation": [
+    -2,
+    -1,
+    -2
+   ],
+   "scale": [
+    0.099219,
+    0.099219,
+    0.099219
+   ]
+  }
+ }
+}

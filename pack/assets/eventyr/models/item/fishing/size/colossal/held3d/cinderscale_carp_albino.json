@@ -1,0 +1,107 @@
+{
+ "parent": "eventyr:item/fishing/held3d/cinderscale_carp_albino",
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    1.00429,
+    1.00429,
+    1.00429
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    -90,
+    25
+   ],
+   "translation": [
+    2,
+    -1,
+    -2
+   ],
+   "scale": [
+    0.602574,
+    0.602574,
+    0.602574
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    10.03431,
+    0
+   ],
+   "scale": [
+    1.00429,
+    1.00429,
+    1.00429
+   ]
+  },
+  "head": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    13,
+    7
+   ],
+   "scale": [
+    1.00429,
+    1.00429,
+    1.00429
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    1.00429,
+    1.00429,
+    1.00429
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    -90,
+    25
+   ],
+   "translation": [
+    -2,
+    -1,
+    -2
+   ],
+   "scale": [
+    0.602574,
+    0.602574,
+    0.602574
+   ]
+  }
+ }
+}

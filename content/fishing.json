@@ -1,0 +1,7210 @@
+{
+  "settings": {
+    "wait_min_ticks": 100,
+    "wait_max_ticks": 420,
+    "lure_wait_reduction": 0.006,
+    "min_wait_ticks": 30,
+    "basic_rod": {
+      "lure": 0,
+      "luck": 0,
+      "control": 0.2,
+      "resilience": 0.0,
+      "max_weight": 15
+    },
+    "lure_enchant_per_level": 12,
+    "luck_enchant_per_level": 15,
+    "luck_attribute_mult": 5,
+    "level_zone_per_level": 0.002,
+    "level_zone_cap": 0.05,
+    "level_luck_per_level": 0.5,
+    "level_luck_cap": 25,
+    "xp_base": 40,
+    "xp_per_level": 14,
+    "max_level": 999,
+    "track": {
+      "start_progress": 0.3,
+      "impulse": 0.02,
+      "lift": 0.0016,
+      "brake": 3.0,
+      "gravity": 0.0022,
+      "max_speed": 0.02,
+      "bounce": 0.3,
+      "gain": 0.011,
+      "drain": 0.003,
+      "overweight_gain": 0.6,
+      "overweight_drain": 1.6,
+      "frame_ticks": 2,
+      "steady_momentum": 0.75
+    },
+    "shake": {
+      "window_ticks": 40,
+      "min_window_ticks": 14
+    },
+    "custom_bite_ticks": [
+      120,
+      360
+    ],
+    "double_catch_cap": 0.6,
+    "price": {
+      "min_size": 0.6,
+      "max_size": 1.6,
+      "giant_bonus": 0.5,
+      "record_mult": 1.5,
+      "demand": 0.15,
+      "block_threshold": 81,
+      "broadcast_stacks": 10,
+      "big_sale_stacks": 5
+    },
+    "mount": {
+      "swim_speed": 0.78,
+      "back_speed": 0.22,
+      "strafe": 0.35,
+      "accel": 0.22,
+      "leap_speed": 0.9,
+      "energy_max": 100,
+      "energy_flight_cost": 1.0,
+      "energy_regen": 1.6,
+      "leap_cost": 15,
+      "glide_speed": 0.85,
+      "dry_ticks": 120,
+      "cooldown_seconds": 8
+    },
+    "monger": {
+      "search_radius": 56,
+      "player_radius": 64,
+      "names": [
+        "Old Maren",
+        "Salt-Hakon",
+        "Jorun Netmender",
+        "Ottar Gill",
+        "Sigrid Brine",
+        "Ebbe Hookhand",
+        "Tove Scales",
+        "Brede Tidewell",
+        "Ingrid Cod",
+        "Arvid Reel"
+      ]
+    }
+  },
+  "rarities": [
+    {
+      "id": "trash",
+      "name": "Trash",
+      "color": "#9A9A9A",
+      "weight": 26,
+      "luck_factor": -0.6,
+      "xp": 4,
+      "price": 0.5,
+      "difficulty": 0.6
+    },
+    {
+      "id": "common",
+      "name": "Common",
+      "color": "#E8E8E8",
+      "weight": 100,
+      "luck_factor": 0.0,
+      "xp": 12,
+      "price": 1.0,
+      "difficulty": 0.8
+    },
+    {
+      "id": "uncommon",
+      "name": "Uncommon",
+      "color": "#55D86B",
+      "weight": 38,
+      "luck_factor": 0.6,
+      "xp": 26,
+      "price": 1.6,
+      "difficulty": 1.0
+    },
+    {
+      "id": "rare",
+      "name": "Rare",
+      "color": "#55A6FF",
+      "weight": 13,
+      "luck_factor": 1.2,
+      "xp": 60,
+      "price": 3.0,
+      "difficulty": 1.15
+    },
+    {
+      "id": "epic",
+      "name": "Epic",
+      "color": "#B45CFF",
+      "weight": 6.0,
+      "luck_factor": 1.55,
+      "xp": 100,
+      "price": 5.0,
+      "difficulty": 1.22
+    },
+    {
+      "id": "legendary",
+      "name": "Legendary",
+      "color": "#FFAA22",
+      "weight": 3.2,
+      "luck_factor": 1.9,
+      "xp": 240,
+      "price": 10,
+      "difficulty": 1.3
+    },
+    {
+      "id": "mythical",
+      "name": "Mythical",
+      "color": "#FF4D6D",
+      "weight": 0.7,
+      "luck_factor": 2.6,
+      "xp": 700,
+      "price": 28,
+      "difficulty": 1.45
+    },
+    {
+      "id": "exotic",
+      "name": "Exotic",
+      "color": "#7DF9FF",
+      "weight": 0.12,
+      "luck_factor": 3.2,
+      "xp": 2000,
+      "price": 80,
+      "difficulty": 1.6
+    }
+  ],
+  "groups": {
+    "any": {
+      "dimension": "normal"
+    },
+    "freshwater": {
+      "dimension": "normal",
+      "not_contains": [
+        "ocean",
+        "beach",
+        "shore"
+      ]
+    },
+    "lake": {
+      "dimension": "normal",
+      "not_contains": [
+        "ocean",
+        "beach",
+        "shore",
+        "river"
+      ],
+      "surface": true
+    },
+    "river": {
+      "dimension": "normal",
+      "contains": [
+        "river"
+      ]
+    },
+    "ocean": {
+      "dimension": "normal",
+      "contains": [
+        "ocean"
+      ]
+    },
+    "deep_ocean": {
+      "dimension": "normal",
+      "contains": [
+        "deep_"
+      ],
+      "also_contains": [
+        "ocean"
+      ]
+    },
+    "warm_ocean": {
+      "dimension": "normal",
+      "biomes": [
+        "minecraft:warm_ocean",
+        "minecraft:lukewarm_ocean",
+        "minecraft:deep_lukewarm_ocean"
+      ]
+    },
+    "cold_ocean": {
+      "dimension": "normal",
+      "biomes": [
+        "minecraft:cold_ocean",
+        "minecraft:deep_cold_ocean",
+        "minecraft:frozen_ocean",
+        "minecraft:deep_frozen_ocean"
+      ]
+    },
+    "beach": {
+      "dimension": "normal",
+      "contains": [
+        "beach",
+        "shore"
+      ]
+    },
+    "swamp": {
+      "dimension": "normal",
+      "contains": [
+        "swamp"
+      ]
+    },
+    "mangrove": {
+      "dimension": "normal",
+      "biomes": [
+        "minecraft:mangrove_swamp"
+      ]
+    },
+    "jungle": {
+      "dimension": "normal",
+      "contains": [
+        "jungle"
+      ]
+    },
+    "frozen": {
+      "dimension": "normal",
+      "contains": [
+        "frozen",
+        "snowy",
+        "ice",
+        "grove",
+        "jagged",
+        "frozen_peaks"
+      ]
+    },
+    "cherry": {
+      "dimension": "normal",
+      "contains": [
+        "cherry",
+        "flower",
+        "meadow"
+      ]
+    },
+    "mountain": {
+      "dimension": "normal",
+      "min_y": 110
+    },
+    "cave": {
+      "dimension": "normal",
+      "underground": true
+    },
+    "lush_cave": {
+      "dimension": "normal",
+      "biomes": [
+        "minecraft:lush_caves"
+      ]
+    },
+    "dripstone": {
+      "dimension": "normal",
+      "biomes": [
+        "minecraft:dripstone_caves"
+      ]
+    },
+    "deep_dark": {
+      "dimension": "normal",
+      "biomes": [
+        "minecraft:deep_dark"
+      ],
+      "max_y": 10
+    },
+    "deep_cave": {
+      "dimension": "normal",
+      "underground": true,
+      "max_y": 0
+    },
+    "nether": {
+      "dimension": "nether"
+    },
+    "soul": {
+      "dimension": "nether",
+      "biomes": [
+        "minecraft:soul_sand_valley"
+      ]
+    },
+    "basalt": {
+      "dimension": "nether",
+      "biomes": [
+        "minecraft:basalt_deltas"
+      ]
+    },
+    "crimson": {
+      "dimension": "nether",
+      "biomes": [
+        "minecraft:crimson_forest",
+        "minecraft:warped_forest"
+      ]
+    },
+    "end": {
+      "dimension": "the_end"
+    },
+    "mushroom": {
+      "dimension": "normal",
+      "biomes": [
+        "minecraft:mushroom_fields"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "id": "shiny",
+      "name": "Shiny",
+      "color": "#FFE36B",
+      "chance": 0.04,
+      "price": 1.85,
+      "xp": 1.5,
+      "weight_mult": 1.0,
+      "difficulty": 1.05,
+      "tint": null,
+      "badge": "sparkle",
+      "glint": false,
+      "condition": {}
+    },
+    {
+      "id": "albino",
+      "name": "Albino",
+      "color": "#F4F4F4",
+      "chance": 0.02,
+      "price": 2.0,
+      "xp": 1.6,
+      "weight_mult": 1.0,
+      "difficulty": 1.05,
+      "tint": "albino",
+      "badge": null,
+      "glint": false,
+      "condition": {}
+    },
+    {
+      "id": "glowing",
+      "name": "Glowing",
+      "color": "#9CFF6A",
+      "chance": 0.018,
+      "price": 2.2,
+      "xp": 1.7,
+      "weight_mult": 1.0,
+      "difficulty": 1.08,
+      "tint": "#C8FFB0",
+      "badge": "glow",
+      "glint": true,
+      "condition": {}
+    },
+    {
+      "id": "giant",
+      "name": "Giant",
+      "color": "#FF9F43",
+      "chance": 0.015,
+      "price": 1.6,
+      "xp": 1.8,
+      "weight_mult": 2.4,
+      "difficulty": 1.2,
+      "tint": null,
+      "badge": "giant",
+      "glint": false,
+      "condition": {}
+    },
+    {
+      "id": "frostbitten",
+      "name": "Frostbitten",
+      "color": "#9DE3FF",
+      "chance": 0.06,
+      "price": 2.0,
+      "xp": 1.6,
+      "weight_mult": 1.0,
+      "difficulty": 1.08,
+      "tint": "#B8E6FF",
+      "badge": "frost",
+      "glint": false,
+      "condition": {
+        "groups": [
+          "frozen",
+          "cold_ocean"
+        ]
+      }
+    },
+    {
+      "id": "infernal",
+      "name": "Infernal",
+      "color": "#FF5A2B",
+      "chance": 0.07,
+      "price": 2.5,
+      "xp": 1.8,
+      "weight_mult": 1.1,
+      "difficulty": 1.1,
+      "tint": "#FF9A70",
+      "badge": "flame",
+      "glint": false,
+      "condition": {
+        "groups": [
+          "nether"
+        ]
+      }
+    },
+    {
+      "id": "abyssal",
+      "name": "Abyssal",
+      "color": "#2EC4B6",
+      "chance": 0.03,
+      "price": 4.0,
+      "xp": 2.4,
+      "weight_mult": 1.2,
+      "difficulty": 1.18,
+      "tint": "#5FB0B8",
+      "badge": "abyss",
+      "glint": false,
+      "condition": {
+        "groups": [
+          "deep_ocean",
+          "deep_cave",
+          "deep_dark"
+        ]
+      }
+    },
+    {
+      "id": "voidtouched",
+      "name": "Voidtouched",
+      "color": "#C77DFF",
+      "chance": 0.08,
+      "price": 3.5,
+      "xp": 2.2,
+      "weight_mult": 1.0,
+      "difficulty": 1.15,
+      "tint": "#C896FF",
+      "badge": "void",
+      "glint": false,
+      "condition": {
+        "groups": [
+          "end"
+        ]
+      }
+    },
+    {
+      "id": "stormcharged",
+      "name": "Stormcharged",
+      "color": "#FFF06A",
+      "chance": 0.1,
+      "price": 3.0,
+      "xp": 2.0,
+      "weight_mult": 1.0,
+      "difficulty": 1.12,
+      "tint": "#FFF7B0",
+      "badge": "bolt",
+      "glint": false,
+      "condition": {
+        "weather": "thunder"
+      }
+    },
+    {
+      "id": "moonkissed",
+      "name": "Moonkissed",
+      "color": "#B9C8FF",
+      "chance": 0.035,
+      "price": 2.4,
+      "xp": 1.8,
+      "weight_mult": 1.0,
+      "difficulty": 1.06,
+      "tint": "#C8D2FF",
+      "badge": "moon",
+      "glint": false,
+      "condition": {
+        "time": "night"
+      }
+    },
+    {
+      "id": "ancient",
+      "name": "Ancient",
+      "color": "#C9A26B",
+      "chance": 0.008,
+      "price": 5.0,
+      "xp": 2.8,
+      "weight_mult": 1.5,
+      "difficulty": 1.22,
+      "tint": "#C9B08A",
+      "badge": "ancient",
+      "glint": false,
+      "condition": {
+        "groups": [
+          "cave",
+          "deep_ocean"
+        ]
+      }
+    },
+    {
+      "id": "mossy",
+      "name": "Mossy",
+      "color": "#9CC870",
+      "chance": 0.06,
+      "price": 1.8,
+      "xp": 1.5,
+      "weight_mult": 1.0,
+      "difficulty": 1.05,
+      "tint": "#B8DC90",
+      "badge": "leaf",
+      "glint": false,
+      "condition": {
+        "groups": [
+          "swamp",
+          "jungle",
+          "mushroom"
+        ]
+      }
+    },
+    {
+      "id": "spectral",
+      "name": "Spectral",
+      "color": "#A8F4FF",
+      "chance": 0.07,
+      "price": 2.6,
+      "xp": 1.9,
+      "weight_mult": 0.9,
+      "difficulty": 1.12,
+      "tint": "#B8F8FF",
+      "badge": "ghost",
+      "glint": false,
+      "condition": {
+        "groups": [
+          "soul",
+          "deep_dark"
+        ]
+      }
+    },
+    {
+      "id": "crystalline",
+      "name": "Crystalline",
+      "color": "#E0C8FF",
+      "chance": 0.03,
+      "price": 2.8,
+      "xp": 2.0,
+      "weight_mult": 1.1,
+      "difficulty": 1.12,
+      "tint": "#E4D0FF",
+      "badge": "gem",
+      "glint": false,
+      "condition": {
+        "groups": [
+          "cave"
+        ]
+      }
+    },
+    {
+      "id": "sunkissed",
+      "name": "Sunkissed",
+      "color": "#FFD27A",
+      "chance": 0.03,
+      "price": 1.6,
+      "xp": 1.4,
+      "weight_mult": 1.0,
+      "difficulty": 1.04,
+      "tint": "#FFE4A8",
+      "badge": "sun",
+      "glint": false,
+      "condition": {
+        "time": "day",
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "golden",
+      "name": "Golden",
+      "color": "#FFC400",
+      "chance": 0.006,
+      "price": 6.0,
+      "xp": 3.0,
+      "weight_mult": 1.0,
+      "difficulty": 1.15,
+      "tint": "#FFD34D",
+      "badge": "crown",
+      "glint": true,
+      "condition": {}
+    },
+    {
+      "id": "prismatic",
+      "name": "Prismatic",
+      "color": "#FF7AE6",
+      "chance": 0.002,
+      "price": 12.0,
+      "xp": 5.0,
+      "weight_mult": 1.0,
+      "difficulty": 1.25,
+      "tint": null,
+      "badge": "prism",
+      "glint": true,
+      "condition": {}
+    }
+  ],
+  "species": [
+    {
+      "id": "soggy_boot",
+      "name": "Soggy Boot",
+      "rarity": "trash",
+      "where": [
+        "any"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.4,
+        1.2
+      ],
+      "behaviour": "steady",
+      "difficulty": 1,
+      "value": 1,
+      "kind": "trash",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:leather",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Somebody walked home with one wet sock."
+    },
+    {
+      "id": "rusted_tin",
+      "name": "Rusted Tin",
+      "rarity": "trash",
+      "where": [
+        "any"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.1,
+        0.4
+      ],
+      "behaviour": "steady",
+      "difficulty": 1,
+      "value": 1,
+      "kind": "trash",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:iron_nugget",
+          "min": 1,
+          "max": 3,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Whatever was inside left long ago."
+    },
+    {
+      "id": "driftwood_snag",
+      "name": "Driftwood Snag",
+      "rarity": "trash",
+      "where": [
+        "any"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.5,
+        3.0
+      ],
+      "behaviour": "steady",
+      "difficulty": 1,
+      "value": 1,
+      "kind": "trash",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:stick",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Bleached by sun and salt."
+    },
+    {
+      "id": "tangled_net",
+      "name": "Tangled Net Scrap",
+      "rarity": "trash",
+      "where": [
+        "any"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.2,
+        0.9
+      ],
+      "behaviour": "steady",
+      "difficulty": 1,
+      "value": 1,
+      "kind": "trash",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:string",
+          "min": 1,
+          "max": 3,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "A fisher's loss is your string."
+    },
+    {
+      "id": "kelp_clump",
+      "name": "Kelp Clump",
+      "rarity": "trash",
+      "where": [
+        "ocean",
+        "beach"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.3,
+        1.5
+      ],
+      "behaviour": "steady",
+      "difficulty": 1,
+      "value": 1,
+      "kind": "trash",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:kelp",
+          "min": 2,
+          "max": 5,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Slimy, salty, surprisingly useful."
+    },
+    {
+      "id": "mudscale_carp",
+      "name": "Mudscale Carp",
+      "rarity": "common",
+      "where": [
+        "lake",
+        "river",
+        "swamp"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        1.0,
+        6.5
+      ],
+      "behaviour": "calm",
+      "difficulty": 2,
+      "value": 3,
+      "kind": "food",
+      "food": {
+        "nutrition": 3,
+        "saturation": 2.4
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "bottom"
+      ],
+      "description": "A patient bottom-feeder that tastes faintly of pond."
+    },
+    {
+      "id": "silverdart_minnow",
+      "name": "Silverdart Minnow",
+      "rarity": "common",
+      "where": [
+        "freshwater"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.05,
+        0.35
+      ],
+      "behaviour": "erratic",
+      "difficulty": 1,
+      "value": 2,
+      "kind": "food",
+      "food": {
+        "nutrition": 1,
+        "saturation": 0.6
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Too small to brag about, too quick to ignore."
+    },
+    {
+      "id": "reedgill_perch",
+      "name": "Reedgill Perch",
+      "rarity": "common",
+      "where": [
+        "lake",
+        "river"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.2,
+        2.2
+      ],
+      "behaviour": "calm",
+      "difficulty": 2,
+      "value": 3,
+      "kind": "food",
+      "food": {
+        "nutrition": 3,
+        "saturation": 2.4
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Striped like the reeds it hides in."
+    },
+    {
+      "id": "pebblespeck_trout",
+      "name": "Pebblespeck Trout",
+      "rarity": "common",
+      "where": [
+        "river",
+        "frozen"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.4,
+        4.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 2,
+      "value": 3,
+      "kind": "food",
+      "food": {
+        "nutrition": 3,
+        "saturation": 3.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Its spots match the riverbed stone for stone."
+    },
+    {
+      "id": "sandbar_flatfin",
+      "name": "Sandbar Flatfin",
+      "rarity": "common",
+      "where": [
+        "ocean",
+        "beach"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.5,
+        5.0
+      ],
+      "behaviour": "sinker",
+      "difficulty": 2,
+      "value": 3,
+      "kind": "food",
+      "food": {
+        "nutrition": 3,
+        "saturation": 2.4
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "bottom"
+      ],
+      "description": "Lies on the sand and pretends to be sand."
+    },
+    {
+      "id": "glassback_herring",
+      "name": "Glassback Herring",
+      "rarity": "common",
+      "where": [
+        "ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.2,
+        1.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 2,
+      "value": 2,
+      "kind": "food",
+      "food": {
+        "nutrition": 2,
+        "saturation": 1.8
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Swims in shoals of thousands; you caught the slow one."
+    },
+    {
+      "id": "sunstripe_tang",
+      "name": "Sunstripe Tang",
+      "rarity": "common",
+      "where": [
+        "warm_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.3,
+        1.6
+      ],
+      "behaviour": "erratic",
+      "difficulty": 3,
+      "value": 4,
+      "kind": "food",
+      "food": {
+        "nutrition": 2,
+        "saturation": 1.8
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "reef"
+      ],
+      "description": "Wears the colours of a reef at noon."
+    },
+    {
+      "id": "bog_loach",
+      "name": "Bog Loach",
+      "rarity": "common",
+      "where": [
+        "swamp",
+        "mangrove"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.1,
+        0.8
+      ],
+      "behaviour": "sinker",
+      "difficulty": 2,
+      "value": 3,
+      "kind": "food",
+      "food": {
+        "nutrition": 2,
+        "saturation": 1.2
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "bottom"
+      ],
+      "description": "Breathes air when the bog runs out of it."
+    },
+    {
+      "id": "pale_blindfish",
+      "name": "Pale Blindfish",
+      "rarity": "common",
+      "where": [
+        "cave"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.1,
+        1.2
+      ],
+      "behaviour": "calm",
+      "difficulty": 3,
+      "value": 4,
+      "kind": "food",
+      "food": {
+        "nutrition": 2,
+        "saturation": 2.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        },
+        {
+          "item": "minecraft:glow_ink_sac",
+          "min": 1,
+          "max": 1,
+          "chance": 0.15
+        }
+      ],
+      "tags": [
+        "deep"
+      ],
+      "description": "Never seen the sun, never missed it."
+    },
+    {
+      "id": "rimefin_cod",
+      "name": "Rimefin Cod",
+      "rarity": "common",
+      "where": [
+        "cold_ocean",
+        "frozen"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        1.0,
+        8.0
+      ],
+      "behaviour": "calm",
+      "difficulty": 3,
+      "value": 4,
+      "kind": "food",
+      "food": {
+        "nutrition": 4,
+        "saturation": 3.6
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 3,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Its fins grow frost when it sulks."
+    },
+    {
+      "id": "rootsnap_snapper",
+      "name": "Rootsnap Snapper",
+      "rarity": "common",
+      "where": [
+        "mangrove",
+        "swamp",
+        "jungle"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.5,
+        4.5
+      ],
+      "behaviour": "erratic",
+      "difficulty": 3,
+      "value": 4,
+      "kind": "food",
+      "food": {
+        "nutrition": 3,
+        "saturation": 2.8
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "predator"
+      ],
+      "description": "Lives among roots and bites anything that moves."
+    },
+    {
+      "id": "fangtooth_pacu",
+      "name": "Fangtooth Pacu",
+      "rarity": "common",
+      "where": [
+        "jungle"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.5,
+        3.5
+      ],
+      "behaviour": "erratic",
+      "difficulty": 4,
+      "value": 4,
+      "kind": "food",
+      "food": {
+        "nutrition": 3,
+        "saturation": 2.8
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "predator"
+      ],
+      "description": "Mostly eats fruit. Mostly."
+    },
+    {
+      "id": "duskmouth_bass",
+      "name": "Duskmouth Bass",
+      "rarity": "common",
+      "where": [
+        "freshwater"
+      ],
+      "medium": "water",
+      "time": "dusk",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.6,
+        5.5
+      ],
+      "behaviour": "jumper",
+      "difficulty": 3,
+      "value": 4,
+      "kind": "food",
+      "food": {
+        "nutrition": 4,
+        "saturation": 3.2
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "predator"
+      ],
+      "description": "Bites best when the sky turns orange."
+    },
+    {
+      "id": "whiskered_mudcat",
+      "name": "Whiskered Mudcat",
+      "rarity": "common",
+      "where": [
+        "river",
+        "swamp"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        1.0,
+        12.0
+      ],
+      "behaviour": "sinker",
+      "difficulty": 3,
+      "value": 4,
+      "kind": "food",
+      "food": {
+        "nutrition": 4,
+        "saturation": 3.2
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 3,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "bottom",
+        "night"
+      ],
+      "description": "Its whiskers taste the river for worms."
+    },
+    {
+      "id": "glowtail_eel",
+      "name": "Glowtail Eel",
+      "rarity": "uncommon",
+      "where": [
+        "cave",
+        "lush_cave"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.5,
+        4.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 4,
+      "value": 5,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:glow_ink_sac",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:glowcap_spore",
+          "min": 1,
+          "max": 1,
+          "chance": 0.4
+        }
+      ],
+      "tags": [
+        "night",
+        "deep"
+      ],
+      "description": "Its tail lights the flooded caves like a lantern."
+    },
+    {
+      "id": "prismscale_trout",
+      "name": "Prismscale Trout",
+      "rarity": "uncommon",
+      "where": [
+        "river",
+        "lake"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "rain",
+      "depth": "any",
+      "weight": [
+        0.5,
+        5.0
+      ],
+      "behaviour": "jumper",
+      "difficulty": 4,
+      "value": 5,
+      "kind": "food",
+      "food": {
+        "nutrition": 4,
+        "saturation": 4.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Rain brings it up to show off its colours."
+    },
+    {
+      "id": "lotus_koi",
+      "name": "Lotus Koi",
+      "rarity": "uncommon",
+      "where": [
+        "lake",
+        "cherry"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        1.0,
+        9.0
+      ],
+      "behaviour": "calm",
+      "difficulty": 4,
+      "value": 6,
+      "kind": "treasure",
+      "food": null,
+      "yields": [],
+      "tags": [],
+      "description": "Raised in temple ponds, escaped to wild ones."
+    },
+    {
+      "id": "moonshell_crab",
+      "name": "Moonshell Crab",
+      "rarity": "uncommon",
+      "where": [
+        "beach",
+        "ocean"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.3,
+        2.5
+      ],
+      "behaviour": "sinker",
+      "difficulty": 4,
+      "value": 5,
+      "kind": "food",
+      "food": {
+        "nutrition": 4,
+        "saturation": 4.4
+      },
+      "yields": [
+        {
+          "item": "minecraft:prismarine_crystals",
+          "min": 1,
+          "max": 2,
+          "chance": 0.5
+        }
+      ],
+      "tags": [
+        "bottom",
+        "night"
+      ],
+      "description": "Comes ashore under the moon to polish its shell."
+    },
+    {
+      "id": "reedstripe_pike",
+      "name": "Reedstripe Pike",
+      "rarity": "uncommon",
+      "where": [
+        "river",
+        "lake"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        1.0,
+        14.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 5,
+      "value": 6,
+      "kind": "food",
+      "food": {
+        "nutrition": 5,
+        "saturation": 5.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 2,
+          "max": 3,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "predator"
+      ],
+      "description": "Waits in the reeds like a drawn arrow."
+    },
+    {
+      "id": "bristleback_puffer",
+      "name": "Bristleback Puffer",
+      "rarity": "uncommon",
+      "where": [
+        "warm_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.3,
+        2.0
+      ],
+      "behaviour": "jumper",
+      "difficulty": 4,
+      "value": 6,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:venom_gland",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        },
+        {
+          "item": "minecraft:pufferfish",
+          "min": 1,
+          "max": 1,
+          "chance": 0.3
+        }
+      ],
+      "tags": [
+        "reef"
+      ],
+      "description": "Puffs up, then puffs up more. Do not eat."
+    },
+    {
+      "id": "coralcrest_bream",
+      "name": "Coralcrest Bream",
+      "rarity": "uncommon",
+      "where": [
+        "warm_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.5,
+        3.5
+      ],
+      "behaviour": "calm",
+      "difficulty": 4,
+      "value": 5,
+      "kind": "food",
+      "food": {
+        "nutrition": 4,
+        "saturation": 4.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "minecraft:prismarine_crystals",
+          "min": 1,
+          "max": 1,
+          "chance": 0.25
+        }
+      ],
+      "tags": [
+        "reef"
+      ],
+      "description": "Its crest is grown from a living coral polyp."
+    },
+    {
+      "id": "snowveil_char",
+      "name": "Snowveil Char",
+      "rarity": "uncommon",
+      "where": [
+        "frozen"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.5,
+        6.0
+      ],
+      "behaviour": "calm",
+      "difficulty": 5,
+      "value": 6,
+      "kind": "food",
+      "food": {
+        "nutrition": 5,
+        "saturation": 5.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:rimeheart_shard",
+          "min": 1,
+          "max": 1,
+          "chance": 0.12
+        }
+      ],
+      "tags": [],
+      "description": "Swims under ice so clear it looks like flying."
+    },
+    {
+      "id": "amberback_sturgeon",
+      "name": "Amberback Sturgeon",
+      "rarity": "uncommon",
+      "where": [
+        "river"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "deep",
+      "weight": [
+        5.0,
+        45.0
+      ],
+      "behaviour": "sinker",
+      "difficulty": 5,
+      "value": 6,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:verdant_resin",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "fishing:fish_scraps",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "bottom",
+        "deep"
+      ],
+      "description": "An armoured relic that predates the rivers."
+    },
+    {
+      "id": "bogskipper",
+      "name": "Bogskipper",
+      "rarity": "uncommon",
+      "where": [
+        "swamp",
+        "mangrove"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.1,
+        0.6
+      ],
+      "behaviour": "jumper",
+      "difficulty": 5,
+      "value": 5,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:bog_heart",
+          "min": 1,
+          "max": 1,
+          "chance": 0.35
+        },
+        {
+          "item": "minecraft:slime_ball",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Hops across mud faster than you can wade."
+    },
+    {
+      "id": "stalactite_gar",
+      "name": "Stalactite Gar",
+      "rarity": "uncommon",
+      "where": [
+        "dripstone",
+        "cave"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        1.0,
+        9.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 5,
+      "value": 6,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:pointed_dripstone",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:geode_core",
+          "min": 1,
+          "max": 1,
+          "chance": 0.1
+        }
+      ],
+      "tags": [
+        "deep"
+      ],
+      "description": "Its snout is mostly limestone by now."
+    },
+    {
+      "id": "bellglow_jelly",
+      "name": "Bellglow Jelly",
+      "rarity": "uncommon",
+      "where": [
+        "ocean"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.2,
+        3.0
+      ],
+      "behaviour": "calm",
+      "difficulty": 3,
+      "value": 5,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:slime_ball",
+          "min": 1,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:arcane_dust",
+          "min": 1,
+          "max": 1,
+          "chance": 0.3
+        }
+      ],
+      "tags": [
+        "night"
+      ],
+      "description": "Drifts up at night like a lost lantern."
+    },
+    {
+      "id": "squallrunner",
+      "name": "Squallrunner",
+      "rarity": "uncommon",
+      "where": [
+        "ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "rain",
+      "depth": "any",
+      "weight": [
+        0.5,
+        3.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 5,
+      "value": 6,
+      "kind": "food",
+      "food": {
+        "nutrition": 4,
+        "saturation": 4.0
+      },
+      "yields": [
+        {
+          "item": "eventyr:gale_feather",
+          "min": 1,
+          "max": 1,
+          "chance": 0.25
+        },
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Only ever seen racing the rain."
+    },
+    {
+      "id": "bladebill_marlin",
+      "name": "Bladebill Marlin",
+      "rarity": "rare",
+      "where": [
+        "ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "deep",
+      "weight": [
+        30.0,
+        220.0
+      ],
+      "behaviour": "jumper",
+      "difficulty": 6,
+      "value": 12,
+      "kind": "food",
+      "food": {
+        "nutrition": 6,
+        "saturation": 7.2
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 3,
+          "max": 6,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:gale_feather",
+          "min": 1,
+          "max": 2,
+          "chance": 0.4
+        }
+      ],
+      "tags": [
+        "predator",
+        "deep"
+      ],
+      "description": "Leaps out of the water to fence with the gulls."
+    },
+    {
+      "id": "lanternjaw_angler",
+      "name": "Lanternjaw Angler",
+      "rarity": "rare",
+      "where": [
+        "deep_ocean"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "any",
+      "depth": "deep",
+      "weight": [
+        2.0,
+        25.0
+      ],
+      "behaviour": "sinker",
+      "difficulty": 6,
+      "value": 12,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:glow_ink_sac",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:shadow_wisp",
+          "min": 1,
+          "max": 2,
+          "chance": 0.5
+        }
+      ],
+      "tags": [
+        "deep",
+        "night",
+        "predator"
+      ],
+      "description": "The light is bait. So are you."
+    },
+    {
+      "id": "duskwing_ray",
+      "name": "Duskwing Ray",
+      "rarity": "rare",
+      "where": [
+        "warm_ocean",
+        "deep_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        10.0,
+        120.0
+      ],
+      "behaviour": "calm",
+      "difficulty": 6,
+      "value": 11,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:phantom_silk",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:drowned_scale",
+          "min": 1,
+          "max": 1,
+          "chance": 0.3
+        }
+      ],
+      "tags": [
+        "deep"
+      ],
+      "description": "Glides over the sea floor like a dropped cloak."
+    },
+    {
+      "id": "mistveil_koi",
+      "name": "Mistveil Koi",
+      "rarity": "epic",
+      "where": [
+        "lake",
+        "cherry"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "rain",
+      "depth": "any",
+      "weight": [
+        2.0,
+        12.0
+      ],
+      "behaviour": "calm",
+      "difficulty": 6,
+      "value": 13,
+      "kind": "treasure",
+      "food": null,
+      "yields": [],
+      "tags": [
+        "night"
+      ],
+      "description": "Only rises when rain falls on a dark pond."
+    },
+    {
+      "id": "geode_carp",
+      "name": "Geode Carp",
+      "rarity": "rare",
+      "where": [
+        "cave",
+        "deep_cave"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        2.0,
+        14.0
+      ],
+      "behaviour": "calm",
+      "difficulty": 6,
+      "value": 12,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:amethyst_shard",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:geode_core",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        },
+        {
+          "item": "eventyr:resonant_heart",
+          "min": 1,
+          "max": 1,
+          "chance": 0.03
+        }
+      ],
+      "tags": [
+        "deep"
+      ],
+      "description": "Grew amethyst instead of scales."
+    },
+    {
+      "id": "thunderfin_tuna",
+      "name": "Thunderfin Tuna",
+      "rarity": "epic",
+      "where": [
+        "ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "thunder",
+      "depth": "any",
+      "weight": [
+        20.0,
+        160.0
+      ],
+      "behaviour": "abyssal",
+      "difficulty": 7,
+      "value": 13,
+      "kind": "food",
+      "food": {
+        "nutrition": 7,
+        "saturation": 8.4
+      },
+      "yields": [
+        {
+          "item": "eventyr:storm_glass",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "fishing:fish_scraps",
+          "min": 3,
+          "max": 5,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "predator"
+      ],
+      "description": "Rides lightning down into the swell."
+    },
+    {
+      "id": "magma_eel",
+      "name": "Magma Eel",
+      "rarity": "rare",
+      "where": [
+        "nether"
+      ],
+      "medium": "lava",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        1.0,
+        9.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 6,
+      "value": 12,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:magma_core",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "minecraft:magma_cream",
+          "min": 1,
+          "max": 3,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "lava"
+      ],
+      "description": "Swims in lava like you swim in a bath."
+    },
+    {
+      "id": "cinderscale_carp",
+      "name": "Cinderscale Carp",
+      "rarity": "rare",
+      "where": [
+        "nether"
+      ],
+      "medium": "lava",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        2.0,
+        12.0
+      ],
+      "behaviour": "calm",
+      "difficulty": 5,
+      "value": 11,
+      "kind": "food",
+      "food": {
+        "nutrition": 6,
+        "saturation": 7.2
+      },
+      "yields": [
+        {
+          "item": "eventyr:infernal_cinder",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "lava"
+      ],
+      "description": "Comes out of the lava already cooked. Almost."
+    },
+    {
+      "id": "ironjaw_shark",
+      "name": "Ironjaw Shark",
+      "rarity": "epic",
+      "where": [
+        "any"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        60.0,
+        420.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 7,
+      "value": 14,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:drowned_scale",
+          "min": 1,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "min": 1,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:leviathan_scale",
+          "min": 1,
+          "max": 1,
+          "chance": 0.08
+        }
+      ],
+      "tags": [
+        "predator",
+        "deep"
+      ],
+      "description": "Its teeth rust, fall out and grow back sharper.",
+      "min_rod_tier": 4
+    },
+    {
+      "id": "frostcoil_squid",
+      "name": "Frostcoil Squid",
+      "rarity": "rare",
+      "where": [
+        "cold_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        2.0,
+        30.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 6,
+      "value": 12,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:ink_sac",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:rimeheart_shard",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:everfrost_core",
+          "min": 1,
+          "max": 1,
+          "chance": 0.05
+        }
+      ],
+      "tags": [],
+      "description": "Its ink freezes into little blue stars."
+    },
+    {
+      "id": "elder_lobefin",
+      "name": "Elder Lobefin",
+      "rarity": "epic",
+      "where": [
+        "deep_ocean",
+        "deep_cave"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "deep",
+      "weight": [
+        20.0,
+        95.0
+      ],
+      "behaviour": "sinker",
+      "difficulty": 7,
+      "value": 14,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:drowned_scale",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "deep",
+        "bottom"
+      ],
+      "description": "A living fossil. It remembers the first oceans."
+    },
+    {
+      "id": "sunscale_emperor_koi",
+      "name": "Sunscale Emperor Koi",
+      "rarity": "epic",
+      "where": [
+        "lake",
+        "cherry"
+      ],
+      "medium": "water",
+      "time": "day",
+      "weather": "clear",
+      "depth": "any",
+      "weight": [
+        5.0,
+        25.0
+      ],
+      "behaviour": "jumper",
+      "difficulty": 7,
+      "value": 30,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:gold_ingot",
+          "min": 1,
+          "max": 3,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "A golden koi said to bless the pond it lives in."
+    },
+    {
+      "id": "moonveil_sunfish",
+      "name": "Moonveil Sunfish",
+      "rarity": "epic",
+      "where": [
+        "ocean"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "clear",
+      "depth": "any",
+      "weight": [
+        80.0,
+        900.0
+      ],
+      "behaviour": "calm",
+      "difficulty": 7,
+      "value": 32,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:abyssal_pearl",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "A giant that basks at the surface on clear nights."
+    },
+    {
+      "id": "trench_gulper",
+      "name": "Trench Gulper",
+      "rarity": "legendary",
+      "where": [
+        "deep_ocean"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "any",
+      "depth": "deep",
+      "weight": [
+        8.0,
+        60.0
+      ],
+      "behaviour": "abyssal",
+      "difficulty": 8,
+      "value": 36,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:abyssal_pearl",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:tidal_heart",
+          "min": 1,
+          "max": 1,
+          "chance": 0.08
+        },
+        {
+          "item": "eventyr:drowned_scale",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "deep",
+        "night"
+      ],
+      "description": "Mostly mouth, the rest is hunger."
+    },
+    {
+      "id": "soulflame_pike",
+      "name": "Soulflame Pike",
+      "rarity": "legendary",
+      "where": [
+        "soul",
+        "nether"
+      ],
+      "medium": "lava",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        4.0,
+        30.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 8,
+      "value": 34,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:soul_ember",
+          "min": 1,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:forge_heart",
+          "min": 1,
+          "max": 1,
+          "chance": 0.05
+        }
+      ],
+      "tags": [
+        "lava",
+        "predator"
+      ],
+      "description": "Burns blue. Bites cold."
+    },
+    {
+      "id": "riftswimmer",
+      "name": "Riftswimmer",
+      "rarity": "legendary",
+      "where": [
+        "end"
+      ],
+      "medium": "void",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        3.0,
+        40.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 8,
+      "value": 36,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:void_essence",
+          "min": 1,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:riftshell_fragment",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "void"
+      ],
+      "description": "Swims through the void between the islands."
+    },
+    {
+      "id": "coral_dragonet",
+      "name": "Coral Dragonet",
+      "rarity": "legendary",
+      "where": [
+        "warm_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.5,
+        6.0
+      ],
+      "behaviour": "jumper",
+      "difficulty": 8,
+      "value": 34,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:leviathan_scale",
+          "min": 1,
+          "max": 1,
+          "chance": 0.15
+        }
+      ],
+      "tags": [
+        "reef"
+      ],
+      "description": "A tiny dragon of the reef. Very proud of it."
+    },
+    {
+      "id": "stormcaller_sturgeon",
+      "name": "Stormcaller Sturgeon",
+      "rarity": "legendary",
+      "where": [
+        "river",
+        "ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "thunder",
+      "depth": "any",
+      "weight": [
+        40.0,
+        300.0
+      ],
+      "behaviour": "abyssal",
+      "difficulty": 8,
+      "value": 34,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:storm_glass",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:tempest_core",
+          "min": 1,
+          "max": 1,
+          "chance": 0.12
+        }
+      ],
+      "tags": [
+        "predator"
+      ],
+      "description": "Old fishers swear it calls the thunder itself."
+    },
+    {
+      "id": "glacierheart_pike",
+      "name": "Glacierheart Pike",
+      "rarity": "epic",
+      "where": [
+        "frozen",
+        "cold_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "deep",
+      "weight": [
+        10.0,
+        70.0
+      ],
+      "behaviour": "sinker",
+      "difficulty": 8,
+      "value": 32,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:everfrost_core",
+          "min": 1,
+          "max": 1,
+          "chance": 0.4
+        },
+        {
+          "item": "eventyr:rimeheart_shard",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "deep"
+      ],
+      "description": "Frozen for a thousand years, then thawed out angry."
+    },
+    {
+      "id": "krakenling",
+      "name": "Krakenling",
+      "rarity": "mythical",
+      "where": [
+        "deep_ocean"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "any",
+      "depth": "deep",
+      "weight": [
+        50.0,
+        600.0
+      ],
+      "behaviour": "abyssal",
+      "difficulty": 9,
+      "value": 70,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:tidal_heart",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        },
+        {
+          "item": "eventyr:leviathan_scale",
+          "min": 1,
+          "max": 3,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "deep",
+        "night"
+      ],
+      "description": "A baby. Its mother is somewhere below. Reel fast."
+    },
+    {
+      "id": "phoenix_carp",
+      "name": "Phoenix Carp",
+      "rarity": "mythical",
+      "where": [
+        "basalt",
+        "crimson",
+        "nether"
+      ],
+      "medium": "lava",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        5.0,
+        40.0
+      ],
+      "behaviour": "jumper",
+      "difficulty": 9,
+      "value": 75,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:forge_heart",
+          "min": 1,
+          "max": 1,
+          "chance": 0.35
+        },
+        {
+          "item": "eventyr:cinder_crown_shard",
+          "min": 1,
+          "max": 1,
+          "chance": 0.1
+        }
+      ],
+      "tags": [
+        "lava"
+      ],
+      "description": "Dies in the lava every evening and is reborn by morning."
+    },
+    {
+      "id": "starfall_ray",
+      "name": "Starfall Ray",
+      "rarity": "mythical",
+      "where": [
+        "ocean"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "clear",
+      "depth": "any",
+      "weight": [
+        30.0,
+        260.0
+      ],
+      "behaviour": "calm",
+      "difficulty": 9,
+      "value": 80,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:astral_dust",
+          "min": 1,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:star_fragment",
+          "min": 1,
+          "max": 1,
+          "chance": 0.05
+        }
+      ],
+      "tags": [
+        "night"
+      ],
+      "description": "Carries a night sky on its back."
+    },
+    {
+      "id": "hollow_leviathan",
+      "name": "Hollow Leviathan",
+      "rarity": "mythical",
+      "where": [
+        "end"
+      ],
+      "medium": "void",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        200.0,
+        1500.0
+      ],
+      "behaviour": "abyssal",
+      "difficulty": 10,
+      "value": 85,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:void_heart",
+          "min": 1,
+          "max": 1,
+          "chance": 0.3
+        },
+        {
+          "item": "eventyr:void_essence",
+          "min": 2,
+          "max": 5,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "void"
+      ],
+      "description": "A whale made of the space between stars."
+    },
+    {
+      "id": "cloudwhisker_koi",
+      "name": "Cloudwhisker Koi",
+      "rarity": "mythical",
+      "where": [
+        "mountain"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        3.0,
+        20.0
+      ],
+      "behaviour": "jumper",
+      "difficulty": 9,
+      "value": 70,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:gale_feather",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:tempest_core",
+          "min": 1,
+          "max": 1,
+          "chance": 0.2
+        }
+      ],
+      "tags": [],
+      "description": "Swims in the highest lakes, closer to the sky than the sea."
+    },
+    {
+      "id": "tidebreaker_shark",
+      "name": "Tidebreaker Shark",
+      "rarity": "mythical",
+      "where": [
+        "any"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        300.0,
+        1800.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 10,
+      "value": 80,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:leviathan_scale",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:tidal_heart",
+          "min": 1,
+          "max": 1,
+          "chance": 0.35
+        }
+      ],
+      "tags": [
+        "predator",
+        "deep"
+      ],
+      "description": "The reason boats in deep water travel in pairs.",
+      "min_rod_tier": 6
+    },
+    {
+      "id": "ouroboros_eel",
+      "name": "Ouroboros Eel",
+      "rarity": "exotic",
+      "where": [
+        "ocean",
+        "freshwater"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "thunder",
+      "depth": "any",
+      "weight": [
+        20.0,
+        200.0
+      ],
+      "behaviour": "abyssal",
+      "difficulty": 10,
+      "value": 150,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:tempest_core",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Bites its own tail. Rumoured to bite storms, too."
+    },
+    {
+      "id": "clockwork_carp",
+      "name": "Clockwork Carp",
+      "rarity": "exotic",
+      "where": [
+        "any"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        4.0,
+        30.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 10,
+      "value": 140,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:rustbound_cog",
+          "min": 3,
+          "max": 6,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:gravitic_coil",
+          "min": 1,
+          "max": 1,
+          "chance": 0.3
+        }
+      ],
+      "tags": [],
+      "description": "Ticks. Nobody knows who wound it."
+    },
+    {
+      "id": "celestine_koi",
+      "name": "Celestine Koi",
+      "rarity": "exotic",
+      "where": [
+        "end"
+      ],
+      "medium": "void",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        6.0,
+        45.0
+      ],
+      "behaviour": "jumper",
+      "difficulty": 10,
+      "value": 180,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:celestial_ingot",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        },
+        {
+          "item": "eventyr:star_fragment",
+          "min": 1,
+          "max": 1,
+          "chance": 0.2
+        }
+      ],
+      "tags": [],
+      "description": "Swam out of a falling star and into the void."
+    },
+    {
+      "id": "gilded_grandfather_pike",
+      "name": "Gilded Grandfather Pike",
+      "rarity": "exotic",
+      "where": [
+        "lake",
+        "river"
+      ],
+      "medium": "water",
+      "time": "dawn",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        30.0,
+        140.0
+      ],
+      "behaviour": "abyssal",
+      "difficulty": 10,
+      "value": 160,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:gold_block",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:celestial_ingot",
+          "min": 1,
+          "max": 1,
+          "chance": 0.25
+        }
+      ],
+      "tags": [],
+      "description": "Older than the village. It has eaten three rods and a rowboat."
+    },
+    {
+      "id": "ripplefin_bleak",
+      "name": "Ripplefin Bleak",
+      "rarity": "common",
+      "where": [
+        "lake",
+        "river"
+      ],
+      "medium": "water",
+      "time": "day",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.05,
+        0.4
+      ],
+      "behaviour": "erratic",
+      "difficulty": 1,
+      "value": 2,
+      "kind": "food",
+      "food": {
+        "nutrition": 1,
+        "saturation": 0.8
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Flickers just under the surface on sunny days."
+    },
+    {
+      "id": "coalfin_goby",
+      "name": "Coalfin Goby",
+      "rarity": "common",
+      "where": [
+        "cave",
+        "ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.05,
+        0.5
+      ],
+      "behaviour": "sinker",
+      "difficulty": 2,
+      "value": 2,
+      "kind": "food",
+      "food": {
+        "nutrition": 1,
+        "saturation": 1.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        },
+        {
+          "item": "minecraft:coal",
+          "min": 1,
+          "max": 1,
+          "chance": 0.2
+        }
+      ],
+      "tags": [
+        "bottom"
+      ],
+      "description": "Sits on rocks and glares at everything."
+    },
+    {
+      "id": "honeycomb_grouper",
+      "name": "Honeycomb Grouper",
+      "rarity": "uncommon",
+      "where": [
+        "warm_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        3.0,
+        40.0
+      ],
+      "behaviour": "sinker",
+      "difficulty": 5,
+      "value": 6,
+      "kind": "food",
+      "food": {
+        "nutrition": 5,
+        "saturation": 5.6
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        },
+        {
+          "item": "minecraft:honeycomb",
+          "min": 1,
+          "max": 1,
+          "chance": 0.2
+        }
+      ],
+      "tags": [
+        "reef",
+        "bottom"
+      ],
+      "description": "Patterned like a beehive, built like a barrel."
+    },
+    {
+      "id": "sporecap_carp",
+      "name": "Sporecap Carp",
+      "rarity": "uncommon",
+      "where": [
+        "mushroom"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        1.0,
+        8.0
+      ],
+      "behaviour": "calm",
+      "difficulty": 4,
+      "value": 6,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:red_mushroom",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:glowcap_spore",
+          "min": 1,
+          "max": 2,
+          "chance": 0.5
+        }
+      ],
+      "tags": [],
+      "description": "Grows a little mushroom on its head. It seems happy."
+    },
+    {
+      "id": "thornback_skate",
+      "name": "Thornback Skate",
+      "rarity": "uncommon",
+      "where": [
+        "cold_ocean",
+        "ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        1.0,
+        12.0
+      ],
+      "behaviour": "sinker",
+      "difficulty": 5,
+      "value": 6,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:prismarine_shard",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:drowned_scale",
+          "min": 1,
+          "max": 1,
+          "chance": 0.15
+        }
+      ],
+      "tags": [
+        "bottom"
+      ],
+      "description": "Its back is a row of tiny thorns. Pick it up carefully."
+    },
+    {
+      "id": "copperhead_darter",
+      "name": "Copperhead Darter",
+      "rarity": "uncommon",
+      "where": [
+        "river"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.1,
+        1.2
+      ],
+      "behaviour": "erratic",
+      "difficulty": 5,
+      "value": 5,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:raw_copper",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "minecraft:copper_ingot",
+          "min": 1,
+          "max": 1,
+          "chance": 0.2
+        }
+      ],
+      "tags": [],
+      "description": "Its head is plated with real copper. Nobody knows how."
+    },
+    {
+      "id": "sculkfin",
+      "name": "Sculkfin",
+      "rarity": "epic",
+      "where": [
+        "deep_dark",
+        "deep_cave"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        2.0,
+        18.0
+      ],
+      "behaviour": "sinker",
+      "difficulty": 7,
+      "value": 13,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:sculk_sinew",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "minecraft:echo_shard",
+          "min": 1,
+          "max": 1,
+          "chance": 0.08
+        }
+      ],
+      "tags": [
+        "deep"
+      ],
+      "description": "Listens for footsteps above the water. Hush."
+    },
+    {
+      "id": "ashen_bonefish",
+      "name": "Ashen Bonefish",
+      "rarity": "rare",
+      "where": [
+        "basalt",
+        "nether"
+      ],
+      "medium": "lava",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        1.0,
+        10.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 6,
+      "value": 12,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:bone",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:blood_ruby",
+          "min": 1,
+          "max": 1,
+          "chance": 0.1
+        }
+      ],
+      "tags": [
+        "lava"
+      ],
+      "description": "All bones, all attitude. Swims in lava out of spite."
+    },
+    {
+      "id": "glassjaw_barracuda",
+      "name": "Glassjaw Barracuda",
+      "rarity": "rare",
+      "where": [
+        "warm_ocean",
+        "ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        5.0,
+        40.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 7,
+      "value": 12,
+      "kind": "food",
+      "food": {
+        "nutrition": 6,
+        "saturation": 7.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        },
+        {
+          "item": "minecraft:prismarine_crystals",
+          "min": 1,
+          "max": 2,
+          "chance": 0.3
+        }
+      ],
+      "tags": [
+        "predator"
+      ],
+      "description": "Teeth like broken glass, temper to match."
+    },
+    {
+      "id": "amberlight_lanternfish",
+      "name": "Amberlight Lanternfish",
+      "rarity": "rare",
+      "where": [
+        "ocean"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "any",
+      "depth": "deep",
+      "weight": [
+        0.1,
+        0.8
+      ],
+      "behaviour": "erratic",
+      "difficulty": 6,
+      "value": 11,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:glowstone_dust",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:soul_ember",
+          "min": 1,
+          "max": 1,
+          "chance": 0.1
+        }
+      ],
+      "tags": [
+        "night",
+        "deep"
+      ],
+      "description": "A pocket-sized lamp that swims."
+    },
+    {
+      "id": "duskwarden_arowana",
+      "name": "Duskwarden Arowana",
+      "rarity": "epic",
+      "where": [
+        "jungle",
+        "river"
+      ],
+      "medium": "water",
+      "time": "dusk",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        4.0,
+        22.0
+      ],
+      "behaviour": "jumper",
+      "difficulty": 8,
+      "value": 30,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:gold_ingot",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Leaps for dragonflies at dusk, scales like hammered bronze."
+    },
+    {
+      "id": "voidglass_jelly",
+      "name": "Voidglass Jelly",
+      "rarity": "epic",
+      "where": [
+        "end"
+      ],
+      "medium": "void",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.5,
+        12.0
+      ],
+      "behaviour": "calm",
+      "difficulty": 8,
+      "value": 32,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:void_essence",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:voidfang",
+          "min": 1,
+          "max": 1,
+          "chance": 0.1
+        }
+      ],
+      "tags": [
+        "void"
+      ],
+      "description": "Transparent, weightless, and humming a note you can almost hear."
+    },
+    {
+      "id": "sunken_crown_crab",
+      "name": "Sunken Crown Crab",
+      "rarity": "mythical",
+      "where": [
+        "deep_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "deep",
+      "weight": [
+        4.0,
+        35.0
+      ],
+      "behaviour": "sinker",
+      "difficulty": 9,
+      "value": 75,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:gold_block",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:tidal_heart",
+          "min": 1,
+          "max": 1,
+          "chance": 0.2
+        }
+      ],
+      "tags": [
+        "deep",
+        "bottom"
+      ],
+      "description": "Wears a drowned king's crown and will not give it back."
+    },
+    {
+      "id": "the_old_slapper",
+      "name": "The Old Slapper",
+      "rarity": "exotic",
+      "where": [
+        "ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "rain",
+      "depth": "deep",
+      "weight": [
+        60.0,
+        140.0
+      ],
+      "behaviour": "abyssal",
+      "difficulty": 10,
+      "value": 0,
+      "kind": "weapon",
+      "food": null,
+      "yields": [],
+      "tags": [],
+      "description": "A colossal prize cod, stiff as a plank and twice as mean. One full swing sends anyone into orbit.",
+      "min_luck": 50,
+      "weapon": {
+        "damage": 20,
+        "attack_speed": 0.8,
+        "durability": 2200,
+        "slap_damage": 12,
+        "slap_range": 16,
+        "slap_cooldown": 8,
+        "knockback": 20.0,
+        "lift": 2.5,
+        "wet_seconds": 3
+      },
+      "roll_mult": 0.35
+    },
+    {
+      "id": "gillotine",
+      "name": "Gillotine",
+      "rarity": "exotic",
+      "where": [
+        "deep_ocean"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        40.0,
+        110.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 10,
+      "value": 0,
+      "kind": "weapon",
+      "food": null,
+      "yields": [],
+      "tags": [],
+      "description": "A pike so old its fins turned to razors. Held right, it cuts the tide in half.",
+      "min_luck": 70,
+      "weapon": {
+        "damage": 19,
+        "attack_speed": 1.0,
+        "durability": 2200,
+        "slap_damage": 14,
+        "slap_range": 7,
+        "slap_cooldown": 9,
+        "knockback": 1.3,
+        "lift": 0.45,
+        "wet_seconds": 4
+      },
+      "roll_mult": 0.35
+    },
+    {
+      "id": "aurora_koi",
+      "name": "Aurora Koi",
+      "rarity": "exotic",
+      "where": [
+        "frozen"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "clear",
+      "depth": "any",
+      "weight": [
+        5.0,
+        40.0
+      ],
+      "behaviour": "jumper",
+      "difficulty": 10,
+      "value": 170,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:everfrost_core",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        },
+        {
+          "item": "eventyr:astral_dust",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Only rises under a clear frozen sky, wearing the northern lights."
+    },
+    {
+      "id": "kilnfin",
+      "name": "Kilnfin",
+      "rarity": "rare",
+      "where": [
+        "nether"
+      ],
+      "medium": "lava",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.5,
+        6
+      ],
+      "behaviour": "sinker",
+      "difficulty": 4,
+      "value": 8,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:infernal_cinder",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        }
+      ],
+      "tags": [
+        "lava"
+      ],
+      "description": "A small regional catch. Fillet it for useful crafting material.",
+      "roll_mult": 0.5
+    },
+    {
+      "id": "chorus_darter",
+      "name": "Chorus Darter",
+      "rarity": "rare",
+      "where": [
+        "end"
+      ],
+      "medium": "void",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.5,
+        6
+      ],
+      "behaviour": "sinker",
+      "difficulty": 4,
+      "value": 8,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:void_essence",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        }
+      ],
+      "tags": [
+        "void"
+      ],
+      "description": "A small regional catch. Fillet it for useful crafting material.",
+      "roll_mult": 0.5
+    },
+    {
+      "id": "silt_lamprey",
+      "name": "Silt Lamprey",
+      "rarity": "uncommon",
+      "where": [
+        "deep_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.5,
+        6
+      ],
+      "behaviour": "sinker",
+      "difficulty": 4,
+      "value": 8,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:raw_magnetite",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        }
+      ],
+      "tags": [
+        "night",
+        "deep"
+      ],
+      "description": "A small regional catch. Fillet it for useful crafting material.",
+      "roll_mult": 0.5
+    },
+    {
+      "id": "blacktip_shark",
+      "name": "Blacktip Reef Shark",
+      "rarity": "rare",
+      "where": [
+        "any"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        40,
+        65
+      ],
+      "behaviour": "erratic",
+      "difficulty": 5.5,
+      "value": 12,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:drowned_scale",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "predator",
+        "shark"
+      ],
+      "description": "A Glimmer-class shark. Balance line tension; release the reel during a thrash.",
+      "min_rod_tier": 3
+    },
+    {
+      "id": "blue_shark",
+      "name": "Bluewater Shark",
+      "rarity": "rare",
+      "where": [
+        "any"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        65,
+        90
+      ],
+      "behaviour": "erratic",
+      "difficulty": 5.5,
+      "value": 12,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:drowned_scale",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "predator",
+        "shark"
+      ],
+      "description": "A Glimmer-class shark. Balance line tension; release the reel during a thrash.",
+      "min_rod_tier": 3
+    },
+    {
+      "id": "hammerhead_shark",
+      "name": "Copperfin Hammerhead Shark",
+      "rarity": "rare",
+      "where": [
+        "any"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        85,
+        110
+      ],
+      "behaviour": "erratic",
+      "difficulty": 5.5,
+      "value": 12,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:drowned_scale",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "predator",
+        "shark"
+      ],
+      "description": "A Glimmer-class shark. Balance line tension; release the reel during a thrash.",
+      "min_rod_tier": 3
+    },
+    {
+      "id": "brookfin_dace",
+      "name": "Brookfin Dace",
+      "rarity": "common",
+      "where": [
+        "river",
+        "lake"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.1,
+        0.9
+      ],
+      "behaviour": "erratic",
+      "difficulty": 2,
+      "value": 2,
+      "kind": "food",
+      "food": {
+        "nutrition": 2,
+        "saturation": 1.5
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Quick as a skipped stone, with fins dipped in rust."
+    },
+    {
+      "id": "rustfin_rudd",
+      "name": "Rustfin Rudd",
+      "rarity": "common",
+      "where": [
+        "lake",
+        "river"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.2,
+        1.8
+      ],
+      "behaviour": "calm",
+      "difficulty": 2,
+      "value": 2,
+      "kind": "food",
+      "food": {
+        "nutrition": 2,
+        "saturation": 2.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Brassy scales and red fins. Bites anything that floats."
+    },
+    {
+      "id": "lilypad_sunfish",
+      "name": "Lilypad Sunfish",
+      "rarity": "common",
+      "where": [
+        "lake",
+        "swamp"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.1,
+        0.7
+      ],
+      "behaviour": "calm",
+      "difficulty": 1.5,
+      "value": 2,
+      "kind": "food",
+      "food": {
+        "nutrition": 2,
+        "saturation": 1.5
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Round as a lily pad, orange as a sunset, and twice as bold as its size."
+    },
+    {
+      "id": "mossback_tench",
+      "name": "Mossback Tench",
+      "rarity": "common",
+      "where": [
+        "lake",
+        "swamp"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.6,
+        4.5
+      ],
+      "behaviour": "sinker",
+      "difficulty": 2,
+      "value": 3,
+      "kind": "food",
+      "food": {
+        "nutrition": 3,
+        "saturation": 2.5
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "bottom"
+      ],
+      "description": "Slime-green and slow. Old anglers swear its touch heals cuts."
+    },
+    {
+      "id": "stonelick_sculpin",
+      "name": "Stonelick Sculpin",
+      "rarity": "common",
+      "where": [
+        "river",
+        "frozen",
+        "cave"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.05,
+        0.5
+      ],
+      "behaviour": "sinker",
+      "difficulty": 2,
+      "value": 2,
+      "kind": "food",
+      "food": {
+        "nutrition": 1,
+        "saturation": 1.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "bottom"
+      ],
+      "description": "A frowning head with a fish attached. Hides under the stone you are standing on."
+    },
+    {
+      "id": "sandhopper_sole",
+      "name": "Sandhopper Sole",
+      "rarity": "common",
+      "where": [
+        "beach",
+        "ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.3,
+        3.0
+      ],
+      "behaviour": "sinker",
+      "difficulty": 2,
+      "value": 3,
+      "kind": "food",
+      "food": {
+        "nutrition": 3,
+        "saturation": 3.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "bottom"
+      ],
+      "description": "Both eyes on one side, and both of them looking at your bait."
+    },
+    {
+      "id": "tidepool_blenny",
+      "name": "Tidepool Blenny",
+      "rarity": "common",
+      "where": [
+        "beach",
+        "warm_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.05,
+        0.3
+      ],
+      "behaviour": "jumper",
+      "difficulty": 2,
+      "value": 2,
+      "kind": "food",
+      "food": {
+        "nutrition": 1,
+        "saturation": 1.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "reef"
+      ],
+      "description": "Lives in a hole the size of its face and defends it like a castle."
+    },
+    {
+      "id": "rootweave_archer",
+      "name": "Rootweave Archer",
+      "rarity": "common",
+      "where": [
+        "mangrove",
+        "jungle"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.1,
+        1.2
+      ],
+      "behaviour": "jumper",
+      "difficulty": 3,
+      "value": 3,
+      "kind": "food",
+      "food": {
+        "nutrition": 2,
+        "saturation": 2.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "predator"
+      ],
+      "description": "Spits drops of water at flies on the roots. Never misses. Bring a hat."
+    },
+    {
+      "id": "thistlefin_grayling",
+      "name": "Thistlefin Grayling",
+      "rarity": "uncommon",
+      "where": [
+        "river",
+        "frozen"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.3,
+        2.4
+      ],
+      "behaviour": "jumper",
+      "difficulty": 4,
+      "value": 5,
+      "kind": "food",
+      "food": {
+        "nutrition": 3,
+        "saturation": 3.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Raises a violet sail of a fin when it is angry, which is always."
+    },
+    {
+      "id": "nightglass_smelt",
+      "name": "Nightglass Smelt",
+      "rarity": "uncommon",
+      "where": [
+        "lake",
+        "frozen"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.03,
+        0.25
+      ],
+      "behaviour": "erratic",
+      "difficulty": 4,
+      "value": 5,
+      "kind": "food",
+      "food": {
+        "nutrition": 1,
+        "saturation": 2.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "night"
+      ],
+      "description": "So clear you can count its bones. It smells faintly of cucumber."
+    },
+    {
+      "id": "saffron_goatfish",
+      "name": "Saffron Goatfish",
+      "rarity": "uncommon",
+      "where": [
+        "warm_ocean",
+        "beach"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.3,
+        2.0
+      ],
+      "behaviour": "sinker",
+      "difficulty": 4,
+      "value": 5,
+      "kind": "food",
+      "food": {
+        "nutrition": 3,
+        "saturation": 3.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "reef",
+        "bottom"
+      ],
+      "description": "Sweeps the sand with two yellow whiskers like a sweeper with a broom."
+    },
+    {
+      "id": "cherrypetal_minnow",
+      "name": "Cherrypetal Minnow",
+      "rarity": "uncommon",
+      "where": [
+        "cherry"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.05,
+        0.4
+      ],
+      "behaviour": "erratic",
+      "difficulty": 4,
+      "value": 6,
+      "kind": "treasure",
+      "food": {
+        "nutrition": 1,
+        "saturation": 2.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Swims where blossoms fall. Collectors pay in gold for a perfect one."
+    },
+    {
+      "id": "ironscale_bowfin",
+      "name": "Ironscale Bowfin",
+      "rarity": "uncommon",
+      "where": [
+        "swamp",
+        "river"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        1.0,
+        8.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 5,
+      "value": 6,
+      "kind": "food",
+      "food": {
+        "nutrition": 4,
+        "saturation": 4.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "predator"
+      ],
+      "description": "Breathes air, bites wire, and wears a false eye on its tail to fool herons."
+    },
+    {
+      "id": "mudlark_lungfish",
+      "name": "Mudlark Lungfish",
+      "rarity": "uncommon",
+      "where": [
+        "swamp",
+        "mangrove"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        1.0,
+        9.0
+      ],
+      "behaviour": "sinker",
+      "difficulty": 5,
+      "value": 6,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:bog_heart",
+          "min": 1,
+          "max": 1,
+          "chance": 0.15
+        },
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "bottom"
+      ],
+      "description": "Sleeps through droughts wrapped in a mud cocoon. Wakes up hungry."
+    },
+    {
+      "id": "hookjaw_salmon",
+      "name": "Hookjaw Salmon",
+      "rarity": "rare",
+      "where": [
+        "river"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "rain",
+      "depth": "any",
+      "weight": [
+        3.0,
+        18.0
+      ],
+      "behaviour": "jumper",
+      "difficulty": 6,
+      "value": 12,
+      "kind": "food",
+      "food": {
+        "nutrition": 6,
+        "saturation": 8.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Climbs waterfalls in the rain to reach the pool it was born in."
+    },
+    {
+      "id": "razorgill_snakehead",
+      "name": "Razorgill Snakehead",
+      "rarity": "epic",
+      "where": [
+        "jungle",
+        "swamp"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        2.0,
+        14.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 7,
+      "value": 13,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:venom_gland",
+          "min": 1,
+          "max": 1,
+          "chance": 0.35
+        },
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "predator"
+      ],
+      "description": "Walks between ponds on rainy nights. Do not leave your boots out."
+    },
+    {
+      "id": "frostlace_icefish",
+      "name": "Frostlace Icefish",
+      "rarity": "rare",
+      "where": [
+        "frozen",
+        "cold_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.5,
+        3.5
+      ],
+      "behaviour": "calm",
+      "difficulty": 6,
+      "value": 12,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:rimeheart_shard",
+          "min": 1,
+          "max": 1,
+          "chance": 0.3
+        },
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Has no red blood at all. Its heart beats clear as meltwater."
+    },
+    {
+      "id": "dripglass_cavefish",
+      "name": "Dripglass Cavefish",
+      "rarity": "rare",
+      "where": [
+        "dripstone",
+        "cave"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.1,
+        1.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 6,
+      "value": 12,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:pointed_dripstone",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:geode_core",
+          "min": 1,
+          "max": 1,
+          "chance": 0.1
+        }
+      ],
+      "tags": [
+        "deep"
+      ],
+      "description": "Ten thousand years in the dark took its eyes and gave it something better."
+    },
+    {
+      "id": "lumen_hatchetfish",
+      "name": "Lumen Hatchetfish",
+      "rarity": "epic",
+      "where": [
+        "deep_ocean"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "any",
+      "depth": "deep",
+      "weight": [
+        0.02,
+        0.15
+      ],
+      "behaviour": "jumper",
+      "difficulty": 7,
+      "value": 13,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:glow_ink_sac",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:abyssal_pearl",
+          "min": 1,
+          "max": 1,
+          "chance": 0.1
+        }
+      ],
+      "tags": [
+        "deep",
+        "night"
+      ],
+      "description": "A silver axe-head with lanterns on its belly, so nothing below can see its shadow."
+    },
+    {
+      "id": "azalea_gourami",
+      "name": "Azalea Gourami",
+      "rarity": "epic",
+      "where": [
+        "lush_cave"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.1,
+        0.8
+      ],
+      "behaviour": "calm",
+      "difficulty": 6,
+      "value": 13,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "deep"
+      ],
+      "description": "Tastes the water with two long pink threads. Smells like azalea pollen."
+    },
+    {
+      "id": "crescent_moonfish",
+      "name": "Crescent Moonfish",
+      "rarity": "epic",
+      "where": [
+        "ocean",
+        "deep_ocean"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        10.0,
+        90.0
+      ],
+      "behaviour": "steady",
+      "difficulty": 7,
+      "value": 13,
+      "kind": "food",
+      "food": {
+        "nutrition": 8,
+        "saturation": 10.0
+      },
+      "yields": [
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "The one warm-blooded fish. Its heart glows red through the silver."
+    },
+    {
+      "id": "jade_parrotfish",
+      "name": "Jade Parrotfish",
+      "rarity": "rare",
+      "where": [
+        "warm_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        1.0,
+        12.0
+      ],
+      "behaviour": "calm",
+      "difficulty": 6,
+      "value": 12,
+      "kind": "food",
+      "food": {
+        "nutrition": 5,
+        "saturation": 6.0
+      },
+      "yields": [
+        {
+          "item": "minecraft:sand",
+          "min": 2,
+          "max": 6,
+          "chance": 1.0
+        },
+        {
+          "item": "fishing:fish_scraps",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "reef"
+      ],
+      "description": "Crunches coral all day and leaves white sand behind it."
+    },
+    {
+      "id": "brimstone_lurker",
+      "name": "Brimstone Lurker",
+      "rarity": "rare",
+      "where": [
+        "basalt",
+        "nether"
+      ],
+      "medium": "lava",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        2.0,
+        16.0
+      ],
+      "behaviour": "sinker",
+      "difficulty": 7,
+      "value": 13,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:magma_core",
+          "min": 1,
+          "max": 1,
+          "chance": 0.25
+        },
+        {
+          "item": "minecraft:blackstone",
+          "min": 1,
+          "max": 3,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "lava"
+      ],
+      "description": "A lump of basalt that blinks. The cracks are where the heat gets out."
+    },
+    {
+      "id": "crimson_spinefin",
+      "name": "Crimson Spinefin",
+      "rarity": "rare",
+      "where": [
+        "crimson"
+      ],
+      "medium": "lava",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        1.0,
+        9.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 6,
+      "value": 12,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:crimson_fungus",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:blood_ruby",
+          "min": 1,
+          "max": 1,
+          "chance": 0.08
+        }
+      ],
+      "tags": [
+        "lava"
+      ],
+      "description": "Every spine a warped-blue thorn. Do not grab it by the back."
+    },
+    {
+      "id": "wraithfin_eel",
+      "name": "Wraithfin Eel",
+      "rarity": "rare",
+      "where": [
+        "soul"
+      ],
+      "medium": "lava",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.5,
+        6.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 7,
+      "value": 13,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:soul_ember",
+          "min": 1,
+          "max": 1,
+          "chance": 0.3
+        },
+        {
+          "item": "minecraft:soul_sand",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "lava"
+      ],
+      "description": "Swims through soul fire as if it were mist. Half of it is."
+    },
+    {
+      "id": "ender_lanternray",
+      "name": "Ender Lanternray",
+      "rarity": "rare",
+      "where": [
+        "end"
+      ],
+      "medium": "void",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        1.0,
+        12.0
+      ],
+      "behaviour": "calm",
+      "difficulty": 7,
+      "value": 13,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:ender_pearl",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        },
+        {
+          "item": "eventyr:astral_dust",
+          "min": 1,
+          "max": 1,
+          "chance": 0.2
+        }
+      ],
+      "tags": [
+        "void"
+      ],
+      "description": "Glides between the islands with its wingtips lit like portal frames."
+    },
+    {
+      "id": "emberwyrm_eel",
+      "name": "Emberwyrm Eel",
+      "rarity": "legendary",
+      "where": [
+        "nether"
+      ],
+      "medium": "lava",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        6.0,
+        45.0
+      ],
+      "behaviour": "abyssal",
+      "difficulty": 8,
+      "value": 34,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:infernal_cinder",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:magma_core",
+          "min": 1,
+          "max": 1,
+          "chance": 0.4
+        }
+      ],
+      "tags": [
+        "lava",
+        "predator"
+      ],
+      "description": "Horned like a dragon and about as patient. It bites the hook to see what you will do."
+    },
+    {
+      "id": "sakura_dragonkoi",
+      "name": "Sakura Dragonkoi",
+      "rarity": "legendary",
+      "where": [
+        "cherry",
+        "lake"
+      ],
+      "medium": "water",
+      "time": "day",
+      "weather": "clear",
+      "depth": "any",
+      "weight": [
+        3.0,
+        20.0
+      ],
+      "behaviour": "jumper",
+      "difficulty": 8,
+      "value": 34,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:cherry_sapling",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        },
+        {
+          "item": "eventyr:arcane_dust",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [],
+      "description": "Its fins trail like petals in the wind. Legend says it becomes a dragon at the top of a falls."
+    },
+    {
+      "id": "thunderhead_gar",
+      "name": "Thunderhead Gar",
+      "rarity": "legendary",
+      "where": [
+        "river",
+        "swamp"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "thunder",
+      "depth": "any",
+      "weight": [
+        10.0,
+        70.0
+      ],
+      "behaviour": "abyssal",
+      "difficulty": 8,
+      "value": 34,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:storm_glass",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:tempest_core",
+          "min": 1,
+          "max": 1,
+          "chance": 0.25
+        }
+      ],
+      "tags": [
+        "predator"
+      ],
+      "description": "Armoured like a crossbowman, with a bolt of lightning down its flank. It only feeds in storms."
+    },
+    {
+      "id": "sculkmaw_angler",
+      "name": "Sculkmaw Angler",
+      "rarity": "legendary",
+      "where": [
+        "deep_dark",
+        "deep_cave"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        4.0,
+        30.0
+      ],
+      "behaviour": "sinker",
+      "difficulty": 8,
+      "value": 36,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:sculk_sinew",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "minecraft:echo_shard",
+          "min": 1,
+          "max": 1,
+          "chance": 0.3
+        }
+      ],
+      "tags": [
+        "deep",
+        "predator"
+      ],
+      "description": "Dangles a pulsing sculk bud in front of a mouth that never quite closes."
+    },
+    {
+      "id": "tuskjaw_wolffish",
+      "name": "Tuskjaw Wolffish",
+      "rarity": "legendary",
+      "where": [
+        "frozen",
+        "cold_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "deep",
+      "weight": [
+        6.0,
+        28.0
+      ],
+      "behaviour": "sinker",
+      "difficulty": 8,
+      "value": 32,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:everfrost_core",
+          "min": 1,
+          "max": 1,
+          "chance": 0.3
+        },
+        {
+          "item": "minecraft:bone",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "deep"
+      ],
+      "description": "Cracks clams and sea urchins with tusks like a walrus. Has antifreeze for blood."
+    },
+    {
+      "id": "bellmouth_grouper",
+      "name": "Bellmouth Grouper",
+      "rarity": "legendary",
+      "where": [
+        "ocean",
+        "warm_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "deep",
+      "weight": [
+        40.0,
+        320.0
+      ],
+      "behaviour": "sinker",
+      "difficulty": 8,
+      "value": 32,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:gold_ingot",
+          "min": 1,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:abyssal_pearl",
+          "min": 1,
+          "max": 1,
+          "chance": 0.25
+        }
+      ],
+      "tags": [
+        "deep",
+        "bottom"
+      ],
+      "description": "Swallowed a ship's bell once. You can hear it ring when it yawns."
+    },
+    {
+      "id": "crownscale_titanfish",
+      "name": "Crownscale Titanfish",
+      "rarity": "legendary",
+      "where": [
+        "jungle",
+        "river"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        40.0,
+        200.0
+      ],
+      "behaviour": "abyssal",
+      "difficulty": 8,
+      "value": 34,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:verdant_resin",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "minecraft:gold_ingot",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "predator"
+      ],
+      "description": "Scales like red-rimmed coins and a gulp you can hear across the river."
+    },
+    {
+      "id": "mirrorback_trevally",
+      "name": "Mirrorback Trevally",
+      "rarity": "legendary",
+      "where": [
+        "warm_ocean",
+        "ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        8.0,
+        60.0
+      ],
+      "behaviour": "abyssal",
+      "difficulty": 8,
+      "value": 32,
+      "kind": "food",
+      "food": {
+        "nutrition": 8,
+        "saturation": 10.0
+      },
+      "yields": [
+        {
+          "item": "minecraft:prismarine_crystals",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:star_fragment",
+          "min": 1,
+          "max": 1,
+          "chance": 0.15
+        }
+      ],
+      "tags": [
+        "predator",
+        "reef"
+      ],
+      "description": "Polished like a shield. A school of them flashes like lightning under the waves."
+    },
+    {
+      "id": "stardust_leaffish",
+      "name": "Stardust Leaffish",
+      "rarity": "legendary",
+      "where": [
+        "end"
+      ],
+      "medium": "void",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        0.5,
+        6.0
+      ],
+      "behaviour": "jumper",
+      "difficulty": 8,
+      "value": 36,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:astral_dust",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:star_fragment",
+          "min": 1,
+          "max": 1,
+          "chance": 0.3
+        }
+      ],
+      "tags": [
+        "void"
+      ],
+      "description": "Looks like a leaf fallen from a tree that grows between the stars."
+    },
+    {
+      "id": "bogmother_catfish",
+      "name": "Bogmother Catfish",
+      "rarity": "legendary",
+      "where": [
+        "swamp",
+        "mangrove"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        30.0,
+        180.0
+      ],
+      "behaviour": "sinker",
+      "difficulty": 8,
+      "value": 32,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:bog_heart",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        },
+        {
+          "item": "minecraft:slime_ball",
+          "min": 2,
+          "max": 5,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "bottom",
+        "night"
+      ],
+      "description": "Moss grows on her back. Frogs ride on her back. Do not ask what happened to the dog."
+    },
+    {
+      "id": "borealis_ribbonfish",
+      "name": "Borealis Ribbonfish",
+      "rarity": "mythical",
+      "where": [
+        "frozen",
+        "cold_ocean"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "clear",
+      "depth": "any",
+      "weight": [
+        20.0,
+        160.0
+      ],
+      "behaviour": "steady",
+      "difficulty": 9,
+      "value": 75,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:everfrost_core",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:star_fragment",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        }
+      ],
+      "tags": [],
+      "description": "A silver ribbon three boats long, with the northern lights running down its crest."
+    },
+    {
+      "id": "cinder_coelacanth",
+      "name": "Cinder Coelacanth",
+      "rarity": "mythical",
+      "where": [
+        "basalt",
+        "nether"
+      ],
+      "medium": "lava",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        20.0,
+        120.0
+      ],
+      "behaviour": "abyssal",
+      "difficulty": 9,
+      "value": 75,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:forge_heart",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        },
+        {
+          "item": "eventyr:infernal_cinder",
+          "min": 2,
+          "max": 3,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "lava"
+      ],
+      "description": "Older than the Nether's roof. It walks the lava floor on fins that are almost legs."
+    },
+    {
+      "id": "obsidian_seadragon",
+      "name": "Obsidian Seadragon",
+      "rarity": "mythical",
+      "where": [
+        "deep_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "deep",
+      "weight": [
+        2.0,
+        18.0
+      ],
+      "behaviour": "steady",
+      "difficulty": 9,
+      "value": 80,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:crying_obsidian",
+          "min": 1,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:abyssal_pearl",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "deep"
+      ],
+      "description": "Frilled like seaweed carved from obsidian. Fathers carry the eggs."
+    },
+    {
+      "id": "eclipse_moray",
+      "name": "Eclipse Moray",
+      "rarity": "mythical",
+      "where": [
+        "ocean",
+        "warm_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "thunder",
+      "depth": "any",
+      "weight": [
+        8.0,
+        60.0
+      ],
+      "behaviour": "abyssal",
+      "difficulty": 9,
+      "value": 80,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:tempest_core",
+          "min": 1,
+          "max": 1,
+          "chance": 0.6
+        },
+        {
+          "item": "minecraft:gold_block",
+          "min": 1,
+          "max": 1,
+          "chance": 0.3
+        }
+      ],
+      "tags": [
+        "predator"
+      ],
+      "description": "Black as a new moon with golden rings of corona. Only bites when lightning hits the sea."
+    },
+    {
+      "id": "lanternwyrm",
+      "name": "Abyssal Lanternwyrm",
+      "rarity": "mythical",
+      "where": [
+        "deep_cave",
+        "deep_dark"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "deep",
+      "weight": [
+        10.0,
+        80.0
+      ],
+      "behaviour": "abyssal",
+      "difficulty": 10,
+      "value": 85,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:shadow_wisp",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "minecraft:echo_shard",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "deep",
+        "predator"
+      ],
+      "description": "Its lanterns are the last thing a lost miner sees. Its teeth are the second-to-last."
+    },
+    {
+      "id": "reefnose_shark",
+      "name": "Reefnose Shark",
+      "rarity": "rare",
+      "where": [
+        "any"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        30.0,
+        55.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 5,
+      "value": 11,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:drowned_scale",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "predator",
+        "shark"
+      ],
+      "description": "The first shark most anglers land. White-tipped fins; ease off when it thrashes.",
+      "min_rod_tier": 2
+    },
+    {
+      "id": "frostfang_shark",
+      "name": "Frostfang Shark",
+      "rarity": "rare",
+      "where": [
+        "any"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        70.0,
+        105.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 6,
+      "value": 13,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:drowned_scale",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:rimeheart_shard",
+          "min": 1,
+          "max": 1,
+          "chance": 0.3
+        }
+      ],
+      "tags": [
+        "predator",
+        "shark"
+      ],
+      "description": "Hunts by moonlight with frost on its back. Glimmer-class; read the run warning.",
+      "min_rod_tier": 3
+    },
+    {
+      "id": "sawsnout_shark",
+      "name": "Sawsnout Shark",
+      "rarity": "legendary",
+      "where": [
+        "any"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        120.0,
+        260.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 7,
+      "value": 30,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:drowned_scale",
+          "min": 2,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:leviathan_scale",
+          "min": 1,
+          "max": 1,
+          "chance": 0.3
+        }
+      ],
+      "tags": [
+        "predator",
+        "shark"
+      ],
+      "description": "Swings a toothed blade through schools of fish. Deepline or better.",
+      "min_rod_tier": 4
+    },
+    {
+      "id": "tigerback_shark",
+      "name": "Tigerback Shark",
+      "rarity": "legendary",
+      "where": [
+        "any"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        180.0,
+        380.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 8,
+      "value": 34,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:drowned_scale",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:leviathan_scale",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "predator",
+        "shark"
+      ],
+      "description": "Eats anything, including a rowboat's anchor. Cinderreel-class or better.",
+      "min_rod_tier": 5
+    },
+    {
+      "id": "ghostgill_shark",
+      "name": "Ghostgill Shark",
+      "rarity": "mythical",
+      "where": [
+        "any"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "any",
+      "depth": "deep",
+      "weight": [
+        400.0,
+        900.0
+      ],
+      "behaviour": "erratic",
+      "difficulty": 9,
+      "value": 80,
+      "kind": "material",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:leviathan_scale",
+          "min": 2,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:abyssal_pearl",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:tidal_heart",
+          "min": 1,
+          "max": 1,
+          "chance": 0.25
+        }
+      ],
+      "tags": [
+        "predator",
+        "shark",
+        "deep"
+      ],
+      "description": "Pale pink and nearly see-through, with a jaw that shoots out of its face. Tidecaller or better.",
+      "min_rod_tier": 6
+    },
+    {
+      "id": "rimecrest_orca",
+      "name": "Rimecrest Orca",
+      "rarity": "legendary",
+      "where": [
+        "cold_ocean",
+        "frozen",
+        "ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "any",
+      "weight": [
+        1800.0,
+        4200.0
+      ],
+      "behaviour": "abyssal",
+      "difficulty": 8,
+      "value": 60,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:leviathan_scale",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:rimeheart_shard",
+          "min": 1,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:tidal_heart",
+          "min": 1,
+          "max": 1,
+          "chance": 0.2
+        }
+      ],
+      "tags": [
+        "giant",
+        "predator"
+      ],
+      "description": "GIANT. A frost-crested wolf of the sea. It circles your boat before it takes the line.",
+      "min_rod_tier": 4,
+      "roll_mult": 0.5,
+      "rig": "orca",
+      "rig_scale": 1.0
+    },
+    {
+      "id": "thunderhump_whale",
+      "name": "Thunderhump Whale",
+      "rarity": "mythical",
+      "where": [
+        "ocean",
+        "deep_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "rain",
+      "depth": "any",
+      "weight": [
+        4000.0,
+        9000.0
+      ],
+      "behaviour": "steady",
+      "difficulty": 9,
+      "value": 110,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:leviathan_scale",
+          "min": 3,
+          "max": 6,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:tempest_core",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:storm_glass",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "giant",
+        "whale"
+      ],
+      "description": "GIANT. Sings in the thunder. Its breach sounds like the sky falling into the sea.",
+      "min_rod_tier": 5,
+      "roll_mult": 0.8,
+      "rig": "deepsong_whale",
+      "rig_scale": 0.45
+    },
+    {
+      "id": "deepsong_whale",
+      "name": "Deepsong Whale",
+      "rarity": "exotic",
+      "where": [
+        "deep_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "deep",
+      "weight": [
+        6000.0,
+        15000.0
+      ],
+      "behaviour": "steady",
+      "difficulty": 10,
+      "value": 260,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:leviathan_scale",
+          "min": 4,
+          "max": 8,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:tidal_heart",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:abyssal_pearl",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:resonant_heart",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        }
+      ],
+      "tags": [
+        "giant",
+        "deep",
+        "whale"
+      ],
+      "description": "BOSS FISH. The whale whose song you hear through the hull at night. Landing one is told for years.",
+      "min_rod_tier": 6,
+      "roll_mult": 1.5,
+      "rig": "deepsong_whale",
+      "rig_scale": 0.6
+    },
+    {
+      "id": "kraken_matriarch",
+      "name": "Kraken Matriarch",
+      "rarity": "exotic",
+      "where": [
+        "deep_ocean"
+      ],
+      "medium": "water",
+      "time": "night",
+      "weather": "any",
+      "depth": "deep",
+      "weight": [
+        3000.0,
+        12000.0
+      ],
+      "behaviour": "abyssal",
+      "difficulty": 10,
+      "value": 280,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:tidal_heart",
+          "min": 2,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:abyssal_pearl",
+          "min": 2,
+          "max": 5,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:leviathan_scale",
+          "min": 3,
+          "max": 6,
+          "chance": 1.0
+        },
+        {
+          "item": "minecraft:ink_sac",
+          "min": 8,
+          "max": 16,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "giant",
+        "deep",
+        "night"
+      ],
+      "description": "BOSS FISH. Mother of every krakenling. She does not get caught; she decides to come up.",
+      "min_rod_tier": 8,
+      "roll_mult": 1.5,
+      "rig": "kraken",
+      "rig_scale": 0.35
+    },
+    {
+      "id": "colossal_squid",
+      "name": "Colossal Abyss Squid",
+      "rarity": "mythical",
+      "where": [
+        "deep_ocean",
+        "cold_ocean"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "deep",
+      "weight": [
+        400.0,
+        1200.0
+      ],
+      "behaviour": "abyssal",
+      "difficulty": 9,
+      "value": 110,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "minecraft:glow_ink_sac",
+          "min": 6,
+          "max": 12,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:abyssal_pearl",
+          "min": 1,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:leviathan_scale",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "giant",
+        "deep"
+      ],
+      "description": "GIANT. Eyes the size of dinner plates. It fights by grabbing the line with eight arms at once.",
+      "min_rod_tier": 5,
+      "roll_mult": 0.8,
+      "rig": "giant_squid",
+      "rig_scale": 0.5
+    },
+    {
+      "id": "gloomjaw_lurker",
+      "name": "Gloomjaw Lurker",
+      "rarity": "mythical",
+      "where": [
+        "deep_cave",
+        "deep_dark"
+      ],
+      "medium": "water",
+      "time": "any",
+      "weather": "any",
+      "depth": "deep",
+      "weight": [
+        300.0,
+        900.0
+      ],
+      "behaviour": "sinker",
+      "difficulty": 9,
+      "value": 110,
+      "kind": "treasure",
+      "food": null,
+      "yields": [
+        {
+          "item": "eventyr:sculk_sinew",
+          "min": 2,
+          "max": 4,
+          "chance": 1.0
+        },
+        {
+          "item": "minecraft:echo_shard",
+          "min": 2,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "item": "eventyr:shadow_wisp",
+          "min": 1,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "tags": [
+        "giant",
+        "deep",
+        "predator"
+      ],
+      "description": "GIANT. The light you saw down the flooded shaft was not a lantern.",
+      "min_rod_tier": 5,
+      "roll_mult": 1.0,
+      "rig": "abyssal_lurker",
+      "rig_scale": 0.6
+    }
+  ],
+  "rods": [
+    {
+      "id": "driftwood",
+      "name": "Driftwood Rod",
+      "tier": 0,
+      "lure": 8,
+      "luck": 0,
+      "control": 0.21,
+      "resilience": 0.05,
+      "max_weight": 25,
+      "perk": null,
+      "perk_text": null,
+      "description": "Washed ashore, whittled smooth.",
+      "recipe": {
+        "shape": [
+          "  S",
+          " SL",
+          "D L"
+        ],
+        "key": {
+          "S": "minecraft:stick",
+          "L": "minecraft:string",
+          "D": "fishing:fish_driftwood_snag"
+        }
+      },
+      "treasure_only": false
+    },
+    {
+      "id": "copperline",
+      "name": "Copperline Rod",
+      "tier": 1,
+      "lure": 12,
+      "luck": 5,
+      "control": 0.22,
+      "resilience": 0.1,
+      "max_weight": 45,
+      "perk": "steady",
+      "perk_text": "Steady: the catch zone has less momentum.",
+      "description": "Copper guides sing when a fish runs.",
+      "recipe": {
+        "shape": [
+          "  C",
+          " SL",
+          "C L"
+        ],
+        "key": {
+          "S": "minecraft:stick",
+          "L": "minecraft:string",
+          "C": "minecraft:copper_ingot"
+        }
+      },
+      "treasure_only": false
+    },
+    {
+      "id": "ironreel",
+      "name": "Ironreel Rod",
+      "tier": 2,
+      "lure": 16,
+      "luck": 10,
+      "control": 0.24,
+      "resilience": 0.15,
+      "max_weight": 90,
+      "perk": null,
+      "perk_text": null,
+      "description": "A proper reel. Your grandfather would approve.",
+      "recipe": {
+        "shape": [
+          "  I",
+          " SL",
+          "G L"
+        ],
+        "key": {
+          "S": "minecraft:stick",
+          "L": "minecraft:string",
+          "I": "minecraft:iron_ingot",
+          "G": "eventyr:rustbound_cog"
+        }
+      },
+      "treasure_only": false
+    },
+    {
+      "id": "glimmer",
+      "name": "Amethyst Glimmer Rod",
+      "tier": 3,
+      "lure": 16,
+      "luck": 25,
+      "control": 0.23,
+      "resilience": 0.1,
+      "max_weight": 110,
+      "perk": "glimmer",
+      "perk_text": "Glimmer: mutations are 1.6x more likely.",
+      "description": "Fish can't resist something shiny.",
+      "recipe": {
+        "shape": [
+          "  A",
+          " SL",
+          "G L"
+        ],
+        "key": {
+          "S": "minecraft:stick",
+          "L": "minecraft:string",
+          "A": "minecraft:amethyst_shard",
+          "G": "eventyr:geode_core"
+        }
+      },
+      "treasure_only": false
+    },
+    {
+      "id": "deepline",
+      "name": "Deepline Rod",
+      "tier": 4,
+      "lure": 20,
+      "luck": 15,
+      "control": 0.25,
+      "resilience": 0.25,
+      "max_weight": 320,
+      "perk": "deep",
+      "perk_text": "Deepline: deep-water fish bite twice as often.",
+      "description": "Spooled with sculk sinew that never snaps.",
+      "recipe": {
+        "shape": [
+          "  D",
+          " SL",
+          "D L"
+        ],
+        "key": {
+          "S": "minecraft:stick",
+          "L": "eventyr:sculk_sinew",
+          "D": "eventyr:deepsteel_ingot"
+        }
+      },
+      "treasure_only": false
+    },
+    {
+      "id": "cinderreel",
+      "name": "Cinderreel Rod",
+      "tier": 5,
+      "lure": 16,
+      "luck": 15,
+      "control": 0.25,
+      "resilience": 0.2,
+      "max_weight": 220,
+      "perk": "lava",
+      "perk_text": "Lavaproof: fish in lava (the Nether).",
+      "description": "Forged line, fire-tempered hook.",
+      "recipe": {
+        "shape": [
+          "  H",
+          " BL",
+          "C L"
+        ],
+        "key": {
+          "B": "minecraft:blaze_rod",
+          "L": "minecraft:chain",
+          "H": "eventyr:hellforged_ingot",
+          "C": "eventyr:infernal_cinder"
+        }
+      },
+      "treasure_only": false
+    },
+    {
+      "id": "tidecaller",
+      "name": "Tidecaller Rod",
+      "tier": 6,
+      "lure": 30,
+      "luck": 25,
+      "control": 0.28,
+      "resilience": 0.3,
+      "max_weight": 520,
+      "perk": "auto_shake",
+      "perk_text": "Tide's Call: shakes itself (no SHAKE phase).",
+      "description": "The sea itself helps you set the hook.",
+      "recipe": {
+        "shape": [
+          "  P",
+          " SL",
+          "D L"
+        ],
+        "key": {
+          "S": "minecraft:prismarine_shard",
+          "L": "minecraft:string",
+          "P": "eventyr:abyssal_pearl",
+          "D": "eventyr:drowned_scale"
+        }
+      },
+      "treasure_only": false
+    },
+    {
+      "id": "voidspinner",
+      "name": "Voidspinner Rod",
+      "tier": 7,
+      "lure": 25,
+      "luck": 30,
+      "control": 0.27,
+      "resilience": 0.25,
+      "max_weight": 420,
+      "perk": "void",
+      "perk_text": "Voidline: fish into the void of the End.",
+      "description": "Its line hangs in nothing and something bites.",
+      "recipe": {
+        "shape": [
+          "  E",
+          " RL",
+          "A L"
+        ],
+        "key": {
+          "R": "minecraft:end_rod",
+          "L": "minecraft:string",
+          "E": "eventyr:void_essence",
+          "A": "eventyr:ender_alloy"
+        }
+      },
+      "treasure_only": false
+    },
+    {
+      "id": "starweaver",
+      "name": "Starweaver Rod",
+      "tier": 8,
+      "lure": 35,
+      "luck": 40,
+      "control": 0.3,
+      "resilience": 0.35,
+      "max_weight": 1100,
+      "perk": "star",
+      "perk_text": "Starlit: at night, +25 luck and double fishing xp.",
+      "description": "Strung with a thread of starlight.",
+      "recipe": {
+        "shape": [
+          "  F",
+          " CL",
+          "C L"
+        ],
+        "key": {
+          "C": "eventyr:celestial_ingot",
+          "L": "minecraft:string",
+          "F": "eventyr:star_fragment"
+        }
+      },
+      "treasure_only": false
+    },
+    {
+      "id": "brinecrown",
+      "name": "Brinecrown Rod",
+      "tier": 8,
+      "lure": 40,
+      "luck": 50,
+      "control": 0.32,
+      "resilience": 0.4,
+      "max_weight": 2200,
+      "perk": "crown",
+      "perk_text": "Brinecrown: shakes itself and 15% chance to catch two.",
+      "description": "A drowned crown reforged around a Starweaver line. Crafted at the end of the fishing journey.",
+      "recipe": {
+        "shape": [
+          "LHL",
+          "ARA",
+          "LHL"
+        ],
+        "key": {
+          "L": "eventyr:leviathan_scale",
+          "H": "eventyr:tidal_heart",
+          "A": "eventyr:abyssal_pearl",
+          "R": "fishing:rod_starweaver"
+        }
+      },
+      "treasure_only": false,
+      "legendary": true
+    },
+    {
+      "id": "gamblers",
+      "name": "Gambler's Gilded Rod",
+      "tier": 3,
+      "lure": -10,
+      "luck": 80,
+      "control": 0.18,
+      "resilience": 0.0,
+      "max_weight": 150,
+      "perk": "fortune",
+      "perk_text": "Fortune: mutations 2.5x more likely; fish weigh 20% more.",
+      "description": "Every cast is a bet. The house usually wins.",
+      "recipe": null,
+      "treasure_only": true
+    },
+    {
+      "id": "reedwhip",
+      "name": "Reedwhip Rod [T0]",
+      "tier": 0,
+      "lure": 10,
+      "luck": 0,
+      "control": 0.2,
+      "resilience": 0.02,
+      "max_weight": 20,
+      "perk": "quick",
+      "perk_text": "Light tip: +10 base lure for faster first bites.",
+      "description": "Tier 0. A specialist alternative to the main rod ladder.",
+      "recipe": {
+        "shape": [
+          "  M",
+          " RL",
+          "M L"
+        ],
+        "key": {
+          "M": "minecraft:bamboo",
+          "L": "minecraft:string",
+          "R": "minecraft:stick"
+        }
+      },
+      "treasure_only": false
+    },
+    {
+      "id": "shoal",
+      "name": "Shoal Rod [T2]",
+      "tier": 2,
+      "lure": 12,
+      "luck": 8,
+      "control": 0.23,
+      "resilience": 0.12,
+      "max_weight": 80,
+      "perk": "shoal",
+      "perk_text": "Shoal: 8% chance for a second fish; existing double-catch cap applies.",
+      "description": "Tier 2. A specialist alternative to the main rod ladder.",
+      "recipe": {
+        "shape": [
+          "  M",
+          " RL",
+          "M L"
+        ],
+        "key": {
+          "M": "eventyr:verdant_resin",
+          "L": "minecraft:string",
+          "R": "fishing:rod_ironreel"
+        }
+      },
+      "treasure_only": false
+    },
+    {
+      "id": "cachefinder",
+      "name": "Cachefinder Rod [T3]",
+      "tier": 3,
+      "lure": 12,
+      "luck": 18,
+      "control": 0.23,
+      "resilience": 0.12,
+      "max_weight": 100,
+      "perk": "salvage",
+      "perk_text": "Salvage: +2 percentage points sunken-treasure chance, within the existing cap.",
+      "description": "Tier 3. A specialist alternative to the main rod ladder.",
+      "recipe": {
+        "shape": [
+          "  M",
+          " RL",
+          "M L"
+        ],
+        "key": {
+          "M": "eventyr:geode_core",
+          "L": "minecraft:string",
+          "R": "fishing:rod_glimmer"
+        }
+      },
+      "treasure_only": false
+    },
+    {
+      "id": "siltseeker",
+      "name": "Siltseeker Rod [T4]",
+      "tier": 4,
+      "lure": 18,
+      "luck": 18,
+      "control": 0.24,
+      "resilience": 0.22,
+      "max_weight": 280,
+      "perk": "rare_lure",
+      "perk_text": "Rare lure: rare-or-better species get 1.5x selection weight.",
+      "description": "Tier 4. A specialist alternative to the main rod ladder.",
+      "recipe": {
+        "shape": [
+          "  M",
+          " RL",
+          "M L"
+        ],
+        "key": {
+          "M": "eventyr:sculk_sinew",
+          "L": "minecraft:string",
+          "R": "fishing:rod_deepline"
+        }
+      },
+      "treasure_only": false
+    },
+    {
+      "id": "basalt_troller",
+      "name": "Basalt Troller [T5]",
+      "tier": 5,
+      "lure": 10,
+      "luck": 12,
+      "control": 0.24,
+      "resilience": 0.35,
+      "max_weight": 260,
+      "perk": "lava",
+      "perk_text": "Lavaproof: Nether lava fishing, with 35% slower escape and a lower bite rate.",
+      "description": "Tier 5. A specialist alternative to the main rod ladder.",
+      "recipe": {
+        "shape": [
+          "  M",
+          " RL",
+          "M L"
+        ],
+        "key": {
+          "M": "eventyr:magma_core",
+          "L": "minecraft:string",
+          "R": "fishing:rod_cinderreel"
+        }
+      },
+      "treasure_only": false
+    },
+    {
+      "id": "chorus_listener",
+      "name": "Chorus Listener [T7]",
+      "tier": 7,
+      "lure": 18,
+      "luck": 25,
+      "control": 0.25,
+      "resilience": 0.23,
+      "max_weight": 400,
+      "perk": "void_rare",
+      "perk_text": "Voidline and rare lure: fish the End void; rare-or-better species get 1.5x weight.",
+      "description": "Tier 7. A specialist alternative to the main rod ladder.",
+      "recipe": {
+        "shape": [
+          "  M",
+          " RL",
+          "M L"
+        ],
+        "key": {
+          "M": "eventyr:void_essence",
+          "L": "minecraft:string",
+          "R": "fishing:rod_voidspinner"
+        }
+      },
+      "treasure_only": false
+    },
+    {
+      "id": "clockwork_reeler",
+      "name": "Clockwork Reeler [T8]",
+      "tier": 8,
+      "lure": 22,
+      "luck": 28,
+      "control": 0.26,
+      "resilience": 0.24,
+      "max_weight": 850,
+      "perk": "auto_reel",
+      "perk_text": "Auto-reel: the catch zone steers toward the fish. Heavy and fast fish can still escape.",
+      "description": "Tier 8. A specialist alternative to the main rod ladder.",
+      "recipe": {
+        "shape": [
+          "  M",
+          " RL",
+          "M L"
+        ],
+        "key": {
+          "M": "eventyr:celestial_ingot",
+          "L": "minecraft:string",
+          "R": "fishing:rod_starweaver"
+        }
+      },
+      "treasure_only": false
+    },
+    {
+      "id": "emerald_tideking",
+      "name": "Emerald Tideking",
+      "tier": 8,
+      "lure": 105,
+      "luck": 120,
+      "control": 0.6,
+      "resilience": 0.6,
+      "line": 0.7,
+      "max_weight": 6000,
+      "perk": "peak",
+      "perk_text": "25% double / 3% triple (exclusive rolls); giants x1.75. Auto-shake.",
+      "description": "Peak Treasury exclusive. Emerald filigree, a sculpted reel and a cast of living sea-light.",
+      "recipe": null,
+      "treasure_only": false,
+      "legendary": true,
+      "shop_only": true,
+      "double_catch": 0.25,
+      "triple_catch": 0.03,
+      "giant_mult": 1.75
+    },
+    {
+      "id": "leviathan_treasury",
+      "name": "Leviathan Treasury Rod",
+      "tier": 8,
+      "lure": 175,
+      "luck": 200,
+      "control": 0.7,
+      "resilience": 0.72,
+      "line": 0.78,
+      "max_weight": 16000,
+      "perk": "peak",
+      "perk_text": "30% double / 5% triple (exclusive rolls); giants x3.5. Auto-shake.",
+      "description": "Peak Treasury exclusive. Emerald filigree, a sculpted reel and a cast of living sea-light.",
+      "recipe": null,
+      "treasure_only": false,
+      "legendary": true,
+      "shop_only": true,
+      "double_catch": 0.3,
+      "triple_catch": 0.05,
+      "giant_mult": 3.5
+    },
+    {
+      "id": "sovereign_triplicate",
+      "name": "Sovereign Triplicate",
+      "tier": 8,
+      "lure": 260,
+      "luck": 300,
+      "control": 0.8,
+      "resilience": 0.8,
+      "line": 0.85,
+      "max_weight": 22000,
+      "perk": "peak",
+      "perk_text": "38% double / 15% triple (exclusive rolls); giants x2.5. Auto-shake.",
+      "description": "Peak Treasury exclusive. Emerald filigree, a sculpted reel and a cast of living sea-light.",
+      "recipe": null,
+      "treasure_only": false,
+      "legendary": true,
+      "shop_only": true,
+      "double_catch": 0.38,
+      "triple_catch": 0.15,
+      "giant_mult": 2.5
+    },
+    {
+      "id": "worldtide_sceptre",
+      "name": "Worldtide Sceptre",
+      "tier": 8,
+      "lure": 350,
+      "luck": 400,
+      "control": 0.95,
+      "resilience": 0.95,
+      "line": 0.95,
+      "max_weight": 30000,
+      "perk": "peak",
+      "perk_text": "60% double / 40% triple (exclusive rolls); giants x10. Auto-shake.",
+      "description": "Peak Treasury exclusive. Emerald filigree, a sculpted reel and a cast of living sea-light.",
+      "recipe": null,
+      "treasure_only": false,
+      "legendary": true,
+      "shop_only": true,
+      "double_catch": 0.6,
+      "triple_catch": 0.4,
+      "giant_mult": 10.0
+    }
+  ],
+  "baits": [
+    {
+      "id": "seed_mash",
+      "name": "Seed Mash",
+      "lure": 12,
+      "luck": 0,
+      "variant_mult": 1.0,
+      "targets": [],
+      "target_mult": 3.0,
+      "description": "Cheap, cheerful, works on everything.",
+      "rarity": "common",
+      "recipe": {
+        "shapeless": [
+          "minecraft:wheat_seeds",
+          "minecraft:wheat_seeds",
+          "minecraft:bowl"
+        ],
+        "count": 8
+      }
+    },
+    {
+      "id": "grub_paste",
+      "name": "Grub Paste",
+      "lure": 15,
+      "luck": 5,
+      "variant_mult": 1.0,
+      "targets": [
+        "bottom"
+      ],
+      "target_mult": 2.0,
+      "description": "Smells exactly how you think.",
+      "rarity": "common",
+      "recipe": {
+        "shapeless": [
+          "minecraft:rotten_flesh",
+          "minecraft:wheat_seeds",
+          "minecraft:glass_bottle"
+        ],
+        "count": 8
+      }
+    },
+    {
+      "id": "glowberry_lure",
+      "name": "Glowberry Lure",
+      "lure": 10,
+      "luck": 15,
+      "variant_mult": 1.0,
+      "targets": [
+        "night"
+      ],
+      "target_mult": 3.0,
+      "description": "Night fish come for the light.",
+      "rarity": "uncommon",
+      "recipe": {
+        "shapeless": [
+          "minecraft:glow_berries",
+          "minecraft:glow_berries",
+          "minecraft:string"
+        ],
+        "count": 6
+      }
+    },
+    {
+      "id": "spider_chum",
+      "name": "Spider-Eye Chum",
+      "lure": 25,
+      "luck": 0,
+      "variant_mult": 1.0,
+      "targets": [
+        "predator"
+      ],
+      "target_mult": 3.0,
+      "description": "Predators can smell it a mile off.",
+      "rarity": "uncommon",
+      "recipe": {
+        "shapeless": [
+          "minecraft:spider_eye",
+          "minecraft:bone_meal",
+          "fishing:fish_scraps"
+        ],
+        "count": 6
+      }
+    },
+    {
+      "id": "coral_crumble",
+      "name": "Coral Crumble",
+      "lure": 15,
+      "luck": 20,
+      "variant_mult": 1.0,
+      "targets": [
+        "reef"
+      ],
+      "target_mult": 3.0,
+      "description": "Reef fish think it is home.",
+      "rarity": "uncommon",
+      "recipe": {
+        "shapeless": [
+          "minecraft:sea_pickle",
+          "minecraft:kelp",
+          "fishing:fish_scraps"
+        ],
+        "count": 6
+      }
+    },
+    {
+      "id": "golden_cricket",
+      "name": "Golden Cricket",
+      "lure": 10,
+      "luck": 15,
+      "variant_mult": 2.0,
+      "targets": [],
+      "target_mult": 3.0,
+      "description": "Lucky in every sense: mutations are twice as likely.",
+      "rarity": "rare",
+      "recipe": {
+        "shapeless": [
+          "minecraft:gold_nugget",
+          "minecraft:gold_nugget",
+          "minecraft:wheat_seeds",
+          "minecraft:sugar"
+        ],
+        "count": 4
+      }
+    },
+    {
+      "id": "magma_grub",
+      "name": "Magma Grub",
+      "lure": 20,
+      "luck": 15,
+      "variant_mult": 1.0,
+      "targets": [
+        "lava"
+      ],
+      "target_mult": 2.5,
+      "description": "Required taste for lava fish.",
+      "rarity": "rare",
+      "recipe": {
+        "shapeless": [
+          "minecraft:magma_cream",
+          "eventyr:infernal_cinder",
+          "fishing:fish_scraps"
+        ],
+        "count": 6
+      }
+    },
+    {
+      "id": "void_mote",
+      "name": "Void Mote",
+      "lure": 20,
+      "luck": 25,
+      "variant_mult": 1.0,
+      "targets": [
+        "void"
+      ],
+      "target_mult": 2.5,
+      "description": "A crumb of nothing. Void fish love it.",
+      "rarity": "rare",
+      "recipe": {
+        "shapeless": [
+          "minecraft:chorus_fruit",
+          "eventyr:void_essence",
+          "fishing:fish_scraps"
+        ],
+        "count": 6
+      }
+    },
+    {
+      "id": "abyssal_chum",
+      "name": "Abyssal Chum",
+      "lure": 25,
+      "luck": 30,
+      "variant_mult": 1.3,
+      "targets": [
+        "deep"
+      ],
+      "target_mult": 3.0,
+      "description": "Sinks forever. Deep fish rise to it.",
+      "rarity": "rare",
+      "recipe": {
+        "shapeless": [
+          "eventyr:drowned_scale",
+          "minecraft:rotten_flesh",
+          "fishing:fish_scraps"
+        ],
+        "count": 6
+      }
+    },
+    {
+      "id": "starlight_morsel",
+      "name": "Starlight Morsel",
+      "lure": 30,
+      "luck": 60,
+      "variant_mult": 1.5,
+      "targets": [],
+      "target_mult": 3.0,
+      "description": "Even legends get hungry.",
+      "rarity": "legendary",
+      "recipe": {
+        "shapeless": [
+          "eventyr:astral_dust",
+          "minecraft:glow_berries",
+          "fishing:fish_scraps"
+        ],
+        "count": 4
+      }
+    }
+  ],
+  "gear": [
+    {
+      "id": "fathomkeeper_helm",
+      "name": "Fathomkeeper Helm",
+      "type": "helmet",
+      "rarity": "epic",
+      "description": "A diving bell forged from leviathan scale.",
+      "stats": {
+        "armor": 3,
+        "toughness": 1,
+        "luck": 1,
+        "oxygen_bonus": 2
+      },
+      "recipe": {
+        "shape": [
+          "SLS",
+          "SGS"
+        ],
+        "key": {
+          "S": "eventyr:drowned_scale",
+          "L": "eventyr:leviathan_scale",
+          "G": "minecraft:glass_pane"
+        }
+      }
+    },
+    {
+      "id": "fathomkeeper_cuirass",
+      "name": "Fathomkeeper Cuirass",
+      "type": "chestplate",
+      "rarity": "epic",
+      "description": "Barnacles grow on it and refuse to leave.",
+      "stats": {
+        "armor": 7,
+        "toughness": 1,
+        "luck": 1
+      },
+      "recipe": {
+        "shape": [
+          "S S",
+          "LTL",
+          "SSS"
+        ],
+        "key": {
+          "S": "eventyr:drowned_scale",
+          "L": "eventyr:leviathan_scale",
+          "T": "eventyr:tidal_heart"
+        }
+      }
+    },
+    {
+      "id": "fathomkeeper_greaves",
+      "name": "Fathomkeeper Greaves",
+      "type": "leggings",
+      "rarity": "epic",
+      "description": "Weighted to walk the sea floor.",
+      "stats": {
+        "armor": 5,
+        "toughness": 1,
+        "luck": 1
+      },
+      "recipe": {
+        "shape": [
+          "SLS",
+          "S S",
+          "S S"
+        ],
+        "key": {
+          "S": "eventyr:drowned_scale",
+          "L": "eventyr:leviathan_scale"
+        }
+      }
+    },
+    {
+      "id": "fathomkeeper_treads",
+      "name": "Fathomkeeper Treads",
+      "type": "boots",
+      "rarity": "epic",
+      "description": "Webbed soles for the swim home.",
+      "stats": {
+        "armor": 3,
+        "toughness": 1,
+        "luck": 1,
+        "water_movement": 0.33
+      },
+      "recipe": {
+        "shape": [
+          "S S",
+          "L L"
+        ],
+        "key": {
+          "S": "eventyr:drowned_scale",
+          "L": "eventyr:leviathan_scale"
+        }
+      }
+    },
+    {
+      "id": "lucky_lure_charm",
+      "name": "Lucky Lure Charm",
+      "type": "charm",
+      "rarity": "uncommon",
+      "description": "A four-leaf clover set in a fishing lure.",
+      "stats": {
+        "luck": 12
+      },
+      "recipe": {
+        "shape": [
+          " G ",
+          "GCG",
+          " S "
+        ],
+        "key": {
+          "G": "minecraft:gold_nugget",
+          "C": "minecraft:emerald",
+          "S": "minecraft:string"
+        }
+      }
+    },
+    {
+      "id": "steadyhand_bracelet",
+      "name": "Steadyhand Bracelet",
+      "type": "charm",
+      "rarity": "rare",
+      "description": "Your hands stop shaking when it counts.",
+      "stats": {
+        "control": 0.03
+      },
+      "recipe": {
+        "shape": [
+          "ICI",
+          "I I",
+          "III"
+        ],
+        "key": {
+          "I": "minecraft:iron_nugget",
+          "C": "eventyr:raw_magnetite"
+        }
+      }
+    },
+    {
+      "id": "tidewatch_pendant",
+      "name": "Tidewatch Pendant",
+      "type": "charm",
+      "rarity": "rare",
+      "description": "Slows a fleeing fish like the turning tide.",
+      "stats": {
+        "resilience": 0.1
+      },
+      "recipe": {
+        "shape": [
+          " S ",
+          "S S",
+          " P "
+        ],
+        "key": {
+          "S": "minecraft:string",
+          "P": "eventyr:abyssal_pearl"
+        }
+      }
+    },
+    {
+      "id": "mutation_prism",
+      "name": "Mutation Prism",
+      "type": "charm",
+      "rarity": "epic",
+      "description": "Bends light, and luck, around your line.",
+      "stats": {
+        "variant_mult": 1.5
+      },
+      "recipe": {
+        "shape": [
+          " A ",
+          "AGA",
+          " A "
+        ],
+        "key": {
+          "A": "minecraft:amethyst_shard",
+          "G": "eventyr:storm_glass"
+        }
+      }
+    },
+    {
+      "id": "heavy_sinker",
+      "name": "Heavy Sinker",
+      "type": "charm",
+      "rarity": "uncommon",
+      "description": "Big fish swim deep. Go meet them.",
+      "stats": {
+        "weight_mult": 1.15,
+        "deep_mult": 1.5
+      },
+      "recipe": {
+        "shape": [
+          " S ",
+          "III",
+          " I "
+        ],
+        "key": {
+          "S": "minecraft:string",
+          "I": "minecraft:iron_ingot"
+        }
+      }
+    },
+    {
+      "id": "moonlit_bobber",
+      "name": "Moonlit Bobber",
+      "type": "charm",
+      "rarity": "rare",
+      "description": "Glows faintly once the sun is down.",
+      "stats": {
+        "night_lure": 20,
+        "night_luck": 10
+      },
+      "recipe": {
+        "shape": [
+          " S ",
+          "GPG",
+          " G "
+        ],
+        "key": {
+          "S": "minecraft:string",
+          "G": "minecraft:glowstone_dust",
+          "P": "eventyr:phantom_silk"
+        }
+      }
+    },
+    {
+      "id": "anglers_compass",
+      "name": "Angler's Compass",
+      "type": "tool",
+      "rarity": "uncommon",
+      "description": "Right-click: which fish live right here?",
+      "stats": {
+        "lure": 5
+      },
+      "recipe": {
+        "shape": [
+          " C ",
+          "CFC",
+          " C "
+        ],
+        "key": {
+          "C": "minecraft:copper_ingot",
+          "F": "fishing:fish_scraps"
+        }
+      }
+    },
+    {
+      "id": "tackle_bag",
+      "name": "Tackle Bag",
+      "type": "bag",
+      "rarity": "uncommon",
+      "description": "27 slots for rods, bait, charms and fish. Bait and charms inside it work.",
+      "stats": {},
+      "recipe": {
+        "shape": [
+          "SLS",
+          "LHL",
+          "LLL"
+        ],
+        "key": {
+          "S": "minecraft:string",
+          "L": "minecraft:leather",
+          "H": "minecraft:tripwire_hook"
+        }
+      }
+    },
+    {
+      "id": "common_bait_box",
+      "name": "Common Bait Box",
+      "type": "bait_box",
+      "rarity": "uncommon",
+      "description": "Right-click to open: everyday bait.",
+      "stats": {},
+      "recipe": null,
+      "contents": [
+        "seed_mash",
+        "grub_paste",
+        "glowberry_lure",
+        "spider_chum"
+      ],
+      "rolls": [
+        6,
+        10
+      ]
+    },
+    {
+      "id": "deep_bait_box",
+      "name": "Deep-Sea Bait Box",
+      "type": "bait_box",
+      "rarity": "rare",
+      "description": "Right-click to open: bait for the deep and the strange.",
+      "stats": {},
+      "recipe": null,
+      "contents": [
+        "abyssal_chum",
+        "coral_crumble",
+        "golden_cricket",
+        "magma_grub",
+        "void_mote"
+      ],
+      "rolls": [
+        5,
+        8
+      ]
+    },
+    {
+      "id": "exotic_bait_box",
+      "name": "Exotic Bait Box",
+      "type": "bait_box",
+      "rarity": "legendary",
+      "description": "Right-click to open: bait legends dream of.",
+      "stats": {},
+      "recipe": null,
+      "contents": [
+        "starlight_morsel",
+        "golden_cricket",
+        "abyssal_chum"
+      ],
+      "rolls": [
+        4,
+        6
+      ]
+    },
+    {
+      "id": "tidecaller_whistle",
+      "name": "Tidecaller's Whistle",
+      "type": "mount",
+      "rarity": "epic",
+      "description": "Right-click near water: a dolphin answers. WASD to swim, Jump to leap and glide, Sneak to let it go.",
+      "stats": {},
+      "recipe": {
+        "shape": [
+          " N ",
+          "PHP",
+          " P "
+        ],
+        "key": {
+          "N": "minecraft:nautilus_shell",
+          "P": "minecraft:prismarine_shard",
+          "H": "eventyr:abyssal_pearl"
+        }
+      }
+    },
+    {
+      "id": "fish_scraps",
+      "name": "Fish Scraps",
+      "type": "material",
+      "rarity": "common",
+      "description": "Leftovers from filleting. Bait loves it.",
+      "stats": {},
+      "recipe": null
+    },
+    {
+      "id": "blank",
+      "name": "",
+      "type": "internal",
+      "rarity": "common",
+      "description": "",
+      "stats": {},
+      "recipe": null
+    }
+  ],
+  "sets": [
+    {
+      "id": "fathomkeeper",
+      "name": "Fathomkeeper",
+      "asset": "fishing_fathomkeeper",
+      "pieces": [
+        "fathomkeeper_helm",
+        "fathomkeeper_cuirass",
+        "fathomkeeper_greaves",
+        "fathomkeeper_treads"
+      ],
+      "bonus": {
+        "luck": 20,
+        "control": 0.04,
+        "double_catch": 0.1,
+        "effects": [
+          "water_breathing",
+          "dolphins_grace"
+        ]
+      },
+      "bonus_text": "Full set: Water Breathing, Dolphin's Grace, +20 fishing luck, +4% catch zone, 10% chance to catch two."
+    }
+  ],
+  "treasure": {
+    "chance": 0.03,
+    "luck_chance": 0.0004,
+    "max_chance": 0.12,
+    "rolls": [
+      1,
+      3
+    ],
+    "entries": [
+      {
+        "item": "book",
+        "weight": 14,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:nautilus_shell",
+        "weight": 10,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:name_tag",
+        "weight": 6,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:saddle",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:emerald",
+        "weight": 14,
+        "min": 2,
+        "max": 8
+      },
+      {
+        "item": "minecraft:gold_ingot",
+        "weight": 10,
+        "min": 1,
+        "max": 4
+      },
+      {
+        "item": "minecraft:diamond",
+        "weight": 3,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:experience_bottle",
+        "weight": 8,
+        "min": 2,
+        "max": 6
+      },
+      {
+        "item": "minecraft:heart_of_the_sea",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:abyssal_pearl",
+        "weight": 6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:drowned_scale",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:storm_glass",
+        "weight": 5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:leviathan_scale",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tidal_heart",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:geode_core",
+        "weight": 4,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "fishing:common_bait_box",
+        "weight": 10,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "fishing:deep_bait_box",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "fishing:exotic_bait_box",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "fishing:tidecaller_whistle",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "fishing:lucky_lure_charm",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "fishing:rod_gamblers",
+        "weight": 0.8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:chipped_moonstone",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:chipped_opal",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:clear_moonstone",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:clear_opal",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:chipped_sapphire",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:flawless_opal",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_lure_1",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_treasure_1",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  "endgame_rewards": {
+    "artifact_drops": [
+      {
+        "item": "leviathans_earbone",
+        "chance": 0.04,
+        "giant": true
+      },
+      {
+        "item": "whalesong_spindle",
+        "chance": 0.06,
+        "giant": true,
+        "tag": "whale"
+      },
+      {
+        "item": "abyssal_triplet_pearl",
+        "chance": 0.03,
+        "giant": true,
+        "min_rarity": "mythical"
+      },
+      {
+        "item": "greatwater_memory",
+        "chance": 0.02,
+        "giant": true
+      }
+    ],
+    "bounties": [
+      {
+        "rarity": "legendary",
+        "item": "eventyr:abyssal_pearl",
+        "min": 1,
+        "max": 2
+      },
+      {
+        "rarity": "mythical",
+        "item": "eventyr:leviathan_scale",
+        "min": 2,
+        "max": 4
+      },
+      {
+        "rarity": "exotic",
+        "item": "eventyr:tidal_heart",
+        "min": 2,
+        "max": 3
+      }
+    ]
+  }
+}

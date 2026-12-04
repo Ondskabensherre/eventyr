@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "eventyr:hellforged"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "eventyr:hellforged"
+   }
+  ]
+ }
+}

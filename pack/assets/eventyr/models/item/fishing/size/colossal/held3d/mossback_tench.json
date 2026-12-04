@@ -1,0 +1,107 @@
+{
+ "parent": "eventyr:item/fishing/held3d/mossback_tench",
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    0.717253,
+    0.717253,
+    0.717253
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    -90,
+    25
+   ],
+   "translation": [
+    2,
+    -1,
+    -2
+   ],
+   "scale": [
+    0.430351,
+    0.430351,
+    0.430351
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    7.738028,
+    0
+   ],
+   "scale": [
+    0.717253,
+    0.717253,
+    0.717253
+   ]
+  },
+  "head": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    13,
+    7
+   ],
+   "scale": [
+    0.717253,
+    0.717253,
+    0.717253
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    0.717253,
+    0.717253,
+    0.717253
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    -90,
+    25
+   ],
+   "translation": [
+    -2,
+    -1,
+    -2
+   ],
+   "scale": [
+    0.430351,
+    0.430351,
+    0.430351
+   ]
+  }
+ }
+}

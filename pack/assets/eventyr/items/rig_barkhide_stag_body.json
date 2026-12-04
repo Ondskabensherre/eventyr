@@ -1,0 +1,12 @@
+{
+ "model": {
+  "type": "minecraft:model",
+  "model": "eventyr:rig/barkhide_stag/body",
+  "tints": [
+   {
+    "type": "minecraft:dye",
+    "default": -1
+   }
+  ]
+ }
+}

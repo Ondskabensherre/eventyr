@@ -1,0 +1,1393 @@
+[
+  {
+    "id": "overgrown_ruin",
+    "name": "Overgrown Ruin",
+    "generator": "ruin",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:forest",
+      "minecraft:birch_forest",
+      "minecraft:old_growth_birch_forest",
+      "minecraft:flower_forest",
+      "minecraft:cherry_grove",
+      "minecraft:dark_forest",
+      "minecraft:pale_garden",
+      "minecraft:plains",
+      "minecraft:sunflower_plains",
+      "minecraft:meadow"
+    ],
+    "rarity": 220,
+    "y_mode": "surface",
+    "palette": "mossy",
+    "loot_table": "overgrown_ruin_loot",
+    "mobs": [
+      "briarling",
+      "gloamshade_archer"
+    ],
+    "boss": null,
+    "quest_lectern": "q_windriders_mantle",
+    "description": "A split chapel with a fallen bell, two side aisles and a root-choked reliquary. Follow the mossy path around the cobweb snare; a Briarling guards the rear cache.",
+    "guardian": "briarling"
+  },
+  {
+    "id": "vinewrapped_ruin",
+    "name": "Vinewrapped Ruin",
+    "generator": "ruin",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:jungle",
+      "minecraft:sparse_jungle",
+      "minecraft:bamboo_jungle"
+    ],
+    "rarity": 280,
+    "y_mode": "surface",
+    "palette": "mossy",
+    "loot_table": "vinewrapped_ruin_loot",
+    "mobs": [
+      "vinecoil_stalker",
+      "shrine_spirit"
+    ],
+    "boss": null,
+    "quest_lectern": "q_earthshaper",
+    "description": "A jungle temple's outer wall, strangled by vines and webbed over by stalkers."
+  },
+  {
+    "id": "sandsworn_crypt",
+    "name": "Sandsworn Crypt",
+    "generator": "crypt",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:desert",
+      "minecraft:badlands",
+      "minecraft:eroded_badlands",
+      "minecraft:wooded_badlands"
+    ],
+    "rarity": 350,
+    "y_mode": "underground",
+    "palette": "sandstone",
+    "loot_table": "sandsworn_crypt_loot",
+    "mobs": [
+      "sandscour_mummy",
+      "dune_stalker",
+      "crypt_ghoul"
+    ],
+    "boss": null,
+    "quest_lectern": "q_sundial",
+    "description": "Two burial galleries loop around a sunken ossuary. A carved sandstone path bypasses the clearly visible cobweb pit; a Sandscour Mummy watches the rear treasury. A dry ladder returns to a surface marker.",
+    "guardian": "sandscour_mummy"
+  },
+  {
+    "id": "frostbound_watchtower",
+    "name": "Frostbound Watchtower",
+    "generator": "tower",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:snowy_plains",
+      "minecraft:ice_spikes",
+      "minecraft:snowy_taiga",
+      "minecraft:snowy_slopes",
+      "minecraft:grove",
+      "minecraft:frozen_river",
+      "minecraft:frozen_peaks",
+      "minecraft:jagged_peaks",
+      "minecraft:snowy_peaks",
+      "minecraft:stony_peaks"
+    ],
+    "rarity": 320,
+    "y_mode": "surface",
+    "palette": "ice",
+    "loot_table": "frostbound_watchtower_loot",
+    "mobs": [
+      "frostbitten_revenant",
+      "frostforged_ogre"
+    ],
+    "boss": null,
+    "quest_lectern": "q_rimecrown",
+    "description": "An iced-over signal tower. The watch never left; it just stopped being alive."
+  },
+  {
+    "id": "bandit_camp",
+    "name": "Bandit Camp",
+    "generator": "camp",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:plains",
+      "minecraft:sunflower_plains",
+      "minecraft:meadow",
+      "minecraft:savanna",
+      "minecraft:savanna_plateau",
+      "minecraft:windswept_savanna",
+      "minecraft:taiga",
+      "minecraft:old_growth_pine_taiga",
+      "minecraft:old_growth_spruce_taiga",
+      "minecraft:snowy_taiga"
+    ],
+    "rarity": 200,
+    "y_mode": "surface",
+    "palette": "wood",
+    "loot_table": "bandit_camp_loot",
+    "mobs": [
+      "bandit_cutthroat"
+    ],
+    "boss": null,
+    "quest_lectern": "q_thunderhowl",
+    "description": "Tents, a cookfire and a stolen strongbox. The cutthroats are never far away."
+  },
+  {
+    "id": "mirefen_shrine",
+    "name": "Mirefen Shrine",
+    "generator": "shrine",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "rarity": 260,
+    "y_mode": "surface",
+    "palette": "mud",
+    "loot_table": "mirefen_shrine_loot",
+    "mobs": [
+      "bogwitch",
+      "mire_lurker",
+      "shrine_spirit",
+      "reed_pikeman"
+    ],
+    "boss": null,
+    "quest_lectern": "q_dawnsworn",
+    "description": "Raised dry boardwalks divide reed pools beneath a broken dawn arch. Follow the lit path around the webbed offering trench; a Reed Pikeman guards the inner reliquary.",
+    "guardian": "reed_pikeman"
+  },
+  {
+    "id": "barrow_crypt",
+    "name": "Barrow Crypt",
+    "generator": "crypt",
+    "dimension": "overworld",
+    "biomes": [
+      "*"
+    ],
+    "rarity": 400,
+    "y_mode": "underground",
+    "palette": "stone",
+    "loot_table": "barrow_crypt_loot",
+    "mobs": [
+      "crypt_ghoul",
+      "bloodbound_acolyte"
+    ],
+    "boss": null,
+    "quest_lectern": "q_gravebinder",
+    "description": "Burial halls of a blood cult. Ghoul spawners line the corridors."
+  },
+  {
+    "id": "arcanist_tower",
+    "name": "Arcanist's Tower",
+    "generator": "tower",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:plains",
+      "minecraft:sunflower_plains",
+      "minecraft:meadow",
+      "minecraft:forest",
+      "minecraft:birch_forest",
+      "minecraft:old_growth_birch_forest",
+      "minecraft:flower_forest",
+      "minecraft:cherry_grove",
+      "minecraft:windswept_hills",
+      "minecraft:windswept_forest",
+      "minecraft:windswept_gravelly_hills",
+      "minecraft:meadow",
+      "minecraft:stony_peaks"
+    ],
+    "rarity": 450,
+    "y_mode": "surface",
+    "palette": "quartz",
+    "loot_table": "arcanist_tower_loot",
+    "mobs": [
+      "arcane_sentry"
+    ],
+    "boss": null,
+    "quest_lectern": "q_stillwatch",
+    "description": "A broken astrolabe crowns two linked reading courts. A winding aisle passes a visible cobweb snare; an Arcane Sentry guards the raised library cache. A stair reaches the open observation terrace.",
+    "guardian": "arcane_sentry"
+  },
+  {
+    "id": "resonant_grotto",
+    "name": "Resonant Grotto",
+    "generator": "vault",
+    "dimension": "overworld",
+    "biomes": [
+      "*"
+    ],
+    "rarity": 380,
+    "y_mode": "underground",
+    "palette": "amethyst",
+    "loot_table": "resonant_grotto_loot",
+    "mobs": [
+      "shardling"
+    ],
+    "boss": null,
+    "quest_lectern": "q_worldsplitter",
+    "description": "A sealed geode chamber that hums when anything moves inside it."
+  },
+  {
+    "id": "sealed_deepvault",
+    "name": "Sealed Deepvault",
+    "generator": "vault",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:deep_dark"
+    ],
+    "rarity": 500,
+    "y_mode": "underground",
+    "palette": "deepslate",
+    "loot_table": "sealed_deepvault_loot",
+    "mobs": [
+      "deepbound_sentinel",
+      "sculk_revenant",
+      "hushwing"
+    ],
+    "boss": null,
+    "quest_lectern": "q_stone_legion",
+    "description": "A treasure vault of the ancient city's builders, still guarded by its sentinels."
+  },
+  {
+    "id": "sunken_reliquary",
+    "name": "Sunken Reliquary",
+    "generator": "sunken_ruin",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:deep_ocean",
+      "minecraft:deep_lukewarm_ocean",
+      "minecraft:deep_cold_ocean",
+      "minecraft:deep_frozen_ocean",
+      "minecraft:ocean",
+      "minecraft:lukewarm_ocean",
+      "minecraft:warm_ocean"
+    ],
+    "rarity": 420,
+    "y_mode": "ocean_floor",
+    "palette": "prismarine",
+    "loot_table": "sunken_reliquary_loot",
+    "mobs": [
+      "drowned_corsair",
+      "abyssal_lurker",
+      "brinewretch"
+    ],
+    "boss": null,
+    "quest_lectern": "q_tidewrath",
+    "description": "A drowned temple where corsairs hoard what the sea took."
+  },
+  {
+    "id": "ashen_keep",
+    "name": "Ashen Keep",
+    "generator": "citadel",
+    "dimension": "nether",
+    "biomes": [
+      "minecraft:nether_wastes",
+      "minecraft:soul_sand_valley",
+      "minecraft:crimson_forest"
+    ],
+    "rarity": 450,
+    "y_mode": "surface",
+    "palette": "blackstone",
+    "loot_table": "ashen_keep_loot",
+    "mobs": [
+      "ashbound_knight",
+      "cinderfiend"
+    ],
+    "boss": null,
+    "quest_lectern": "q_skyfire",
+    "description": "A blackstone keep of the Cinder King's knights. The forges still burn."
+  },
+  {
+    "id": "warped_shrine",
+    "name": "Fungal Shrine",
+    "generator": "shrine",
+    "dimension": "nether",
+    "biomes": [
+      "minecraft:warped_forest",
+      "minecraft:crimson_forest"
+    ],
+    "rarity": 300,
+    "y_mode": "surface",
+    "palette": "warped",
+    "loot_table": "warped_shrine_loot",
+    "mobs": [
+      "warpspore_stalker",
+      "crimson_ravager"
+    ],
+    "boss": null,
+    "quest_lectern": "q_crimson_covenant",
+    "description": "A fungus-choked altar where crimson and warped forests meet and fight."
+  },
+  {
+    "id": "voidspire",
+    "name": "Voidspire",
+    "generator": "spire",
+    "dimension": "end",
+    "biomes": [
+      "minecraft:end_highlands",
+      "minecraft:end_midlands",
+      "minecraft:small_end_islands",
+      "minecraft:end_barrens"
+    ],
+    "rarity": 350,
+    "y_mode": "surface",
+    "palette": "end",
+    "loot_table": "voidspire_loot",
+    "mobs": [
+      "voidstrider",
+      "riftshell_sentinel",
+      "voidmite"
+    ],
+    "boss": null,
+    "quest_lectern": "q_collapsing_star",
+    "description": "A crooked spire on the outer islands, humming with stolen void."
+  },
+  {
+    "id": "silkhollow_den",
+    "name": "Silkhollow Den",
+    "generator": "arena",
+    "dimension": "overworld",
+    "biomes": [
+      "*"
+    ],
+    "rarity": 600,
+    "y_mode": "underground",
+    "palette": "mossy",
+    "loot_table": "silkhollow_hoard",
+    "mobs": [
+      "hollow_broodling"
+    ],
+    "boss": "skarnveil",
+    "quest_lectern": null,
+    "description": "A web-choked cavern arena around an altar of bones. Place a Silkbound Effigy to call the Hollow Mother.",
+    "max_per_world": 8,
+    "min_spacing": 900,
+    "min_distance_from_spawn": 0
+  },
+  {
+    "id": "glacial_seat",
+    "name": "The Glacial Seat",
+    "generator": "arena",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:frozen_peaks",
+      "minecraft:jagged_peaks",
+      "minecraft:snowy_peaks",
+      "minecraft:stony_peaks",
+      "minecraft:snowy_slopes"
+    ],
+    "rarity": 700,
+    "y_mode": "surface",
+    "palette": "ice",
+    "loot_table": "glacial_seat_hoard",
+    "mobs": [
+      "frostbitten_revenant"
+    ],
+    "boss": "hrimgald",
+    "quest_lectern": null,
+    "description": "A ring of ice pillars on a mountaintop around a frozen throne. Sound the Horn to wake Rimefather.",
+    "max_per_world": 8,
+    "min_spacing": 900,
+    "min_distance_from_spawn": 800
+  },
+  {
+    "id": "geode_sanctum",
+    "name": "Geode Sanctum",
+    "generator": "arena",
+    "dimension": "overworld",
+    "biomes": [
+      "*"
+    ],
+    "rarity": 700,
+    "y_mode": "underground",
+    "palette": "amethyst",
+    "loot_table": "geode_sanctum_hoard",
+    "mobs": [
+      "shardling"
+    ],
+    "boss": "vessaryn",
+    "quest_lectern": null,
+    "description": "A cathedral-sized geode with an amethyst altar. Strike the Resonating Geode to wake the Sovereign.",
+    "max_per_world": 8,
+    "min_spacing": 900,
+    "min_distance_from_spawn": 800
+  },
+  {
+    "id": "hushed_amphitheater",
+    "name": "Hushed Amphitheater",
+    "generator": "arena",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:deep_dark"
+    ],
+    "rarity": 600,
+    "y_mode": "underground",
+    "palette": "deepslate",
+    "loot_table": "hushed_amphitheater_hoard",
+    "mobs": [
+      "sculk_revenant"
+    ],
+    "boss": "murmurwake",
+    "quest_lectern": null,
+    "description": "An ancient city stage overgrown with sculk. Ring the Hushed Bell; Murmurwake is listening.",
+    "max_per_world": 8,
+    "min_spacing": 900,
+    "min_distance_from_spawn": 800
+  },
+  {
+    "id": "kharzuls_crucible",
+    "name": "Anvilheart's Crucible",
+    "generator": "arena",
+    "dimension": "nether",
+    "biomes": [
+      "minecraft:basalt_deltas",
+      "minecraft:nether_wastes"
+    ],
+    "rarity": 600,
+    "y_mode": "surface",
+    "palette": "blackstone",
+    "loot_table": "kharzuls_crucible_hoard",
+    "mobs": [
+      "magmaborn_brute"
+    ],
+    "boss": "kharzul",
+    "quest_lectern": null,
+    "description": "A round forge-arena ringed by a lava moat and basalt pillars. Pour the Molten Effigy on the anvil-altar.",
+    "max_per_world": 8,
+    "min_spacing": 600,
+    "min_distance_from_spawn": 0
+  },
+  {
+    "id": "throne_of_cinders",
+    "name": "Throne of Cinders",
+    "generator": "citadel",
+    "dimension": "nether",
+    "biomes": [
+      "minecraft:soul_sand_valley",
+      "minecraft:nether_wastes"
+    ],
+    "rarity": 650,
+    "y_mode": "surface",
+    "palette": "nether",
+    "loot_table": "throne_of_cinders_hoard",
+    "mobs": [
+      "ashbound_knight",
+      "wailing_soulghast"
+    ],
+    "boss": "ozrahl",
+    "quest_lectern": null,
+    "description": "The burned citadel of a nether king. The throne room is the arena; the Cinder Sigil goes on the seat.",
+    "max_per_world": 8,
+    "min_spacing": 600,
+    "min_distance_from_spawn": 0
+  },
+  {
+    "id": "leviathans_maw",
+    "name": "Leviathan's Maw",
+    "generator": "arena",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:deep_ocean",
+      "minecraft:deep_lukewarm_ocean",
+      "minecraft:deep_cold_ocean",
+      "minecraft:deep_frozen_ocean"
+    ],
+    "rarity": 800,
+    "y_mode": "ocean_floor",
+    "palette": "prismarine",
+    "loot_table": "leviathans_maw_hoard",
+    "mobs": [
+      "drowned_corsair"
+    ],
+    "boss": "thalassor",
+    "quest_lectern": null,
+    "description": "A sunken colosseum on the abyssal floor. Drop the Leviathan Lure on the central altar.",
+    "max_per_world": 8,
+    "min_spacing": 900,
+    "min_distance_from_spawn": 1600
+  },
+  {
+    "id": "eye_of_the_tempest",
+    "name": "Eye of the Tempest",
+    "generator": "sky_temple",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:frozen_peaks",
+      "minecraft:jagged_peaks",
+      "minecraft:snowy_peaks",
+      "minecraft:stony_peaks"
+    ],
+    "rarity": 800,
+    "y_mode": "sky",
+    "palette": "quartz",
+    "loot_table": "tempest_hoard",
+    "mobs": [
+      "stormcaller_harbinger",
+      "galebound_harrier"
+    ],
+    "boss": "sythrael",
+    "quest_lectern": "q_whisperwind",
+    "description": "A floating temple in a permanent storm above the highest peaks. Raise the Stormglass Lens at its altar.",
+    "max_per_world": 8,
+    "min_spacing": 900,
+    "min_distance_from_spawn": 1600
+  },
+  {
+    "id": "serpents_spire",
+    "name": "Serpent's Spire",
+    "generator": "spire",
+    "dimension": "end",
+    "biomes": [
+      "minecraft:end_highlands",
+      "minecraft:end_midlands"
+    ],
+    "rarity": 500,
+    "y_mode": "surface",
+    "palette": "end",
+    "loot_table": "serpents_spire_hoard",
+    "mobs": [
+      "riftshell_sentinel",
+      "voidmite"
+    ],
+    "boss": "nyxareth",
+    "quest_lectern": null,
+    "description": "A colossal end spire with a ring-shaped summit. Place the Voidtouched Eye in the crown.",
+    "max_per_world": 8,
+    "min_spacing": 600,
+    "min_distance_from_spawn": 0
+  },
+  {
+    "id": "starfall_sanctum",
+    "name": "Starfall Sanctum",
+    "generator": "sky_temple",
+    "dimension": "end",
+    "biomes": [
+      "minecraft:end_highlands",
+      "minecraft:end_midlands",
+      "minecraft:small_end_islands",
+      "minecraft:end_barrens"
+    ],
+    "rarity": 900,
+    "y_mode": "sky",
+    "palette": "gilded",
+    "loot_table": "starfall_hoard",
+    "mobs": [
+      "astral_sentinel"
+    ],
+    "boss": "astraeon",
+    "quest_lectern": null,
+    "description": "A golden temple floating high above the outer islands. Only the Celestial Convergence opens its altar.",
+    "max_per_world": 8,
+    "min_spacing": 600,
+    "min_distance_from_spawn": 0
+  },
+  {
+    "id": "derelict_foundry",
+    "name": "Derelict Foundry",
+    "generator": "citadel",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:badlands",
+      "minecraft:eroded_badlands",
+      "minecraft:wooded_badlands",
+      "minecraft:desert",
+      "minecraft:savanna",
+      "minecraft:savanna_plateau",
+      "minecraft:windswept_savanna",
+      "minecraft:windswept_hills",
+      "minecraft:windswept_forest",
+      "minecraft:windswept_gravelly_hills",
+      "minecraft:meadow",
+      "minecraft:stony_peaks"
+    ],
+    "rarity": 500,
+    "y_mode": "surface",
+    "palette": "deepslate",
+    "loot_table": "derelict_foundry_loot",
+    "mobs": [
+      "scrap_crawler",
+      "welder_drone",
+      "foundry_sentinel"
+    ],
+    "boss": null,
+    "quest_lectern": null,
+    "description": "A rusted robot factory half-buried in the badlands. Assembly lines still twitch."
+  },
+  {
+    "id": "buried_data_vault",
+    "name": "Buried Data Vault",
+    "generator": "vault",
+    "dimension": "overworld",
+    "biomes": [
+      "*"
+    ],
+    "rarity": 450,
+    "y_mode": "underground",
+    "palette": "quartz",
+    "loot_table": "data_vault_loot",
+    "mobs": [
+      "archivist_unit",
+      "scrap_crawler"
+    ],
+    "boss": null,
+    "quest_lectern": "q_eclipse",
+    "description": "Three archive aisles surround a sunken power core. Walk around the webbed maintenance trench to the raised record vault; an Archivist Unit guards the codex cache. A dry ladder leads back to daylight.",
+    "guardian": "archivist_unit"
+  },
+  {
+    "id": "orbital_relay_station",
+    "name": "Orbital Relay Station",
+    "generator": "sky_temple",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:frozen_peaks",
+      "minecraft:jagged_peaks",
+      "minecraft:snowy_peaks",
+      "minecraft:stony_peaks",
+      "minecraft:plains",
+      "minecraft:sunflower_plains",
+      "minecraft:meadow",
+      "minecraft:desert"
+    ],
+    "rarity": 700,
+    "y_mode": "sky",
+    "palette": "gilded",
+    "loot_table": "relay_station_loot",
+    "mobs": [
+      "plasma_turret",
+      "sky_interceptor",
+      "welder_drone"
+    ],
+    "boss": null,
+    "quest_lectern": "q_heliarch",
+    "description": "A golden relay platform hovering in the clouds, still talking to something in orbit."
+  },
+  {
+    "id": "silent_assembly",
+    "name": "The Silent Assembly",
+    "generator": "arena",
+    "dimension": "overworld",
+    "biomes": [
+      "*"
+    ],
+    "rarity": 900,
+    "y_mode": "underground",
+    "palette": "deepslate",
+    "loot_table": "silent_assembly_hoard",
+    "mobs": [
+      "foundry_sentinel",
+      "scrap_crawler",
+      "plasma_turret"
+    ],
+    "boss": "malgraven",
+    "quest_lectern": null,
+    "description": "A vast underground assembly hall where the last war engine waits. Insert the Reactivation Key at the central console.",
+    "max_per_world": 8,
+    "min_spacing": 900,
+    "min_distance_from_spawn": 2600
+  },
+  {
+    "id": "driftstone_isles",
+    "name": "Driftstone Isles",
+    "generator": "sky_temple",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:plains",
+      "minecraft:sunflower_plains",
+      "minecraft:meadow",
+      "minecraft:forest",
+      "minecraft:birch_forest",
+      "minecraft:flower_forest",
+      "minecraft:cherry_grove",
+      "minecraft:savanna",
+      "minecraft:windswept_hills",
+      "minecraft:taiga"
+    ],
+    "rarity": 650,
+    "min_spacing": 800,
+    "min_distance_from_spawn": 300,
+    "y_mode": "sky",
+    "palette": "stone",
+    "loot_table": "driftstone_isles_loot",
+    "mobs": [
+      "galebound_harrier",
+      "shrine_spirit"
+    ],
+    "boss": "sky_tyrant",
+    "quest_lectern": null,
+    "description": "Grassy islands float high in the sky, tied together by rope bridges. Climb the glowing vine under the crane to get up."
+  },
+  {
+    "id": "saltfang_hold",
+    "name": "Saltfang Hold",
+    "generator": "ruin",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:beach",
+      "minecraft:stony_shore",
+      "minecraft:snowy_beach"
+    ],
+    "rarity": 400,
+    "min_spacing": 900,
+    "min_distance_from_spawn": 300,
+    "y_mode": "surface",
+    "palette": "stone",
+    "loot_table": "saltfang_hold_loot",
+    "mobs": [
+      "bandit_cutthroat",
+      "brinewretch",
+      "gloamshade_archer"
+    ],
+    "boss": "pirate_captain",
+    "quest_lectern": null,
+    "description": "A pirate fort on the shore with cannons, a brig and a ship at the pier. Somewhere on the beach, a red X marks the spot."
+  },
+  {
+    "id": "sunmarket_bazaar",
+    "name": "Sunmarket Bazaar",
+    "generator": "ruin",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:desert"
+    ],
+    "rarity": 500,
+    "min_spacing": 900,
+    "min_distance_from_spawn": 300,
+    "y_mode": "surface",
+    "palette": "sandstone",
+    "loot_table": "sunmarket_bazaar_loot",
+    "mobs": [
+      "sandscour_mummy",
+      "dune_stalker",
+      "bandit_cutthroat"
+    ],
+    "boss": null,
+    "quest_lectern": null,
+    "description": "An empty desert market inside sandstone walls, with shops, stalls and a fountain. The moneylender hid his gold under a rug."
+  },
+  {
+    "id": "drowned_athenaeum",
+    "name": "Drowned Athenaeum",
+    "generator": "sunken_ruin",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:ocean",
+      "minecraft:lukewarm_ocean",
+      "minecraft:cold_ocean",
+      "minecraft:warm_ocean"
+    ],
+    "rarity": 450,
+    "min_spacing": 900,
+    "min_distance_from_spawn": 300,
+    "y_mode": "ocean_floor",
+    "palette": "prismarine",
+    "loot_table": "drowned_athenaeum_loot",
+    "mobs": [
+      "brinewretch",
+      "shrine_spirit"
+    ],
+    "boss": "kraken",
+    "quest_lectern": null,
+    "description": "A domed library lost under the sea. Behind one door at the back, the air is still dry."
+  },
+  {
+    "id": "gutterfang_warren",
+    "name": "Gutterfang Warren",
+    "generator": "camp",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:forest",
+      "minecraft:birch_forest",
+      "minecraft:dark_forest",
+      "minecraft:taiga",
+      "minecraft:plains",
+      "minecraft:meadow",
+      "minecraft:old_growth_birch_forest",
+      "minecraft:windswept_forest"
+    ],
+    "rarity": 350,
+    "min_spacing": 700,
+    "min_distance_from_spawn": 200,
+    "y_mode": "surface",
+    "palette": "wood",
+    "loot_table": "gutterfang_warren_loot",
+    "mobs": [
+      "gutter_shanker",
+      "gutter_lobber",
+      "gutter_bruiser"
+    ],
+    "boss": "goblin_king",
+    "quest_lectern": null,
+    "description": "A goblin camp around a giant hollow stump. Mind the spike pit, and follow the burrow down to their hoard."
+  },
+  {
+    "id": "gearwrights_clockworks",
+    "name": "Gearwright's Clockworks",
+    "generator": "tower",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:meadow",
+      "minecraft:plains",
+      "minecraft:sunflower_plains",
+      "minecraft:windswept_hills",
+      "minecraft:windswept_gravelly_hills",
+      "minecraft:savanna_plateau"
+    ],
+    "rarity": 600,
+    "min_spacing": 1200,
+    "min_distance_from_spawn": 500,
+    "y_mode": "surface",
+    "palette": "stone",
+    "loot_table": "gearwrights_clockworks_loot",
+    "mobs": [
+      "welder_drone",
+      "scrap_crawler",
+      "foundry_sentinel"
+    ],
+    "boss": "clockwork_colossus",
+    "quest_lectern": null,
+    "description": "A brick clock tower, stopped at the same hour on all four faces. Its workshop and clock room are full of giant gears."
+  },
+  {
+    "id": "ironvale_halt",
+    "name": "Ironvale Halt",
+    "generator": "ruin",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:plains",
+      "minecraft:sunflower_plains",
+      "minecraft:savanna",
+      "minecraft:meadow",
+      "minecraft:taiga",
+      "minecraft:snowy_plains"
+    ],
+    "rarity": 500,
+    "min_spacing": 1000,
+    "min_distance_from_spawn": 300,
+    "y_mode": "surface",
+    "palette": "wood",
+    "loot_table": "ironvale_halt_loot",
+    "mobs": [
+      "bandit_cutthroat",
+      "rustbound_miner"
+    ],
+    "boss": null,
+    "quest_lectern": null,
+    "description": "An old railway stop with a train that never left. The robbers never found the strongbox in the boxcar."
+  },
+  {
+    "id": "toppled_spire",
+    "name": "The Toppled Spire",
+    "generator": "tower",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:dark_forest",
+      "minecraft:old_growth_birch_forest",
+      "minecraft:birch_forest",
+      "minecraft:taiga",
+      "minecraft:old_growth_spruce_taiga",
+      "minecraft:flower_forest",
+      "minecraft:windswept_forest",
+      "minecraft:pale_garden"
+    ],
+    "rarity": 450,
+    "min_spacing": 900,
+    "min_distance_from_spawn": 300,
+    "y_mode": "surface",
+    "palette": "amethyst",
+    "loot_table": "toppled_spire_loot",
+    "mobs": [
+      "arcane_sentry",
+      "shrine_spirit"
+    ],
+    "boss": null,
+    "quest_lectern": null,
+    "description": "A wizard's tower broke in half. Walk through the fallen top, and look under the circle of candles."
+  },
+  {
+    "id": "mooncap_hollow",
+    "name": "Mooncap Hollow",
+    "generator": "camp",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:swamp",
+      "minecraft:mushroom_fields",
+      "minecraft:dark_forest"
+    ],
+    "rarity": 350,
+    "min_spacing": 700,
+    "min_distance_from_spawn": 200,
+    "y_mode": "surface",
+    "palette": "mud",
+    "loot_table": "mooncap_hollow_loot",
+    "mobs": [
+      "bogcap_sprout",
+      "bogcap_elder"
+    ],
+    "boss": null,
+    "quest_lectern": null,
+    "description": "Giant mushrooms hollowed out into homes. The bogcap elder lives in the tallest one and keeps a secret cellar."
+  },
+  {
+    "id": "cinderwick_lanternworks",
+    "name": "Cinderwick Lanternworks",
+    "generator": "ruin",
+    "dimension": "nether",
+    "biomes": [
+      "minecraft:nether_wastes",
+      "minecraft:crimson_forest",
+      "minecraft:soul_sand_valley"
+    ],
+    "rarity": 350,
+    "min_spacing": 250,
+    "y_mode": "surface",
+    "palette": "blackstone",
+    "loot_table": "cinderwick_lanternworks_loot",
+    "mobs": [
+      "ember_wisp",
+      "cinder_warden"
+    ],
+    "boss": null,
+    "quest_lectern": null,
+    "description": "A lantern-makers' workshop in the Nether, lit by hundreds of lanterns and one giant one. Sneak across the kiln vault's burning floor."
+  },
+  {
+    "id": "soulglass_hospice",
+    "name": "Soulglass Hospice",
+    "generator": "shrine",
+    "dimension": "nether",
+    "biomes": [
+      "*"
+    ],
+    "rarity": 450,
+    "max_per_world": 4,
+    "min_spacing": 180,
+    "min_distance_from_spawn": 0,
+    "y_mode": "surface",
+    "palette": "quartz",
+    "loot_table": "soulglass_hospice_loot",
+    "mobs": [
+      "soulglass_penitent",
+      "quartz_keener",
+      "ember_moth"
+    ],
+    "boss": null,
+    "quest_lectern": null,
+    "description": "T4-5. Blue glass ribs enclose a raised soul sanctuary. Three supply chests, soulglass, mourning quartz and a chance at the Lanternless Testament. Guarded by penitents, keeners and ember moths."
+  },
+  {
+    "id": "basalt_loom",
+    "name": "Basalt Loom",
+    "generator": "ruin",
+    "dimension": "nether",
+    "biomes": [
+      "*"
+    ],
+    "rarity": 500,
+    "max_per_world": 4,
+    "min_spacing": 200,
+    "min_distance_from_spawn": 0,
+    "y_mode": "surface",
+    "palette": "blackstone",
+    "loot_table": "basalt_loom_loot",
+    "mobs": [
+      "basalt_weaver",
+      "kiln_lancer",
+      "cinder_spooler"
+    ],
+    "boss": null,
+    "quest_lectern": null,
+    "description": "T5. Black mineral threads hang above a weaving hall and twin bobbin towers. Three caches supply fiber, scales and salt; epic mace, axe and bow blueprints are craftable from these guaranteed guard drops."
+  },
+  {
+    "id": "court_of_banked_flame",
+    "name": "Court of Banked Flame",
+    "generator": "arena",
+    "dimension": "nether",
+    "biomes": [
+      "*"
+    ],
+    "rarity": 700,
+    "max_per_world": 3,
+    "min_spacing": 250,
+    "min_distance_from_spawn": 0,
+    "y_mode": "surface",
+    "palette": "nether",
+    "loot_table": "court_of_banked_flame_loot",
+    "mobs": [
+      "banked_sentinel",
+      "ashveil_duelist"
+    ],
+    "boss": "veyr",
+    "quest_lectern": null,
+    "description": "T6 fighter challenge. A broken flame arch frames a flat, railed court. Offer a Banked Challenge or ten emeralds at the lodestone. Veyr grants one seal per eligible clear; three forge his signature mace."
+  },
+  {
+    "id": "wayfarers_rest",
+    "name": "Wayfarer's Rest",
+    "generator": "ruin",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:plains",
+      "minecraft:meadow",
+      "minecraft:forest"
+    ],
+    "rarity": 350,
+    "y_mode": "surface",
+    "palette": "mossy",
+    "loot_table": "wayfarers_rest_loot",
+    "mobs": [
+      "briarling"
+    ],
+    "guardian": "briarling",
+    "min_spacing": 450,
+    "description": "A roofless roadside shelter and a split bell gate. A single Briarling watches the back cupboard. Find early supplies, crafted tools and a safe walking route through the ruins."
+  },
+  {
+    "id": "stormglass_observatory",
+    "name": "Stormglass Observatory",
+    "generator": "tower",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:stony_peaks",
+      "minecraft:windswept_hills",
+      "minecraft:meadow"
+    ],
+    "rarity": 650,
+    "y_mode": "surface",
+    "palette": "quartz",
+    "loot_table": "stormglass_observatory_loot",
+    "mobs": [
+      "arcane_sentry",
+      "galebound_harrier"
+    ],
+    "guardian": "arcane_sentry",
+    "min_spacing": 850,
+    "min_distance_from_spawn": 900,
+    "description": "An open crystal astrolabe above a stepped archive. Walk up the broad stairs; an Arcane Sentry guards the storm-glass cabinet. Caches bridge deep-cave gear and Nether preparation."
+  },
+  {
+    "id": "chorus_waystation",
+    "name": "Chorus Waystation",
+    "generator": "ruin",
+    "dimension": "end",
+    "biomes": [
+      "minecraft:end_highlands",
+      "minecraft:end_midlands"
+    ],
+    "rarity": 550,
+    "y_mode": "surface",
+    "palette": "end",
+    "loot_table": "chorus_waystation_loot",
+    "mobs": [
+      "endglass_exile",
+      "chorus_mourner"
+    ],
+    "guardian": "endglass_exile",
+    "min_spacing": 650,
+    "description": "A broken purpur caravanserai on a solid island terrace. Two galleries frame a chorus arch and an Endglass guardian. Ender Alloy, food and low-weight crafted combat gear help prepare for the Serpent's Spire."
+  },
+  {
+    "id": "hall_of_the_last_horn",
+    "name": "Hall of the Last Horn",
+    "generator": "citadel",
+    "dimension": "nether",
+    "biomes": [
+      "minecraft:basalt_deltas",
+      "minecraft:crimson_forest",
+      "minecraft:nether_wastes"
+    ],
+    "rarity": 650,
+    "max_per_world": 8,
+    "min_spacing": 600,
+    "min_distance_from_spawn": 0,
+    "y_mode": "surface",
+    "palette": "nether",
+    "loot_table": "hall_of_the_last_horn_hoard",
+    "mobs": [
+      "kiln_lancer",
+      "cinder_spooler",
+      "banked_sentinel"
+    ],
+    "guardian": "banked_sentinel",
+    "boss": "surtaldr",
+    "quest_lectern": null,
+    "description": "T5. A scorched giant's forge-temple awaits Ragnarok: four burning watchtowers, a forge court and a two-storey hoard hall. Gjallar may lie in either treasure chest. Offer a Cinder Sigil or ten emeralds at the lodestone to face Surtaldr, the Last Herald."
+  },
+  {
+    "id": "horizon_bastion",
+    "name": "Horizon Bastion",
+    "generator": "arena",
+    "dimension": "end",
+    "biomes": [
+      "minecraft:end_highlands",
+      "minecraft:end_midlands",
+      "minecraft:end_barrens"
+    ],
+    "rarity": 650,
+    "y_mode": "surface",
+    "palette": "end",
+    "loot_table": "horizon_bastion_hoard",
+    "mobs": [
+      "endglass_exile",
+      "chorus_mourner",
+      "horizon_marshal"
+    ],
+    "boss": "vaelith",
+    "max_per_world": 8,
+    "min_spacing": 700,
+    "min_distance_from_spawn": 1000,
+    "description": "Knight of the Broken Horizon waits on a solid, rimmed outer-island court. Bring Shattered Oath."
+  },
+  {
+    "id": "starless_orrery",
+    "name": "Starless Orrery",
+    "generator": "arena",
+    "dimension": "end",
+    "biomes": [
+      "minecraft:end_highlands",
+      "minecraft:end_midlands",
+      "minecraft:end_barrens"
+    ],
+    "rarity": 650,
+    "y_mode": "surface",
+    "palette": "end",
+    "loot_table": "starless_orrery_hoard",
+    "mobs": [
+      "endglass_exile",
+      "chorus_mourner",
+      "horizon_marshal"
+    ],
+    "boss": "vorun",
+    "max_per_world": 8,
+    "min_spacing": 700,
+    "min_distance_from_spawn": 1000,
+    "description": "The Star-Eater waits on a solid, rimmed outer-island court. Bring Starless Ephemeris."
+  },
+  {
+    "id": "chorus_court",
+    "name": "Chorus Court",
+    "generator": "arena",
+    "dimension": "end",
+    "biomes": [
+      "minecraft:end_highlands",
+      "minecraft:end_midlands",
+      "minecraft:end_barrens"
+    ],
+    "rarity": 650,
+    "y_mode": "surface",
+    "palette": "end",
+    "loot_table": "chorus_court_hoard",
+    "mobs": [
+      "endglass_exile",
+      "chorus_mourner",
+      "horizon_marshal"
+    ],
+    "boss": "elysara",
+    "max_per_world": 8,
+    "min_spacing": 700,
+    "min_distance_from_spawn": 1000,
+    "description": "Queen of the Last Chorus waits on a solid, rimmed outer-island court. Bring Choral Diadem."
+  },
+  {
+    "id": "hollow_oak_court",
+    "name": "Hollow Oak Court",
+    "generator": "arena",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:forest",
+      "minecraft:dark_forest"
+    ],
+    "rarity": 900,
+    "max_per_world": 6,
+    "min_spacing": 650,
+    "min_distance_from_spawn": 200,
+    "y_mode": "surface",
+    "palette": "mossy",
+    "loot_table": "hollow_oak_court_loot",
+    "mobs": [],
+    "boss": "brannoc",
+    "description": "Watchman of the Hollow Oak guards an open combat court and two walkable treasuries."
+  },
+  {
+    "id": "chainbound_tribunal",
+    "name": "Chainbound Tribunal",
+    "generator": "arena",
+    "dimension": "nether",
+    "biomes": [
+      "minecraft:basalt_deltas",
+      "minecraft:nether_wastes"
+    ],
+    "rarity": 900,
+    "max_per_world": 6,
+    "min_spacing": 650,
+    "min_distance_from_spawn": 200,
+    "y_mode": "surface",
+    "palette": "blackstone",
+    "loot_table": "chainbound_tribunal_loot",
+    "mobs": [],
+    "boss": "mordrath",
+    "description": "Judge of the Broken Chain guards an open combat court and two walkable treasuries."
+  },
+  {
+    "id": "unblinking_cloister",
+    "name": "Unblinking Cloister",
+    "generator": "arena",
+    "dimension": "end",
+    "biomes": [
+      "minecraft:end_highlands",
+      "minecraft:end_midlands"
+    ],
+    "rarity": 900,
+    "max_per_world": 6,
+    "min_spacing": 650,
+    "min_distance_from_spawn": 1000,
+    "y_mode": "surface",
+    "palette": "end",
+    "loot_table": "unblinking_cloister_loot",
+    "mobs": [],
+    "boss": "orivane",
+    "description": "Saint of the Unblinking Lens guards an open combat court and two walkable treasuries."
+  },
+  {
+    "id": "drowned_belfry",
+    "name": "Drowned Belfry",
+    "generator": "arena",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:deep_ocean",
+      "minecraft:deep_cold_ocean",
+      "minecraft:deep_lukewarm_ocean"
+    ],
+    "rarity": 900,
+    "max_per_world": 6,
+    "min_spacing": 650,
+    "min_distance_from_spawn": 200,
+    "y_mode": "ocean_floor",
+    "palette": "prismarine",
+    "loot_table": "drowned_belfry_loot",
+    "mobs": [],
+    "boss": "nereth",
+    "description": "The Bell Diver guards an open combat court and two walkable treasuries."
+  },
+  {
+    "id": "bellhart_abbey",
+    "name": "Abbey of the Hollow Bough",
+    "generator": "citadel",
+    "placement": "fresh76",
+    "dimension": "overworld",
+    "biomes": [
+      "*"
+    ],
+    "rarity": 400,
+    "y_mode": "surface",
+    "palette": "mossy",
+    "loot_table": "bellhart_abbey_hoard",
+    "mobs": [],
+    "boss": "bellhart",
+    "quest_lectern": null,
+    "max_per_world": 12,
+    "min_spacing": 384,
+    "min_distance_from_spawn": 0,
+    "description": "Abbey of the Hollow Bough: a 63-block authored landmark with an open 31-block boss court, four treasure chapels, accessible corridors, a monumental silhouette and an interior suspended bronze bell and antler rose window. Only a complete newly populated 5x5 footprint may be written. Touch its central lodestone with the crafted offering."
+  },
+  {
+    "id": "furnace_drydock",
+    "name": "Drydock of the Empty Furnace",
+    "generator": "citadel",
+    "placement": "fresh76",
+    "dimension": "nether",
+    "biomes": [
+      "*"
+    ],
+    "rarity": 400,
+    "y_mode": "surface",
+    "palette": "blackstone",
+    "loot_table": "furnace_drydock_hoard",
+    "mobs": [],
+    "boss": "cinderferryman",
+    "quest_lectern": null,
+    "max_per_world": 12,
+    "min_spacing": 384,
+    "min_distance_from_spawn": 0,
+    "description": "Drydock of the Empty Furnace: a 63-block authored landmark with an open 31-block boss court, four treasure chapels, accessible corridors, a monumental silhouette and an interior beached furnace keel under twin crane arches. Only a complete newly populated 5x5 footprint may be written. Touch its central lodestone with the crafted offering."
+  },
+  {
+    "id": "unwritten_reliquary",
+    "name": "Reliquary of the Unwritten",
+    "generator": "citadel",
+    "placement": "fresh76",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:deep_dark"
+    ],
+    "rarity": 400,
+    "y_mode": "underground",
+    "palette": "deepslate",
+    "loot_table": "unwritten_reliquary_hoard",
+    "mobs": [],
+    "boss": "palimpsest",
+    "quest_lectern": null,
+    "max_per_world": 12,
+    "min_spacing": 384,
+    "min_distance_from_spawn": 0,
+    "description": "Reliquary of the Unwritten: a 63-block authored landmark with an open 31-block boss court, four treasure chapels, accessible corridors, a monumental silhouette and an interior six-page suspended index and ribbed listening apse. Only a complete newly populated 5x5 footprint may be written. Touch its central lodestone with the crafted offering."
+  },
+  {
+    "id": "drowned_colossus",
+    "name": "The Drowned Colossus",
+    "generator": "citadel",
+    "placement": "fresh76",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:ocean",
+      "minecraft:deep_ocean",
+      "minecraft:cold_ocean",
+      "minecraft:deep_cold_ocean",
+      "minecraft:lukewarm_ocean",
+      "minecraft:deep_lukewarm_ocean",
+      "minecraft:frozen_ocean",
+      "minecraft:deep_frozen_ocean",
+      "minecraft:warm_ocean"
+    ],
+    "rarity": 400,
+    "max_per_world": 12,
+    "min_spacing": 384,
+    "min_distance_from_spawn": 0,
+    "y_mode": "ocean_floor",
+    "palette": "prismarine",
+    "boss": "thalassar",
+    "loot_table": "drowned_colossus_hoard",
+    "mobs": [],
+    "description": "A broken titan rises from the ocean: seven pairs of monumental ribs and a shattered crowned head. Dive through the north shaft, follow the lit flooded gallery, and surface inside the three diving bells. Touch GOLD, then LAPIS, then AMETHYST while breathing in their pockets; a wrong bell resets the sequence. Your journal remembers each site separately. Swim through the low central moonpool into the dry heart vault. The sealed chests open for divers who solved the bells. Offer a Leviathan Lure at the heart lodestone to face Thalassar. Hollow pressure rings alternate, the anchor cuts twice, and the final tide must be jumped."
+  },
+  {
+    "id": "skyward_spire",
+    "name": "The Skyward Spire",
+    "generator": "citadel",
+    "placement": "fresh76",
+    "dimension": "overworld",
+    "biomes": [
+      "minecraft:meadow",
+      "minecraft:grove",
+      "minecraft:snowy_slopes",
+      "minecraft:stony_peaks",
+      "minecraft:jagged_peaks",
+      "minecraft:frozen_peaks",
+      "minecraft:windswept_hills",
+      "minecraft:windswept_gravelly_hills",
+      "minecraft:windswept_forest"
+    ],
+    "rarity": 400,
+    "max_per_world": 12,
+    "min_spacing": 384,
+    "min_distance_from_spawn": 0,
+    "y_mode": "surface",
+    "palette": "quartz",
+    "boss": "aeralith",
+    "loot_table": "skyward_spire_hoard",
+    "mobs": [],
+    "description": "A 132-block crystalline needle above the mountains, jagged peaks and frozen peaks. Enter the west stair and follow the three-wide outer spiral. At three broken bridges, stand on the cyan launch stone: clouds warn for two seconds before a gust carries you across. Hold a Hang Glider for recovery; warm magma vents support its existing updraft physics. Rest balconies catch missed crossings. Climb to the sky observatory, an open armillary around the crown crystal. Offer a Stormglass Lens at its lodestone to face Aeralith: split jets, offset storm eyes, falling stars and a crossing crown finale. The summit coffer holds expedition gear."
+  }
+]

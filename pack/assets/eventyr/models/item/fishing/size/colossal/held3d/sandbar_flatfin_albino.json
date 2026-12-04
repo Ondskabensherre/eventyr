@@ -1,0 +1,107 @@
+{
+ "parent": "eventyr:item/fishing/held3d/sandbar_flatfin_albino",
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    0.735535,
+    0.735535,
+    0.735535
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    -90,
+    25
+   ],
+   "translation": [
+    2,
+    -1,
+    -2
+   ],
+   "scale": [
+    0.441321,
+    0.441321,
+    0.441321
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    7.884282,
+    0
+   ],
+   "scale": [
+    0.735535,
+    0.735535,
+    0.735535
+   ]
+  },
+  "head": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    13,
+    7
+   ],
+   "scale": [
+    0.735535,
+    0.735535,
+    0.735535
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    0.735535,
+    0.735535,
+    0.735535
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    -90,
+    25
+   ],
+   "translation": [
+    -2,
+    -1,
+    -2
+   ],
+   "scale": [
+    0.441321,
+    0.441321,
+    0.441321
+   ]
+  }
+ }
+}

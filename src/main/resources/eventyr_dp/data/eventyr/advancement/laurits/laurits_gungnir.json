@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:paper",
+      "components": {
+        "minecraft:item_model": "eventyr:gungnir"
+      }
+    },
+    "title": "Gungnir",
+    "description": "Something that never misses wants to meet someone who never missed.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "granted": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "eventyr:laurits/laurits_root"
+}

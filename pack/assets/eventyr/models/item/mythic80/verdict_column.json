@@ -1,0 +1,182 @@
+{
+ "textures": {
+  "column": "eventyr:item/mythic80/column",
+  "court": "eventyr:item/mythic80/court",
+  "ivory": "eventyr:item/mythic80/ivory"
+ },
+ "elements": [
+  {
+   "from": [
+    13.6,
+    8,
+    13.6
+   ],
+   "to": [
+    18.4,
+    24,
+    18.4
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#ivory"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#ivory"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#ivory"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#ivory"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#ivory"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#ivory"
+    }
+   },
+   "light_emission": 15,
+   "shade": false
+  },
+  {
+   "from": [
+    5.6,
+    8.032,
+    5.6
+   ],
+   "to": [
+    26.4,
+    8.032,
+    26.4
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#court"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#court"
+    }
+   },
+   "light_emission": 15,
+   "shade": false
+  },
+  {
+   "from": [
+    16.0,
+    8.0,
+    8.0
+   ],
+   "to": [
+    16.0,
+    24.0,
+    24.0
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#column"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#column"
+    }
+   },
+   "light_emission": 15,
+   "shade": false
+  },
+  {
+   "from": [
+    8.0,
+    8.0,
+    16.0
+   ],
+   "to": [
+    24.0,
+    24.0,
+    16.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#column"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#column"
+    }
+   },
+   "light_emission": 15,
+   "shade": false
+  }
+ ],
+ "gui_light": "front"
+}

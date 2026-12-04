@@ -1,0 +1,74 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:charge_type",
+  "cases": [
+   {
+    "when": "arrow",
+    "model": {
+     "type": "minecraft:model",
+     "model": "eventyr:item/coil_carbine_arrow"
+    }
+   },
+   {
+    "when": "rocket",
+    "model": {
+     "type": "minecraft:model",
+     "model": "eventyr:item/coil_carbine_arrow"
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:condition",
+   "property": "minecraft:using_item",
+   "on_false": {
+    "type": "minecraft:select",
+    "property": "minecraft:context_dimension",
+    "cases": [
+     {
+      "when": "minecraft:the_nether",
+      "model": {
+       "type": "minecraft:model",
+       "model": "eventyr:item/coil_carbine_nether"
+      }
+     },
+     {
+      "when": "minecraft:the_end",
+      "model": {
+       "type": "minecraft:model",
+       "model": "eventyr:item/coil_carbine_end"
+      }
+     }
+    ],
+    "fallback": {
+     "type": "minecraft:model",
+     "model": "eventyr:item/coil_carbine"
+    }
+   },
+   "on_true": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:crossbow/pull",
+    "entries": [
+     {
+      "threshold": 0.58,
+      "model": {
+       "type": "minecraft:model",
+       "model": "eventyr:item/coil_carbine_pulling_1"
+      }
+     },
+     {
+      "threshold": 1.0,
+      "model": {
+       "type": "minecraft:model",
+       "model": "eventyr:item/coil_carbine_pulling_2"
+      }
+     }
+    ],
+    "fallback": {
+     "type": "minecraft:model",
+     "model": "eventyr:item/coil_carbine_pulling_0"
+    }
+   }
+  }
+ }
+}

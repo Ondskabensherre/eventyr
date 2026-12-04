@@ -1,0 +1,12 @@
+{
+ "model": {
+  "type": "minecraft:model",
+  "model": "eventyr:rig/hel/gown",
+  "tints": [
+   {
+    "type": "minecraft:dye",
+    "default": -1
+   }
+  ]
+ }
+}

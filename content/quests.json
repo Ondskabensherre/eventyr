@@ -1,0 +1,493 @@
+[
+  {
+    "id": "q_windriders_mantle",
+    "name": "The Windrider's Mantle",
+    "description": "A torn journal tells of a courier who learned to ride the mountain winds. Recreate the mantle from the creatures she studied.",
+    "giver": "Lectern in an Overgrown Ruin",
+    "steps": [
+      {
+        "type": "kill",
+        "target": "galebound_harrier",
+        "amount": 8,
+        "text": "Defeat 8 Galebound Harriers."
+      },
+      {
+        "type": "collect",
+        "target": "eventyr:gale_feather",
+        "amount": 6,
+        "text": "Gather 6 Gale Feathers."
+      }
+    ],
+    "reward": "eventyr:windriders_mantle",
+    "xp": 600,
+    "short": true
+  },
+  {
+    "id": "q_earthshaper",
+    "name": "Roots of the Earthshaper",
+    "description": "The jungle ruin's mural shows a fist of stone raised against a great spider. Earn the gauntlet the mural promises.",
+    "giver": "Lectern in a Vinewrapped Ruin",
+    "steps": [
+      {
+        "type": "kill",
+        "target": "vinecoil_stalker",
+        "amount": 13,
+        "text": "Defeat 13 Vinecoil Stalkers."
+      },
+      {
+        "type": "collect",
+        "target": "eventyr:geode_core",
+        "amount": 4,
+        "text": "Gather 4 Geode Cores."
+      },
+      {
+        "type": "kill_boss",
+        "target": "skarnveil",
+        "amount": 1,
+        "text": "Beat Silkmother."
+      }
+    ],
+    "reward": "eventyr:earthshaper_gauntlet",
+    "xp": 1500,
+    "short": true
+  },
+  {
+    "id": "q_sundial",
+    "name": "The Sundial That Turned Back",
+    "description": "A sun-priest's tablet describes a dial whose shadow ran backwards. Its pieces were scattered between the desert and the sky.",
+    "giver": "Lectern in a Sandsworn Crypt",
+    "steps": [
+      {
+        "type": "kill",
+        "target": "sandscour_mummy",
+        "amount": 15,
+        "text": "Defeat 15 Sandscour Mummies."
+      },
+      {
+        "type": "collect",
+        "target": "eventyr:scarab_carapace",
+        "amount": 8,
+        "text": "Gather 8 Scarab Carapaces."
+      },
+      {
+        "type": "kill_boss",
+        "target": "sythrael",
+        "amount": 1,
+        "text": "Beat Stormwing."
+      }
+    ],
+    "reward": "eventyr:sundial_of_returning",
+    "xp": 2000,
+    "short": true
+  },
+  {
+    "id": "q_rimecrown",
+    "name": "Crown of the Rime",
+    "description": "The last watchman's log ends mid-sentence: the Titan woke. Finish what he started.",
+    "giver": "Lectern in a Frostbound Watchtower",
+    "steps": [
+      {
+        "type": "kill",
+        "target": "frostbitten_revenant",
+        "amount": 15,
+        "text": "Defeat 15 Frostbitten Revenants."
+      },
+      {
+        "type": "kill_boss",
+        "target": "hrimgald",
+        "amount": 1,
+        "text": "Beat Rimefather."
+      }
+    ],
+    "reward": "eventyr:rimecrown_aegis",
+    "xp": 1500,
+    "short": true
+  },
+  {
+    "id": "q_thunderhowl",
+    "name": "The Thunderhowl Bounty",
+    "description": "A bounty poster nailed to a bandit's crate: someone wants the storm-cult's glaive back, and pays in lightning.",
+    "giver": "Lectern in a Bandit Camp",
+    "steps": [
+      {
+        "type": "kill",
+        "target": "bandit_cutthroat",
+        "amount": 10,
+        "text": "Defeat 10 Bandit Cutthroats."
+      },
+      {
+        "type": "kill_boss",
+        "target": "sythrael",
+        "amount": 1,
+        "text": "Beat Stormwing."
+      }
+    ],
+    "reward": "eventyr:thunderhowl_glaive",
+    "xp": 2500,
+    "short": true
+  },
+  {
+    "id": "q_dawnsworn",
+    "name": "Embers of the Dawnsworn",
+    "description": "The drowned shrine's last priest asks for one thing: rekindle the dawn in the place where the Cinder King put it out.",
+    "giver": "Lectern in a Mirefen Shrine",
+    "steps": [
+      {
+        "type": "kill",
+        "target": "bogwitch",
+        "amount": 10,
+        "text": "Defeat 10 Bogwitches."
+      },
+      {
+        "type": "collect",
+        "target": "eventyr:sanctified_ash",
+        "amount": 8,
+        "text": "Gather 8 Sanctified Ash."
+      },
+      {
+        "type": "kill_boss",
+        "target": "ozrahl",
+        "amount": 1,
+        "text": "Beat Ashking."
+      }
+    ],
+    "reward": "eventyr:dawnsworn_censer",
+    "xp": 2000,
+    "short": true
+  },
+  {
+    "id": "q_gravebinder",
+    "name": "Roll of the Gravebound",
+    "description": "A roster of names bound in human leather. Every name is a soldier who never got a grave.",
+    "giver": "Lectern in a Barrow Crypt",
+    "steps": [
+      {
+        "type": "kill",
+        "target": "crypt_ghoul",
+        "amount": 15,
+        "text": "Defeat 15 Crypt Ghouls."
+      },
+      {
+        "type": "visit",
+        "target": "sealed_deepvault",
+        "amount": 1,
+        "text": "Find Sealed Deepvault."
+      }
+    ],
+    "reward": "eventyr:gravebinder_tome",
+    "xp": 1500,
+    "short": true
+  },
+  {
+    "id": "q_stillwatch",
+    "name": "The Stillwatch Experiment",
+    "description": "The arcanist's final notes: 'The hourglass needs a heart that hums and a heart that devours. Then time will wait for me.'",
+    "giver": "Lectern in an Arcanist's Tower",
+    "steps": [
+      {
+        "type": "kill",
+        "target": "arcane_sentry",
+        "amount": 5,
+        "text": "Defeat 5 Arcane Sentries."
+      },
+      {
+        "type": "collect",
+        "target": "eventyr:arcane_dust",
+        "amount": 6,
+        "text": "Gather 6 Arcane Dust."
+      },
+      {
+        "type": "kill_boss",
+        "target": "vessaryn",
+        "amount": 1,
+        "text": "Beat Prismheart."
+      }
+    ],
+    "reward": "eventyr:stillwatch_hourglass",
+    "xp": 4000,
+    "short": true
+  },
+  {
+    "id": "q_worldsplitter",
+    "name": "The Earthsunder",
+    "description": "A crystal tablet shows a hammer that once split a mountain in half. It needs the hearts of the stone and the forge.",
+    "giver": "Lectern in a Resonant Grotto",
+    "steps": [
+      {
+        "type": "kill",
+        "target": "shardling",
+        "amount": 20,
+        "text": "Defeat 20 Shardlings."
+      },
+      {
+        "type": "collect",
+        "target": "eventyr:geode_core",
+        "amount": 8,
+        "text": "Gather 8 Geode Cores."
+      },
+      {
+        "type": "kill_boss",
+        "target": "vessaryn",
+        "amount": 1,
+        "text": "Beat Prismheart."
+      }
+    ],
+    "reward": "eventyr:earthsunder",
+    "xp": 2500,
+    "short": true
+  },
+  {
+    "id": "q_stone_legion",
+    "name": "The Stone Legion",
+    "description": "The deepvault holds the roll-call of an army of golems. Wake them by silencing what guards them.",
+    "giver": "Lectern in a Sealed Deepvault",
+    "steps": [
+      {
+        "type": "kill",
+        "target": "deepbound_sentinel",
+        "amount": 8,
+        "text": "Defeat 8 Deepbound Sentinels."
+      },
+      {
+        "type": "collect",
+        "target": "eventyr:deepsteel_ingot",
+        "amount": 6,
+        "text": "Gather 6 Deepsteel Ingots."
+      },
+      {
+        "type": "kill_boss",
+        "target": "murmurwake",
+        "amount": 1,
+        "text": "Beat Murmurwake."
+      }
+    ],
+    "reward": "eventyr:stone_legion_tome",
+    "xp": 2000,
+    "short": true
+  },
+  {
+    "id": "q_tidewrath",
+    "name": "The Tidewrath Conch",
+    "description": "The reliquary's keeper was swallowed with the conch still in his hand. It is somewhere inside the leviathan.",
+    "giver": "Lectern in a Sunken Reliquary",
+    "steps": [
+      {
+        "type": "kill",
+        "target": "drowned_corsair",
+        "amount": 13,
+        "text": "Defeat 13 Drowned Corsairs."
+      },
+      {
+        "type": "collect",
+        "target": "eventyr:abyssal_pearl",
+        "amount": 5,
+        "text": "Gather 5 Abyssal Pearls."
+      },
+      {
+        "type": "kill_boss",
+        "target": "thalassor",
+        "amount": 1,
+        "text": "Beat Deepmaw."
+      }
+    ],
+    "reward": "eventyr:tidewrath_conch",
+    "xp": 2500,
+    "short": true
+  },
+  {
+    "id": "q_skyfire",
+    "name": "Skyfire Ascendant",
+    "description": "The keep's smith-priests forged a sceptre that could call fire from the sky - and lost it when their forge-god turned on them.",
+    "giver": "Lectern in an Ashen Keep",
+    "steps": [
+      {
+        "type": "kill",
+        "target": "cinderfiend",
+        "amount": 8,
+        "text": "Defeat 8 Cinderfiends."
+      },
+      {
+        "type": "collect",
+        "target": "eventyr:magma_core",
+        "amount": 3,
+        "text": "Gather 3 Magma Cores."
+      },
+      {
+        "type": "kill_boss",
+        "target": "kharzul",
+        "amount": 1,
+        "text": "Beat Anvilheart."
+      }
+    ],
+    "reward": "eventyr:skyfire_scepter",
+    "xp": 3500,
+    "short": true
+  },
+  {
+    "id": "q_crimson_covenant",
+    "name": "The Crimson Covenant",
+    "description": "Scratched into the fungal shrine in dried blood: a pact, and the price of signing it.",
+    "giver": "Lectern in a Fungal Shrine",
+    "steps": [
+      {
+        "type": "kill",
+        "target": "crimson_ravager",
+        "amount": 13,
+        "text": "Defeat 13 Crimson Ravagers."
+      },
+      {
+        "type": "collect",
+        "target": "eventyr:crimson_ichor",
+        "amount": 6,
+        "text": "Gather 6 Crimson Ichor."
+      },
+      {
+        "type": "craft",
+        "target": "eventyr:bloodstone_ring",
+        "amount": 1,
+        "text": "Craft Bloodstone Ring."
+      }
+    ],
+    "reward": "eventyr:crimson_covenant",
+    "xp": 2000,
+    "short": true
+  },
+  {
+    "id": "q_collapsing_star",
+    "name": "Heart of the Collapsing Star",
+    "description": "A star-chart etched into the Voidspire shows the moment a star fell into a serpent's mouth. Retrieve it.",
+    "giver": "Lectern in a Voidspire",
+    "steps": [
+      {
+        "type": "kill",
+        "target": "voidstrider",
+        "amount": 10,
+        "text": "Defeat 10 Voidstriders."
+      },
+      {
+        "type": "collect",
+        "target": "eventyr:riftshell_fragment",
+        "amount": 4,
+        "text": "Gather 4 Riftshell Fragments."
+      },
+      {
+        "type": "kill_boss",
+        "target": "nyxareth",
+        "amount": 1,
+        "text": "Beat Voidcoil."
+      }
+    ],
+    "reward": "eventyr:collapsing_star",
+    "xp": 5000,
+    "short": true
+  },
+  {
+    "id": "q_whisperwind",
+    "name": "The Duelist Who Never Drew",
+    "description": "A torn page pinned to the lectern: 'I carried it for forty years and never needed to draw it. Earn the storm's respect and it will let you.'",
+    "giver": "Lectern in the Eye of the Tempest",
+    "steps": [
+      {
+        "type": "kill",
+        "target": "galebound_harrier",
+        "amount": 8,
+        "text": "Defeat 8 Galebound Harriers."
+      },
+      {
+        "type": "collect",
+        "target": "eventyr:gale_feather",
+        "amount": 8,
+        "text": "Gather 8 Gale Feathers."
+      },
+      {
+        "type": "kill_boss",
+        "target": "sythrael",
+        "amount": 1,
+        "text": "Beat Stormwing."
+      }
+    ],
+    "reward": "eventyr:whisperwind",
+    "xp": 4500,
+    "short": true
+  },
+  {
+    "id": "q_heliarch",
+    "name": "The Patient Sky",
+    "description": "The relay still talks to something far above the clouds. Keep the station safe and bring it a piece of a star, and the sky will answer you.",
+    "giver": "Lectern in an Orbital Relay Station",
+    "steps": [
+      {
+        "type": "kill",
+        "target": "plasma_turret",
+        "amount": 8,
+        "text": "Shut down 8 Plasma Turrets"
+      },
+      {
+        "type": "kill",
+        "target": "sky_interceptor",
+        "amount": 10,
+        "text": "Shoot down 10 Sky Interceptors"
+      },
+      {
+        "type": "collect",
+        "target": "eventyr:targeting_array",
+        "amount": 1,
+        "text": "Find a Targeting Array"
+      },
+      {
+        "type": "kill_boss",
+        "target": "malgraven",
+        "amount": 1,
+        "text": "Defeat Siegeheart, the war engine"
+      },
+      {
+        "type": "deliver",
+        "target": "eventyr:star_fragment",
+        "amount": 1,
+        "text": "Place a Star Fragment on the relay's lectern"
+      }
+    ],
+    "reward": "eventyr:heliarch_uplink",
+    "xp": 5000
+  },
+  {
+    "id": "q_eclipse",
+    "name": "The Night the Sun Went Out",
+    "description": "The machines wrote everything down. One record is only darkness, and a note: 'Bring the dark back, and the book will open.'",
+    "giver": "Lectern in a Buried Data Vault",
+    "steps": [
+      {
+        "type": "kill",
+        "target": "archivist_unit",
+        "amount": 10,
+        "text": "Switch off 10 Archivist Units"
+      },
+      {
+        "type": "collect",
+        "target": "eventyr:shadow_wisp",
+        "amount": 8,
+        "text": "Collect 8 Shadow Wisps"
+      },
+      {
+        "type": "collect",
+        "target": "eventyr:astral_dust",
+        "amount": 6,
+        "text": "Collect 6 Astral Dust"
+      },
+      {
+        "type": "kill_boss",
+        "target": "murmurwake",
+        "amount": 1,
+        "text": "Silence Murmurwake in its amphitheater"
+      },
+      {
+        "type": "deliver",
+        "target": "eventyr:void_heart",
+        "amount": 1,
+        "text": "Lay a Void Heart on the vault's lectern"
+      }
+    ],
+    "reward": "eventyr:eclipse_tome",
+    "xp": 5000
+  }
+]

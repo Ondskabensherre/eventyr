@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/handheld",
+ "textures": {
+  "layer0": "eventyr:item/amethyst_bough_axe_end"
+ }
+}

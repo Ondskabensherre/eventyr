@@ -1,0 +1,107 @@
+{
+ "parent": "eventyr:item/fishing/held3d/eclipse_moray_albino",
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    1.190557,
+    1.190557,
+    1.190557
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    -90,
+    25
+   ],
+   "translation": [
+    2,
+    -1,
+    -2
+   ],
+   "scale": [
+    1.02,
+    1.02,
+    1.02
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    11.524459,
+    0
+   ],
+   "scale": [
+    1.190557,
+    1.190557,
+    1.190557
+   ]
+  },
+  "head": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    13,
+    7
+   ],
+   "scale": [
+    1.190557,
+    1.190557,
+    1.190557
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    1.190557,
+    1.190557,
+    1.190557
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    -90,
+    25
+   ],
+   "translation": [
+    -2,
+    -1,
+    -2
+   ],
+   "scale": [
+    1.02,
+    1.02,
+    1.02
+   ]
+  }
+ }
+}

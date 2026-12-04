@@ -1,0 +1,4987 @@
+[
+  {
+    "id": "overgrown_ruin_loot",
+    "rolls": [
+      3,
+      6
+    ],
+    "entries": [
+      {
+        "item": "eventyr:verdant_resin",
+        "weight": 10,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:linen_bandage",
+        "weight": 8,
+        "min": 2,
+        "max": 3
+      },
+      {
+        "item": "eventyr:swiftroot_tonic",
+        "weight": 6,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:flint_knife",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:bread",
+        "weight": 10,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:copper_ingot",
+        "weight": 10,
+        "min": 3,
+        "max": 5
+      },
+      {
+        "item": "minecraft:emerald",
+        "weight": 4,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:rusted_shortsword",
+        "weight": 7,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:briarthorn_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:briarthorn_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:briarthorn_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:briarthorn_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:chipped_garnet",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "vinewrapped_ruin_loot",
+    "rolls": [
+      3,
+      6
+    ],
+    "entries": [
+      {
+        "item": "eventyr:venom_gland",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:sanctified_ash",
+        "weight": 6,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:gold_ingot",
+        "weight": 6,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:cocoa_beans",
+        "weight": 8,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "eventyr:swiftroot_tonic",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:smoke_pouch",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:briarthorn_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:briarthorn_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:briarthorn_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:briarthorn_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:chipped_peridot",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "sandsworn_crypt_loot",
+    "rolls": [
+      4,
+      7
+    ],
+    "entries": [
+      {
+        "item": "eventyr:scarab_carapace",
+        "weight": 10,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:glowcap_draught",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:gold_ingot",
+        "weight": 8,
+        "min": 1,
+        "max": 4
+      },
+      {
+        "item": "minecraft:bone",
+        "weight": 10,
+        "min": 2,
+        "max": 6
+      },
+      {
+        "item": "eventyr:scarab_talisman",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:sandsworn_chakram",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ironclad_chestplate",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ironclad_leggings",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:chipped_zircon",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:saltfang_cutlass",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "frostbound_watchtower_loot",
+    "rolls": [
+      3,
+      6
+    ],
+    "entries": [
+      {
+        "item": "eventyr:frostbitten_pelt",
+        "weight": 10,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:rimeheart_shard",
+        "weight": 6,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:frostbomb",
+        "weight": 5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:iron_ingot",
+        "weight": 10,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "minecraft:packed_ice",
+        "weight": 6,
+        "min": 2,
+        "max": 6
+      },
+      {
+        "item": "eventyr:watchmans_frostbow",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ironclad_helmet",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ironclad_boots",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:iron_longsword",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:chipped_sapphire",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "bandit_camp_loot",
+    "rolls": [
+      3,
+      6
+    ],
+    "entries": [
+      {
+        "item": "eventyr:smoke_pouch",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:linen_bandage",
+        "weight": 8,
+        "min": 2,
+        "max": 3
+      },
+      {
+        "item": "minecraft:emerald",
+        "weight": 8,
+        "min": 1,
+        "max": 4
+      },
+      {
+        "item": "minecraft:iron_ingot",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:arrow",
+        "weight": 10,
+        "min": 4,
+        "max": 12
+      },
+      {
+        "item": "eventyr:copper_crossbow",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:bandits_cutlass",
+        "weight": 7,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:copperweave_helmet",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:copperweave_boots",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_durability_1",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_efficiency_1",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_experience_1",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_fell_1",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_lure_1",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_treasure_1",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_vein_1",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:gutterfang_shiv",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "mirefen_shrine_loot",
+    "rolls": [
+      3,
+      5
+    ],
+    "entries": [
+      {
+        "item": "eventyr:sanctified_ash",
+        "weight": 10,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:bog_heart",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:mending_incense",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:experience_bottle",
+        "weight": 6,
+        "min": 1,
+        "max": 4
+      },
+      {
+        "item": "eventyr:glowcap_draught",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:reedwarden_helmet",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:reedwarden_chestplate",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:reedwarden_leggings",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:reedwarden_boots",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:chipped_aquamarine",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "barrow_crypt_loot",
+    "rolls": [
+      4,
+      7
+    ],
+    "entries": [
+      {
+        "item": "eventyr:blood_ruby",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:bone",
+        "weight": 10,
+        "min": 2,
+        "max": 8
+      },
+      {
+        "item": "eventyr:ironskin_salve",
+        "weight": 6,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:iron_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "minecraft:gold_ingot",
+        "weight": 6,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:gravekeepers_scythe",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:veinreaper",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:bloodbound_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:bloodbound_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:bloodbound_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:bloodbound_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "arcanist_tower_loot",
+    "rolls": [
+      3,
+      6
+    ],
+    "entries": [
+      {
+        "item": "eventyr:arcane_dust",
+        "weight": 10,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:lapis_lazuli",
+        "weight": 10,
+        "min": 3,
+        "max": 8
+      },
+      {
+        "item": "minecraft:experience_bottle",
+        "weight": 8,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "minecraft:book",
+        "weight": 6,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:mending_incense",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ironwood_staff",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:clock",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:apprentices_tome",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:drowned_lexicon",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "resonant_grotto_loot",
+    "rolls": [
+      3,
+      6
+    ],
+    "entries": [
+      {
+        "item": "eventyr:geode_core",
+        "weight": 10,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:amethyst_shard",
+        "weight": 12,
+        "min": 2,
+        "max": 6
+      },
+      {
+        "item": "eventyr:lush_bloom",
+        "weight": 6,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:diamond",
+        "weight": 3,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:geode_codex",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:chipped_topaz",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:chipped_onyx",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:chipped_opal",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:prismguard_helmet",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:prismguard_boots",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:geode_gauntlets",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "sealed_deepvault_loot",
+    "rolls": [
+      4,
+      8
+    ],
+    "entries": [
+      {
+        "item": "eventyr:deepsteel_ingot",
+        "weight": 10,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:sculk_sinew",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:echo_shard",
+        "weight": 5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:diamond",
+        "weight": 4,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:hushbloom_earring",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:whisperbound_tome",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:lodestone_repeater",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:chipped_sunstone",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:chipped_moonstone",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hushsteel_chestplate",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hushsteel_leggings",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:geodebound_helmet",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:geodebound_chestplate",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:geodebound_leggings",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:geodebound_boots",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:clear_zircon",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:deepsteel_gauntlets",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_durability_2",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_efficiency_2",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_experience_2",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_fell_2",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_lure_2",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_treasure_2",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_vein_2",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "sunken_reliquary_loot",
+    "rolls": [
+      4,
+      7
+    ],
+    "entries": [
+      {
+        "item": "eventyr:drowned_scale",
+        "weight": 10,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:abyssal_pearl",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:depth_draught",
+        "weight": 6,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:prismarine_crystals",
+        "weight": 8,
+        "min": 2,
+        "max": 6
+      },
+      {
+        "item": "minecraft:heart_of_the_sea",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:gold_ingot",
+        "weight": 6,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:coralfang_glaive",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:abyssal_helmet",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:abyssal_boots",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:clear_aquamarine",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "ashen_keep_loot",
+    "rolls": [
+      4,
+      7
+    ],
+    "entries": [
+      {
+        "item": "eventyr:hellforged_ingot",
+        "weight": 10,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:infernal_cinder",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:cinder_flask",
+        "weight": 6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:berserkers_brew",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:netherite_scrap",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:gold_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "eventyr:ashbound_executioner",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:cinder_chakram",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hellforged_helmet",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hellforged_boots",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "warped_shrine_loot",
+    "rolls": [
+      3,
+      6
+    ],
+    "entries": [
+      {
+        "item": "eventyr:warped_spore",
+        "weight": 10,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:crimson_ichor",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:warpspore_phial",
+        "weight": 6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:ender_pearl",
+        "weight": 6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:quartz",
+        "weight": 8,
+        "min": 3,
+        "max": 8
+      },
+      {
+        "item": "eventyr:warpwood_whip",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "voidspire_loot",
+    "rolls": [
+      4,
+      8
+    ],
+    "entries": [
+      {
+        "item": "eventyr:ender_alloy",
+        "weight": 10,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:void_essence",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:riftshell_fragment",
+        "weight": 6,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:rift_pearl",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:ender_pearl",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:diamond",
+        "weight": 4,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:endglass_chakram",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:riftlash_whip",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hollowstep_rapier",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:splitmirror_saber",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_helmet",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_boots",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:duskweave_helmet",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:duskweave_chestplate",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:duskweave_leggings",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:duskweave_boots",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:rimewake_greatblade",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_durability_3",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_efficiency_3",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_experience_3",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_fell_3",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_lure_3",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_treasure_3",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_vein_3",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "silkhollow_hoard",
+    "rolls": [
+      2,
+      4
+    ],
+    "entries": [
+      {
+        "item": "eventyr:glowcap_draught",
+        "weight": 6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:venom_gland",
+        "weight": 6,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:hellforged_ingot",
+        "weight": 8,
+        "min": 3,
+        "max": 5
+      },
+      {
+        "item": "eventyr:void_essence",
+        "weight": 8,
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "eventyr:voidfang",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:briarthorn_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:briarthorn_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:briarthorn_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:briarthorn_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 6
+  },
+  {
+    "id": "glacial_seat_hoard",
+    "rolls": [
+      2,
+      4
+    ],
+    "entries": [
+      {
+        "item": "eventyr:rimeheart_shard",
+        "weight": 10,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:frostbomb",
+        "weight": 6,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:clear_sapphire",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hellforged_ingot",
+        "weight": 8,
+        "min": 3,
+        "max": 5
+      },
+      {
+        "item": "eventyr:void_essence",
+        "weight": 8,
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "eventyr:voidfang",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:rimeguard_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:rimeguard_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:rimeguard_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:rimeguard_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 6
+  },
+  {
+    "id": "geode_sanctum_hoard",
+    "rolls": [
+      2,
+      4
+    ],
+    "entries": [
+      {
+        "item": "eventyr:geode_core",
+        "weight": 10,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:lush_bloom",
+        "weight": 6,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:stillwatch_hourglass",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hellforged_ingot",
+        "weight": 8,
+        "min": 3,
+        "max": 5
+      },
+      {
+        "item": "eventyr:void_essence",
+        "weight": 8,
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "eventyr:voidfang",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:prismguard_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:prismguard_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:prismguard_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:prismguard_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 6
+  },
+  {
+    "id": "hushed_amphitheater_hoard",
+    "rolls": [
+      2,
+      4
+    ],
+    "entries": [
+      {
+        "item": "eventyr:sculk_sinew",
+        "weight": 10,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "eventyr:deepsteel_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:hellforged_ingot",
+        "weight": 8,
+        "min": 3,
+        "max": 5
+      },
+      {
+        "item": "eventyr:void_essence",
+        "weight": 8,
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "eventyr:voidfang",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hushsteel_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hushsteel_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hushsteel_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hushsteel_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 6
+  },
+  {
+    "id": "kharzuls_crucible_hoard",
+    "rolls": [
+      2,
+      4
+    ],
+    "entries": [
+      {
+        "item": "eventyr:hellforged_ingot",
+        "weight": 10,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "eventyr:magma_core",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:cinder_flask",
+        "weight": 6,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:void_essence",
+        "weight": 8,
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "eventyr:voidfang",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hellforged_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hellforged_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hellforged_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hellforged_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 6
+  },
+  {
+    "id": "throne_of_cinders_hoard",
+    "rolls": [
+      2,
+      4
+    ],
+    "entries": [
+      {
+        "item": "eventyr:soul_ember",
+        "weight": 10,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:hellforged_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:berserkers_brew",
+        "weight": 6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:skyfire_scepter",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:cinderfang",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:void_essence",
+        "weight": 8,
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "eventyr:voidfang",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ashveil_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ashveil_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ashveil_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ashveil_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 6
+  },
+  {
+    "id": "leviathans_maw_hoard",
+    "rolls": [
+      2,
+      4
+    ],
+    "entries": [
+      {
+        "item": "eventyr:drowned_scale",
+        "weight": 10,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "eventyr:abyssal_pearl",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:depth_draught",
+        "weight": 6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:wildmaw_scythe",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hellforged_ingot",
+        "weight": 8,
+        "min": 3,
+        "max": 5
+      },
+      {
+        "item": "eventyr:void_essence",
+        "weight": 8,
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "eventyr:voidfang",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:abyssal_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:abyssal_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:abyssal_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:abyssal_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 6
+  },
+  {
+    "id": "tempest_hoard",
+    "rolls": [
+      2,
+      4
+    ],
+    "entries": [
+      {
+        "item": "eventyr:storm_glass",
+        "weight": 10,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:gale_feather",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:charged_lodestone",
+        "weight": 6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:polestar_wand",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:stormcaller_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:stormcaller_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:stormcaller_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:stormcaller_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tempestrend",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:thundercleft",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:whisperwind",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:flawless_aquamarine",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hellforged_ingot",
+        "weight": 8,
+        "min": 3,
+        "max": 5
+      },
+      {
+        "item": "eventyr:void_essence",
+        "weight": 8,
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "eventyr:voidfang",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 6
+  },
+  {
+    "id": "serpents_spire_hoard",
+    "rolls": [
+      2,
+      4
+    ],
+    "entries": [
+      {
+        "item": "eventyr:ender_alloy",
+        "weight": 10,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:void_essence",
+        "weight": 8,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "eventyr:rift_pearl",
+        "weight": 6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:hollowstep_rapier",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:serpentcoil_whip",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:collapsing_star",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:flawless_peridot",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:glacier_splitter",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:celestial_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:astral_dust",
+        "weight": 8,
+        "min": 6,
+        "max": 10
+      },
+      {
+        "item": "eventyr:star_fragment",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:void_heart",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:abyssal_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:abyssal_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:abyssal_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:abyssal_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 7
+  },
+  {
+    "id": "starfall_hoard",
+    "rolls": [
+      2,
+      4
+    ],
+    "entries": [
+      {
+        "item": "eventyr:astral_dust",
+        "weight": 10,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "eventyr:starbread",
+        "weight": 6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:starfall_chakram",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:astraeons_verdict",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:eclipse_tome",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:flawless_zircon",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:aftershock_gauntlets",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:winterline_arbalest",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:celestial_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:star_fragment",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:void_heart",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 8
+  },
+  {
+    "id": "inject_village",
+    "rolls": [
+      1,
+      2
+    ],
+    "entries": [
+      {
+        "item": "eventyr:linen_bandage",
+        "weight": 10,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:swiftroot_tonic",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hares_luck_charm",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:flint_knife",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hunting_bow",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:copper_gladius",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:wayfarers_band",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:rusted_shortsword",
+        "weight": 7,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "vanilla_tables": [
+      "minecraft:chests/village/village_weaponsmith",
+      "minecraft:chests/village/village_toolsmith",
+      "minecraft:chests/village/village_armorer",
+      "minecraft:chests/village/village_plains_house",
+      "minecraft:chests/village/village_desert_house",
+      "minecraft:chests/village/village_savanna_house",
+      "minecraft:chests/village/village_snowy_house",
+      "minecraft:chests/village/village_taiga_house",
+      "minecraft:chests/village/village_temple",
+      "minecraft:chests/village/village_fletcher",
+      "minecraft:chests/igloo_chest",
+      "minecraft:chests/pillager_outpost"
+    ]
+  },
+  {
+    "id": "inject_desert_pyramid",
+    "rolls": [
+      1,
+      3
+    ],
+    "entries": [
+      {
+        "item": "eventyr:scarab_carapace",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:glowcap_draught",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:scarab_talisman",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:sandsworn_chakram",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "vanilla_tables": [
+      "minecraft:chests/desert_pyramid"
+    ]
+  },
+  {
+    "id": "inject_jungle_temple",
+    "rolls": [
+      1,
+      3
+    ],
+    "entries": [
+      {
+        "item": "eventyr:venom_gland",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:smoke_pouch",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:jade_viper_darts",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "vanilla_tables": [
+      "minecraft:chests/jungle_temple"
+    ]
+  },
+  {
+    "id": "inject_mineshaft_dungeon",
+    "rolls": [
+      1,
+      3
+    ],
+    "entries": [
+      {
+        "item": "eventyr:rustbound_cog",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:raw_magnetite",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:glowcap_draught",
+        "weight": 6,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ironskin_salve",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:iron_pike",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:iron_recurve",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:dungeoneers_flail",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:magnetite_chakram",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "vanilla_tables": [
+      "minecraft:chests/abandoned_mineshaft",
+      "minecraft:chests/simple_dungeon"
+    ]
+  },
+  {
+    "id": "inject_stronghold",
+    "rolls": [
+      1,
+      3
+    ],
+    "entries": [
+      {
+        "item": "eventyr:arcane_dust",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:mending_incense",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:geode_core",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:wayseeker_rapier",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "vanilla_tables": [
+      "minecraft:chests/stronghold_corridor",
+      "minecraft:chests/stronghold_crossing",
+      "minecraft:chests/stronghold_library"
+    ]
+  },
+  {
+    "id": "inject_ancient_city",
+    "rolls": [
+      1,
+      3
+    ],
+    "entries": [
+      {
+        "item": "eventyr:deepsteel_ingot",
+        "weight": 10,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:sculk_sinew",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:hushbloom_earring",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:echoing_cleaver",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "vanilla_tables": [
+      "minecraft:chests/ancient_city",
+      "minecraft:chests/ancient_city_ice_box"
+    ]
+  },
+  {
+    "id": "inject_trial_chambers",
+    "rolls": [
+      1,
+      2
+    ],
+    "entries": [
+      {
+        "item": "eventyr:gale_feather",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:galefeather_plume",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:breeze_rod",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:windcutter_flail",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "vanilla_tables": [
+      "minecraft:chests/trial_chambers/reward",
+      "minecraft:chests/trial_chambers/reward_common",
+      "minecraft:chests/trial_chambers/reward_rare",
+      "minecraft:chests/trial_chambers/reward_unique",
+      "minecraft:chests/trial_chambers/reward_ominous",
+      "minecraft:chests/trial_chambers/reward_ominous_rare",
+      "minecraft:chests/trial_chambers/corridor",
+      "minecraft:chests/trial_chambers/supply",
+      "minecraft:chests/trial_chambers/intersection"
+    ]
+  },
+  {
+    "id": "inject_nether",
+    "rolls": [
+      1,
+      3
+    ],
+    "entries": [
+      {
+        "item": "eventyr:hellforged_ingot",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:infernal_cinder",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:cinder_flask",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:bastion_reaver",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:cinder_chakram",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "vanilla_tables": [
+      "minecraft:chests/bastion_treasure",
+      "minecraft:chests/bastion_other",
+      "minecraft:chests/bastion_bridge",
+      "minecraft:chests/bastion_hoglin_stable",
+      "minecraft:chests/nether_bridge"
+    ]
+  },
+  {
+    "id": "inject_end_city",
+    "rolls": [
+      1,
+      3
+    ],
+    "entries": [
+      {
+        "item": "eventyr:ender_alloy",
+        "weight": 10,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:void_essence",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:rift_pearl",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:chorusbloom_scythe",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hexglass_dirk",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:splitmirror_saber",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "vanilla_tables": [
+      "minecraft:chests/end_city_treasure"
+    ]
+  },
+  {
+    "id": "inject_buried_treasure",
+    "rolls": [
+      1,
+      2
+    ],
+    "entries": [
+      {
+        "item": "eventyr:abyssal_pearl",
+        "weight": 6,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:depth_draught",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:drowned_kings_dirk",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "vanilla_tables": [
+      "minecraft:chests/buried_treasure"
+    ]
+  },
+  {
+    "id": "inject_shipwreck",
+    "rolls": [
+      1,
+      2
+    ],
+    "entries": [
+      {
+        "item": "eventyr:drowned_scale",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:linen_bandage",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:prismarine_shard",
+        "weight": 6,
+        "min": 1,
+        "max": 4
+      }
+    ],
+    "vanilla_tables": [
+      "minecraft:chests/shipwreck_treasure",
+      "minecraft:chests/shipwreck_supply",
+      "minecraft:chests/shipwreck_map",
+      "minecraft:chests/underwater_ruin_big",
+      "minecraft:chests/underwater_ruin_small"
+    ]
+  },
+  {
+    "id": "inject_ruined_portal",
+    "rolls": [
+      1,
+      2
+    ],
+    "entries": [
+      {
+        "item": "eventyr:infernal_cinder",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:gold_nugget",
+        "weight": 8,
+        "min": 2,
+        "max": 6
+      },
+      {
+        "item": "eventyr:portal_scarred_blade",
+        "weight": 5,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "vanilla_tables": [
+      "minecraft:chests/ruined_portal"
+    ]
+  },
+  {
+    "id": "derelict_foundry_loot",
+    "rolls": [
+      3,
+      6
+    ],
+    "entries": [
+      {
+        "item": "eventyr:scrap_circuit",
+        "weight": 10,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:alloy_plate",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:iron_ingot",
+        "weight": 10,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "minecraft:redstone",
+        "weight": 8,
+        "min": 3,
+        "max": 8
+      },
+      {
+        "item": "minecraft:copper_ingot",
+        "weight": 8,
+        "min": 3,
+        "max": 6
+      },
+      {
+        "item": "eventyr:nanite_injector",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:servoframe_helmet",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:servoframe_boots",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:gearwrights_spanner",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "data_vault_loot",
+    "rolls": [
+      3,
+      6
+    ],
+    "entries": [
+      {
+        "item": "eventyr:power_cell",
+        "weight": 10,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:alloy_plate",
+        "weight": 6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:scrap_circuit",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:redstone",
+        "weight": 6,
+        "min": 4,
+        "max": 10
+      },
+      {
+        "item": "minecraft:diamond",
+        "weight": 3,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:experience_bottle",
+        "weight": 6,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "eventyr:archivists_codex",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "relay_station_loot",
+    "rolls": [
+      3,
+      6
+    ],
+    "entries": [
+      {
+        "item": "eventyr:plasma_core",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:gravitic_coil",
+        "weight": 6,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:power_cell",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:diamond",
+        "weight": 4,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:nanite_injector",
+        "weight": 5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:relay_coil_whip",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "silent_assembly_hoard",
+    "rolls": [
+      2,
+      4
+    ],
+    "entries": [
+      {
+        "item": "eventyr:plasma_core",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:gravitic_coil",
+        "weight": 6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:alloy_plate",
+        "weight": 10,
+        "min": 3,
+        "max": 6
+      },
+      {
+        "item": "eventyr:heliarch_uplink",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:aftershock_gauntlets",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:sunderwake",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:celestial_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:astral_dust",
+        "weight": 8,
+        "min": 6,
+        "max": 10
+      },
+      {
+        "item": "eventyr:star_fragment",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:void_heart",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:polarity_bulwark_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:polarity_bulwark_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:polarity_bulwark_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:polarity_bulwark_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 7
+  },
+  {
+    "id": "colosseum_rewards",
+    "rolls": [
+      1,
+      1
+    ],
+    "entries": [
+      {
+        "item": "eventyr:bloodsand_gladius",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:heralds_clarion",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:crowdroar_greatsword",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:netcasters_spear",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:crowds_verdict",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:amulet_of_the_unbowed",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:sovereigns_edict",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:champions_laurel",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:crimson_marionette",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:gladiator_helmet",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:gladiator_chestplate",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:gladiator_leggings",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:gladiator_boots",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:trophy_varro",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:trophy_kassia",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:trophy_ozmaran",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:trophy_ignara",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:trophy_brutus",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:trophy_rhaskar",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:emperors_aquila",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:gladiators_draught",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "worldboss_rewards",
+    "rolls": [
+      1,
+      1
+    ],
+    "entries": [
+      {
+        "item": "eventyr:cloudbreaker_halberd",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:windborne_keystone",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:thunderquill",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:galeheart_locket",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:calderamaw_maul",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ashen_heartstone",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:umbral_crescent",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:penumbral_sigil",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tempestrend",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:eclipse_khopesh",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:wildmaw_scythe",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:thundercleft",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:astraeons_verdict",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:serpentcoil_whip",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:eclipse_tome",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:skyfire_scepter",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:stillwatch_hourglass",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:collapsing_star",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:heliarch_uplink",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:whisperwind",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:grovewardens_almanac",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:cinderfang",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "driftstone_isles_loot",
+    "rolls": [
+      2,
+      4
+    ],
+    "entries": [
+      {
+        "item": "eventyr:gale_feather",
+        "weight": 10,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:hellforged_ingot",
+        "weight": 8,
+        "min": 3,
+        "max": 5
+      },
+      {
+        "item": "eventyr:void_essence",
+        "weight": 8,
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "eventyr:voidfang",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:stormcaller_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:stormcaller_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:stormcaller_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:stormcaller_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 6
+  },
+  {
+    "id": "saltfang_hold_loot",
+    "rolls": [
+      2,
+      5
+    ],
+    "entries": [
+      {
+        "item": "eventyr:hellforged_ingot",
+        "weight": 8,
+        "min": 3,
+        "max": 5
+      },
+      {
+        "item": "eventyr:void_essence",
+        "weight": 8,
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "eventyr:voidfang",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:deepwater_hunter_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:deepwater_hunter_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:deepwater_hunter_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:deepwater_hunter_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 6
+  },
+  {
+    "id": "sunmarket_bazaar_loot",
+    "rolls": [
+      2,
+      4
+    ],
+    "entries": [
+      {
+        "item": "minecraft:gold_ingot",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:emerald",
+        "weight": 8,
+        "min": 1,
+        "max": 4
+      },
+      {
+        "item": "eventyr:scarab_carapace",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:cocoa_beans",
+        "weight": 4,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "minecraft:honey_bottle",
+        "weight": 4,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:bread",
+        "weight": 6,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:swiftroot_tonic",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:glowcap_draught",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:scarab_talisman",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:leather",
+        "weight": 6,
+        "min": 1,
+        "max": 4
+      },
+      {
+        "item": "minecraft:string",
+        "weight": 5,
+        "min": 2,
+        "max": 6
+      },
+      {
+        "item": "eventyr:sandstrider_glaive",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:diamond",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "drowned_athenaeum_loot",
+    "rolls": [
+      2,
+      5
+    ],
+    "entries": [
+      {
+        "item": "eventyr:arcane_dust",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:hellforged_ingot",
+        "weight": 8,
+        "min": 3,
+        "max": 5
+      },
+      {
+        "item": "eventyr:void_essence",
+        "weight": 8,
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "eventyr:voidfang",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:krakenhide_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:krakenhide_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:krakenhide_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:krakenhide_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 6
+  },
+  {
+    "id": "gutterfang_warren_loot",
+    "rolls": [
+      2,
+      5
+    ],
+    "entries": [
+      {
+        "item": "eventyr:rustbound_cog",
+        "weight": 6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:hellforged_ingot",
+        "weight": 8,
+        "min": 3,
+        "max": 5
+      },
+      {
+        "item": "eventyr:void_essence",
+        "weight": 8,
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "eventyr:voidfang",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ironclad_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ironclad_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ironclad_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ironclad_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 6
+  },
+  {
+    "id": "gearwrights_clockworks_loot",
+    "rolls": [
+      3,
+      5
+    ],
+    "entries": [
+      {
+        "item": "eventyr:scrap_circuit",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:alloy_plate",
+        "weight": 6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:power_cell",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:celestial_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:astral_dust",
+        "weight": 8,
+        "min": 6,
+        "max": 10
+      },
+      {
+        "item": "eventyr:star_fragment",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:void_heart",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:servoframe_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:servoframe_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:servoframe_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:servoframe_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 7
+  },
+  {
+    "id": "ironvale_halt_loot",
+    "rolls": [
+      2,
+      5
+    ],
+    "entries": [
+      {
+        "item": "minecraft:coal",
+        "weight": 10,
+        "min": 3,
+        "max": 8
+      },
+      {
+        "item": "minecraft:iron_ingot",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:copper_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "minecraft:emerald",
+        "weight": 6,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:gold_ingot",
+        "weight": 5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:bread",
+        "weight": 6,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:rustbound_cog",
+        "weight": 6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:raw_magnetite",
+        "weight": 4,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:compass",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ironvale_spike_maul",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:diamond",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "toppled_spire_loot",
+    "rolls": [
+      2,
+      5
+    ],
+    "entries": [
+      {
+        "item": "eventyr:arcane_dust",
+        "weight": 10,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:amethyst_shard",
+        "weight": 10,
+        "min": 2,
+        "max": 6
+      },
+      {
+        "item": "minecraft:experience_bottle",
+        "weight": 8,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "minecraft:lapis_lazuli",
+        "weight": 6,
+        "min": 3,
+        "max": 7
+      },
+      {
+        "item": "eventyr:geode_core",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:ender_pearl",
+        "weight": 4,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:glowstone_dust",
+        "weight": 5,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "eventyr:mending_incense",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:spirefall_wand",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:diamond",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:driftwind_kite",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "mooncap_hollow_loot",
+    "rolls": [
+      2,
+      5
+    ],
+    "entries": [
+      {
+        "item": "eventyr:glowcap_spore",
+        "weight": 10,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:bog_heart",
+        "weight": 6,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:slime_ball",
+        "weight": 6,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:spider_eye",
+        "weight": 4,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:fermented_spider_eye",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:glow_ink_sac",
+        "weight": 4,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:glowcap_draught",
+        "weight": 6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:swiftroot_tonic",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:emerald",
+        "weight": 5,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:mooncap_staff",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:gold_ingot",
+        "weight": 5,
+        "min": 1,
+        "max": 2
+      }
+    ]
+  },
+  {
+    "id": "cinderwick_lanternworks_loot",
+    "rolls": [
+      2,
+      4
+    ],
+    "entries": [
+      {
+        "item": "eventyr:infernal_cinder",
+        "weight": 10,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:soul_ember",
+        "weight": 6,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:glowstone_dust",
+        "weight": 8,
+        "min": 2,
+        "max": 6
+      },
+      {
+        "item": "minecraft:gold_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "minecraft:quartz",
+        "weight": 8,
+        "min": 3,
+        "max": 8
+      },
+      {
+        "item": "minecraft:blaze_powder",
+        "weight": 6,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:cinder_flask",
+        "weight": 5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:magma_cream",
+        "weight": 5,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:emberheart_locket",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:netherite_scrap",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:cinderwick_censer",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "soulglass_hospice_loot",
+    "rolls": [
+      4,
+      6
+    ],
+    "entries": [
+      {
+        "item": "eventyr:soulglass_fragment",
+        "weight": 12,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:mourning_quartz",
+        "weight": 10,
+        "min": 2,
+        "max": 3
+      },
+      {
+        "item": "eventyr:ashen_thread",
+        "weight": 10,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "minecraft:gold_ingot",
+        "weight": 5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:arrow",
+        "weight": 6,
+        "min": 8,
+        "max": 16
+      },
+      {
+        "item": "eventyr:lanternless_testament",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "basalt_loom_loot",
+    "rolls": [
+      4,
+      6
+    ],
+    "entries": [
+      {
+        "item": "eventyr:basalt_fiber",
+        "weight": 12,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:tempered_scale",
+        "weight": 10,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:kiln_salt",
+        "weight": 10,
+        "min": 2,
+        "max": 3
+      },
+      {
+        "item": "eventyr:ashen_thread",
+        "weight": 8,
+        "min": 2,
+        "max": 3
+      },
+      {
+        "item": "minecraft:arrow",
+        "weight": 6,
+        "min": 12,
+        "max": 20
+      },
+      {
+        "item": "eventyr:basalt_toll",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:cinderloom_axe",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:cinderthread_bow",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "court_of_banked_flame_loot",
+    "rolls": [
+      4,
+      5
+    ],
+    "entries": [
+      {
+        "item": "eventyr:banked_ember",
+        "weight": 12,
+        "min": 2,
+        "max": 3
+      },
+      {
+        "item": "eventyr:kiln_salt",
+        "weight": 10,
+        "min": 2,
+        "max": 3
+      },
+      {
+        "item": "eventyr:tempered_scale",
+        "weight": 10,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:mourning_quartz",
+        "weight": 8,
+        "min": 2,
+        "max": 3
+      },
+      {
+        "item": "eventyr:chain_of_the_hellgate",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hellforged_ingot",
+        "weight": 8,
+        "min": 3,
+        "max": 5
+      },
+      {
+        "item": "eventyr:void_essence",
+        "weight": 8,
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "eventyr:voidfang",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ashveil_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ashveil_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ashveil_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ashveil_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 6
+  },
+  {
+    "id": "wayfarers_rest_loot",
+    "rolls": [
+      3,
+      4
+    ],
+    "entries": [
+      {
+        "item": "minecraft:bread",
+        "weight": 12,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "minecraft:flint",
+        "weight": 10,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:copper_ingot",
+        "weight": 8,
+        "min": 3,
+        "max": 5
+      },
+      {
+        "item": "eventyr:linen_bandage",
+        "weight": 8,
+        "min": 2,
+        "max": 3
+      },
+      {
+        "item": "minecraft:arrow",
+        "weight": 6,
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "eventyr:flint_pickaxe",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:flintblade",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:copperweave_boots",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "stormglass_observatory_loot",
+    "rolls": [
+      3,
+      5
+    ],
+    "entries": [
+      {
+        "item": "eventyr:storm_glass",
+        "weight": 10,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:geode_core",
+        "weight": 8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:raw_magnetite",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:linen_bandage",
+        "weight": 8,
+        "min": 2,
+        "max": 3
+      },
+      {
+        "item": "minecraft:arrow",
+        "weight": 8,
+        "min": 8,
+        "max": 16
+      },
+      {
+        "item": "minecraft:emerald",
+        "weight": 6,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:deepsteel_gauntlets",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:prismguard_helmet",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "chorus_waystation_loot",
+    "rolls": [
+      3,
+      5
+    ],
+    "entries": [
+      {
+        "item": "eventyr:ender_alloy",
+        "weight": 10,
+        "min": 2,
+        "max": 3
+      },
+      {
+        "item": "eventyr:void_essence",
+        "weight": 10,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "minecraft:chorus_fruit",
+        "weight": 12,
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "eventyr:linen_bandage",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "minecraft:ender_pearl",
+        "weight": 6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:arrow",
+        "weight": 8,
+        "min": 8,
+        "max": 16
+      },
+      {
+        "item": "eventyr:voidplate_boots",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidsteel_blade",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "hall_of_the_last_horn_hoard",
+    "rolls": [
+      4,
+      6
+    ],
+    "entries": [
+      {
+        "item": "eventyr:soul_ember",
+        "weight": 12,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "eventyr:hellforged_ingot",
+        "weight": 10,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:tempered_scale",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:kiln_salt",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:berserkers_brew",
+        "weight": 6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:basalt_toll",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:cinderloom_axe",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:cinderthread_bow",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:gjallar_horn_of_ending",
+        "weight": 1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:void_essence",
+        "weight": 8,
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "eventyr:voidfang",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hellforged_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hellforged_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hellforged_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hellforged_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 6
+  },
+  {
+    "id": "horizon_bastion_hoard",
+    "rolls": [
+      4,
+      6
+    ],
+    "entries": [
+      {
+        "item": "eventyr:ender_alloy",
+        "weight": 12,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:voidfang",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:celestial_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:astral_dust",
+        "weight": 8,
+        "min": 6,
+        "max": 10
+      },
+      {
+        "item": "eventyr:star_fragment",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:void_heart",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 8
+  },
+  {
+    "id": "starless_orrery_hoard",
+    "rolls": [
+      4,
+      6
+    ],
+    "entries": [
+      {
+        "item": "eventyr:astral_dust",
+        "weight": 12,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:star_fragment",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:celestial_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:void_heart",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 8
+  },
+  {
+    "id": "chorus_court_hoard",
+    "rolls": [
+      4,
+      6
+    ],
+    "entries": [
+      {
+        "item": "eventyr:void_essence",
+        "weight": 12,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:riftshell_fragment",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:celestial_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:astral_dust",
+        "weight": 8,
+        "min": 6,
+        "max": 10
+      },
+      {
+        "item": "eventyr:star_fragment",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:void_heart",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:duskweave_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:duskweave_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:duskweave_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:duskweave_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 8
+  },
+  {
+    "id": "hollow_oak_court_loot",
+    "rolls": [
+      3,
+      5
+    ],
+    "entries": [
+      {
+        "item": "eventyr:geode_core",
+        "weight": 2,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:celestial_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:astral_dust",
+        "weight": 8,
+        "min": 6,
+        "max": 10
+      },
+      {
+        "item": "eventyr:star_fragment",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:void_heart",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 8
+  },
+  {
+    "id": "chainbound_tribunal_loot",
+    "rolls": [
+      3,
+      5
+    ],
+    "entries": [
+      {
+        "item": "eventyr:hellforged_ingot",
+        "weight": 6,
+        "min": 3,
+        "max": 6
+      },
+      {
+        "item": "eventyr:magma_core",
+        "weight": 2,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:celestial_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:astral_dust",
+        "weight": 8,
+        "min": 6,
+        "max": 10
+      },
+      {
+        "item": "eventyr:star_fragment",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:void_heart",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 8
+  },
+  {
+    "id": "unblinking_cloister_loot",
+    "rolls": [
+      3,
+      5
+    ],
+    "entries": [
+      {
+        "item": "eventyr:ender_alloy",
+        "weight": 6,
+        "min": 3,
+        "max": 6
+      },
+      {
+        "item": "eventyr:astral_dust",
+        "weight": 2,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:celestial_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:star_fragment",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:void_heart",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 8
+  },
+  {
+    "id": "drowned_belfry_loot",
+    "rolls": [
+      3,
+      5
+    ],
+    "entries": [
+      {
+        "item": "eventyr:drowned_scale",
+        "weight": 6,
+        "min": 3,
+        "max": 6
+      },
+      {
+        "item": "eventyr:tidal_heart",
+        "weight": 2,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:celestial_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:astral_dust",
+        "weight": 8,
+        "min": 6,
+        "max": 10
+      },
+      {
+        "item": "eventyr:star_fragment",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:void_heart",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starforged_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 8
+  },
+  {
+    "id": "end_city_eventyr",
+    "rolls": [
+      2,
+      4
+    ],
+    "entries": [
+      {
+        "item": "eventyr:void_essence",
+        "weight": 28,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "eventyr:ender_alloy",
+        "weight": 24,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:void_heart",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidsteel_pickaxe",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidsteel_shovel",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hourglass_shard",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:glasswake_prism",
+        "weight": 9,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "eventyr:fallen_star_pearl",
+        "weight": 9,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "eventyr:hush_filament",
+        "weight": 9,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "eventyr:starforged_pickaxe",
+        "weight": 2,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  {
+    "id": "bellhart_abbey_hoard",
+    "rolls": [
+      3,
+      5
+    ],
+    "entries": [
+      {
+        "item": "eventyr:bronze_bough_helmet",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:bronze_bough_chestplate",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:bronze_bough_leggings",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:bronze_bough_boots",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:deepsteel_ingot",
+        "weight": 8,
+        "min": 3,
+        "max": 5
+      },
+      {
+        "item": "eventyr:hellforged_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      }
+    ],
+    "armor_tier": 4
+  },
+  {
+    "id": "furnace_drydock_hoard",
+    "rolls": [
+      3,
+      5
+    ],
+    "entries": [
+      {
+        "item": "eventyr:kilnplate_helmet",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:kilnplate_chestplate",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:kilnplate_leggings",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:kilnplate_boots",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:celestial_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:astral_dust",
+        "weight": 8,
+        "min": 6,
+        "max": 10
+      },
+      {
+        "item": "eventyr:star_fragment",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:void_heart",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 7
+  },
+  {
+    "id": "unwritten_reliquary_hoard",
+    "rolls": [
+      3,
+      5
+    ],
+    "entries": [
+      {
+        "item": "eventyr:hushscript_helmet",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hushscript_chestplate",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hushscript_leggings",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hushscript_boots",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:celestial_ingot",
+        "weight": 8,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:astral_dust",
+        "weight": 8,
+        "min": 6,
+        "max": 10
+      },
+      {
+        "item": "eventyr:star_fragment",
+        "weight": 8,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:void_heart",
+        "weight": 8,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "armor_tier": 8
+  },
+  {
+    "id": "drowned_colossus_hoard",
+    "rolls": [
+      3,
+      4
+    ],
+    "entries": [
+      {
+        "item": "eventyr:last_breath_locket",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ribcutter",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tideglass_lance",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:emerald",
+        "weight": 10,
+        "min": 3,
+        "max": 7
+      },
+      {
+        "item": "minecraft:nautilus_shell",
+        "weight": 6,
+        "min": 1,
+        "max": 3
+      }
+    ]
+  },
+  {
+    "id": "skyward_spire_hoard",
+    "rolls": [
+      3,
+      4
+    ],
+    "entries": [
+      {
+        "item": "eventyr:zenith_compass",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:cloudpiercer",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:aurora_adze",
+        "weight": 4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:emerald",
+        "weight": 10,
+        "min": 3,
+        "max": 7
+      },
+      {
+        "item": "minecraft:amethyst_shard",
+        "weight": 6,
+        "min": 1,
+        "max": 3
+      }
+    ]
+  }
+]

@@ -1,0 +1,175 @@
+{
+ "id": "gang_spear",
+ "scale": 1.0,
+ "texture_size": 64,
+ "bones": [
+  {
+   "name": "root",
+   "parent": null,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "model": null
+  },
+  {
+   "name": "spear",
+   "parent": "root",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "model": "eventyr:rig_gang_spear_spear"
+  }
+ ],
+ "animations": {
+  "idle": {
+   "length": 20,
+   "loop": true,
+   "bones": {
+    "spear": {
+     "rotation": [
+      [
+       0,
+       [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "smooth"
+      ],
+      [
+       20,
+       [
+        0.0,
+        0.0,
+        360.0
+       ],
+       "linear"
+      ]
+     ]
+    }
+   }
+  },
+  "walk": {
+   "length": 20,
+   "loop": true,
+   "bones": {
+    "spear": {
+     "rotation": [
+      [
+       0,
+       [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "smooth"
+      ],
+      [
+       20,
+       [
+        0.0,
+        0.0,
+        360.0
+       ],
+       "linear"
+      ]
+     ]
+    }
+   }
+  },
+  "attack": {
+   "length": 4,
+   "loop": false,
+   "events": [
+    [
+     0,
+     "hit"
+    ]
+   ],
+   "bones": {
+    "spear": {
+     "rotation": [
+      [
+       0,
+       [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "smooth"
+      ],
+      [
+       4,
+       [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "smooth"
+      ]
+     ]
+    }
+   }
+  },
+  "hurt": {
+   "length": 4,
+   "loop": false,
+   "bones": {
+    "spear": {
+     "rotation": [
+      [
+       0,
+       [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "smooth"
+      ],
+      [
+       4,
+       [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "smooth"
+      ]
+     ]
+    }
+   }
+  },
+  "death": {
+   "length": 6,
+   "loop": false,
+   "bones": {
+    "spear": {
+     "rotation": [
+      [
+       0,
+       [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "smooth"
+      ],
+      [
+       6,
+       [
+        12.0,
+        0.0,
+        0.0
+       ],
+       "smooth"
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

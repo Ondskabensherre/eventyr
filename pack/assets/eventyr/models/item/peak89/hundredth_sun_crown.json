@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "eventyr:item/peak89/hundredth_sun_crown"
+ }
+}

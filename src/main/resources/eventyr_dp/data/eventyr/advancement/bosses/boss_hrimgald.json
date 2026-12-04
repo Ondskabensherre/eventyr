@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:paper",
+      "components": {
+        "minecraft:item_model": "eventyr:frozen_horn"
+      }
+    },
+    "title": "Rimefather Falls",
+    "description": "Defeat Rimefather, The Frost Titan",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "granted": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "eventyr:bosses/boss_skarnveil"
+}

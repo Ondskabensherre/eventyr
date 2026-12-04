@@ -1,0 +1,2310 @@
+{
+  "_doc": "Task 79 Emerald Shop (/eshop). Prices in emeralds (1 block = 9). Bump version to push changes to the live file. daily_cap = per player per day, lifetime_cap = per player ever. Checked by EshopModule.validate and tools/validate_content.py.",
+  "version": 3,
+  "settings": {
+    "confirm_above": 64,
+    "zone": "Europe/Copenhagen",
+    "click_ms": 250
+  },
+  "categories": [
+    {
+      "id": "peak",
+      "name": "Peak Treasury",
+      "icon": "EMERALD_BLOCK",
+      "color": "#66FFD2",
+      "blurb": "Endgame rods, specialist relics and the Crowncleaver."
+    },
+    {
+      "id": "vehicles",
+      "name": "Vehicles",
+      "icon": "MINECART",
+      "color": "#7FD3FF",
+      "blurb": "Recallable machines, aircraft and watercraft."
+    },
+    {
+      "id": "books",
+      "name": "Enchanted Books",
+      "icon": "ENCHANTED_BOOK",
+      "color": "#B9A7FF",
+      "blurb": "A new selection every day."
+    },
+    {
+      "id": "exclusives",
+      "name": "Emerald Exclusives",
+      "icon": "EMERALD",
+      "color": "#3DDC84",
+      "blurb": "Sold here and nowhere else."
+    },
+    {
+      "id": "artifacts",
+      "name": "Artifacts",
+      "icon": "HEART_OF_THE_SEA",
+      "color": "#FFB347",
+      "blurb": "Low and mid-tier artifacts."
+    },
+    {
+      "id": "tools",
+      "name": "Tools and Drills",
+      "icon": "IRON_PICKAXE",
+      "color": "#C8D0DA",
+      "blurb": "Eventyr tools up to tier 4."
+    },
+    {
+      "id": "materials",
+      "name": "Materials",
+      "icon": "RAW_IRON",
+      "color": "#D9B26A",
+      "blurb": "Mid-tier Eventyr and vanilla materials."
+    },
+    {
+      "id": "utility",
+      "name": "Utility",
+      "icon": "TOTEM_OF_UNDYING",
+      "color": "#FFD24A",
+      "blurb": "XP, totems, anchors, bait."
+    },
+    {
+      "id": "consumables",
+      "name": "Food and Potions",
+      "icon": "GOLDEN_CARROT",
+      "color": "#FF8A80",
+      "blurb": "Meals, tonics and potions."
+    },
+    {
+      "id": "building",
+      "name": "Building and Decor",
+      "icon": "SEA_LANTERN",
+      "color": "#9FE7FF",
+      "blurb": "Rare blocks and lights."
+    },
+    {
+      "id": "fun",
+      "name": "Fun Stuff",
+      "icon": "FIREWORK_ROCKET",
+      "color": "#FF6FAE",
+      "blurb": "Fireworks, discs, name tags."
+    },
+    {
+      "id": "cosmetics",
+      "name": "Cosmetics",
+      "icon": "LIME_DYE",
+      "color": "#9CFFB5",
+      "blurb": "A title and a trail."
+    },
+    {
+      "id": "crates",
+      "name": "Mystery Crate",
+      "icon": "CHEST",
+      "color": "#FFD24A",
+      "blurb": "Visible odds, no mythics."
+    }
+  ],
+  "books": {
+    "per_day": 7,
+    "daily_cap": 2,
+    "prices": [
+      8,
+      16,
+      32,
+      48,
+      64
+    ],
+    "pool": [
+      {
+        "enchant": "minecraft:sharpness",
+        "max": 5
+      },
+      {
+        "enchant": "minecraft:smite",
+        "max": 5
+      },
+      {
+        "enchant": "minecraft:bane_of_arthropods",
+        "max": 5
+      },
+      {
+        "enchant": "minecraft:knockback",
+        "max": 2
+      },
+      {
+        "enchant": "minecraft:fire_aspect",
+        "max": 2
+      },
+      {
+        "enchant": "minecraft:looting",
+        "max": 3
+      },
+      {
+        "enchant": "minecraft:sweeping_edge",
+        "max": 3
+      },
+      {
+        "enchant": "minecraft:efficiency",
+        "max": 5
+      },
+      {
+        "enchant": "minecraft:unbreaking",
+        "max": 3
+      },
+      {
+        "enchant": "minecraft:fortune",
+        "max": 3
+      },
+      {
+        "enchant": "minecraft:silk_touch",
+        "max": 1
+      },
+      {
+        "enchant": "minecraft:power",
+        "max": 5
+      },
+      {
+        "enchant": "minecraft:punch",
+        "max": 2
+      },
+      {
+        "enchant": "minecraft:flame",
+        "max": 1
+      },
+      {
+        "enchant": "minecraft:infinity",
+        "max": 1
+      },
+      {
+        "enchant": "minecraft:protection",
+        "max": 4
+      },
+      {
+        "enchant": "minecraft:fire_protection",
+        "max": 4
+      },
+      {
+        "enchant": "minecraft:blast_protection",
+        "max": 4
+      },
+      {
+        "enchant": "minecraft:projectile_protection",
+        "max": 4
+      },
+      {
+        "enchant": "minecraft:feather_falling",
+        "max": 4
+      },
+      {
+        "enchant": "minecraft:respiration",
+        "max": 3
+      },
+      {
+        "enchant": "minecraft:aqua_affinity",
+        "max": 1
+      },
+      {
+        "enchant": "minecraft:thorns",
+        "max": 3
+      },
+      {
+        "enchant": "minecraft:depth_strider",
+        "max": 3
+      },
+      {
+        "enchant": "minecraft:luck_of_the_sea",
+        "max": 3
+      },
+      {
+        "enchant": "minecraft:lure",
+        "max": 3
+      },
+      {
+        "enchant": "minecraft:loyalty",
+        "max": 3
+      },
+      {
+        "enchant": "minecraft:riptide",
+        "max": 3
+      },
+      {
+        "enchant": "minecraft:channeling",
+        "max": 1
+      },
+      {
+        "enchant": "minecraft:impaling",
+        "max": 5
+      },
+      {
+        "enchant": "minecraft:multishot",
+        "max": 1
+      },
+      {
+        "enchant": "minecraft:quick_charge",
+        "max": 3
+      },
+      {
+        "enchant": "minecraft:piercing",
+        "max": 4
+      },
+      {
+        "enchant": "minecraft:mending",
+        "max": 1,
+        "price": 64
+      },
+      {
+        "enchant": "eventyr:echo",
+        "max": 3
+      },
+      {
+        "enchant": "eventyr:frostbite",
+        "max": 2
+      },
+      {
+        "enchant": "eventyr:lifebloom",
+        "max": 3
+      },
+      {
+        "enchant": "eventyr:ricochet",
+        "max": 2
+      },
+      {
+        "enchant": "eventyr:springheel",
+        "max": 3
+      },
+      {
+        "enchant": "eventyr:magnetism",
+        "max": 1
+      },
+      {
+        "enchant": "eventyr:prospector",
+        "max": 3
+      },
+      {
+        "enchant": "eventyr:vein_seeker",
+        "max": 2
+      },
+      {
+        "enchant": "eventyr:swiftcast",
+        "max": 3
+      },
+      {
+        "enchant": "eventyr:soul_siphon",
+        "max": 2
+      },
+      {
+        "enchant": "eventyr:overcharge",
+        "max": 3
+      },
+      {
+        "enchant": "eventyr:anglers_fortune",
+        "max": 3
+      }
+    ]
+  },
+  "deals": {
+    "count": 3,
+    "discount": 0.25,
+    "per_player": 1
+  },
+  "crate": {
+    "name": "Emerald Crate",
+    "odds": [
+      {
+        "item": "eventyr:frostbomb",
+        "amount": 4,
+        "weight": 12
+      },
+      {
+        "item": "minecraft:experience_bottle",
+        "amount": 24,
+        "weight": 14
+      },
+      {
+        "item": "minecraft:emerald",
+        "amount": 32,
+        "weight": 12
+      },
+      {
+        "item": "eventyr:linen_bandage",
+        "amount": 16,
+        "weight": 10
+      },
+      {
+        "item": "fishing:bait_golden_cricket",
+        "amount": 6,
+        "weight": 10
+      },
+      {
+        "item": "eventyr:deepsteel_ingot",
+        "amount": 4,
+        "weight": 8
+      },
+      {
+        "item": "minecraft:name_tag",
+        "amount": 4,
+        "weight": 8
+      },
+      {
+        "item": "eventyr:berserkers_brew",
+        "amount": 3,
+        "weight": 7
+      },
+      {
+        "item": "minecraft:emerald_block",
+        "amount": 9,
+        "weight": 5
+      },
+      {
+        "item": "eventyr:ring_of_might",
+        "amount": 1,
+        "weight": 4
+      },
+      {
+        "item": "eventyr:homeward_anchor",
+        "amount": 1,
+        "weight": 3
+      },
+      {
+        "item": "minecraft:totem_of_undying",
+        "amount": 1,
+        "weight": 3
+      },
+      {
+        "item": "eventyr:ring_of_fortune",
+        "amount": 1,
+        "weight": 2
+      },
+      {
+        "item": "eventyr:hang_glider",
+        "amount": 1,
+        "weight": 2
+      },
+      {
+        "item": "minecraft:emerald_block",
+        "amount": 32,
+        "weight": 1
+      }
+    ]
+  },
+  "exclusives": [
+    {
+      "id": "grapple",
+      "name": "Emerald Grappling Hook",
+      "base": "FISHING_ROD",
+      "kind": "grapple",
+      "values": {
+        "range": 24,
+        "max_speed": 2.1,
+        "cooldown_ms": 1500
+      },
+      "lore": [
+        "Cast into a block, then reel in:",
+        "it hauls you to the hook (24 blocks).",
+        "No fall damage for 3 s after a pull."
+      ]
+    },
+    {
+      "id": "popper",
+      "name": "Festival Popper",
+      "base": "PAPER",
+      "kind": "popper",
+      "values": {
+        "cooldown_ms": 1200
+      },
+      "lore": [
+        "Right-click: a burst of harmless",
+        "confetti fireworks. Never runs out."
+      ]
+    },
+    {
+      "id": "clover",
+      "name": "Trader's Lucky Clover",
+      "base": "PAPER",
+      "kind": "charm",
+      "values": {
+        "luck": 1
+      },
+      "lore": [
+        "In your off hand: +1 Luck",
+        "(better vanilla fishing and chest loot)."
+      ]
+    },
+    {
+      "id": "satchel",
+      "name": "Emerald Satchel",
+      "base": "PAPER",
+      "kind": "satchel",
+      "lore": [
+        "Right-click: a purse that holds only",
+        "emeralds, as many as you like.",
+        "Bound to you, safe from death and thieves."
+      ]
+    },
+    {
+      "id": "parrot",
+      "name": "Emerald Parrot Whistle",
+      "base": "PAPER",
+      "kind": "parrot",
+      "lore": [
+        "Right-click: receive your owner-bound",
+        "Emerald Parrot pet charm. One use.",
+        "One active pet. /pet dismisses.",
+        "/pet sit or /pet follow gives orders."
+      ]
+    },
+    {
+      "id": "pickaxe",
+      "name": "Emerald Pickaxe",
+      "base": "DIAMOND_PICKAXE",
+      "kind": "tool",
+      "values": {
+        "efficiency": 3,
+        "unbreaking": 3
+      },
+      "lore": [
+        "Diamond-strength pick with",
+        "Efficiency III and Unbreaking III."
+      ]
+    },
+    {
+      "id": "woodaxe",
+      "name": "Emerald Woodaxe",
+      "base": "DIAMOND_AXE",
+      "kind": "tool",
+      "values": {
+        "efficiency": 3,
+        "unbreaking": 3
+      },
+      "lore": [
+        "Diamond-strength axe with",
+        "Efficiency III and Unbreaking III."
+      ]
+    },
+    {
+      "id": "shovel",
+      "name": "Emerald Spade",
+      "base": "DIAMOND_SHOVEL",
+      "kind": "tool",
+      "values": {
+        "efficiency": 3,
+        "unbreaking": 3
+      },
+      "lore": [
+        "Diamond-strength shovel with",
+        "Efficiency III and Unbreaking III."
+      ]
+    },
+    {
+      "id": "helicopter",
+      "name": "AH-95 Peregrine Key",
+      "base": "PAPER",
+      "kind": "vehicle95",
+      "lore": [
+        "Hovering attack helicopter. Jump climbs; S brakes/descends. No weapons or block damage.",
+        "Right-click to claim and recall; sneak-click stores it.",
+        "/helicopter recall | /helicopter dismiss",
+        "Bound to the buyer. Recall works even if the key is lost."
+      ]
+    },
+    {
+      "id": "speedboat",
+      "name": "Vela 240 Speedboat Key",
+      "base": "PAPER",
+      "kind": "vehicle95",
+      "lore": [
+        "Planing deep-V runabout. W/S throttle; look to steer; sprint carves hard turns.",
+        "Right-click to claim and recall; sneak-click stores it.",
+        "/speedboat recall | /speedboat dismiss",
+        "Bound to the buyer. Recall works even if the key is lost."
+      ]
+    },
+    {
+      "id": "submarine",
+      "name": "Nautilus Survey Submarine Key",
+      "base": "PAPER",
+      "kind": "vehicle95",
+      "lore": [
+        "Heavy survey sub. Jump surfaces; look down + W dives. Sprint pings nearby fish and fishing giants.",
+        "Right-click to claim and recall; sneak-click stores it.",
+        "/submarine recall | /submarine dismiss",
+        "Bound to the buyer. Recall works even if the key is lost."
+      ]
+    },
+    {
+      "id": "balloon",
+      "name": "Aurelia Hot Air Balloon Key",
+      "base": "PAPER",
+      "kind": "vehicle95",
+      "lore": [
+        "Four seats. Jump fires the burner; S vents hot air. Look to steer a gentle drift.",
+        "Right-click to claim and recall; sneak-click stores it.",
+        "/balloon recall | /balloon dismiss",
+        "Bound to the buyer. Recall works even if the key is lost."
+      ]
+    },
+    {
+      "id": "motorbike",
+      "name": "Kestrel R900 Motorbike Key",
+      "base": "PAPER",
+      "kind": "vehicle95",
+      "lore": [
+        "W accelerates; S brakes; sprint drifts; jump wheelies. Climbs one-block steps.",
+        "Right-click to claim and recall; sneak-click stores it.",
+        "/motorbike recall | /motorbike dismiss",
+        "Bound to the buyer. Recall works even if the key is lost."
+      ]
+    },
+    {
+      "id": "artifact_token",
+      "name": "Artifact Level-Up Token",
+      "base": "PAPER",
+      "kind": "upgrade95",
+      "lore": [
+        "Right-click: select an item from your inventory.",
+        "Select one inventory artifact, then confirm +1 level. Same level-5 cap as merging.",
+        "Nothing is consumed until the final confirmation."
+      ]
+    },
+    {
+      "id": "forge_token",
+      "name": "Armor Forge Token",
+      "base": "PAPER",
+      "kind": "upgrade95",
+      "lore": [
+        "Right-click: select an item from your inventory.",
+        "Select one inventory armor piece, then confirm ONE material-free tier step. T8 maximum; progression gates remain.",
+        "Nothing is consumed until the final confirmation."
+      ]
+    },
+    {
+      "id": "reforge_token",
+      "name": "Mythic Reforge Token",
+      "base": "PAPER",
+      "kind": "upgrade95",
+      "lore": [
+        "Right-click: select an item from your inventory.",
+        "Select one inventory mythic, then confirm a random new reforge bonus. Gems and all other upgrades stay.",
+        "Nothing is consumed until the final confirmation."
+      ]
+    },
+    {
+      "id": "colosseum20",
+      "name": "Colosseum Wave 20 Ticket",
+      "base": "PAPER",
+      "kind": "ticket95",
+      "values": {
+        "wave": 20,
+        "refund": 300
+      },
+      "lore": [
+        "Admits the arena-floor party at wave 20.",
+        "Fight that wave to earn its loot; no skipped rewards.",
+        "One ticket purchase per day across both tiers.",
+        "Failed or interrupted countdown: full emerald refund.",
+        "Mid-run use is refused; your ticket stays."
+      ]
+    },
+    {
+      "id": "colosseum40",
+      "name": "Colosseum Wave 40 Ticket",
+      "base": "PAPER",
+      "kind": "ticket95",
+      "values": {
+        "wave": 40,
+        "refund": 600
+      },
+      "lore": [
+        "Admits the arena-floor party at wave 40.",
+        "Fight that wave to earn its loot; no skipped rewards.",
+        "One ticket purchase per day across both tiers.",
+        "Failed or interrupted countdown: full emerald refund.",
+        "Mid-run use is refused; your ticket stays."
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "vehicles.emerald_fighter_jet_key",
+      "category": "vehicles",
+      "item": "eventyr:emerald_fighter_jet_key",
+      "amount": 1,
+      "price": 640,
+      "lifetime_cap": 1,
+      "deal": false,
+      "note": "Emerald Fighter: twin turbines, afterburner, barrel rolls and firework missiles. /jet recall. Single pilot, lifetime ownership."
+    },
+    {
+      "id": "vehicles.storm_kestrel_key",
+      "category": "vehicles",
+      "item": "eventyr:storm_kestrel_key",
+      "amount": 1,
+      "price": 288,
+      "lifetime_cap": 1,
+      "note": "Shrike's big storm plane. Recall it with /plane recall.",
+      "deal": false,
+      "allow_boss": true
+    },
+    {
+      "id": "vehicles.storm_raptor_key",
+      "category": "vehicles",
+      "item": "eventyr:storm_raptor_key",
+      "amount": 1,
+      "price": 216,
+      "lifetime_cap": 1,
+      "note": "Galewing's storm raptor mount. Owner's exception to the boss rule.",
+      "deal": false,
+      "allow_boss": true
+    },
+    {
+      "id": "vehicles.small_airship",
+      "category": "vehicles",
+      "item": "eventyr:small_airship",
+      "amount": 1,
+      "price": 160,
+      "daily_cap": 1,
+      "note": "A small airship to build on."
+    },
+    {
+      "id": "vehicles.hang_glider",
+      "category": "vehicles",
+      "item": "eventyr:hang_glider",
+      "amount": 1,
+      "price": 40,
+      "note": "Glide off any cliff."
+    },
+    {
+      "id": "vehicles.saddle",
+      "category": "vehicles",
+      "item": "minecraft:saddle",
+      "amount": 1,
+      "price": 8
+    },
+    {
+      "id": "fun.firework_rocket",
+      "category": "fun",
+      "item": "minecraft:firework_rocket",
+      "amount": 16,
+      "price": 6,
+      "note": "Flight-duration rockets."
+    },
+    {
+      "id": "fun.name_tag",
+      "category": "fun",
+      "item": "minecraft:name_tag",
+      "amount": 1,
+      "price": 6
+    },
+    {
+      "id": "fun.lead",
+      "category": "fun",
+      "item": "minecraft:lead",
+      "amount": 4,
+      "price": 4
+    },
+    {
+      "id": "fun.spyglass",
+      "category": "fun",
+      "item": "minecraft:spyglass",
+      "amount": 1,
+      "price": 6
+    },
+    {
+      "id": "fun.goat_horn",
+      "category": "fun",
+      "item": "minecraft:goat_horn",
+      "amount": 1,
+      "price": 10
+    },
+    {
+      "id": "fun.music_disc_cat",
+      "category": "fun",
+      "item": "minecraft:music_disc_cat",
+      "amount": 1,
+      "price": 12
+    },
+    {
+      "id": "fun.music_disc_blocks",
+      "category": "fun",
+      "item": "minecraft:music_disc_blocks",
+      "amount": 1,
+      "price": 12
+    },
+    {
+      "id": "fun.music_disc_chirp",
+      "category": "fun",
+      "item": "minecraft:music_disc_chirp",
+      "amount": 1,
+      "price": 12
+    },
+    {
+      "id": "fun.music_disc_far",
+      "category": "fun",
+      "item": "minecraft:music_disc_far",
+      "amount": 1,
+      "price": 12
+    },
+    {
+      "id": "fun.music_disc_mall",
+      "category": "fun",
+      "item": "minecraft:music_disc_mall",
+      "amount": 1,
+      "price": 12
+    },
+    {
+      "id": "fun.music_disc_mellohi",
+      "category": "fun",
+      "item": "minecraft:music_disc_mellohi",
+      "amount": 1,
+      "price": 12
+    },
+    {
+      "id": "fun.music_disc_stal",
+      "category": "fun",
+      "item": "minecraft:music_disc_stal",
+      "amount": 1,
+      "price": 12
+    },
+    {
+      "id": "fun.music_disc_strad",
+      "category": "fun",
+      "item": "minecraft:music_disc_strad",
+      "amount": 1,
+      "price": 12
+    },
+    {
+      "id": "fun.music_disc_wait",
+      "category": "fun",
+      "item": "minecraft:music_disc_wait",
+      "amount": 1,
+      "price": 12
+    },
+    {
+      "id": "fun.music_disc_ward",
+      "category": "fun",
+      "item": "minecraft:music_disc_ward",
+      "amount": 1,
+      "price": 12
+    },
+    {
+      "id": "fun.jukebox",
+      "category": "fun",
+      "item": "minecraft:jukebox",
+      "amount": 1,
+      "price": 10
+    },
+    {
+      "id": "fun.painting",
+      "category": "fun",
+      "item": "minecraft:painting",
+      "amount": 4,
+      "price": 2
+    },
+    {
+      "id": "fun.armor_stand",
+      "category": "fun",
+      "item": "minecraft:armor_stand",
+      "amount": 2,
+      "price": 4
+    },
+    {
+      "id": "utility.experience_bottle",
+      "category": "utility",
+      "item": "minecraft:experience_bottle",
+      "amount": 16,
+      "price": 20,
+      "daily_cap": 4
+    },
+    {
+      "id": "utility.golden_carrot",
+      "category": "utility",
+      "item": "minecraft:golden_carrot",
+      "amount": 16,
+      "price": 10
+    },
+    {
+      "id": "utility.totem_of_undying",
+      "category": "utility",
+      "item": "minecraft:totem_of_undying",
+      "amount": 1,
+      "price": 128,
+      "daily_cap": 1,
+      "note": "One per player per day.",
+      "deal": false
+    },
+    {
+      "id": "utility.homeward_anchor",
+      "category": "utility",
+      "item": "eventyr:homeward_anchor",
+      "amount": 1,
+      "price": 120,
+      "daily_cap": 1,
+      "note": "Back home in a flash."
+    },
+    {
+      "id": "utility.waystone",
+      "category": "utility",
+      "item": "eventyr:waystone",
+      "amount": 1,
+      "price": 24
+    },
+    {
+      "id": "utility.ender_pearl",
+      "category": "utility",
+      "item": "minecraft:ender_pearl",
+      "amount": 8,
+      "price": 16
+    },
+    {
+      "id": "utility.bait_seed_mash",
+      "category": "utility",
+      "item": "fishing:bait_seed_mash",
+      "amount": 8,
+      "price": 4
+    },
+    {
+      "id": "utility.bait_glowberry_lure",
+      "category": "utility",
+      "item": "fishing:bait_glowberry_lure",
+      "amount": 8,
+      "price": 10
+    },
+    {
+      "id": "utility.bait_golden_cricket",
+      "category": "utility",
+      "item": "fishing:bait_golden_cricket",
+      "amount": 4,
+      "price": 18
+    },
+    {
+      "id": "utility.bundle",
+      "category": "utility",
+      "item": "minecraft:bundle",
+      "amount": 1,
+      "price": 6
+    },
+    {
+      "id": "utility.compass",
+      "category": "utility",
+      "item": "minecraft:compass",
+      "amount": 1,
+      "price": 4
+    },
+    {
+      "id": "utility.recovery_compass",
+      "category": "utility",
+      "item": "minecraft:recovery_compass",
+      "amount": 1,
+      "price": 24
+    },
+    {
+      "id": "utility.tool_efficiency_1",
+      "category": "utility",
+      "item": "eventyr:tool_efficiency_1",
+      "amount": 1,
+      "price": 12,
+      "note": "Tool upgrade, level 1."
+    },
+    {
+      "id": "utility.tool_durability_1",
+      "category": "utility",
+      "item": "eventyr:tool_durability_1",
+      "amount": 1,
+      "price": 12,
+      "note": "Tool upgrade, level 1."
+    },
+    {
+      "id": "utility.tool_experience_1",
+      "category": "utility",
+      "item": "eventyr:tool_experience_1",
+      "amount": 1,
+      "price": 12,
+      "note": "Tool upgrade, level 1."
+    },
+    {
+      "id": "utility.tool_vein_1",
+      "category": "utility",
+      "item": "eventyr:tool_vein_1",
+      "amount": 1,
+      "price": 12,
+      "note": "Tool upgrade, level 1."
+    },
+    {
+      "id": "utility.tool_fell_1",
+      "category": "utility",
+      "item": "eventyr:tool_fell_1",
+      "amount": 1,
+      "price": 12,
+      "note": "Tool upgrade, level 1."
+    },
+    {
+      "id": "utility.tool_lure_1",
+      "category": "utility",
+      "item": "eventyr:tool_lure_1",
+      "amount": 1,
+      "price": 12,
+      "note": "Tool upgrade, level 1."
+    },
+    {
+      "id": "utility.tool_treasure_1",
+      "category": "utility",
+      "item": "eventyr:tool_treasure_1",
+      "amount": 1,
+      "price": 12,
+      "note": "Tool upgrade, level 1."
+    },
+    {
+      "id": "materials.gale_feather",
+      "category": "materials",
+      "item": "eventyr:gale_feather",
+      "amount": 4,
+      "price": 8
+    },
+    {
+      "id": "materials.glowcap_spore",
+      "category": "materials",
+      "item": "eventyr:glowcap_spore",
+      "amount": 4,
+      "price": 6
+    },
+    {
+      "id": "materials.rustbound_cog",
+      "category": "materials",
+      "item": "eventyr:rustbound_cog",
+      "amount": 4,
+      "price": 6
+    },
+    {
+      "id": "materials.raw_magnetite",
+      "category": "materials",
+      "item": "eventyr:raw_magnetite",
+      "amount": 8,
+      "price": 10
+    },
+    {
+      "id": "materials.sanctified_ash",
+      "category": "materials",
+      "item": "eventyr:sanctified_ash",
+      "amount": 4,
+      "price": 6
+    },
+    {
+      "id": "materials.arcane_dust",
+      "category": "materials",
+      "item": "eventyr:arcane_dust",
+      "amount": 4,
+      "price": 8
+    },
+    {
+      "id": "materials.scrap_circuit",
+      "category": "materials",
+      "item": "eventyr:scrap_circuit",
+      "amount": 4,
+      "price": 8
+    },
+    {
+      "id": "materials.barkhide_pelt",
+      "category": "materials",
+      "item": "eventyr:barkhide_pelt",
+      "amount": 4,
+      "price": 8
+    },
+    {
+      "id": "materials.mossy_antler",
+      "category": "materials",
+      "item": "eventyr:mossy_antler",
+      "amount": 2,
+      "price": 10
+    },
+    {
+      "id": "materials.bogjaw_hide",
+      "category": "materials",
+      "item": "eventyr:bogjaw_hide",
+      "amount": 2,
+      "price": 10
+    },
+    {
+      "id": "materials.yeti_fur",
+      "category": "materials",
+      "item": "eventyr:yeti_fur",
+      "amount": 4,
+      "price": 10
+    },
+    {
+      "id": "materials.geode_core",
+      "category": "materials",
+      "item": "eventyr:geode_core",
+      "amount": 2,
+      "price": 14
+    },
+    {
+      "id": "materials.lush_bloom",
+      "category": "materials",
+      "item": "eventyr:lush_bloom",
+      "amount": 2,
+      "price": 12
+    },
+    {
+      "id": "materials.phantom_silk",
+      "category": "materials",
+      "item": "eventyr:phantom_silk",
+      "amount": 2,
+      "price": 14
+    },
+    {
+      "id": "materials.wyrm_scale",
+      "category": "materials",
+      "item": "eventyr:wyrm_scale",
+      "amount": 2,
+      "price": 14
+    },
+    {
+      "id": "materials.jade_scale",
+      "category": "materials",
+      "item": "eventyr:jade_scale",
+      "amount": 2,
+      "price": 14
+    },
+    {
+      "id": "materials.alloy_plate",
+      "category": "materials",
+      "item": "eventyr:alloy_plate",
+      "amount": 2,
+      "price": 16
+    },
+    {
+      "id": "materials.chipped_garnet",
+      "category": "materials",
+      "item": "eventyr:chipped_garnet",
+      "amount": 2,
+      "price": 16
+    },
+    {
+      "id": "materials.chipped_sapphire",
+      "category": "materials",
+      "item": "eventyr:chipped_sapphire",
+      "amount": 2,
+      "price": 16
+    },
+    {
+      "id": "materials.chipped_topaz",
+      "category": "materials",
+      "item": "eventyr:chipped_topaz",
+      "amount": 2,
+      "price": 16
+    },
+    {
+      "id": "materials.chipped_peridot",
+      "category": "materials",
+      "item": "eventyr:chipped_peridot",
+      "amount": 2,
+      "price": 16
+    },
+    {
+      "id": "materials.chipped_onyx",
+      "category": "materials",
+      "item": "eventyr:chipped_onyx",
+      "amount": 2,
+      "price": 16
+    },
+    {
+      "id": "materials.chipped_opal",
+      "category": "materials",
+      "item": "eventyr:chipped_opal",
+      "amount": 2,
+      "price": 16
+    },
+    {
+      "id": "materials.sculk_sinew",
+      "category": "materials",
+      "item": "eventyr:sculk_sinew",
+      "amount": 2,
+      "price": 20
+    },
+    {
+      "id": "materials.power_cell",
+      "category": "materials",
+      "item": "eventyr:power_cell",
+      "amount": 1,
+      "price": 18
+    },
+    {
+      "id": "materials.driftbell_gel",
+      "category": "materials",
+      "item": "eventyr:driftbell_gel",
+      "amount": 4,
+      "price": 18
+    },
+    {
+      "id": "materials.roc_plume",
+      "category": "materials",
+      "item": "eventyr:roc_plume",
+      "amount": 2,
+      "price": 22
+    },
+    {
+      "id": "materials.blood_ruby",
+      "category": "materials",
+      "item": "eventyr:blood_ruby",
+      "amount": 2,
+      "price": 22
+    },
+    {
+      "id": "materials.deepsteel_ingot",
+      "category": "materials",
+      "item": "eventyr:deepsteel_ingot",
+      "amount": 2,
+      "price": 24
+    },
+    {
+      "id": "materials.infernal_cinder",
+      "category": "materials",
+      "item": "eventyr:infernal_cinder",
+      "amount": 2,
+      "price": 30,
+      "daily_cap": 4
+    },
+    {
+      "id": "materials.crimson_ichor",
+      "category": "materials",
+      "item": "eventyr:crimson_ichor",
+      "amount": 2,
+      "price": 30,
+      "daily_cap": 4
+    },
+    {
+      "id": "materials.warped_spore",
+      "category": "materials",
+      "item": "eventyr:warped_spore",
+      "amount": 2,
+      "price": 30,
+      "daily_cap": 4
+    },
+    {
+      "id": "materials.hellforged_ingot",
+      "category": "materials",
+      "item": "eventyr:hellforged_ingot",
+      "amount": 1,
+      "price": 32,
+      "daily_cap": 4
+    },
+    {
+      "id": "materials.magma_core",
+      "category": "materials",
+      "item": "eventyr:magma_core",
+      "amount": 1,
+      "price": 34,
+      "daily_cap": 4
+    },
+    {
+      "id": "materials.iron_ingot",
+      "category": "materials",
+      "item": "minecraft:iron_ingot",
+      "amount": 16,
+      "price": 16
+    },
+    {
+      "id": "materials.gold_ingot",
+      "category": "materials",
+      "item": "minecraft:gold_ingot",
+      "amount": 16,
+      "price": 16
+    },
+    {
+      "id": "materials.copper_ingot",
+      "category": "materials",
+      "item": "minecraft:copper_ingot",
+      "amount": 32,
+      "price": 8
+    },
+    {
+      "id": "materials.redstone",
+      "category": "materials",
+      "item": "minecraft:redstone",
+      "amount": 32,
+      "price": 8
+    },
+    {
+      "id": "materials.lapis_lazuli",
+      "category": "materials",
+      "item": "minecraft:lapis_lazuli",
+      "amount": 32,
+      "price": 10
+    },
+    {
+      "id": "materials.quartz",
+      "category": "materials",
+      "item": "minecraft:quartz",
+      "amount": 32,
+      "price": 12
+    },
+    {
+      "id": "materials.amethyst_shard",
+      "category": "materials",
+      "item": "minecraft:amethyst_shard",
+      "amount": 16,
+      "price": 8
+    },
+    {
+      "id": "materials.slime_ball",
+      "category": "materials",
+      "item": "minecraft:slime_ball",
+      "amount": 8,
+      "price": 8
+    },
+    {
+      "id": "materials.blaze_rod",
+      "category": "materials",
+      "item": "minecraft:blaze_rod",
+      "amount": 4,
+      "price": 12
+    },
+    {
+      "id": "materials.ghast_tear",
+      "category": "materials",
+      "item": "minecraft:ghast_tear",
+      "amount": 2,
+      "price": 16
+    },
+    {
+      "id": "materials.phantom_membrane",
+      "category": "materials",
+      "item": "minecraft:phantom_membrane",
+      "amount": 4,
+      "price": 12
+    },
+    {
+      "id": "materials.leather",
+      "category": "materials",
+      "item": "minecraft:leather",
+      "amount": 16,
+      "price": 8
+    },
+    {
+      "id": "materials.string",
+      "category": "materials",
+      "item": "minecraft:string",
+      "amount": 32,
+      "price": 6
+    },
+    {
+      "id": "materials.gunpowder",
+      "category": "materials",
+      "item": "minecraft:gunpowder",
+      "amount": 16,
+      "price": 8
+    },
+    {
+      "id": "materials.prismarine_crystals",
+      "category": "materials",
+      "item": "minecraft:prismarine_crystals",
+      "amount": 8,
+      "price": 10
+    },
+    {
+      "id": "artifacts.wanderers_locket",
+      "category": "artifacts",
+      "item": "eventyr:wanderers_locket",
+      "amount": 1,
+      "price": 60
+    },
+    {
+      "id": "artifacts.featherfall_wraps",
+      "category": "artifacts",
+      "item": "eventyr:featherfall_wraps",
+      "amount": 1,
+      "price": 60
+    },
+    {
+      "id": "artifacts.ring_of_vigor",
+      "category": "artifacts",
+      "item": "eventyr:ring_of_vigor",
+      "amount": 1,
+      "price": 60
+    },
+    {
+      "id": "artifacts.ring_of_haste",
+      "category": "artifacts",
+      "item": "eventyr:ring_of_haste",
+      "amount": 1,
+      "price": 60
+    },
+    {
+      "id": "artifacts.delvers_cap",
+      "category": "artifacts",
+      "item": "eventyr:delvers_cap",
+      "amount": 1,
+      "price": 100
+    },
+    {
+      "id": "artifacts.tidebreath_shell",
+      "category": "artifacts",
+      "item": "eventyr:tidebreath_shell",
+      "amount": 1,
+      "price": 100
+    },
+    {
+      "id": "artifacts.miners_harness",
+      "category": "artifacts",
+      "item": "eventyr:miners_harness",
+      "amount": 1,
+      "price": 100
+    },
+    {
+      "id": "artifacts.quickhand_wraps",
+      "category": "artifacts",
+      "item": "eventyr:quickhand_wraps",
+      "amount": 1,
+      "price": 100
+    },
+    {
+      "id": "artifacts.steppers_sandals",
+      "category": "artifacts",
+      "item": "eventyr:steppers_sandals",
+      "amount": 1,
+      "price": 100
+    },
+    {
+      "id": "artifacts.four_leaf_charm",
+      "category": "artifacts",
+      "item": "eventyr:four_leaf_charm",
+      "amount": 1,
+      "price": 100
+    },
+    {
+      "id": "artifacts.lodestone_charm",
+      "category": "artifacts",
+      "item": "eventyr:lodestone_charm",
+      "amount": 1,
+      "price": 100
+    },
+    {
+      "id": "artifacts.ring_of_might",
+      "category": "artifacts",
+      "item": "eventyr:ring_of_might",
+      "amount": 1,
+      "price": 110
+    },
+    {
+      "id": "artifacts.ring_of_warding",
+      "category": "artifacts",
+      "item": "eventyr:ring_of_warding",
+      "amount": 1,
+      "price": 110
+    },
+    {
+      "id": "artifacts.hawkeye_visor",
+      "category": "artifacts",
+      "item": "eventyr:hawkeye_visor",
+      "amount": 1,
+      "price": 180,
+      "daily_cap": 1
+    },
+    {
+      "id": "artifacts.thinking_cap",
+      "category": "artifacts",
+      "item": "eventyr:thinking_cap",
+      "amount": 1,
+      "price": 180,
+      "daily_cap": 1
+    },
+    {
+      "id": "artifacts.springheel_boots",
+      "category": "artifacts",
+      "item": "eventyr:springheel_boots",
+      "amount": 1,
+      "price": 180,
+      "daily_cap": 1
+    },
+    {
+      "id": "artifacts.quiver_belt",
+      "category": "artifacts",
+      "item": "eventyr:quiver_belt",
+      "amount": 1,
+      "price": 180,
+      "daily_cap": 1
+    },
+    {
+      "id": "artifacts.anglers_lucky_lure",
+      "category": "artifacts",
+      "item": "eventyr:anglers_lucky_lure",
+      "amount": 1,
+      "price": 180,
+      "daily_cap": 1
+    },
+    {
+      "id": "artifacts.tidestriders",
+      "category": "artifacts",
+      "item": "eventyr:tidestriders",
+      "amount": 1,
+      "price": 180,
+      "daily_cap": 1
+    },
+    {
+      "id": "artifacts.ring_of_reach",
+      "category": "artifacts",
+      "item": "eventyr:ring_of_reach",
+      "amount": 1,
+      "price": 200,
+      "daily_cap": 1
+    },
+    {
+      "id": "artifacts.ring_of_fortune",
+      "category": "artifacts",
+      "item": "eventyr:ring_of_fortune",
+      "amount": 1,
+      "price": 200,
+      "daily_cap": 1
+    },
+    {
+      "id": "artifacts.midas_grips",
+      "category": "artifacts",
+      "item": "eventyr:midas_grips",
+      "amount": 1,
+      "price": 220,
+      "daily_cap": 1
+    },
+    {
+      "id": "tools.iron_pickaxe",
+      "category": "tools",
+      "item": "eventyr:iron_pickaxe",
+      "amount": 1,
+      "price": 16
+    },
+    {
+      "id": "tools.iron_woodaxe",
+      "category": "tools",
+      "item": "eventyr:iron_woodaxe",
+      "amount": 1,
+      "price": 14
+    },
+    {
+      "id": "tools.iron_shovel",
+      "category": "tools",
+      "item": "eventyr:iron_shovel",
+      "amount": 1,
+      "price": 10
+    },
+    {
+      "id": "tools.iron_hoe",
+      "category": "tools",
+      "item": "eventyr:iron_hoe",
+      "amount": 1,
+      "price": 8
+    },
+    {
+      "id": "tools.amethyst_pickaxe",
+      "category": "tools",
+      "item": "eventyr:amethyst_pickaxe",
+      "amount": 1,
+      "price": 32
+    },
+    {
+      "id": "tools.amethyst_woodaxe",
+      "category": "tools",
+      "item": "eventyr:amethyst_woodaxe",
+      "amount": 1,
+      "price": 28
+    },
+    {
+      "id": "tools.amethyst_shovel",
+      "category": "tools",
+      "item": "eventyr:amethyst_shovel",
+      "amount": 1,
+      "price": 20
+    },
+    {
+      "id": "tools.amethyst_hoe",
+      "category": "tools",
+      "item": "eventyr:amethyst_hoe",
+      "amount": 1,
+      "price": 16
+    },
+    {
+      "id": "tools.deepsteel_pickaxe",
+      "category": "tools",
+      "item": "eventyr:deepsteel_pickaxe",
+      "amount": 1,
+      "price": 64
+    },
+    {
+      "id": "tools.deepsteel_woodaxe",
+      "category": "tools",
+      "item": "eventyr:deepsteel_woodaxe",
+      "amount": 1,
+      "price": 56
+    },
+    {
+      "id": "tools.deepsteel_shovel",
+      "category": "tools",
+      "item": "eventyr:deepsteel_shovel",
+      "amount": 1,
+      "price": 40
+    },
+    {
+      "id": "tools.deepsteel_hoe",
+      "category": "tools",
+      "item": "eventyr:deepsteel_hoe",
+      "amount": 1,
+      "price": 32
+    },
+    {
+      "id": "tools.copper_spark_pickaxe",
+      "category": "tools",
+      "item": "eventyr:copper_spark_pickaxe",
+      "amount": 1,
+      "price": 14
+    },
+    {
+      "id": "tools.iron_kiln_pickaxe",
+      "category": "tools",
+      "item": "eventyr:iron_kiln_pickaxe",
+      "amount": 1,
+      "price": 20
+    },
+    {
+      "id": "tools.lodestone_prospector",
+      "category": "tools",
+      "item": "eventyr:lodestone_prospector",
+      "amount": 1,
+      "price": 80
+    },
+    {
+      "id": "tools.copper_sap_hatchet",
+      "category": "tools",
+      "item": "eventyr:copper_sap_hatchet",
+      "amount": 1,
+      "price": 12
+    },
+    {
+      "id": "tools.amethyst_bough_axe",
+      "category": "tools",
+      "item": "eventyr:amethyst_bough_axe",
+      "amount": 1,
+      "price": 30
+    },
+    {
+      "id": "tools.deepwood_ember_axe",
+      "category": "tools",
+      "item": "eventyr:deepwood_ember_axe",
+      "amount": 1,
+      "price": 60
+    },
+    {
+      "id": "tools.clatterbore",
+      "category": "tools",
+      "item": "eventyr:clatterbore",
+      "amount": 1,
+      "price": 48
+    },
+    {
+      "id": "tools.rotary_drill",
+      "category": "tools",
+      "item": "eventyr:rotary_drill",
+      "amount": 1,
+      "price": 72
+    },
+    {
+      "id": "tools.wyrmscale_drill",
+      "category": "tools",
+      "item": "eventyr:wyrmscale_drill",
+      "amount": 1,
+      "price": 80
+    },
+    {
+      "id": "tools.sputtering_chainsaw",
+      "category": "tools",
+      "item": "eventyr:sputtering_chainsaw",
+      "amount": 1,
+      "price": 48
+    },
+    {
+      "id": "tools.deepsteel_drill",
+      "category": "tools",
+      "item": "eventyr:deepsteel_drill",
+      "amount": 1,
+      "price": 120,
+      "daily_cap": 1
+    },
+    {
+      "id": "tools.deepbite_auger",
+      "category": "tools",
+      "item": "eventyr:deepbite_auger",
+      "amount": 1,
+      "price": 140,
+      "daily_cap": 1
+    },
+    {
+      "id": "tools.deepcut_chainsaw",
+      "category": "tools",
+      "item": "eventyr:deepcut_chainsaw",
+      "amount": 1,
+      "price": 140,
+      "daily_cap": 1
+    },
+    {
+      "id": "tools.shears",
+      "category": "tools",
+      "item": "minecraft:shears",
+      "amount": 1,
+      "price": 4
+    },
+    {
+      "id": "tools.brush",
+      "category": "tools",
+      "item": "minecraft:brush",
+      "amount": 1,
+      "price": 4
+    },
+    {
+      "id": "building.sea_lantern",
+      "category": "building",
+      "item": "minecraft:sea_lantern",
+      "amount": 8,
+      "price": 12
+    },
+    {
+      "id": "building.shroomlight",
+      "category": "building",
+      "item": "minecraft:shroomlight",
+      "amount": 8,
+      "price": 10
+    },
+    {
+      "id": "building.glowstone",
+      "category": "building",
+      "item": "minecraft:glowstone",
+      "amount": 16,
+      "price": 8
+    },
+    {
+      "id": "building.ochre_froglight",
+      "category": "building",
+      "item": "minecraft:ochre_froglight",
+      "amount": 4,
+      "price": 12
+    },
+    {
+      "id": "building.verdant_froglight",
+      "category": "building",
+      "item": "minecraft:verdant_froglight",
+      "amount": 4,
+      "price": 12
+    },
+    {
+      "id": "building.pearlescent_froglight",
+      "category": "building",
+      "item": "minecraft:pearlescent_froglight",
+      "amount": 4,
+      "price": 12
+    },
+    {
+      "id": "building.lantern",
+      "category": "building",
+      "item": "minecraft:lantern",
+      "amount": 8,
+      "price": 6
+    },
+    {
+      "id": "building.soul_lantern",
+      "category": "building",
+      "item": "minecraft:soul_lantern",
+      "amount": 8,
+      "price": 8
+    },
+    {
+      "id": "building.crying_obsidian",
+      "category": "building",
+      "item": "minecraft:crying_obsidian",
+      "amount": 8,
+      "price": 10
+    },
+    {
+      "id": "building.amethyst_block",
+      "category": "building",
+      "item": "minecraft:amethyst_block",
+      "amount": 16,
+      "price": 8
+    },
+    {
+      "id": "building.calcite",
+      "category": "building",
+      "item": "minecraft:calcite",
+      "amount": 32,
+      "price": 6
+    },
+    {
+      "id": "building.tuff_bricks",
+      "category": "building",
+      "item": "minecraft:tuff_bricks",
+      "amount": 32,
+      "price": 6
+    },
+    {
+      "id": "building.moss_block",
+      "category": "building",
+      "item": "minecraft:moss_block",
+      "amount": 32,
+      "price": 6
+    },
+    {
+      "id": "building.mud_bricks",
+      "category": "building",
+      "item": "minecraft:mud_bricks",
+      "amount": 32,
+      "price": 6
+    },
+    {
+      "id": "building.dark_prismarine",
+      "category": "building",
+      "item": "minecraft:dark_prismarine",
+      "amount": 16,
+      "price": 12
+    },
+    {
+      "id": "building.prismarine_bricks",
+      "category": "building",
+      "item": "minecraft:prismarine_bricks",
+      "amount": 16,
+      "price": 10
+    },
+    {
+      "id": "building.blue_ice",
+      "category": "building",
+      "item": "minecraft:blue_ice",
+      "amount": 16,
+      "price": 12
+    },
+    {
+      "id": "building.tinted_glass",
+      "category": "building",
+      "item": "minecraft:tinted_glass",
+      "amount": 8,
+      "price": 8
+    },
+    {
+      "id": "building.cherry_log",
+      "category": "building",
+      "item": "minecraft:cherry_log",
+      "amount": 32,
+      "price": 6
+    },
+    {
+      "id": "building.mangrove_log",
+      "category": "building",
+      "item": "minecraft:mangrove_log",
+      "amount": 32,
+      "price": 6
+    },
+    {
+      "id": "building.pale_oak_log",
+      "category": "building",
+      "item": "minecraft:pale_oak_log",
+      "amount": 32,
+      "price": 8
+    },
+    {
+      "id": "building.sponge",
+      "category": "building",
+      "item": "minecraft:sponge",
+      "amount": 2,
+      "price": 24
+    },
+    {
+      "id": "building.white_candle",
+      "category": "building",
+      "item": "minecraft:white_candle",
+      "amount": 8,
+      "price": 4
+    },
+    {
+      "id": "building.copper_bulb",
+      "category": "building",
+      "item": "minecraft:copper_bulb",
+      "amount": 4,
+      "price": 10
+    },
+    {
+      "id": "building.chiseled_bookshelf",
+      "category": "building",
+      "item": "minecraft:chiseled_bookshelf",
+      "amount": 4,
+      "price": 8
+    },
+    {
+      "id": "building.decorated_pot",
+      "category": "building",
+      "item": "minecraft:decorated_pot",
+      "amount": 2,
+      "price": 6
+    },
+    {
+      "id": "consumables.linen_bandage",
+      "category": "consumables",
+      "item": "eventyr:linen_bandage",
+      "amount": 8,
+      "price": 8
+    },
+    {
+      "id": "consumables.swiftroot_tonic",
+      "category": "consumables",
+      "item": "eventyr:swiftroot_tonic",
+      "amount": 4,
+      "price": 10
+    },
+    {
+      "id": "consumables.smoke_pouch",
+      "category": "consumables",
+      "item": "eventyr:smoke_pouch",
+      "amount": 3,
+      "price": 12
+    },
+    {
+      "id": "consumables.glowcap_draught",
+      "category": "consumables",
+      "item": "eventyr:glowcap_draught",
+      "amount": 3,
+      "price": 14
+    },
+    {
+      "id": "consumables.ironskin_salve",
+      "category": "consumables",
+      "item": "eventyr:ironskin_salve",
+      "amount": 3,
+      "price": 16
+    },
+    {
+      "id": "consumables.frostbomb",
+      "category": "consumables",
+      "item": "eventyr:frostbomb",
+      "amount": 3,
+      "price": 24
+    },
+    {
+      "id": "consumables.mending_incense",
+      "category": "consumables",
+      "item": "eventyr:mending_incense",
+      "amount": 2,
+      "price": 24
+    },
+    {
+      "id": "consumables.berserkers_brew",
+      "category": "consumables",
+      "item": "eventyr:berserkers_brew",
+      "amount": 2,
+      "price": 36
+    },
+    {
+      "id": "consumables.potion_strong_healing",
+      "category": "consumables",
+      "item": "potion:strong_healing",
+      "amount": 1,
+      "price": 8
+    },
+    {
+      "id": "consumables.potion_long_regeneration",
+      "category": "consumables",
+      "item": "potion:long_regeneration",
+      "amount": 1,
+      "price": 12
+    },
+    {
+      "id": "consumables.potion_long_swiftness",
+      "category": "consumables",
+      "item": "potion:long_swiftness",
+      "amount": 1,
+      "price": 8
+    },
+    {
+      "id": "consumables.potion_long_fire_resistance",
+      "category": "consumables",
+      "item": "potion:long_fire_resistance",
+      "amount": 1,
+      "price": 10
+    },
+    {
+      "id": "consumables.potion_long_night_vision",
+      "category": "consumables",
+      "item": "potion:long_night_vision",
+      "amount": 1,
+      "price": 6
+    },
+    {
+      "id": "consumables.potion_long_water_breathing",
+      "category": "consumables",
+      "item": "potion:long_water_breathing",
+      "amount": 1,
+      "price": 8
+    },
+    {
+      "id": "consumables.potion_long_slow_falling",
+      "category": "consumables",
+      "item": "potion:long_slow_falling",
+      "amount": 1,
+      "price": 10
+    },
+    {
+      "id": "consumables.potion_strength",
+      "category": "consumables",
+      "item": "potion:strength",
+      "amount": 1,
+      "price": 12
+    },
+    {
+      "id": "consumables.meal_fisherman_stew",
+      "category": "consumables",
+      "item": "meal:fisherman_stew",
+      "amount": 4,
+      "price": 8
+    },
+    {
+      "id": "consumables.meal_hearty_mushroom_stew",
+      "category": "consumables",
+      "item": "meal:hearty_mushroom_stew",
+      "amount": 4,
+      "price": 8
+    },
+    {
+      "id": "consumables.meal_honey_roll",
+      "category": "consumables",
+      "item": "meal:honey_roll",
+      "amount": 4,
+      "price": 8
+    },
+    {
+      "id": "consumables.meal_farmhouse_roast",
+      "category": "consumables",
+      "item": "meal:farmhouse_roast",
+      "amount": 4,
+      "price": 10
+    },
+    {
+      "id": "consumables.meal_glowcap_soup",
+      "category": "consumables",
+      "item": "meal:glowcap_soup",
+      "amount": 2,
+      "price": 12
+    },
+    {
+      "id": "consumables.meal_golden_casserole",
+      "category": "consumables",
+      "item": "meal:golden_casserole",
+      "amount": 2,
+      "price": 16
+    },
+    {
+      "id": "consumables.meal_anglers_breakfast",
+      "category": "consumables",
+      "item": "meal:anglers_breakfast",
+      "amount": 2,
+      "price": 14
+    },
+    {
+      "id": "cosmetics.title_emerald_patron",
+      "category": "cosmetics",
+      "item": "title:emerald_patron",
+      "amount": 1,
+      "price": 96,
+      "lifetime_cap": 1,
+      "deal": false
+    },
+    {
+      "id": "cosmetics.trail_emerald",
+      "category": "cosmetics",
+      "item": "trail:emerald",
+      "amount": 1,
+      "price": 128,
+      "lifetime_cap": 1,
+      "deal": false
+    },
+    {
+      "id": "crates.emerald_crate",
+      "category": "crates",
+      "item": "crate:emerald",
+      "amount": 1,
+      "price": 56,
+      "daily_cap": 5,
+      "deal": false
+    },
+    {
+      "id": "exclusives.grapple",
+      "category": "exclusives",
+      "item": "exclusive:grapple",
+      "amount": 1,
+      "price": 90,
+      "daily_cap": 1,
+      "deal": false
+    },
+    {
+      "id": "exclusives.popper",
+      "category": "exclusives",
+      "item": "exclusive:popper",
+      "amount": 1,
+      "price": 48,
+      "deal": false
+    },
+    {
+      "id": "exclusives.clover",
+      "category": "exclusives",
+      "item": "exclusive:clover",
+      "amount": 1,
+      "price": 120,
+      "daily_cap": 1,
+      "deal": false
+    },
+    {
+      "id": "exclusives.satchel",
+      "category": "exclusives",
+      "item": "exclusive:satchel",
+      "amount": 1,
+      "price": 64,
+      "deal": false
+    },
+    {
+      "id": "exclusives.parrot",
+      "category": "exclusives",
+      "item": "exclusive:parrot",
+      "amount": 1,
+      "price": 64,
+      "deal": false
+    },
+    {
+      "id": "exclusives.pickaxe",
+      "category": "exclusives",
+      "item": "exclusive:pickaxe",
+      "amount": 1,
+      "price": 80,
+      "daily_cap": 1,
+      "deal": false
+    },
+    {
+      "id": "exclusives.woodaxe",
+      "category": "exclusives",
+      "item": "exclusive:woodaxe",
+      "amount": 1,
+      "price": 72,
+      "daily_cap": 1,
+      "deal": false
+    },
+    {
+      "id": "exclusives.shovel",
+      "category": "exclusives",
+      "item": "exclusive:shovel",
+      "amount": 1,
+      "price": 48,
+      "deal": false
+    },
+    {
+      "id": "peak.emerald_tideking",
+      "category": "peak",
+      "item": "fishing:rod_emerald_tideking",
+      "amount": 1,
+      "price": 1365,
+      "daily_cap": 1,
+      "lifetime_cap": 2,
+      "deal": false,
+      "note": "25% double / 3% triple (exclusive rolls); giants x1.75. Auto-shake."
+    },
+    {
+      "id": "peak.leviathan_treasury",
+      "category": "peak",
+      "item": "fishing:rod_leviathan_treasury",
+      "amount": 1,
+      "price": 2731,
+      "daily_cap": 1,
+      "lifetime_cap": 2,
+      "deal": false,
+      "note": "30% double / 5% triple (exclusive rolls); giants x3.5. Auto-shake."
+    },
+    {
+      "id": "peak.sovereign_triplicate",
+      "category": "peak",
+      "item": "fishing:rod_sovereign_triplicate",
+      "amount": 1,
+      "price": 4096,
+      "daily_cap": 1,
+      "lifetime_cap": 2,
+      "deal": false,
+      "note": "38% double / 15% triple (exclusive rolls); giants x2.5. Auto-shake."
+    },
+    {
+      "id": "peak.worldtide_sceptre",
+      "category": "peak",
+      "item": "fishing:rod_worldtide_sceptre",
+      "amount": 1,
+      "price": 6144,
+      "daily_cap": 1,
+      "lifetime_cap": 2,
+      "deal": false,
+      "note": "40% double / 20% triple (exclusive rolls); giants x4.5. Auto-shake."
+    },
+    {
+      "id": "peak.verdant_quarry_grips",
+      "category": "peak",
+      "item": "eventyr:verdant_quarry_grips",
+      "amount": 1,
+      "price": 2048,
+      "daily_cap": 1,
+      "lifetime_cap": 2,
+      "deal": false,
+      "note": "Peak specialist. Wear via /artifacts; two matching copies can merge."
+    },
+    {
+      "id": "peak.horizon_marksman_visor",
+      "category": "peak",
+      "item": "eventyr:horizon_marksman_visor",
+      "amount": 1,
+      "price": 2731,
+      "daily_cap": 1,
+      "lifetime_cap": 2,
+      "deal": false,
+      "note": "Peak specialist. Wear via /artifacts; two matching copies can merge."
+    },
+    {
+      "id": "peak.bastion_emerald_cinch",
+      "category": "peak",
+      "item": "eventyr:bastion_emerald_cinch",
+      "amount": 1,
+      "price": 3413,
+      "daily_cap": 1,
+      "lifetime_cap": 2,
+      "deal": false,
+      "note": "Peak specialist. Wear via /artifacts; two matching copies can merge."
+    },
+    {
+      "id": "peak.hunters_verdict_ring",
+      "category": "peak",
+      "item": "eventyr:hunters_verdict_ring",
+      "amount": 1,
+      "price": 4096,
+      "daily_cap": 1,
+      "lifetime_cap": 2,
+      "deal": false,
+      "note": "Peak specialist. Wear via /artifacts; two matching copies can merge."
+    },
+    {
+      "id": "peak.sovereign_shoal_lens",
+      "category": "peak",
+      "item": "eventyr:sovereign_shoal_lens",
+      "amount": 1,
+      "price": 2731,
+      "daily_cap": 1,
+      "lifetime_cap": 2,
+      "deal": false,
+      "note": "Peak specialist. Wear via /artifacts; two matching copies can merge."
+    },
+    {
+      "id": "peak.emerald_crowncleaver",
+      "category": "peak",
+      "item": "eventyr:emerald_crowncleaver",
+      "price": 6144,
+      "amount": 1,
+      "daily_cap": 1,
+      "lifetime_cap": 1,
+      "deal": false,
+      "note": "56 damage / 1.05 speed. Crownfall cleave, 12s cooldown."
+    },
+    {
+      "id": "vehicles.helicopter",
+      "category": "vehicles",
+      "item": "exclusive:helicopter",
+      "amount": 1,
+      "price": 500,
+      "lifetime_cap": 1,
+      "deal": false,
+      "note": "Hovering attack helicopter. Jump climbs; S brakes/descends. No weapons or block damage."
+    },
+    {
+      "id": "vehicles.speedboat",
+      "category": "vehicles",
+      "item": "exclusive:speedboat",
+      "amount": 1,
+      "price": 200,
+      "lifetime_cap": 1,
+      "deal": false,
+      "note": "Planing deep-V runabout. W/S throttle; look to steer; sprint carves hard turns."
+    },
+    {
+      "id": "vehicles.submarine",
+      "category": "vehicles",
+      "item": "exclusive:submarine",
+      "amount": 1,
+      "price": 400,
+      "lifetime_cap": 1,
+      "deal": false,
+      "note": "Heavy survey sub. Jump surfaces; look down + W dives. Sprint pings nearby fish and fishing giants."
+    },
+    {
+      "id": "vehicles.balloon",
+      "category": "vehicles",
+      "item": "exclusive:balloon",
+      "amount": 1,
+      "price": 150,
+      "lifetime_cap": 1,
+      "deal": false,
+      "note": "Four seats. Jump fires the burner; S vents hot air. Look to steer a gentle drift."
+    },
+    {
+      "id": "vehicles.motorbike",
+      "category": "vehicles",
+      "item": "exclusive:motorbike",
+      "amount": 1,
+      "price": 250,
+      "lifetime_cap": 1,
+      "deal": false,
+      "note": "W accelerates; S brakes; sprint drifts; jump wheelies. Climbs one-block steps."
+    },
+    {
+      "id": "upgrades.artifact_token",
+      "category": "artifacts",
+      "item": "exclusive:artifact_token",
+      "amount": 1,
+      "price": 400,
+      "deal": false,
+      "note": "Select one inventory artifact, then confirm +1 level. Same level-5 cap as merging."
+    },
+    {
+      "id": "upgrades.forge_token",
+      "category": "utility",
+      "item": "exclusive:forge_token",
+      "amount": 1,
+      "price": 300,
+      "deal": false,
+      "note": "Select one inventory armor piece, then confirm ONE material-free tier step. T8 maximum; progression gates remain."
+    },
+    {
+      "id": "upgrades.reforge_token",
+      "category": "utility",
+      "item": "exclusive:reforge_token",
+      "amount": 1,
+      "price": 500,
+      "deal": false,
+      "note": "Select one inventory mythic, then confirm a random new reforge bonus. Gems and all other upgrades stay."
+    },
+    {
+      "id": "utility.colosseum20",
+      "category": "utility",
+      "item": "exclusive:colosseum20",
+      "amount": 1,
+      "price": 300,
+      "daily_cap": 1,
+      "deal": false,
+      "note": "Start at wave 20, with its matching loot pool. Stand on the arena floor; right-click and confirm. Refund on failed admission."
+    },
+    {
+      "id": "utility.colosseum40",
+      "category": "utility",
+      "item": "exclusive:colosseum40",
+      "amount": 1,
+      "price": 600,
+      "daily_cap": 1,
+      "deal": false,
+      "note": "Start at wave 40, with its matching loot pool. Stand on the arena floor; right-click and confirm. Refund on failed admission."
+    },
+    {
+      "id": "vehicles.tactical_nuke",
+      "category": "vehicles",
+      "item": "eventyr:tactical_nuke",
+      "amount": 1,
+      "price": 1500,
+      "daily_cap": 1,
+      "deal": false,
+      "note": "One loaded per YOUR fighter. Swap-hand F releases while airborne (rebind Swap Item With Offhand to K if desired). 45m lethal / 90m blast. Protected zones refuse release."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "eventyr:stormcaller"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "eventyr:stormcaller"
+   }
+  ]
+ }
+}

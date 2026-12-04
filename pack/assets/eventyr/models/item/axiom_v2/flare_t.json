@@ -1,0 +1,43 @@
+{
+ "textures": {
+  "0": "eventyr:item/axiom_v2/flare_t",
+  "particle": "eventyr:item/axiom_v2/flare_t"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    8
+   ],
+   "to": [
+    16,
+    16,
+    8
+   ],
+   "light_emission": 15,
+   "faces": {
+    "north": {
+     "texture": "#0",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "tintindex": 0
+    },
+    "south": {
+     "texture": "#0",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "tintindex": 0
+    }
+   }
+  }
+ ]
+}

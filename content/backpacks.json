@@ -1,0 +1,279 @@
+{
+  "version": 2,
+  "_doc": "Backpack tiers, upgrades and recipes. Recipe keys take one ref or a list of refs (any of them fits): minecraft:x, #minecraft:tag, eventyr:<material or item>, backpack:<tier> (keeps contents + upgrades). Capacity above 54 is paged (45 slots per page + a navigation row). upgrade_slots is capped at 6. A ref that does not exist is skipped with a warning; a recipe with a key that has no valid ref left is dropped.",
+  "tiers": [
+    {
+      "id": "satchel", "name": "Leather Satchel", "slots": 9, "rarity": "common", "upgrade_slots": 1,
+      "description": "A simple hide satchel with a shoulder strap.",
+      "recipes": [
+        {"pattern": ["SLS", "L L", "LLL"], "key": {
+          "S": ["minecraft:string", "minecraft:vine", "minecraft:lead", "eventyr:hollow_silk"],
+          "L": ["minecraft:leather", "minecraft:rabbit_hide", "eventyr:frostbitten_pelt", "eventyr:scarab_carapace"]}},
+        {"pattern": ["LSL", "LLL"], "key": {
+          "S": ["minecraft:string", "minecraft:vine", "minecraft:lead", "eventyr:hollow_silk"],
+          "L": ["minecraft:leather", "minecraft:rabbit_hide", "eventyr:frostbitten_pelt", "eventyr:scarab_carapace"]}},
+        {"pattern": ["SWS", "W W", "WWW"], "key": {
+          "S": ["minecraft:string", "minecraft:vine", "minecraft:lead", "eventyr:hollow_silk"],
+          "W": ["#minecraft:wool"]}},
+        {"pattern": ["SCS", "C C", "CCC"], "key": {
+          "S": ["minecraft:string", "minecraft:vine", "minecraft:lead", "eventyr:hollow_silk"],
+          "C": ["#minecraft:wool_carpets"]}},
+        {"pattern": ["SKS", "K K", "KKK"], "key": {
+          "S": ["minecraft:string", "minecraft:vine", "eventyr:hollow_silk"],
+          "K": ["eventyr:hollow_silk", "eventyr:phantom_silk", "minecraft:phantom_membrane"]}},
+        {"pattern": ["SKS", "K K", "KKK"], "key": {
+          "S": ["minecraft:string", "minecraft:vine"],
+          "K": ["minecraft:dried_kelp", "minecraft:bamboo", "minecraft:sugar_cane", "minecraft:wheat", "minecraft:hay_block"]}},
+        {"pattern": ["SKS", "K K", "KKK"], "key": {
+          "S": ["minecraft:string", "minecraft:vine", "minecraft:lead"],
+          "K": ["minecraft:armadillo_scute", "minecraft:turtle_scute", "minecraft:honeycomb", "eventyr:verdant_resin"]}},
+        {"pattern": ["SPS", "P P", "PPP"], "key": {
+          "S": ["minecraft:string", "minecraft:vine"],
+          "P": ["minecraft:paper"]}}
+      ]
+    },
+    {
+      "id": "copper", "name": "Copper Backpack", "slots": 18, "rarity": "common", "upgrade_slots": 2,
+      "description": "Riveted copper corners keep the seams from splitting.",
+      "recipes": [
+        {"pattern": ["CLC", "LBL", "CLC"], "key": {
+          "C": ["minecraft:copper_ingot"], "B": "backpack:satchel",
+          "L": ["minecraft:leather", "minecraft:rabbit_hide", "#minecraft:wool", "eventyr:frostbitten_pelt", "eventyr:scarab_carapace", "eventyr:hollow_silk"]}},
+        {"pattern": ["CCC", "CBC", "CCC"], "key": {"C": ["minecraft:copper_ingot"], "B": "backpack:satchel"}},
+        {"pattern": ["CRC", "RBR", "CRC"], "key": {
+          "C": ["minecraft:copper_ingot"], "B": "backpack:satchel",
+          "R": ["eventyr:verdant_resin", "eventyr:bog_heart", "eventyr:venom_gland", "minecraft:armadillo_scute", "minecraft:honeycomb"]}},
+        {"pattern": ["RCR", "CBC", "RCR"], "key": {
+          "C": ["minecraft:copper_ingot"], "B": "backpack:satchel",
+          "R": ["minecraft:raw_copper", "eventyr:power_cell"]}},
+        {"pattern": ["CHC", "HBH", "CHC"], "key": {
+          "C": ["minecraft:copper_ingot"], "B": "backpack:satchel",
+          "H": ["minecraft:copper_chain", "minecraft:iron_chain", "eventyr:rustbound_cog"]}},
+        {"pattern": ["CLC", "RBR", "CLC"], "key": {
+          "C": ["minecraft:copper_ingot"], "B": "backpack:satchel",
+          "L": ["minecraft:lightning_rod", "minecraft:copper_block"], "R": ["minecraft:redstone", "minecraft:string"]}}
+      ]
+    },
+    {
+      "id": "iron", "name": "Iron Backpack", "slots": 27, "rarity": "uncommon", "upgrade_slots": 2,
+      "description": "Iron-banded and heavy enough to stop an arrow.",
+      "recipes": [
+        {"pattern": ["ILI", "LBL", "ILI"], "key": {
+          "I": ["minecraft:iron_ingot"], "B": "backpack:copper",
+          "L": ["minecraft:leather", "minecraft:rabbit_hide", "#minecraft:wool", "eventyr:frostbitten_pelt", "eventyr:scarab_carapace", "eventyr:hollow_silk"]}},
+        {"pattern": ["ICI", "CBC", "ICI"], "key": {
+          "I": ["minecraft:iron_ingot"], "B": "backpack:copper",
+          "C": ["eventyr:rustbound_cog", "eventyr:raw_magnetite", "eventyr:scrap_circuit"]}},
+        {"pattern": ["IGI", "GBG", "IGI"], "key": {
+          "I": ["minecraft:iron_ingot"], "B": "backpack:copper",
+          "G": ["eventyr:gale_feather", "eventyr:skarnveil_fang", "eventyr:sanctified_ash", "eventyr:glowcap_spore", "eventyr:arcane_dust", "eventyr:shadow_wisp"]}},
+        {"pattern": ["IHI", "HBH", "IHI"], "key": {
+          "I": ["minecraft:iron_ingot"], "B": "backpack:copper",
+          "H": ["minecraft:iron_chain", "minecraft:copper_chain", "minecraft:lead"]}},
+        {"pattern": ["XIX", "IBI", "XIX"], "key": {
+          "I": ["minecraft:iron_ingot"], "B": "backpack:copper",
+          "X": ["minecraft:raw_iron", "eventyr:alloy_plate", "minecraft:iron_block"]}},
+        {"pattern": ["IHI", "CBC", "IHI"], "key": {
+          "I": ["minecraft:iron_ingot"], "B": "backpack:copper",
+          "H": ["minecraft:hopper", "minecraft:dropper", "minecraft:dispenser"],
+          "C": ["minecraft:chest", "minecraft:barrel"]}}
+      ]
+    },
+    {
+      "id": "amethyst", "name": "Amethyst Backpack", "slots": 36, "rarity": "rare", "upgrade_slots": 3,
+      "description": "Woven with resonant thread that hums when it is full.",
+      "recipes": [
+        {"pattern": ["AGA", "GBG", "AGA"], "key": {
+          "A": ["minecraft:amethyst_shard"], "G": ["minecraft:gold_ingot"], "B": "backpack:iron"}},
+        {"pattern": ["GQG", "ABA", "GQG"], "key": {
+          "G": ["minecraft:gold_ingot", "minecraft:amethyst_shard"], "A": ["minecraft:amethyst_shard"], "B": "backpack:iron",
+          "Q": ["eventyr:geode_core", "eventyr:resonant_heart", "eventyr:rimeheart_shard", "eventyr:everfrost_core"]}},
+        {"pattern": ["PAP", "ABA", "PAP"], "key": {
+          "A": ["minecraft:amethyst_shard"], "B": "backpack:iron",
+          "P": ["eventyr:phantom_silk", "eventyr:lush_bloom", "eventyr:alloy_plate"]}},
+        {"pattern": ["XAX", "ABA", "XAX"], "key": {
+          "A": ["minecraft:amethyst_shard"], "B": "backpack:iron",
+          "X": ["minecraft:amethyst_block", "minecraft:tinted_glass", "minecraft:spyglass"]}},
+        {"pattern": ["LAL", "ABA", "LAL"], "key": {
+          "A": ["minecraft:amethyst_shard"], "B": "backpack:iron",
+          "L": ["minecraft:lapis_lazuli", "minecraft:emerald", "minecraft:quartz", "eventyr:warped_spore"]}},
+        {"pattern": ["GXG", "XBX", "GXG"], "key": {
+          "G": ["minecraft:gold_ingot", "minecraft:amethyst_shard"], "B": "backpack:iron",
+          "X": ["minecraft:experience_bottle", "minecraft:glow_berries", "eventyr:glowcap_spore"]}}
+      ]
+    },
+    {
+      "id": "deepsteel", "name": "Deepsteel Backpack", "slots": 45, "rarity": "epic", "upgrade_slots": 3,
+      "description": "Forged plates from the deep dark, stitched with sculk sinew.",
+      "recipes": [
+        {"pattern": ["DSD", "SBS", "DSD"], "key": {
+          "D": ["eventyr:deepsteel_ingot"], "B": "backpack:amethyst",
+          "S": ["eventyr:sculk_sinew", "minecraft:echo_shard", "eventyr:echoing_heart"]}},
+        {"pattern": ["DED", "OBO", "DED"], "key": {
+          "D": ["minecraft:diamond"], "E": ["minecraft:echo_shard", "eventyr:sculk_sinew"], "B": "backpack:amethyst",
+          "O": ["minecraft:obsidian", "minecraft:crying_obsidian"]}},
+        {"pattern": ["DRD", "HBH", "DRD"], "key": {
+          "D": ["eventyr:deepsteel_ingot", "minecraft:diamond"], "B": "backpack:amethyst",
+          "R": ["eventyr:blood_ruby", "eventyr:power_cell"],
+          "H": ["minecraft:leather", "eventyr:frostbitten_pelt", "eventyr:echoing_heart"]}},
+        {"pattern": ["DXD", "SBS", "DXD"], "key": {
+          "D": ["eventyr:deepsteel_ingot", "minecraft:diamond"], "B": "backpack:amethyst",
+          "X": ["minecraft:reinforced_deepslate", "minecraft:heavy_core", "minecraft:obsidian"],
+          "S": ["eventyr:sculk_sinew", "minecraft:echo_shard"]}},
+        {"pattern": ["DWD", "SBS", "DWD"], "key": {
+          "D": ["eventyr:deepsteel_ingot", "minecraft:diamond"], "B": "backpack:amethyst",
+          "W": ["minecraft:wind_charge", "minecraft:breeze_rod"],
+          "S": ["eventyr:sculk_sinew", "minecraft:echo_shard", "minecraft:string"]}},
+        {"pattern": ["DCD", "ABA", "DCD"], "key": {
+          "D": ["minecraft:diamond", "eventyr:deepsteel_ingot"], "B": "backpack:amethyst",
+          "A": ["minecraft:amethyst_shard", "eventyr:resonant_heart"],
+          "C": ["minecraft:recovery_compass", "minecraft:compass", "minecraft:clock"]}}
+      ]
+    },
+    {
+      "id": "hellforged", "name": "Hellforged Backpack", "slots": 54, "rarity": "legendary", "upgrade_slots": 4,
+      "description": "Blackened steel quenched in magma. As roomy as a double chest.",
+      "recipes": [
+        {"pattern": ["HMH", "MBM", "HMH"], "key": {
+          "H": ["eventyr:hellforged_ingot"], "B": "backpack:deepsteel",
+          "M": ["eventyr:magma_core", "eventyr:infernal_cinder", "eventyr:soul_ember", "eventyr:forge_heart", "eventyr:crimson_ichor"]}},
+        {"pattern": ["NRN", "RBR", "NRN"], "key": {
+          "N": ["minecraft:netherite_scrap"], "B": "backpack:deepsteel",
+          "R": ["minecraft:blaze_rod", "eventyr:cinder_crown_shard", "eventyr:warped_spore"]}},
+        {"pattern": ["PSP", "SBS", "PSP"], "key": {
+          "P": ["eventyr:abyssal_pearl", "eventyr:tidal_heart"], "B": "backpack:deepsteel",
+          "S": ["eventyr:drowned_scale", "eventyr:leviathan_scale", "minecraft:nautilus_shell"]}},
+        {"pattern": ["GCG", "CBC", "GCG"], "key": {
+          "G": ["eventyr:storm_glass", "eventyr:plasma_core"], "B": "backpack:deepsteel",
+          "C": ["eventyr:charged_lodestone", "eventyr:tempest_core", "minecraft:breeze_rod"]}},
+        {"pattern": ["NHN", "HBH", "NHN"], "key": {
+          "N": ["minecraft:netherite_scrap", "minecraft:ancient_debris"], "B": "backpack:deepsteel",
+          "H": ["eventyr:hellforged_ingot", "eventyr:forge_heart"]}},
+        {"pattern": ["MSM", "SBS", "MSM"], "key": {
+          "M": ["minecraft:magma_block", "minecraft:crying_obsidian", "minecraft:lava_bucket"], "B": "backpack:deepsteel",
+          "S": ["minecraft:ghast_tear", "eventyr:soul_ember", "eventyr:crimson_ichor"]}}
+      ]
+    },
+    {
+      "id": "starforged", "name": "Starforged Backpack", "slots": 135, "rarity": "mythic", "upgrade_slots": 5,
+      "description": "Folded starlight. Three pages of storage that weigh nothing at all.",
+      "recipes": [
+        {"pattern": ["CAC", "ABA", "CSC"], "key": {
+          "C": ["eventyr:celestial_ingot"], "A": ["eventyr:astral_dust"], "S": ["eventyr:star_fragment"], "B": "backpack:hellforged"}},
+        {"pattern": ["EVE", "VBV", "EVE"], "key": {
+          "E": ["eventyr:ender_alloy"], "B": "backpack:hellforged",
+          "V": ["eventyr:void_essence", "eventyr:voidfang", "eventyr:riftshell_fragment", "eventyr:void_heart", "eventyr:gravitic_coil"]}},
+        {"pattern": ["NIN", "IBI", "NIN"], "key": {
+          "N": ["minecraft:nether_star", "eventyr:star_fragment"], "I": ["minecraft:netherite_ingot"], "B": "backpack:hellforged"}},
+        {"pattern": ["CDC", "DBD", "CDC"], "key": {
+          "C": ["eventyr:celestial_ingot", "minecraft:netherite_ingot"], "B": "backpack:hellforged",
+          "D": ["minecraft:dragon_breath", "eventyr:void_heart", "eventyr:astral_dust"]}},
+        {"pattern": ["SES", "EBE", "SES"], "key": {
+          "S": ["eventyr:star_fragment", "minecraft:nether_star"], "B": "backpack:hellforged",
+          "E": ["minecraft:end_crystal", "eventyr:riftshell_fragment", "minecraft:shulker_shell", "eventyr:ender_alloy"]}}
+      ]
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "pickup", "name": "Pickup Upgrade", "rarity": "uncommon",
+      "description": "Items you pick up go straight into the backpack when it already holds that kind of item.",
+      "recipes": [
+        {"pattern": ["SIS", "IHI", "SIS"], "key": {
+          "S": ["minecraft:string", "minecraft:leather", "eventyr:hollow_silk"],
+          "I": ["minecraft:iron_ingot", "minecraft:copper_ingot", "eventyr:rustbound_cog"],
+          "H": ["minecraft:hopper"]}},
+        {"pattern": ["SDS", "IHI", "SDS"], "key": {
+          "S": ["minecraft:slime_ball", "eventyr:bog_heart", "minecraft:honeycomb"],
+          "D": ["minecraft:dropper", "minecraft:dispenser"],
+          "I": ["minecraft:iron_ingot", "minecraft:copper_ingot"],
+          "H": ["minecraft:hopper"]}},
+        {"pattern": ["PIP", "IHI", "PIP"], "key": {
+          "P": ["minecraft:paper", "minecraft:feather", "eventyr:gale_feather"],
+          "I": ["minecraft:iron_ingot", "minecraft:copper_ingot", "eventyr:scrap_circuit"],
+          "H": ["minecraft:hopper"]}}
+      ]
+    },
+    {
+      "id": "magnet", "name": "Magnet Upgrade", "rarity": "rare",
+      "description": "Pulls nearby dropped items to you. Sneak to pause it.",
+      "params": {"radius": 6, "max_items": 24},
+      "recipes": [
+        {"pattern": ["I I", "ILI", "RIR"], "key": {
+          "I": ["minecraft:iron_ingot", "minecraft:copper_ingot"],
+          "L": ["eventyr:raw_magnetite", "eventyr:charged_lodestone", "minecraft:lodestone"],
+          "R": ["minecraft:redstone", "minecraft:lapis_lazuli", "eventyr:blood_ruby"]}},
+        {"pattern": ["RIR", "ILI", "IRI"], "key": {
+          "I": ["minecraft:iron_ingot", "minecraft:copper_ingot"],
+          "L": ["eventyr:raw_magnetite", "eventyr:charged_lodestone", "minecraft:lodestone"],
+          "R": ["minecraft:redstone", "minecraft:lapis_lazuli", "eventyr:blood_ruby"]}},
+        {"pattern": ["EIE", "ILI", "EIE"], "key": {
+          "E": ["minecraft:ender_pearl", "minecraft:ender_eye", "eventyr:void_essence"],
+          "I": ["minecraft:iron_ingot", "minecraft:copper_ingot"],
+          "L": ["eventyr:raw_magnetite", "eventyr:charged_lodestone", "minecraft:lodestone"]}}
+      ]
+    },
+    {
+      "id": "feeding", "name": "Feeding Upgrade", "rarity": "uncommon",
+      "description": "Feeds you plain food from the backpack when you get hungry.",
+      "params": {"hunger_threshold": 14},
+      "recipes": [
+        {"pattern": ["SAS", "FLF", "SAS"], "key": {
+          "S": ["minecraft:string", "eventyr:hollow_silk"],
+          "A": ["minecraft:apple", "minecraft:golden_carrot", "minecraft:melon_slice"],
+          "F": ["minecraft:bread", "minecraft:cooked_beef", "minecraft:cooked_porkchop", "minecraft:baked_potato",
+                "minecraft:cooked_chicken", "minecraft:cooked_mutton", "minecraft:cooked_cod", "minecraft:cooked_salmon", "minecraft:cooked_rabbit"],
+          "L": ["minecraft:leather", "minecraft:rabbit_hide", "eventyr:frostbitten_pelt"]}},
+        {"pattern": ["FAF", "SLS", "FAF"], "key": {
+          "S": ["minecraft:string", "minecraft:vine"],
+          "A": ["minecraft:apple", "minecraft:carrot", "minecraft:potato", "minecraft:beetroot", "minecraft:sweet_berries"],
+          "F": ["minecraft:bread", "minecraft:cookie", "minecraft:baked_potato", "minecraft:dried_kelp"],
+          "L": ["minecraft:leather", "minecraft:rabbit_hide", "eventyr:scarab_carapace"]}},
+        {"pattern": ["FFF", "ALA", "SSS"], "key": {
+          "S": ["minecraft:string", "minecraft:wheat", "eventyr:hollow_silk"],
+          "A": ["minecraft:honey_bottle", "minecraft:golden_carrot", "minecraft:glow_berries"],
+          "F": ["minecraft:pumpkin_pie", "minecraft:cake", "minecraft:cookie", "minecraft:bread"],
+          "L": ["minecraft:leather", "minecraft:rabbit_hide", "eventyr:frostbitten_pelt"]}}
+      ]
+    },
+    {
+      "id": "void", "name": "Void Upgrade", "rarity": "rare",
+      "description": "Destroys picked-up items that match its filter (set the filter in the backpack settings).",
+      "recipes": [
+        {"pattern": ["OEO", "ELE", "OEO"], "key": {
+          "O": ["minecraft:obsidian", "minecraft:crying_obsidian"],
+          "E": ["minecraft:ender_pearl", "eventyr:shadow_wisp", "eventyr:void_essence"],
+          "L": ["minecraft:lava_bucket", "minecraft:ender_eye"]}},
+        {"pattern": ["OCO", "CLC", "OCO"], "key": {
+          "O": ["minecraft:obsidian", "minecraft:crying_obsidian"],
+          "C": ["minecraft:cactus", "minecraft:magma_block", "minecraft:fire_charge", "eventyr:infernal_cinder"],
+          "L": ["minecraft:lava_bucket", "minecraft:ender_eye", "eventyr:void_heart"]}},
+        {"pattern": ["SES", "ELE", "SES"], "key": {
+          "S": ["minecraft:sculk", "minecraft:sculk_vein", "eventyr:sculk_sinew", "minecraft:echo_shard"],
+          "E": ["minecraft:ender_pearl", "eventyr:shadow_wisp"],
+          "L": ["minecraft:lava_bucket", "minecraft:ender_eye"]}}
+      ]
+    },
+    {
+      "id": "restock", "name": "Restock Upgrade", "rarity": "rare",
+      "description": "When the last block, food or throwable in your hand is used up, the backpack refills the slot with the same kind.",
+      "recipes": [
+        {"pattern": ["IPI", "CHC", "IPI"], "key": {
+          "I": ["minecraft:iron_ingot", "minecraft:copper_ingot", "eventyr:rustbound_cog"],
+          "P": ["minecraft:piston", "minecraft:sticky_piston"],
+          "C": ["minecraft:chest", "minecraft:barrel"],
+          "H": ["minecraft:hopper"]}},
+        {"pattern": ["SPS", "HCH", "SPS"], "key": {
+          "S": ["minecraft:slime_ball", "eventyr:bog_heart", "minecraft:honeycomb"],
+          "P": ["minecraft:piston", "minecraft:sticky_piston"],
+          "H": ["minecraft:hopper", "minecraft:dropper"],
+          "C": ["minecraft:chest", "minecraft:barrel", "minecraft:ender_chest"]}},
+        {"pattern": ["RIR", "OCO", "RIR"], "key": {
+          "R": ["minecraft:redstone", "eventyr:blood_ruby", "eventyr:scrap_circuit"],
+          "I": ["minecraft:iron_ingot", "minecraft:copper_ingot"],
+          "O": ["minecraft:observer", "minecraft:repeater", "minecraft:comparator"],
+          "C": ["minecraft:chest", "minecraft:barrel"]}}
+      ]
+    }
+  ]
+}

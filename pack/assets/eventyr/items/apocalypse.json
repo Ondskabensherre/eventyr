@@ -1,0 +1,44 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:display_context",
+  "cases": [
+   {
+    "when": [
+     "gui",
+     "ground",
+     "fixed",
+     "on_shelf"
+    ],
+    "model": {
+     "type": "minecraft:select",
+     "property": "minecraft:context_dimension",
+     "cases": [
+      {
+       "when": "minecraft:the_nether",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/apocalypse_nether"
+       }
+      },
+      {
+       "when": "minecraft:the_end",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/apocalypse_end"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "eventyr:item/apocalypse"
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "eventyr:item/apocalypse_3d"
+  }
+ }
+}

@@ -1,0 +1,595 @@
+{
+ "providers": [
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": 7,
+   "chars": [
+    "\ue000"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": 5,
+   "chars": [
+    "\ue001"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": 3,
+   "chars": [
+    "\ue002"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": 1,
+   "chars": [
+    "\ue003"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -1,
+   "chars": [
+    "\ue004"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -3,
+   "chars": [
+    "\ue005"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -5,
+   "chars": [
+    "\ue006"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -7,
+   "chars": [
+    "\ue007"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -9,
+   "chars": [
+    "\ue008"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -11,
+   "chars": [
+    "\ue009"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -13,
+   "chars": [
+    "\ue00a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -15,
+   "chars": [
+    "\ue00b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -17,
+   "chars": [
+    "\ue00c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -19,
+   "chars": [
+    "\ue00d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -21,
+   "chars": [
+    "\ue00e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -23,
+   "chars": [
+    "\ue00f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -25,
+   "chars": [
+    "\ue010"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -27,
+   "chars": [
+    "\ue011"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -29,
+   "chars": [
+    "\ue012"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -31,
+   "chars": [
+    "\ue013"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -33,
+   "chars": [
+    "\ue014"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -35,
+   "chars": [
+    "\ue015"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -37,
+   "chars": [
+    "\ue016"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -39,
+   "chars": [
+    "\ue017"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -41,
+   "chars": [
+    "\ue018"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -43,
+   "chars": [
+    "\ue019"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -45,
+   "chars": [
+    "\ue01a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -47,
+   "chars": [
+    "\ue01b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -49,
+   "chars": [
+    "\ue01c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -51,
+   "chars": [
+    "\ue01d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -53,
+   "chars": [
+    "\ue01e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -55,
+   "chars": [
+    "\ue01f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -57,
+   "chars": [
+    "\ue020"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -59,
+   "chars": [
+    "\ue021"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -61,
+   "chars": [
+    "\ue022"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -63,
+   "chars": [
+    "\ue023"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -65,
+   "chars": [
+    "\ue024"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -67,
+   "chars": [
+    "\ue025"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -69,
+   "chars": [
+    "\ue026"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -71,
+   "chars": [
+    "\ue027"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -73,
+   "chars": [
+    "\ue028"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -75,
+   "chars": [
+    "\ue029"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -77,
+   "chars": [
+    "\ue02a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -79,
+   "chars": [
+    "\ue02b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -81,
+   "chars": [
+    "\ue02c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -83,
+   "chars": [
+    "\ue02d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -85,
+   "chars": [
+    "\ue02e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -87,
+   "chars": [
+    "\ue02f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -89,
+   "chars": [
+    "\ue030"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -91,
+   "chars": [
+    "\ue031"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -93,
+   "chars": [
+    "\ue032"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -95,
+   "chars": [
+    "\ue033"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -97,
+   "chars": [
+    "\ue034"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -99,
+   "chars": [
+    "\ue035"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -101,
+   "chars": [
+    "\ue036"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -103,
+   "chars": [
+    "\ue037"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -105,
+   "chars": [
+    "\ue038"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -107,
+   "chars": [
+    "\ue039"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -109,
+   "chars": [
+    "\ue03a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -111,
+   "chars": [
+    "\ue03b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -113,
+   "chars": [
+    "\ue03c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -115,
+   "chars": [
+    "\ue03d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -117,
+   "chars": [
+    "\ue03e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/pixel.png",
+   "height": 8,
+   "ascent": -119,
+   "chars": [
+    "\ue03f"
+   ]
+  },
+  {
+   "type": "space",
+   "advances": {
+    "\uf801": -1,
+    "\uf802": -2,
+    "\uf803": -4,
+    "\uf804": -8,
+    "\uf805": -16,
+    "\uf806": -32,
+    "\uf807": -64,
+    "\uf808": -128,
+    "\uf821": 1,
+    "\uf822": 2
+   }
+  }
+ ]
+}

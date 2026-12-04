@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "eventyr:copperweave"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "eventyr:copperweave"
+   }
+  ]
+ }
+}

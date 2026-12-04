@@ -1,0 +1,1093 @@
+[
+  {
+    "id": "rawhide",
+    "name": "Rawhide Forager",
+    "tier": 0,
+    "pieces": [
+      "rawhide_helmet",
+      "rawhide_chestplate",
+      "rawhide_leggings",
+      "rawhide_boots"
+    ],
+    "bonus_text": "Forager: +2 max health. Every kill mends 2 health.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "heal",
+          "trigger": "on_kill",
+          "cooldown": 40,
+          "params": {
+            "amount": 2
+          }
+        }
+      ],
+      "stats": {
+        "max_health": 2
+      }
+    }
+  },
+  {
+    "id": "copperweave",
+    "name": "Copperweave",
+    "tier": 1,
+    "pieces": [
+      "copperweave_helmet",
+      "copperweave_chestplate",
+      "copperweave_leggings",
+      "copperweave_boots"
+    ],
+    "bonus_text": "Static Charge: when struck, you discharge a lightning chain into up to 3 nearby foes (10s cooldown).",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "lightning_chain",
+          "trigger": "on_hurt",
+          "cooldown": 200,
+          "params": {
+            "targets": 3,
+            "damage": 4,
+            "range": 6
+          }
+        }
+      ],
+      "stats": {
+        "armor": 1
+      }
+    }
+  },
+  {
+    "id": "ironclad",
+    "name": "Ironclad Vanguard",
+    "tier": 2,
+    "pieces": [
+      "ironclad_helmet",
+      "ironclad_chestplate",
+      "ironclad_leggings",
+      "ironclad_boots"
+    ],
+    "bonus_text": "Bulwark: start sneaking to raise a 6-point barrier (20s cooldown). +2 armor.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "shield",
+          "trigger": "on_sneak",
+          "cooldown": 400,
+          "params": {
+            "absorption": 6,
+            "duration": 120
+          }
+        }
+      ],
+      "stats": {
+        "armor": 2
+      }
+    }
+  },
+  {
+    "id": "prismguard",
+    "name": "Prismguard",
+    "tier": 3,
+    "pieces": [
+      "prismguard_helmet",
+      "prismguard_chestplate",
+      "prismguard_leggings",
+      "prismguard_boots"
+    ],
+    "bonus_text": "Crystal Retort: taking damage fires 3 homing shards at nearby foes (6s cooldown). Permanent Haste.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "homing_missiles",
+          "trigger": "on_hurt",
+          "cooldown": 120,
+          "params": {
+            "count": 3,
+            "damage": 4,
+            "range": 16
+          }
+        },
+        {
+          "id": "effect",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "effect": "HASTE",
+            "amplifier": 0
+          }
+        }
+      ],
+      "stats": {}
+    }
+  },
+  {
+    "id": "lodestone_prospector",
+    "name": "Lodestone Prospector",
+    "tier": 3,
+    "pieces": [
+      "lodestone_prospector_helmet",
+      "lodestone_prospector_chestplate",
+      "lodestone_prospector_leggings",
+      "lodestone_prospector_boots"
+    ],
+    "bonus_text": "Lodestone Vacuum: dropped items and experience within 10 blocks stream toward you. Permanent Haste, +5% speed.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "magnet",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "radius": 10,
+            "targets": "items",
+            "strength": 0.4
+          }
+        },
+        {
+          "id": "magnet",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "radius": 10,
+            "targets": "xp",
+            "strength": 0.4
+          }
+        },
+        {
+          "id": "effect",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "effect": "HASTE",
+            "amplifier": 0
+          }
+        }
+      ],
+      "stats": {
+        "move_speed": 0.05
+      }
+    }
+  },
+  {
+    "id": "hushsteel",
+    "name": "Hushsteel Delver",
+    "tier": 4,
+    "pieces": [
+      "hushsteel_helmet",
+      "hushsteel_chestplate",
+      "hushsteel_leggings",
+      "hushsteel_boots"
+    ],
+    "bonus_text": "Silent Hunter: see in the dark. Start sneaking to vanish for 5s (30s cooldown). +10% damage.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "effect",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "effect": "NIGHT_VISION",
+            "amplifier": 0
+          }
+        },
+        {
+          "id": "invisibility",
+          "trigger": "on_sneak",
+          "cooldown": 600,
+          "params": {
+            "duration": 100
+          }
+        }
+      ],
+      "stats": {
+        "damage_bonus": 0.1
+      }
+    }
+  },
+  {
+    "id": "hellforged",
+    "name": "Hellforged",
+    "tier": 5,
+    "pieces": [
+      "hellforged_helmet",
+      "hellforged_chestplate",
+      "hellforged_leggings",
+      "hellforged_boots"
+    ],
+    "bonus_text": "Living Forge: immune to fire, every hit ignites, and being struck erupts a ring of flame (15s cooldown).",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "effect",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "effect": "FIRE_RESISTANCE",
+            "amplifier": 0
+          }
+        },
+        {
+          "id": "ignite",
+          "trigger": "on_hit",
+          "cooldown": 0,
+          "params": {
+            "seconds": 3
+          }
+        },
+        {
+          "id": "fire_ring",
+          "trigger": "on_hurt",
+          "cooldown": 300,
+          "params": {
+            "radius": 4,
+            "damage": 4,
+            "seconds": 3
+          }
+        }
+      ],
+      "stats": {}
+    }
+  },
+  {
+    "id": "polarity_bulwark",
+    "name": "Polarity Bulwark",
+    "tier": 5,
+    "pieces": [
+      "polarity_bulwark_helmet",
+      "polarity_bulwark_chestplate",
+      "polarity_bulwark_leggings",
+      "polarity_bulwark_boots"
+    ],
+    "bonus_text": "Magnetic Taunt: start sneaking to drag every mob within 10 blocks onto you for 3s (20s cooldown). Incoming projectiles are deflected back when you are hit (8s cooldown). Reflect 20% of melee damage. +8 max health, +4 armor.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "magnet",
+          "trigger": "on_sneak",
+          "cooldown": 400,
+          "params": {
+            "radius": 10,
+            "targets": "mobs",
+            "strength": 0.5,
+            "duration": 60
+          }
+        },
+        {
+          "id": "repel",
+          "trigger": "on_hurt",
+          "cooldown": 160,
+          "params": {
+            "radius": 5,
+            "strength": 1.2,
+            "targets": "projectiles"
+          }
+        },
+        {
+          "id": "thorns",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "percent": 0.2
+          }
+        }
+      ],
+      "stats": {
+        "max_health": 8,
+        "armor": 4
+      }
+    }
+  },
+  {
+    "id": "abyssal",
+    "name": "Abyssal Tide",
+    "tier": 6,
+    "pieces": [
+      "abyssal_helmet",
+      "abyssal_chestplate",
+      "abyssal_leggings",
+      "abyssal_boots"
+    ],
+    "bonus_text": "Pressure of the Deep: breathe and swim freely. Double-tap sneak to open a whirlpool that drags foes in (20s cooldown). +4 max health.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "effect",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "effect": "WATER_BREATHING",
+            "amplifier": 0
+          }
+        },
+        {
+          "id": "effect",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "effect": "DOLPHINS_GRACE",
+            "amplifier": 0
+          }
+        },
+        {
+          "id": "vortex",
+          "trigger": "on_sneak",
+          "cooldown": 400,
+          "params": {
+            "radius": 6,
+            "strength": 0.6,
+            "duration": 40
+          }
+        }
+      ],
+      "stats": {
+        "max_health": 4
+      }
+    }
+  },
+  {
+    "id": "voidplate",
+    "name": "Voidplate Skywalker",
+    "tier": 7,
+    "pieces": [
+      "voidplate_helmet",
+      "voidplate_chestplate",
+      "voidplate_leggings",
+      "voidplate_boots"
+    ],
+    "bonus_text": "Skywalker: double-tap jump to fly for up to 6s (recharges on the ground). Double-tap sneak to blink 10 blocks (6s cooldown). +5% speed.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "flight",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "energy_seconds": 6,
+            "recharge_seconds": 14
+          }
+        },
+        {
+          "id": "blink",
+          "trigger": "on_sneak",
+          "cooldown": 120,
+          "params": {
+            "distance": 10
+          }
+        }
+      ],
+      "stats": {
+        "move_speed": 0.05
+      }
+    }
+  },
+  {
+    "id": "starforged",
+    "name": "Starforged Ascendant",
+    "tier": 8,
+    "pieces": [
+      "starforged_helmet",
+      "starforged_chestplate",
+      "starforged_leggings",
+      "starforged_boots"
+    ],
+    "bonus_text": "Ascendant: double-tap jump to fly for up to 12s. Kills restore 4 health. Heavy blows raise a 10-point holy barrier (30s cooldown). +20% damage, +10 max health.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "flight",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "energy_seconds": 12,
+            "recharge_seconds": 10
+          }
+        },
+        {
+          "id": "heal",
+          "trigger": "on_kill",
+          "cooldown": 20,
+          "params": {
+            "amount": 4
+          }
+        },
+        {
+          "id": "shield",
+          "trigger": "on_hurt",
+          "cooldown": 600,
+          "params": {
+            "absorption": 10,
+            "duration": 160
+          }
+        }
+      ],
+      "stats": {
+        "damage_bonus": 0.2,
+        "max_health": 10
+      }
+    }
+  },
+  {
+    "id": "briarthorn",
+    "name": "Briarthorn",
+    "tier": 1,
+    "pieces": [
+      "briarthorn_helmet",
+      "briarthorn_chestplate",
+      "briarthorn_leggings",
+      "briarthorn_boots"
+    ],
+    "bonus_text": "Thornhide: reflect 30% of melee damage. Kills leave a lingering poison cloud.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "thorns",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "percent": 0.3
+          }
+        },
+        {
+          "id": "poison_cloud",
+          "trigger": "on_kill",
+          "cooldown": 100,
+          "params": {
+            "radius": 3,
+            "duration": 60
+          }
+        }
+      ],
+      "stats": {}
+    }
+  },
+  {
+    "id": "rimeguard",
+    "name": "Rimeguard",
+    "tier": 4,
+    "pieces": [
+      "rimeguard_helmet",
+      "rimeguard_chestplate",
+      "rimeguard_leggings",
+      "rimeguard_boots"
+    ],
+    "bonus_text": "Heart of Winter: being struck releases a freezing nova (12s cooldown). Your hits freeze. +2 armor.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "frost_nova",
+          "trigger": "on_hurt",
+          "cooldown": 240,
+          "params": {
+            "radius": 5,
+            "damage": 5,
+            "freeze": 60
+          }
+        },
+        {
+          "id": "freeze",
+          "trigger": "on_hit",
+          "cooldown": 0,
+          "params": {
+            "ticks": 20
+          }
+        }
+      ],
+      "stats": {
+        "armor": 2
+      }
+    }
+  },
+  {
+    "id": "bloodbound",
+    "name": "Bloodbound",
+    "tier": 4,
+    "pieces": [
+      "bloodbound_helmet",
+      "bloodbound_chestplate",
+      "bloodbound_leggings",
+      "bloodbound_boots"
+    ],
+    "bonus_text": "Blood Pact: 10% lifesteal on hits. Kills detonate a blood nova that heals you (10s cooldown). +6 max health.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "lifesteal",
+          "trigger": "on_hit",
+          "cooldown": 0,
+          "params": {
+            "percent": 0.1
+          }
+        },
+        {
+          "id": "blood_nova",
+          "trigger": "on_kill",
+          "cooldown": 200,
+          "params": {
+            "radius": 4,
+            "damage": 6,
+            "heal_percent": 0.2
+          }
+        }
+      ],
+      "stats": {
+        "max_health": 6
+      }
+    }
+  },
+  {
+    "id": "stormcaller",
+    "name": "Stormcaller",
+    "tier": 6,
+    "pieces": [
+      "stormcaller_helmet",
+      "stormcaller_chestplate",
+      "stormcaller_leggings",
+      "stormcaller_boots"
+    ],
+    "bonus_text": "Thunderborne: hits arc lightning, double jump, and starting to sneak calls a lightning chain around you (15s cooldown). +10% attack speed.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "chain",
+          "trigger": "on_hit",
+          "cooldown": 0,
+          "params": {
+            "targets": 2,
+            "damage": 4,
+            "range": 5
+          }
+        },
+        {
+          "id": "double_jump",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "power": 0.9
+          }
+        },
+        {
+          "id": "lightning_chain",
+          "trigger": "on_sneak",
+          "cooldown": 300,
+          "params": {
+            "targets": 4,
+            "damage": 8,
+            "range": 8
+          }
+        }
+      ],
+      "stats": {
+        "attack_speed_bonus": 0.1
+      }
+    }
+  },
+  {
+    "id": "voidscale",
+    "name": "Voidscale",
+    "tier": 8,
+    "pieces": [
+      "voidscale_helmet",
+      "voidscale_chestplate",
+      "voidscale_leggings",
+      "voidscale_boots"
+    ],
+    "bonus_text": "Serpent's Aegis: glide while sneaking in the air. Surviving a hit below half health raises a shield absorbing the next 8 health (20s cooldown). +15% damage, +10% speed.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "glide",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {}
+        }
+      ],
+      "stats": {
+        "damage_bonus": 0.15,
+        "move_speed": 0.1
+      }
+    }
+  },
+  {
+    "id": "servoframe",
+    "name": "Servoframe Rig",
+    "tier": 4,
+    "pieces": [
+      "servoframe_helmet",
+      "servoframe_chestplate",
+      "servoframe_leggings",
+      "servoframe_boots"
+    ],
+    "bonus_text": "Servo Assist: +10% speed and attack speed. Start sneaking to fire a shoulder rocket (8s cooldown).",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "fireball",
+          "trigger": "on_sneak",
+          "cooldown": 160,
+          "params": {
+            "damage": 8,
+            "power": 1.0,
+            "fire": false
+          }
+        }
+      ],
+      "stats": {
+        "move_speed": 0.1,
+        "attack_speed_bonus": 0.1
+      }
+    }
+  },
+  {
+    "id": "vanguard_exosuit",
+    "name": "Vanguard Exo-Suit",
+    "tier": 7,
+    "pieces": [
+      "vanguard_exosuit_helmet",
+      "vanguard_exosuit_chestplate",
+      "vanguard_exosuit_leggings",
+      "vanguard_exosuit_boots"
+    ],
+    "bonus_text": "Jetpack: double-tap jump to fly for up to 10s; fuel recharges fast on the ground. Heavy hits trigger an 8-point energy shield (20s cooldown). HUD night vision.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "flight",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "energy_seconds": 10,
+            "recharge_seconds": 8
+          }
+        },
+        {
+          "id": "shield",
+          "trigger": "on_hurt",
+          "cooldown": 400,
+          "params": {
+            "absorption": 8,
+            "duration": 160
+          }
+        },
+        {
+          "id": "effect",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "effect": "NIGHT_VISION",
+            "amplifier": 0
+          }
+        }
+      ],
+      "stats": {
+        "armor": 2
+      }
+    }
+  },
+  {
+    "id": "deepwater_hunter",
+    "name": "Deepwater Hunter",
+    "tier": 6,
+    "pieces": [
+      "deepwater_hunter_helmet",
+      "deepwater_hunter_chestplate",
+      "deepwater_hunter_leggings",
+      "deepwater_hunter_boots"
+    ],
+    "bonus_text": "Hunter of the Deep: breathe underwater, swim like a dolphin, and your hits make enemies bleed.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "effect",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "effect": "WATER_BREATHING",
+            "amplifier": 0
+          }
+        },
+        {
+          "id": "effect",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "effect": "DOLPHINS_GRACE",
+            "amplifier": 0
+          }
+        },
+        {
+          "id": "bleed",
+          "trigger": "on_hit",
+          "cooldown": 40,
+          "params": {
+            "damage": 1,
+            "seconds": 4
+          }
+        }
+      ],
+      "stats": {
+        "damage_bonus": 0.08
+      }
+    }
+  },
+  {
+    "id": "wildstalker",
+    "name": "Wildstalker",
+    "tier": 3,
+    "pieces": [
+      "wildstalker_helmet",
+      "wildstalker_chestplate",
+      "wildstalker_leggings",
+      "wildstalker_boots"
+    ],
+    "bonus_text": "Beast Sense: you move faster, and every kill heals you a little.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "effect",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "effect": "SPEED",
+            "amplifier": 0
+          }
+        },
+        {
+          "id": "heal",
+          "trigger": "on_kill",
+          "cooldown": 100,
+          "params": {
+            "amount": 4
+          }
+        }
+      ],
+      "stats": {
+        "max_health": 2
+      }
+    }
+  },
+  {
+    "id": "krakenhide",
+    "name": "Krakenhide",
+    "tier": 6,
+    "pieces": [
+      "krakenhide_helmet",
+      "krakenhide_chestplate",
+      "krakenhide_leggings",
+      "krakenhide_boots"
+    ],
+    "bonus_text": "Black Tide: when something hurts you, you squirt a cloud of ink that blinds it (15 s cooldown). +4 max health, +8% damage.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "b2_ink_cloud",
+          "trigger": "on_hurt",
+          "cooldown": 300,
+          "params": {
+            "radius": 5,
+            "duration": 60
+          }
+        }
+      ],
+      "stats": {
+        "max_health": 4,
+        "damage_bonus": 0.08
+      }
+    }
+  },
+  {
+    "id": "ashveil",
+    "name": "Ashveil",
+    "tier": 5,
+    "pieces": [
+      "ashveil_helmet",
+      "ashveil_chestplate",
+      "ashveil_leggings",
+      "ashveil_boots"
+    ],
+    "bonus_text": "Ashwalker: fire resistance, Speed I, and a four-health shield when hurt (15s cooldown). 19 armor / 12 toughness: an exploration sidegrade, not stronger plate.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "effect",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "effect": "FIRE_RESISTANCE",
+            "amplifier": 0
+          }
+        },
+        {
+          "id": "effect",
+          "trigger": "passive",
+          "cooldown": 0,
+          "params": {
+            "effect": "SPEED",
+            "amplifier": 0
+          }
+        },
+        {
+          "id": "shield",
+          "trigger": "on_hurt",
+          "cooldown": 300,
+          "params": {
+            "absorption": 4,
+            "duration": 60
+          }
+        }
+      ],
+      "stats": {}
+    }
+  },
+  {
+    "id": "reedwarden",
+    "name": "Reedwarden",
+    "tier": 2,
+    "pieces": [
+      "reedwarden_helmet",
+      "reedwarden_chestplate",
+      "reedwarden_leggings",
+      "reedwarden_boots"
+    ],
+    "bonus_text": "Reed Shelter: +2 max health. Bronze reed ribs over dark green mail.",
+    "bonus": {
+      "abilities": [],
+      "stats": {
+        "max_health": 2
+      }
+    }
+  },
+  {
+    "id": "geodebound",
+    "name": "Geodebound",
+    "tier": 4,
+    "pieces": [
+      "geodebound_helmet",
+      "geodebound_chestplate",
+      "geodebound_leggings",
+      "geodebound_boots"
+    ],
+    "bonus_text": "Crystal Footing: +2 max health. Ivory plates with violet crystal seams.",
+    "bonus": {
+      "abilities": [],
+      "stats": {
+        "max_health": 2
+      }
+    }
+  },
+  {
+    "id": "duskweave",
+    "name": "Duskweave",
+    "tier": 7,
+    "pieces": [
+      "duskweave_helmet",
+      "duskweave_chestplate",
+      "duskweave_leggings",
+      "duskweave_boots"
+    ],
+    "bonus_text": "Horizon Step: +3% movement speed. Black-violet scale cloth edged in pale endstone.",
+    "bonus": {
+      "abilities": [],
+      "stats": {
+        "move_speed": 0.03
+      }
+    }
+  },
+  {
+    "id": "hive_crown",
+    "name": "Hive Crown",
+    "tier": 8,
+    "pieces": [
+      "hive_crown_helmet",
+      "hive_crown_chestplate",
+      "hive_crown_leggings",
+      "hive_crown_boots"
+    ],
+    "bonus_text": "Steady Formation: +2 maximum health.",
+    "bonus": {
+      "stats": {
+        "max_health": 2
+      },
+      "abilities": []
+    }
+  },
+  {
+    "id": "hiveguard",
+    "name": "Hiveguard",
+    "tier": 7,
+    "pieces": [
+      "hiveguard_helmet",
+      "hiveguard_chestplate",
+      "hiveguard_leggings",
+      "hiveguard_boots"
+    ],
+    "bonus_text": "Steady Formation: +2 maximum health.",
+    "bonus": {
+      "stats": {
+        "max_health": 2
+      },
+      "abilities": []
+    }
+  },
+  {
+    "id": "ossuary",
+    "name": "Ossuary",
+    "tier": 7,
+    "pieces": [
+      "ossuary_helmet",
+      "ossuary_chestplate",
+      "ossuary_leggings",
+      "ossuary_boots"
+    ],
+    "bonus_text": "Steady Formation: +2 maximum health.",
+    "bonus": {
+      "stats": {
+        "max_health": 2
+      },
+      "abilities": []
+    }
+  },
+  {
+    "id": "galehunter",
+    "name": "Galehunter",
+    "tier": 7,
+    "pieces": [
+      "galehunter_helmet",
+      "galehunter_chestplate",
+      "galehunter_leggings",
+      "galehunter_boots"
+    ],
+    "bonus_text": "Steady Formation: +2 maximum health.",
+    "bonus": {
+      "stats": {
+        "max_health": 2
+      },
+      "abilities": []
+    }
+  },
+  {
+    "id": "horizon_anchor",
+    "name": "Horizon's Anchor",
+    "tier": 8,
+    "pieces": [
+      "horizon_helmet",
+      "horizon_chestplate",
+      "horizon_leggings",
+      "horizon_boots"
+    ],
+    "bonus_text": "Horizon Brace: sneaking into a hit catches 12 damage, once every 16 seconds (4 in duels/practice). +5% movement speed. 42 armor, 52 toughness, +18 HP and 38% Ward. No teleport.",
+    "bonus": {
+      "stats": {
+        "move_speed": 0.05
+      },
+      "abilities": []
+    }
+  },
+  {
+    "id": "gladiator",
+    "name": "Gladiator",
+    "tier": 7,
+    "pieces": [
+      "gladiator_helmet",
+      "gladiator_chestplate",
+      "gladiator_leggings",
+      "gladiator_boots"
+    ],
+    "bonus_text": "Crowd's Champion: kills restore 3 health. A heavy blow raises an 8-point barrier (30s cooldown). +12% damage, +6 max health. Bought only with Laurel Tokens.",
+    "bonus": {
+      "abilities": [
+        {
+          "id": "heal",
+          "trigger": "on_kill",
+          "cooldown": 30,
+          "params": {
+            "amount": 3
+          }
+        },
+        {
+          "id": "shield",
+          "trigger": "on_hurt",
+          "cooldown": 600,
+          "params": {
+            "absorption": 8,
+            "duration": 120
+          }
+        }
+      ],
+      "stats": {
+        "damage_bonus": 0.12,
+        "max_health": 6
+      }
+    }
+  },
+  {
+    "id": "bronze_bough",
+    "name": "Bronze Bough",
+    "tier": 4,
+    "pieces": [
+      "bronze_bough_helmet",
+      "bronze_bough_chestplate",
+      "bronze_bough_leggings",
+      "bronze_bough_boots"
+    ],
+    "bonus_text": "Processional: +4 max health and +4% movement.",
+    "bonus": {
+      "stats": {
+        "max_health": 4,
+        "move_speed": 0.04
+      }
+    }
+  },
+  {
+    "id": "kilnplate",
+    "name": "Kilnplate",
+    "tier": 7,
+    "pieces": [
+      "kilnplate_helmet",
+      "kilnplate_chestplate",
+      "kilnplate_leggings",
+      "kilnplate_boots"
+    ],
+    "bonus_text": "Dockhand: +4 max health and +6% damage.",
+    "bonus": {
+      "stats": {
+        "max_health": 4,
+        "damage_bonus": 0.06
+      }
+    }
+  },
+  {
+    "id": "hushscript",
+    "name": "Hushscript",
+    "tier": 8,
+    "pieces": [
+      "hushscript_helmet",
+      "hushscript_chestplate",
+      "hushscript_leggings",
+      "hushscript_boots"
+    ],
+    "bonus_text": "Quiet Margin: +4 max health and +5% movement.",
+    "bonus": {
+      "stats": {
+        "max_health": 4,
+        "move_speed": 0.05
+      }
+    }
+  },
+  {
+    "id": "hydrascale",
+    "name": "Hydrascale Covenant",
+    "tier": 8,
+    "pieces": [
+      "hydrascale_helmet",
+      "hydrascale_chestplate",
+      "hydrascale_leggings",
+      "hydrascale_boots"
+    ],
+    "bonus_text": "Threefold Covenant: full T8 set reduces Pantheon god damage by 12%. +4 max health. Upgrade pieces at the Armor Forge for T9 god attunement.",
+    "bonus": {
+      "abilities": [],
+      "stats": {
+        "max_health": 4
+      }
+    }
+  }
+]

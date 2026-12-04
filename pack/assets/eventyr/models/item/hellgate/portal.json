@@ -1,0 +1,40 @@
+{
+ "textures": {
+  "0": "eventyr:item/hellgate/portal",
+  "particle": "eventyr:item/hellgate/portal"
+ },
+ "elements": [
+  {
+   "from": [
+    -2,
+    -11,
+    7.9
+   ],
+   "to": [
+    18,
+    27,
+    8.1
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

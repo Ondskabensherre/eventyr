@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "eventyr:hydrascale"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "eventyr:hydrascale"
+      }
+    ]
+  }
+}

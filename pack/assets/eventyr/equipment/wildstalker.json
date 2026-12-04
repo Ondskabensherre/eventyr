@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "eventyr:wildstalker"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "eventyr:wildstalker"
+   }
+  ]
+ }
+}

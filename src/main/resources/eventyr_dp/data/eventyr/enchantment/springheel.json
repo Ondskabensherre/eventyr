@@ -1,0 +1,46 @@
+{
+  "description": {
+    "text": "Springheel",
+    "color": "#B9A7FF"
+  },
+  "supported_items": "#eventyr:enchantable/boots",
+  "weight": 5,
+  "max_level": 3,
+  "min_cost": {
+    "base": 5,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 35,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "feet"
+  ],
+  "primary_items": "#eventyr:enchantable/boots",
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "id": "eventyr:enchantment.springheel",
+        "attribute": "minecraft:jump_strength",
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 0.05,
+          "per_level_above_first": 0.05
+        },
+        "operation": "add_value"
+      },
+      {
+        "id": "eventyr:enchantment.springheel",
+        "attribute": "minecraft:safe_fall_distance",
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 1.5,
+          "per_level_above_first": 1.5
+        },
+        "operation": "add_value"
+      }
+    ]
+  }
+}

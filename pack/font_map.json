@@ -1,0 +1,74 @@
+{
+ "pixel": {
+  "font": "eventyr:pixel",
+  "row_glyphs": {
+   "first": "U+E000",
+   "last": "U+E03F",
+   "count": 64,
+   "meaning": "glyph U+E000+r is a 2x2 white square whose top edge is 2*r px below the line top (ascent 7-2r, height 8)",
+   "advance": 3
+  },
+  "spaces": {
+   "U+F801": -1,
+   "U+F802": -2,
+   "U+F803": -4,
+   "U+F804": -8,
+   "U+F805": -16,
+   "U+F806": -32,
+   "U+F807": -64,
+   "U+F808": -128,
+   "U+F821": 1,
+   "U+F822": 2
+  },
+  "note": "a bitmap glyph advances width+1 = 3 px; follow every cell with U+F801 (-1) to get a 2 px cell pitch"
+ },
+ "hud": {
+  "font": "eventyr:hud",
+  "reticle": {
+   "codepoint": "U+E200",
+   "texture": "192x192",
+   "height": 32,
+   "ascent": 13,
+   "use": "Title.title(Component.text(U+E200).font(eventyr:hud), ...): 128x128 gui px (title scale 4), centred on screen"
+  },
+  "glyphs": {
+   "ult_empty": "U+E201",
+   "ult_full": "U+E202",
+   "flight_empty": "U+E203",
+   "flight_full": "U+E204",
+   "heart": "U+E205",
+   "skull": "U+E206",
+   "sun": "U+E207",
+   "snowflake": "U+E208",
+   "star": "U+E209",
+   "clock": "U+E20A",
+   "flame": "U+E20B",
+   "bolt": "U+E20C",
+   "droplet": "U+E20D",
+   "leaf": "U+E20E",
+   "shield": "U+E20F",
+   "sword": "U+E210",
+   "eye": "U+E211",
+   "cross": "U+E212",
+   "moon": "U+E213",
+   "arrow_up": "U+E214",
+   "coin": "U+E215",
+   "key": "U+E216",
+   "boot": "U+E217",
+   "gem": "U+E218"
+  },
+  "spaces": {
+   "U+F801": -1,
+   "U+F802": -2,
+   "U+F803": -4,
+   "U+F804": -8,
+   "U+F805": -16,
+   "U+F806": -32,
+   "U+F807": -64,
+   "U+F808": -128,
+   "U+F821": 1,
+   "U+F822": 2
+  },
+  "note": "all 8x8 glyph cells use ascent 7 (sit on the text baseline); segment glyphs are 5 px wide (advance 6)"
+ }
+}

@@ -1,0 +1,1 @@
+{"id":"nuke96_cloud_ash","scale":1,"height":1,"conventions":"tasks/rig_format.md (model space = entity space: front = +Z south, left = +X east)","bones":[{"name":"body","parent":null,"pivot":[0.0,0.0,0.0],"model":"eventyr:rig_nuke96_cloud_ash_body"}],"animations":{}}

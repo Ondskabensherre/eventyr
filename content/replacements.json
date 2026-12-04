@@ -1,0 +1,688 @@
+[
+  {
+    "source": "minecraft:vindicator",
+    "replaces": "Iron axe drops (raids, mansions, raid farms)",
+    "gives": [
+      {
+        "item": "eventyr:copper_hatchet",
+        "chance": 0.06,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:iron_battleaxe",
+        "chance": 0.015,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:raw_magnetite",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Raid farms keep a gear trickle; magnetite makes them useful for the lodestone line."
+  },
+  {
+    "source": "minecraft:pillager",
+    "replaces": "Crossbow drops (raids, outposts, raid farms)",
+    "gives": [
+      {
+        "item": "eventyr:copper_crossbow",
+        "chance": 0.06,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:iron_arbalest",
+        "chance": 0.01,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:scrap_circuit",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Low chances because raid farms kill thousands of pillagers."
+  },
+  {
+    "source": "minecraft:skeleton",
+    "replaces": "Bow drops and spawned armor/bows",
+    "gives": [
+      {
+        "item": "eventyr:hunting_bow",
+        "chance": 0.04,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:copper_longbow",
+        "chance": 0.01,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Also covers skeleton horsemen from skeleton traps."
+  },
+  {
+    "source": "minecraft:stray",
+    "replaces": "Bow drops",
+    "gives": [
+      {
+        "item": "eventyr:hunting_bow",
+        "chance": 0.04,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:frostbitten_pelt",
+        "chance": 0.08,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Snowy biomes."
+  },
+  {
+    "source": "minecraft:bogged",
+    "replaces": "Bow drops",
+    "gives": [
+      {
+        "item": "eventyr:hunting_bow",
+        "chance": 0.04,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:bog_heart",
+        "chance": 0.06,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Swamps and trial chambers."
+  },
+  {
+    "source": "minecraft:drowned",
+    "replaces": "Trident drops (drowned farms)",
+    "gives": [
+      {
+        "item": "eventyr:copper_spear",
+        "chance": 0.04,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:brinewretch_harpoon",
+        "chance": 0.006,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:abyssal_pearl",
+        "chance": 0.004,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Rare harpoon keeps drowned farms worthwhile; abyssal pearl is a deliberate very-rare early taste of tier 6."
+  },
+  {
+    "source": "minecraft:wither_skeleton",
+    "replaces": "Stone sword drops",
+    "gives": [
+      {
+        "item": "eventyr:stone_cleaver",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:infernal_cinder",
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Wither skeleton farms produce cinders for the infernal tier."
+  },
+  {
+    "source": "minecraft:piglin",
+    "replaces": "Crossbow and golden sword drops",
+    "gives": [
+      {
+        "item": "eventyr:copper_crossbow",
+        "chance": 0.04,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:infernal_cinder",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Bastions and nether wastes."
+  },
+  {
+    "source": "minecraft:piglin_brute",
+    "replaces": "Golden axe drops",
+    "gives": [
+      {
+        "item": "eventyr:hellforged_ingot",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Brutes do not respawn, so a generous chance."
+  },
+  {
+    "source": "minecraft:zombified_piglin",
+    "replaces": "Golden sword drops (gold farms)",
+    "gives": [
+      {
+        "item": "eventyr:infernal_cinder",
+        "chance": 0.02,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Gold farms are huge; keep the chance tiny."
+  },
+  {
+    "source": "minecraft:zombie",
+    "replaces": "Iron sword/shovel and armor drops",
+    "gives": [
+      {
+        "item": "eventyr:flint_knife",
+        "chance": 0.01,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:rustbound_cog",
+        "chance": 0.02,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Also husks and zombie villagers via the same rule."
+  },
+  {
+    "source": "minecraft:husk",
+    "replaces": "Iron sword/shovel and armor drops",
+    "gives": [
+      {
+        "item": "eventyr:scarab_carapace",
+        "chance": 0.04,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Deserts."
+  },
+  {
+    "source": "minecraft:guardian",
+    "replaces": "Nothing directly (guardian farms) - fishing-loot share of their drops shifts",
+    "gives": [
+      {
+        "item": "eventyr:drowned_scale",
+        "chance": 0.01,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Keeps guardian farms relevant for the abyssal tier without trivialising it."
+  },
+  {
+    "source": "fishing",
+    "replaces": "Enchanted bows and leather boots in fishing treasure/junk",
+    "gives": [
+      {
+        "item": "eventyr:copper_longbow",
+        "chance": 0.008,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:linen_bandage",
+        "chance": 0.01,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:abyssal_pearl",
+        "chance": 0.002,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Chances are per catch, roughly matching the removed entries."
+  },
+  {
+    "source": "minecraft:gameplay/piglin_bartering",
+    "replaces": "Soul Speed iron boots",
+    "gives": [
+      {
+        "item": "eventyr:infernal_cinder",
+        "chance": 0.02,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Bartering keeps its gamble."
+  },
+  {
+    "source": "minecraft:gameplay/hero_of_the_village/armorer_gift",
+    "replaces": "Chainmail/iron armor gifts",
+    "gives": [
+      {
+        "item": "eventyr:copperweave_helmet",
+        "chance": 0.25,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:copperweave_boots",
+        "chance": 0.25,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ironclad_helmet",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Hero of the Village."
+  },
+  {
+    "source": "minecraft:gameplay/hero_of_the_village/weaponsmith_gift",
+    "replaces": "Axe/sword gifts",
+    "gives": [
+      {
+        "item": "eventyr:copper_gladius",
+        "chance": 0.4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:iron_longsword",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Hero of the Village."
+  },
+  {
+    "source": "minecraft:gameplay/hero_of_the_village/toolsmith_gift",
+    "replaces": "Tool gifts",
+    "gives": [
+      {
+        "item": "eventyr:copper_pickaxe",
+        "chance": 0.4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:iron_pickaxe",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Hero of the Village."
+  },
+  {
+    "source": "villager:armorer",
+    "replaces": "All armor trades (chainmail, iron, diamond)",
+    "gives": [
+      {
+        "item": "eventyr:copperweave_helmet",
+        "chance": 0.2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:copperweave_chestplate",
+        "chance": 0.2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ironclad_leggings",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ironclad_boots",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:prismguard_helmet",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Trade-slot weights. Novice-apprentice get copperweave, journeyman-expert ironclad, master a prismguard piece. Emerald prices scale with tier."
+  },
+  {
+    "source": "villager:weaponsmith",
+    "replaces": "Sword and axe trades",
+    "gives": [
+      {
+        "item": "eventyr:copper_gladius",
+        "chance": 0.3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:copper_hatchet",
+        "chance": 0.2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:iron_longsword",
+        "chance": 0.2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:iron_battleaxe",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:amethyst_edge",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Tier 1-3 weapons by villager level."
+  },
+  {
+    "source": "villager:toolsmith",
+    "replaces": "Tool trades",
+    "gives": [
+      {
+        "item": "eventyr:copper_pickaxe",
+        "chance": 0.25,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:copper_woodaxe",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:iron_pickaxe",
+        "chance": 0.2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:iron_shovel",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:amethyst_pickaxe",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Tier 1-3 tools by villager level."
+  },
+  {
+    "source": "villager:fletcher",
+    "replaces": "Bow and crossbow trades",
+    "gives": [
+      {
+        "item": "eventyr:hunting_bow",
+        "chance": 0.3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:copper_longbow",
+        "chance": 0.25,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:copper_crossbow",
+        "chance": 0.2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:iron_recurve",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Arrow trades are unchanged."
+  },
+  {
+    "source": "villager:leatherworker",
+    "replaces": "Leather armor trades",
+    "gives": [
+      {
+        "item": "eventyr:rawhide_helmet",
+        "chance": 0.25,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:rawhide_chestplate",
+        "chance": 0.25,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:rawhide_leggings",
+        "chance": 0.25,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:rawhide_boots",
+        "chance": 0.25,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Rawhide set."
+  },
+  {
+    "source": "minecraft:chests/end_city_treasure",
+    "replaces": "Enchanted diamond/iron gear",
+    "gives": [
+      {
+        "item": "eventyr:voidsteel_blade",
+        "chance": 0.08,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidplate_helmet",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidsteel_pickaxe",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "On top of inject_end_city."
+  },
+  {
+    "source": "minecraft:chests/bastion_treasure",
+    "replaces": "Netherite/diamond gear and crossbows",
+    "gives": [
+      {
+        "item": "eventyr:hellforged_blade",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hellforged_chestplate",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hellbolt_arbalest",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "On top of inject_nether."
+  },
+  {
+    "source": "minecraft:chests/woodland_mansion",
+    "replaces": "Diamond chestplate/hoe, chainmail",
+    "gives": [
+      {
+        "item": "eventyr:prismguard_chestplate",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:amethyst_hoe",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:iron_greatsword",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Mansions had no injection table."
+  },
+  {
+    "source": "minecraft:chests/trial_chambers/reward_ominous",
+    "replaces": "Heavy core (mace is removed), crossbows/bows",
+    "gives": [
+      {
+        "item": "eventyr:windcutter_flail",
+        "chance": 0.08,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:geodeshard_repeater",
+        "chance": 0.08,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Ominous vaults stay exciting."
+  },
+  {
+    "source": "minecraft:chests/ruined_portal",
+    "replaces": "Golden swords, axes, tools and armor",
+    "gives": [
+      {
+        "item": "eventyr:copper_gladius",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:copper_pickaxe",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "On top of inject_ruined_portal."
+  },
+  {
+    "source": "minecraft:chests/shipwreck_supply",
+    "replaces": "Leather armor",
+    "gives": [
+      {
+        "item": "eventyr:rawhide_chestplate",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Shipwrecks."
+  },
+  {
+    "source": "minecraft:chests/buried_treasure",
+    "replaces": "Iron sword, leather tunic",
+    "gives": [
+      {
+        "item": "eventyr:iron_longsword",
+        "chance": 0.2,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Buried treasure."
+  },
+  {
+    "source": "minecraft:chests/igloo_chest",
+    "replaces": "Stone axe",
+    "gives": [
+      {
+        "item": "eventyr:stone_cleaver",
+        "chance": 0.5,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "Igloos."
+  },
+  {
+    "source": "minecraft:chests/ancient_city",
+    "replaces": "Diamond leggings, iron leggings, diamond hoe",
+    "gives": [
+      {
+        "item": "eventyr:hushsteel_leggings",
+        "chance": 0.08,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:deepsteel_hoe",
+        "chance": 0.06,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "note": "On top of inject_ancient_city."
+  }
+]

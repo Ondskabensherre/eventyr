@@ -1,0 +1,22 @@
+{
+  "description": {
+    "text": "Vein Seeker",
+    "color": "#B9A7FF"
+  },
+  "supported_items": "#eventyr:enchantable/pickaxes",
+  "weight": 5,
+  "max_level": 2,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 12
+  },
+  "max_cost": {
+    "base": 60,
+    "per_level_above_first": 12
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "mainhand"
+  ],
+  "primary_items": "#eventyr:enchantable/pickaxes"
+}

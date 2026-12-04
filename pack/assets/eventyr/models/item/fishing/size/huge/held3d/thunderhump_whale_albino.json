@@ -1,0 +1,107 @@
+{
+ "parent": "eventyr:item/fishing/held3d/thunderhump_whale_albino",
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    2.8,
+    2.8,
+    2.8
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    65,
+    -12
+   ],
+   "translation": [
+    2,
+    -1,
+    -2
+   ],
+   "scale": [
+    0.416418,
+    0.416418,
+    0.416418
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "translation": [
+    0,
+    15.517287,
+    0
+   ],
+   "scale": [
+    2.8,
+    2.8,
+    2.8
+   ]
+  },
+  "head": {
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "translation": [
+    0,
+    13,
+    7
+   ],
+   "scale": [
+    2.8,
+    2.8,
+    2.8
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    2.8,
+    2.8,
+    2.8
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    -65,
+    12
+   ],
+   "translation": [
+    -2,
+    -1,
+    -2
+   ],
+   "scale": [
+    0.416418,
+    0.416418,
+    0.416418
+   ]
+  }
+ }
+}

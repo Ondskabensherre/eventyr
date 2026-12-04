@@ -1,0 +1,44 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:display_context",
+  "cases": [
+   {
+    "when": [
+     "gui",
+     "ground",
+     "fixed",
+     "on_shelf"
+    ],
+    "model": {
+     "type": "minecraft:select",
+     "property": "minecraft:context_dimension",
+     "cases": [
+      {
+       "when": "minecraft:the_nether",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/saltgrave_cutlass_nether"
+       }
+      },
+      {
+       "when": "minecraft:the_end",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/saltgrave_cutlass_end"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "eventyr:item/saltgrave_cutlass"
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "eventyr:item/saltgrave_cutlass_3d"
+  }
+ }
+}

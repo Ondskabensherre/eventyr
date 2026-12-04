@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "eventyr:hushsteel"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "eventyr:hushsteel"
+   }
+  ]
+ }
+}

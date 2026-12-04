@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:paper",
+      "components": {
+        "minecraft:item_model": "eventyr:earthshaper_gauntlet"
+      }
+    },
+    "title": "Roots of the Earthshaper",
+    "description": "Complete Roots of the Earthshaper",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "granted": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "eventyr:quests/quest_root"
+}

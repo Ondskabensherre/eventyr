@@ -1,0 +1,296 @@
+[
+  {
+    "id": "end_arrival",
+    "name": "Beyond the Last Sky",
+    "how": "Enter the End for the first time.",
+    "moment": "Defeat the Dragon and its three star anchors. Explore fresh outer islands beyond the gateways. Gather Glasswake Prisms, Fallen Star Pearls and Hush Filaments. Touch landmark lodestones: the Tuning Garden is a memory score, the Fallen Observatory houses the Keelwarden, and the Silent Nave houses the Cantor of Absence. Bring both sigils to a clear main-island shore and use /endjourney hydra. Hydra is the final End boss: its Triune Scales finish Horizon gear and its Titan Seal Shard points to the Pantheon, which remains sealed until its own release.",
+    "hint": "Use /endjourney to follow the last sky."
+  },
+  {
+    "id": "dragon_covenant",
+    "name": "The Covenant Falls",
+    "how": "Contribute to a Dragon victory or break a star anchor.",
+    "moment": "Three phases: Covenant of Wings, Three Star Anchors, The Fallen Sky. The dragon measures party gear and warns locked breath rails, starfall circles and crossing echoes. At two-thirds health, three reachable crystals anchor an 80% shield: destroy them. Every contributor, including crystal breakers, receives four Covenant Scales, eight Ender Alloy and twelve Astral Dust through the durable reward journal. Defeat it to open the gateways, then earn both outer guardian sigils before awakening Hydra. Repeat dragon victories can hand off directly once the party carries both seals. Theme: eventyr:music.boss_ender_dragon.",
+    "hint": "The gateways lead to three new provinces."
+  },
+  {
+    "id": "mythic_lineage",
+    "name": "The Blade Remembers",
+    "how": "Take a mythic from another player.",
+    "moment": "The tooltip now lists everyone who held it before you. Your name is written next to theirs forever.",
+    "hint": "Some weapons remember every hand that held them."
+  },
+  {
+    "id": "frozen_arrows",
+    "name": "Arrows That Wait",
+    "how": "Use Stillwatch while arrows are flying at you.",
+    "moment": "The arrows hang in the air in front of you. When time resumes they keep going, so step aside first.",
+    "hint": "Time can stop. Does everything stop with it?"
+  },
+  {
+    "id": "resonance",
+    "name": "Resonance",
+    "how": "Hold Tidewrath Conch in the off-hand and Leviathan Fang in the main hand, then use Riptide Surge.",
+    "moment": "The wave carries the Leviathan's silhouette and drags enemies back into the sea. Other pairs are out there.",
+    "hint": "Some items were made to be held together."
+  },
+  {
+    "id": "storm_charge",
+    "name": "Drink the Storm",
+    "how": "Hold any storm weapon outside during a thunderstorm.",
+    "moment": "Lightning strikes near you without hurting you, and your next three abilities have no cooldown.",
+    "hint": "Storm weapons get restless when the sky does."
+  },
+  {
+    "id": "frost_walk",
+    "name": "Rime Stride",
+    "how": "Walk onto water with a frost weapon in hand.",
+    "moment": "The water freezes under your feet and cracks back to water behind you.",
+    "hint": "Cold travels with you."
+  },
+  {
+    "id": "fire_rain",
+    "name": "Hiss",
+    "how": "Cast a fire ability in the rain.",
+    "moment": "The spell is weaker, but it leaves clouds of steam that blind enemies.",
+    "hint": "Fire and water still disagree."
+  },
+  {
+    "id": "lost_duelist",
+    "name": "The Lost Duelist",
+    "how": "Rarely, on a clear night, a lone figure stands on a hilltop and bows when you come close.",
+    "moment": "Bow back (sneak twice) and it fights you one-on-one. Win and it leaves a torn map that marks where a mythic quest begins.",
+    "hint": "Some strangers only want a fair fight."
+  },
+  {
+    "id": "ascended_boss",
+    "name": "Ascended",
+    "how": "Every boss summon has a 3% chance to be Ascended.",
+    "moment": "Its name turns gold, it has one more phase you have never seen, and it drops a guaranteed legendary.",
+    "hint": "Sometimes the altar answers louder than usual."
+  },
+  {
+    "id": "mimic",
+    "name": "Not a Chest",
+    "how": "Open the wrong chest in a crypt or vault.",
+    "moment": "The chest grows teeth. Kill it for double the loot.",
+    "hint": "Count the chests. Then count them again."
+  },
+  {
+    "id": "starfall_night",
+    "name": "Starfall Night",
+    "how": "Random, about once every 7 in-game days.",
+    "moment": "The night sky streaks with falling stars. A few land as glowing craters with star fragments inside, long before you could normally reach them.",
+    "hint": "Watch the sky on clear nights."
+  },
+  {
+    "id": "blood_moon",
+    "name": "Blood Moon",
+    "how": "Random, about once every 10 in-game days.",
+    "moment": "The moon turns red, the regional enemies spawn in packs and fight harder, and they drop twice as much.",
+    "hint": "Some nights it is safer indoors. Some nights it pays not to be."
+  },
+  {
+    "id": "echo_corpse",
+    "name": "Your Own Ghost",
+    "how": "Leave your corpse unlooted for 20 minutes.",
+    "moment": "A ghost with your skin wanders around it. It fights anyone who tries to loot your body, except you and your teammates.",
+    "hint": "Do not keep the dead waiting."
+  },
+  {
+    "id": "secret_recipes",
+    "name": "Unwritten Recipes",
+    "how": "Some recipes are not in /wiki until someone discovers them, for example dropping a Totem of Undying into a cauldron during a thunderstorm.",
+    "moment": "A server-wide toast tells everyone a new recipe was discovered and who found it, and the /wiki page unlocks.",
+    "hint": "The wiki does not know everything yet."
+  },
+  {
+    "id": "relic_voice",
+    "name": "It Speaks",
+    "how": "Hold a mythic and get low on health, kill a boss, or meet another mythic holder.",
+    "moment": "The mythic speaks to you on the action bar. Each one has its own voice and things to say.",
+    "hint": "The oldest weapons have opinions."
+  },
+  {
+    "id": "bearer_meeting",
+    "name": "Two Mythics",
+    "how": "Two mythic holders come within 10 blocks of each other.",
+    "moment": "Both mythics hum and their particles reach for each other. Nobody is forced to fight, but both know.",
+    "hint": "Mythics recognize their own kind."
+  },
+  {
+    "id": "the_ninth",
+    "name": "The Ninth",
+    "how": "All eight mythics are held by players at the same time.",
+    "moment": "Every player hears a sound from deep below spawn. A sealed vault under the world's spawn point opens. What is inside is not listed anywhere.",
+    "hint": "Eight held at once. Then what?"
+  },
+  {
+    "id": "end_journey",
+    "name": "Beyond the Dragon",
+    "how": "Enter the End or use /endjourney.",
+    "moment": "Defeat the Dragon and its three star anchors. Explore fresh outer islands beyond the gateways. Gather Glasswake Prisms, Fallen Star Pearls and Hush Filaments. Touch landmark lodestones: the Tuning Garden is a memory score, the Fallen Observatory houses the Keelwarden, and the Silent Nave houses the Cantor of Absence. Bring both sigils to a clear main-island shore and use /endjourney hydra. Hydra is the final End boss: its Triune Scales finish Horizon gear and its Titan Seal Shard points to the Pantheon, which remains sealed until its own release.",
+    "hint": "The last sky remembers those who cross it."
+  },
+  {
+    "id": "glasswake_reef",
+    "name": "Glasswake Reef",
+    "how": "Explore fresh outer islands.",
+    "moment": "Turquoise crystal sails, copper coral and a luminous reef floor. Prism Skippers telegraph long needle rails; Reef Clasps open their jaws before clamping. Both feed Glasswake Prisms into End equipment. Solve the Tuning Garden score for a prism cache. The reef track is eventyr:music.region_glasswake_reef.",
+    "hint": "The last sky remembers those who cross it."
+  },
+  {
+    "id": "sunken_firmament",
+    "name": "The Sunken Firmament",
+    "how": "Cross the 512-block province bands in the outer End.",
+    "moment": "Amber beacons and verdigris charts surround a fallen observatory. Cinder Orbits lock starfall circles. Defeat the Keelwarden to claim its sigil and pearls. The region track is eventyr:music.region_sunken_firmament.",
+    "hint": "The last sky remembers those who cross it."
+  },
+  {
+    "id": "hush_cathedral",
+    "name": "The Hush Cathedral",
+    "how": "Explore the violet outer province.",
+    "moment": "Ivory ribs and violet organ towers stand in the silence. Hush Moths ring hollow warnings: step inside the ring. The Cantor of Absence guards the Silent Nave. Its sigil opens the Hydra path. The region track is eventyr:music.region_hush_cathedral.",
+    "hint": "The last sky remembers those who cross it."
+  },
+  {
+    "id": "tuning_garden",
+    "name": "The Tuning Garden",
+    "how": "Touch the lodestone beneath the five crystal sails.",
+    "moment": "Read the four-note score in chat, then play the four colored notes in sequence. Wrong notes reset the score. Every explorer earns one cache per garden: twelve Glasswake Prisms and two Star Fragments. The score changes with the site coordinates.",
+    "hint": "The last sky remembers those who cross it."
+  },
+  {
+    "id": "fallen_observatory",
+    "name": "The Fallen Observatory",
+    "how": "Look for the enormous broken copper meridians.",
+    "moment": "A forty-one-block observation deck, spiral stair, four beacon columns and an incomplete astrolabe. Touch its central lodestone to challenge the Keelwarden. The central arena is clear; leave amber warning rails and circles.",
+    "hint": "The last sky remembers those who cross it."
+  },
+  {
+    "id": "silent_nave",
+    "name": "The Silent Nave",
+    "how": "Follow the ivory buttresses and unequal violet towers.",
+    "moment": "A forty-one-block nave under pointed ribs and a broken rose window. Touch its central lodestone to awaken the Cantor. Its warning rings have safe hollows. Guardians rest twenty minutes after a victory.",
+    "hint": "The last sky remembers those who cross it."
+  },
+  {
+    "id": "prism_skipper",
+    "name": "Prism Skipper",
+    "how": "Found in Glasswake Reef.",
+    "moment": "A vertical crystal-backed reef animal with a long needle mouth and two translucent fans. Prism Needle locks a green rail for two seconds before striking. Drop: two Glasswake Prisms. Resonant elites have 75% more health and drop four.",
+    "hint": "The last sky remembers those who cross it."
+  },
+  {
+    "id": "reef_clasp",
+    "name": "Reef Clasp",
+    "how": "Found in Glasswake Reef.",
+    "moment": "A low horseshoe shell with six legs, stalked eyes and two enormous hinged jaws. Carapace Clamp warns a short cone before closing. Drop: Glasswake Prisms; Resonant elites carry twice the usual material.",
+    "hint": "The last sky remembers those who cross it."
+  },
+  {
+    "id": "cinder_orbit",
+    "name": "Cinder Orbit",
+    "how": "Found in the Sunken Firmament.",
+    "moment": "A broken astrolabe still orbiting a warm meteor heart. Its brass meridians rotate independently. Starfall locks a circle at your old position: keep moving when it sounds. Drop: Fallen Star Pearls.",
+    "hint": "The last sky remembers those who cross it."
+  },
+  {
+    "id": "hush_moth",
+    "name": "Hush Moth",
+    "how": "Found in Hush Cathedral.",
+    "moment": "A bone-thoraxed moth with broad violet, eye-marked wings. It casts a hollow ring: shelter close or leave its outer edge. Drop: Hush Filaments. Resonant elites have larger bodies and more material.",
+    "hint": "The last sky remembers those who cross it."
+  },
+  {
+    "id": "keelwarden",
+    "name": "The Keelwarden",
+    "how": "Touch the Fallen Observatory lodestone.",
+    "moment": "A walking shipwreck with six rowing limbs, a luminous spiral shell and split prow jaws. Three phases: Waking Relic, Fractured Oath, Last Resonance. Locked parallel rails, sequential starfall circles, then outer ring and inner detonation. Heavy warnings last at least two seconds. Every contributor receives a Keel Sigil and eight Fallen Star Pearls, including offline contributors. Bring the sigil and the Cantor seal to the Hydra shore. Theme: eventyr:music.boss_keelwarden.",
+    "hint": "The last sky remembers those who cross it."
+  },
+  {
+    "id": "cantor_of_absence",
+    "name": "Cantor of Absence",
+    "how": "Touch the Silent Nave lodestone.",
+    "moment": "A suspended pipe-organ creature with three unequal throats, a hollow iris, silk vanes and dangling bone roots. Three phases. Its cross strikes one direction then the other; three hollow bells follow; the final vowel empties the altar. Every contributor receives a Hush Sigil and eight Hush Filaments. Theme: eventyr:music.boss_cantor_of_absence.",
+    "hint": "The last sky remembers those who cross it."
+  },
+  {
+    "id": "ender_dragon",
+    "name": "The Ender Dragon: Covenant of Wings",
+    "how": "Enter the main End island.",
+    "moment": "Three phases: Covenant of Wings, Three Star Anchors, The Fallen Sky. The dragon measures party gear and warns locked breath rails, starfall circles and crossing echoes. At two-thirds health, three reachable crystals anchor an 80% shield: destroy them. Every contributor, including crystal breakers, receives four Covenant Scales, eight Ender Alloy and twelve Astral Dust through the durable reward journal. Defeat it to open the gateways, then earn both outer guardian sigils before awakening Hydra. Repeat dragon victories can hand off directly once the party carries both seals. Theme: eventyr:music.boss_ender_dragon.",
+    "hint": "The last sky remembers those who cross it."
+  },
+  {
+    "id": "b76_bellhart_found",
+    "name": "Abbey of the Hollow Bough",
+    "how": "Enter the completed landmark.",
+    "moment": "A bronze bell hangs inside a hollow stag chest. Branches carry votive bells; four jointed legs walk the abbey procession. Read the antlers, return inside the peal, and leave the root score.",
+    "hint": "Read /wiki boss:bellhart and /wiki structure:bellhart_abbey"
+  },
+  {
+    "id": "b76_bellhart_victory",
+    "name": "Bellhart Falls",
+    "how": "Contribute to the boss victory.",
+    "moment": "Sidestep the fixed antler lane. Close inside the hollow bell ring. Leave the three fixed root circles. A second antler stroke follows after 36 ticks.",
+    "hint": "Read /wiki boss:bellhart and /wiki structure:bellhart_abbey"
+  },
+  {
+    "id": "b76_cinderferryman_found",
+    "name": "Drydock of the Empty Furnace",
+    "how": "Enter the completed landmark.",
+    "moment": "A boat-rib torso surrounds an open furnace. One enormous oar, an anchor hand, chimney stacks and a hanging chain skirt turn a ferryman into a walking drydock. No attack edits terrain or creates real fire.",
+    "hint": "Read /wiki boss:cinderferryman and /wiki structure:furnace_drydock"
+  },
+  {
+    "id": "b76_cinderferryman_victory",
+    "name": "Vhalzun Falls",
+    "how": "Contribute to the boss victory.",
+    "moment": "Leave the oar lane before its return. Use the hollow port, then change sides. Two perpendicular keel cuts: move between bells. Jump the wake, then leave the furnace mark.",
+    "hint": "Read /wiki boss:cinderferryman and /wiki structure:furnace_drydock"
+  },
+  {
+    "id": "b76_palimpsest_found",
+    "name": "Reliquary of the Unwritten",
+    "how": "Enter the completed landmark.",
+    "moment": "Six ink-stained arms fan stone pages around a blind porcelain face. A sculk vertebral column floats above a trailing parchment mantle. It guards a new deep-dark vault, never an existing ancient city. Stay between the margins and change position on each bell.",
+    "hint": "Read /wiki boss:palimpsest and /wiki structure:unwritten_reliquary"
+  },
+  {
+    "id": "b76_palimpsest_victory",
+    "name": "The Unwritten Falls",
+    "how": "Contribute to the boss victory.",
+    "moment": "The centre gap between the page rails is safe. Leave the ink marks; they repeat after 36 ticks. Enter the hollow word, then leave its centre. Out, in, then sidestep the final redaction.",
+    "hint": "Read /wiki boss:palimpsest and /wiki structure:unwritten_reliquary"
+  },
+  {
+    "id": "b76_thalassar_found",
+    "name": "The Drowned Colossus",
+    "how": "Enter the completed landmark.",
+    "moment": "A broken titan rises from the ocean: seven pairs of monumental ribs and a shattered crowned head. Dive through the north shaft, follow the lit flooded gallery, and surface inside the three diving bells. Touch GOLD, then LAPIS, then AMETHYST while breathing in their pockets; a wrong bell resets the sequence. Your journal remembers each site separately. Swim through the low central moonpool into the dry heart vault. The sealed chests open for divers who solved the bells. Offer a Leviathan Lure at the heart lodestone to face Thalassar. Hollow pressure rings alternate, the anchor cuts twice, and the final tide must be jumped.",
+    "hint": "/wiki structure:drowned_colossus"
+  },
+  {
+    "id": "b76_thalassar_victory",
+    "name": "Thalassar Falls",
+    "how": "Contribute to the mini-boss victory.",
+    "moment": "A broken titan rises from the ocean: seven pairs of monumental ribs and a shattered crowned head. Dive through the north shaft, follow the lit flooded gallery, and surface inside the three diving bells. Touch GOLD, then LAPIS, then AMETHYST while breathing in their pockets; a wrong bell resets the sequence. Your journal remembers each site separately. Swim through the low central moonpool into the dry heart vault. The sealed chests open for divers who solved the bells. Offer a Leviathan Lure at the heart lodestone to face Thalassar. Hollow pressure rings alternate, the anchor cuts twice, and the final tide must be jumped.",
+    "hint": "/wiki structure:drowned_colossus"
+  },
+  {
+    "id": "b76_aeralith_found",
+    "name": "The Skyward Spire",
+    "how": "Enter the completed landmark.",
+    "moment": "A 132-block crystalline needle above the mountains, jagged peaks and frozen peaks. Enter the west stair and follow the three-wide outer spiral. At three broken bridges, stand on the cyan launch stone: clouds warn for two seconds before a gust carries you across. Hold a Hang Glider for recovery; warm magma vents support its existing updraft physics. Rest balconies catch missed crossings. Climb to the sky observatory, an open armillary around the crown crystal. Offer a Stormglass Lens at its lodestone to face Aeralith: split jets, offset storm eyes, falling stars and a crossing crown finale. The summit coffer holds expedition gear.",
+    "hint": "/wiki structure:skyward_spire"
+  },
+  {
+    "id": "b76_aeralith_victory",
+    "name": "Aeralith Falls",
+    "how": "Contribute to the mini-boss victory.",
+    "moment": "A 132-block crystalline needle above the mountains, jagged peaks and frozen peaks. Enter the west stair and follow the three-wide outer spiral. At three broken bridges, stand on the cyan launch stone: clouds warn for two seconds before a gust carries you across. Hold a Hang Glider for recovery; warm magma vents support its existing updraft physics. Rest balconies catch missed crossings. Climb to the sky observatory, an open armillary around the crown crystal. Offer a Stormglass Lens at its lodestone to face Aeralith: split jets, offset storm eyes, falling stars and a crossing crown finale. The summit coffer holds expedition gear.",
+    "hint": "/wiki structure:skyward_spire"
+  }
+]

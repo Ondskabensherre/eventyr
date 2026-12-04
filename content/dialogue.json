@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "_comment": "Boss voice lines. Sound event eventyr:voice.<bossId>.<key>; the text is shown as a subtitle. Keys: intro (summoned), phase_2, phase_3, low_health (<15%), player_killed, death, ascended_intro, taunt (random mid-fight). Edit the text here, regenerate voices with tools/audio/gen_voices.py. 'music' maps a boss id (boss or world boss) to the music track played in its fight (track = pack/assets/eventyr/sounds/music/<track>.ogg); a missing track falls back to boss_generic. 'music_settings' tunes the exploration music (seconds). World-boss voice lines live in worldbosses.json. 'steps' lists mobs whose footsteps ring like metal (custom mobs are silenced, so the audio module plays their steps); mobs with scale >= 1.4 or health >= 120 and all bosses stomp.",
+  "bosses": {
+    "skarnveil": {
+      "intro": "You walked into my web. Every thread carries your heartbeat.",
+      "phase_2": "Wake, my darlings. Mother is hungry, and so are you.",
+      "phase_3": "You dare spill my children? I will wrap you in grief!",
+      "low_health": "A torn web still holds. I am not done.",
+      "player_killed": "Sleep now, little fly. Mother will keep you safe in silk.",
+      "death": "My children... the silk... unravels...",
+      "ascended_intro": "I have outgrown the den. The whole world is my web now.",
+      "taunt": "Struggle. It sings so sweetly along the threads."
+    },
+    "hrimgald": {
+      "intro": "Who sounds the frozen horn? The mountain wakes, and it is cold.",
+      "phase_2": "Winter has teeth, little ember. Feel the blizzard bite.",
+      "phase_3": "Let the summit fall! Let the sky itself turn to ice!",
+      "low_health": "Glaciers crack, but they do not break. Not yet.",
+      "player_killed": "Another warm heart gone still. The snow will keep you.",
+      "death": "The thaw comes at last. Let the mountain sleep.",
+      "ascended_intro": "I have stood ten thousand winters. Now winter will end the world.",
+      "taunt": "Run if you like. The cold is patient."
+    },
+    "vessaryn": {
+      "intro": "You trespass in the geode. Every crystal here is listening.",
+      "phase_2": "Rise, my shardling court. Sing the deep into a shield.",
+      "phase_3": "Shatter, then! Let every facet burn for me!",
+      "low_health": "A crack... I feel the chime failing inside me.",
+      "player_killed": "Be still. A crystal will bloom where you fell.",
+      "death": "The song fades. Let me become only stone.",
+      "ascended_intro": "I have grown a thousand years. The whole deep chimes for me.",
+      "taunt": "Hear that hum? The geode is singing your name."
+    },
+    "murmurwake": {
+      "intro": "Hush. I can hear your heart. It is so loud.",
+      "phase_2": "Do not breathe. I am already beside you.",
+      "phase_3": "Let the stage fall. Let the echo end us all.",
+      "low_health": "Louder... your hearts grow louder, and mine falters.",
+      "player_killed": "Your heart has stopped. How quiet. How lovely.",
+      "death": "Silence... at last. Thank you.",
+      "ascended_intro": "I have heard the whole world. It is screaming.",
+      "taunt": "Every step you take is a bell. Ring for me."
+    },
+    "kharzul": {
+      "intro": "Who dares to stoke my forge? Then burn, and be tempered!",
+      "phase_2": "The bellows roar! Come closer. My core hungers for iron.",
+      "phase_3": "Meltdown! Let the whole forge rain down upon you!",
+      "low_health": "My hammer arm cools... but I will not be quenched!",
+      "player_killed": "Too soft. Back to the fire with you.",
+      "death": "The fire goes out. The anvil rings... one last time.",
+      "ascended_intro": "I am no mere forge. I am the furnace of the world.",
+      "taunt": "Strike me! Every blow only makes me harder."
+    },
+    "ozrahl": {
+      "intro": "Kneel before the Ashking. This court has waited long for you.",
+      "phase_2": "Rise, my knights. Show our guest what loyalty means.",
+      "phase_3": "My crown burns! Then let everything burn with the king!",
+      "low_health": "A king does not fall. He merely crumbles.",
+      "player_killed": "Kneeling at last. That is how subjects should end.",
+      "death": "The keep is ash... and now, so am I.",
+      "ascended_intro": "Hear me, dead kingdoms. The Ashking rises to reign again.",
+      "taunt": "Fight well. It has been so long since I was amused."
+    },
+    "thalassor": {
+      "intro": "You swim above my grave, small one. The deep is open.",
+      "phase_2": "The tide rises. Dive, or be carried to the bottom.",
+      "phase_3": "Maelstrom! Let the sea itself swallow this arena!",
+      "low_health": "The pressure fails. Yet the dark is bottomless.",
+      "player_killed": "Down you go. The sea keeps what it takes.",
+      "death": "Back to the abyss. The tide... recedes.",
+      "ascended_intro": "I was old when the seas were new. Drown in my memory.",
+      "taunt": "Run? There is no shore. There is only me."
+    },
+    "sythrael": {
+      "intro": "Do you feel that? The storm has noticed you.",
+      "phase_2": "The gale rises! Cling to the stone, or fly from it.",
+      "phase_3": "Behold the eye! Nothing is calm in here.",
+      "low_health": "My thunder falters... the clouds are thinning!",
+      "player_killed": "Scattered like leaves. The sky shows no mercy.",
+      "death": "The storm passes. The sky... clears.",
+      "ascended_intro": "I am not a storm. I am every storm, at once.",
+      "taunt": "Spread out, little sparks. The lightning is hungry."
+    },
+    "nyxareth": {
+      "intro": "Starlight is a lie. Come and see what lies beyond.",
+      "phase_2": "The night coils tighter. Fall into the dark.",
+      "phase_3": "I am the hunger between the stars. Be devoured.",
+      "low_health": "Even the void can bleed. How strange.",
+      "player_killed": "Swallowed. Nothing remains, not even your name.",
+      "death": "The dark uncoils. Nothing returns to nothing.",
+      "ascended_intro": "I have devoured the end itself. Now comes the after.",
+      "taunt": "Look up. I am the shadow you always feared."
+    },
+    "astraeon": {
+      "intro": "You carry the trophies of every titan. Prove they were earned.",
+      "phase_2": "Time bows to me. Stand still, and be judged.",
+      "phase_3": "I fell once. Now heaven will fall with me!",
+      "low_health": "At last, a worthy end. Do not hesitate.",
+      "player_killed": "Not yet worthy. Rise, and try again.",
+      "death": "The star goes dark. Remember the light.",
+      "ascended_intro": "I have burned for ten thousand years. Endure my dawn.",
+      "taunt": "Courage is not the absence of fear. Show me yours."
+    },
+    "malgraven": {
+      "intro": "Reactivation key accepted. Hostile detected. Engaging.",
+      "phase_2": "Siege protocol engaged. Targeting solution acquired.",
+      "phase_3": "Last directive. Orbital bombardment authorised. Impact in three seconds.",
+      "low_health": "Warning. Core integrity critical. Continuing mission.",
+      "player_killed": "Target eliminated. Awaiting further hostiles.",
+      "death": "Power failing. Mission incomplete. Shutting down.",
+      "ascended_intro": "Upgrade complete. All safeguards removed. Maximum lethality engaged.",
+      "taunt": "Probability of your survival: negligible."
+    }
+  },
+  "music": {
+    "skarnveil": "boss_generic",
+    "hrimgald": "boss_generic",
+    "vessaryn": "boss_generic",
+    "murmurwake": "boss_generic",
+    "kharzul": "boss_infernal",
+    "ozrahl": "boss_infernal",
+    "thalassor": "boss_generic",
+    "sythrael": "boss_generic",
+    "nyxareth": "boss_final",
+    "astraeon": "lord_verity",
+    "malgraven": "tech",
+    "ostravar": "boss_generic",
+    "kaelthyr": "boss_generic",
+    "gorrmoth": "boss_infernal",
+    "nocthera": "boss_final",
+    "vaelith": "boss_final",
+    "vorun": "boss_final",
+    "elysara": "boss_final",
+    "hydra": "boss_hydra",
+    "tidewrought_leviathan": "worldboss_tidewrought_leviathan",
+    "ashen_colossus": "worldboss_ashen_colossus"
+  },
+  "music_settings": {
+    "first_delay": [
+      12,
+      40
+    ],
+    "silence": [
+      100,
+      260
+    ],
+    "cave_y": 0,
+    "boss_radius": 72
+  },
+  "steps": {
+    "metal": [
+      "scrap_crawler",
+      "welder_drone",
+      "foundry_sentinel",
+      "archivist_unit",
+      "plasma_turret",
+      "sky_interceptor",
+      "rustbound_miner",
+      "arcane_sentry",
+      "astral_sentinel",
+      "deepbound_sentinel",
+      "riftshell_sentinel",
+      "malgraven"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:display_context",
+  "cases": [
+   {
+    "when": [
+     "gui",
+     "ground",
+     "fixed",
+     "on_shelf"
+    ],
+    "model": {
+     "type": "minecraft:select",
+     "property": "minecraft:context_dimension",
+     "cases": [
+      {
+       "when": "minecraft:the_end",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/welding_lance_end"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "eventyr:item/welding_lance"
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "eventyr:item/welding_lance_in_hand"
+  }
+ },
+ "swap_animation_scale": 1.95
+}

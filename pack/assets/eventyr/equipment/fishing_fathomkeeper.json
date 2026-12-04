@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "eventyr:fishing_fathomkeeper"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "eventyr:fishing_fathomkeeper"
+   }
+  ]
+ }
+}

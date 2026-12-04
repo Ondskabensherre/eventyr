@@ -1,0 +1,107 @@
+{
+ "parent": "eventyr:item/fishing/held3d/hammerhead_shark_albino",
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    1.691448,
+    1.691448,
+    1.691448
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    65,
+    -12
+   ],
+   "translation": [
+    2,
+    -1,
+    -2
+   ],
+   "scale": [
+    1.02,
+    1.02,
+    1.02
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "translation": [
+    0,
+    6.529854,
+    0
+   ],
+   "scale": [
+    1.691448,
+    1.691448,
+    1.691448
+   ]
+  },
+  "head": {
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "translation": [
+    0,
+    13,
+    7
+   ],
+   "scale": [
+    1.691448,
+    1.691448,
+    1.691448
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    1.691448,
+    1.691448,
+    1.691448
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    -65,
+    12
+   ],
+   "translation": [
+    -2,
+    -1,
+    -2
+   ],
+   "scale": [
+    1.02,
+    1.02,
+    1.02
+   ]
+  }
+ }
+}

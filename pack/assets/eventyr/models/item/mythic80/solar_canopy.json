@@ -1,0 +1,42 @@
+{
+ "textures": {
+  "canopy": "eventyr:item/mythic80/canopy"
+ },
+ "elements": [
+  {
+   "from": [
+    8.0,
+    16.0,
+    8.0
+   ],
+   "to": [
+    24.0,
+    16.0,
+    24.0
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#canopy"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#canopy"
+    }
+   },
+   "light_emission": 15,
+   "shade": false
+  }
+ ],
+ "gui_light": "front"
+}

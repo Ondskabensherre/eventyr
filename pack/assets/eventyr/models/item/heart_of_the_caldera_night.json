@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/handheld",
+ "textures": {
+  "layer0": "eventyr:item/heart_of_the_caldera_night"
+ }
+}

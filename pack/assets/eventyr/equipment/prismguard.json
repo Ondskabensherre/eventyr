@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "eventyr:prismguard"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "eventyr:prismguard"
+   }
+  ]
+ }
+}

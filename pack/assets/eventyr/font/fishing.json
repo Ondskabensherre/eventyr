@@ -1,0 +1,846 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    "\ue000": -1,
+    "\ue010": 1,
+    "\ue001": -2,
+    "\ue011": 2,
+    "\ue002": -4,
+    "\ue012": 4,
+    "\ue003": -8,
+    "\ue013": 8,
+    "\ue004": -16,
+    "\ue014": 16,
+    "\ue005": -32,
+    "\ue015": 32,
+    "\ue006": -64,
+    "\ue016": 64,
+    "\ue007": -128,
+    "\ue017": 128,
+    "\ue008": -256,
+    "\ue018": 256
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/panel.png",
+   "ascent": 13,
+   "height": 222,
+   "chars": [
+    "\ue100"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/track.png",
+   "ascent": -83,
+   "height": 18,
+   "chars": [
+    "\ue101"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/zone_in_1.png",
+   "ascent": -85,
+   "height": 14,
+   "chars": [
+    "\ue110"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/zone_out_1.png",
+   "ascent": -85,
+   "height": 14,
+   "chars": [
+    "\ue118"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/zone_in_2.png",
+   "ascent": -85,
+   "height": 14,
+   "chars": [
+    "\ue111"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/zone_out_2.png",
+   "ascent": -85,
+   "height": 14,
+   "chars": [
+    "\ue119"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/zone_in_4.png",
+   "ascent": -85,
+   "height": 14,
+   "chars": [
+    "\ue112"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/zone_out_4.png",
+   "ascent": -85,
+   "height": 14,
+   "chars": [
+    "\ue11a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/zone_in_8.png",
+   "ascent": -85,
+   "height": 14,
+   "chars": [
+    "\ue113"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/zone_out_8.png",
+   "ascent": -85,
+   "height": 14,
+   "chars": [
+    "\ue11b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/zone_in_16.png",
+   "ascent": -85,
+   "height": 14,
+   "chars": [
+    "\ue114"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/zone_out_16.png",
+   "ascent": -85,
+   "height": 14,
+   "chars": [
+    "\ue11c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/zone_in_32.png",
+   "ascent": -85,
+   "height": 14,
+   "chars": [
+    "\ue115"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/zone_out_32.png",
+   "ascent": -85,
+   "height": 14,
+   "chars": [
+    "\ue11d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/zone_in_64.png",
+   "ascent": -85,
+   "height": 14,
+   "chars": [
+    "\ue116"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/zone_out_64.png",
+   "ascent": -85,
+   "height": 14,
+   "chars": [
+    "\ue11e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/zone_in_128.png",
+   "ascent": -85,
+   "height": 14,
+   "chars": [
+    "\ue117"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/zone_out_128.png",
+   "ascent": -85,
+   "height": 14,
+   "chars": [
+    "\ue11f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/marker.png",
+   "ascent": -82,
+   "height": 20,
+   "chars": [
+    "\ue102"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/marker_red.png",
+   "ascent": -82,
+   "height": 20,
+   "chars": [
+    "\ue103"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/arrow_left.png",
+   "ascent": -74,
+   "height": 7,
+   "chars": [
+    "\ue104"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/arrow_right.png",
+   "ascent": -74,
+   "height": 7,
+   "chars": [
+    "\ue105"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/help_click.png",
+   "ascent": -59,
+   "height": 12,
+   "chars": [
+    "\ue106"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/help_escape.png",
+   "ascent": -59,
+   "height": 12,
+   "chars": [
+    "\ue107"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/help_heavy.png",
+   "ascent": -59,
+   "height": 12,
+   "chars": [
+    "\ue109"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/help_shake.png",
+   "ascent": -47,
+   "height": 12,
+   "chars": [
+    "\ue10a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/progress_bg.png",
+   "ascent": -105,
+   "height": 7,
+   "chars": [
+    "\ue108"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/progress_1.png",
+   "ascent": -106,
+   "height": 5,
+   "chars": [
+    "\ue120"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/progress_low_1.png",
+   "ascent": -106,
+   "height": 5,
+   "chars": [
+    "\ue128"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/progress_2.png",
+   "ascent": -106,
+   "height": 5,
+   "chars": [
+    "\ue121"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/progress_low_2.png",
+   "ascent": -106,
+   "height": 5,
+   "chars": [
+    "\ue129"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/progress_4.png",
+   "ascent": -106,
+   "height": 5,
+   "chars": [
+    "\ue122"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/progress_low_4.png",
+   "ascent": -106,
+   "height": 5,
+   "chars": [
+    "\ue12a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/progress_8.png",
+   "ascent": -106,
+   "height": 5,
+   "chars": [
+    "\ue123"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/progress_low_8.png",
+   "ascent": -106,
+   "height": 5,
+   "chars": [
+    "\ue12b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/progress_16.png",
+   "ascent": -106,
+   "height": 5,
+   "chars": [
+    "\ue124"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/progress_low_16.png",
+   "ascent": -106,
+   "height": 5,
+   "chars": [
+    "\ue12c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/progress_32.png",
+   "ascent": -106,
+   "height": 5,
+   "chars": [
+    "\ue125"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/progress_low_32.png",
+   "ascent": -106,
+   "height": 5,
+   "chars": [
+    "\ue12d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/progress_64.png",
+   "ascent": -106,
+   "height": 5,
+   "chars": [
+    "\ue126"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/progress_low_64.png",
+   "ascent": -106,
+   "height": 5,
+   "chars": [
+    "\ue12e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/progress_128.png",
+   "ascent": -106,
+   "height": 5,
+   "chars": [
+    "\ue127"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/progress_low_128.png",
+   "ascent": -106,
+   "height": 5,
+   "chars": [
+    "\ue12f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/shake_26.png",
+   "ascent": 1,
+   "height": 28,
+   "chars": [
+    "\ue130"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/shake_44.png",
+   "ascent": -17,
+   "height": 28,
+   "chars": [
+    "\ue131"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/shake_62.png",
+   "ascent": -35,
+   "height": 28,
+   "chars": [
+    "\ue132"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/shake_80.png",
+   "ascent": -53,
+   "height": 28,
+   "chars": [
+    "\ue133"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/shake_98.png",
+   "ascent": -71,
+   "height": 28,
+   "chars": [
+    "\ue134"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/shake_116.png",
+   "ascent": -89,
+   "height": 28,
+   "chars": [
+    "\ue135"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/shake_148.png",
+   "ascent": -121,
+   "height": 28,
+   "chars": [
+    "\ue136"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/shake_166.png",
+   "ascent": -139,
+   "height": 28,
+   "chars": [
+    "\ue137"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/shake_184.png",
+   "ascent": -157,
+   "height": 28,
+   "chars": [
+    "\ue138"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/shake_206.png",
+   "ascent": -179,
+   "height": 28,
+   "chars": [
+    "\ue139"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/xp_bg.png",
+   "ascent": 5,
+   "height": 6,
+   "chars": [
+    "\ue140"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/xp_1.png",
+   "ascent": 4,
+   "height": 4,
+   "chars": [
+    "\ue148"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/xp_2.png",
+   "ascent": 4,
+   "height": 4,
+   "chars": [
+    "\ue149"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/xp_4.png",
+   "ascent": 4,
+   "height": 4,
+   "chars": [
+    "\ue14a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/xp_8.png",
+   "ascent": 4,
+   "height": 4,
+   "chars": [
+    "\ue14b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/xp_16.png",
+   "ascent": 4,
+   "height": 4,
+   "chars": [
+    "\ue14c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/xp_32.png",
+   "ascent": 4,
+   "height": 4,
+   "chars": [
+    "\ue14d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/xp_64.png",
+   "ascent": 4,
+   "height": 4,
+   "chars": [
+    "\ue14e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/energy_bg.png",
+   "ascent": 6,
+   "height": 7,
+   "chars": [
+    "\ue150"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/energy_1.png",
+   "ascent": 5,
+   "height": 5,
+   "chars": [
+    "\ue158"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/energy_low_1.png",
+   "ascent": 5,
+   "height": 5,
+   "chars": [
+    "\ue160"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/energy_2.png",
+   "ascent": 5,
+   "height": 5,
+   "chars": [
+    "\ue159"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/energy_low_2.png",
+   "ascent": 5,
+   "height": 5,
+   "chars": [
+    "\ue161"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/energy_4.png",
+   "ascent": 5,
+   "height": 5,
+   "chars": [
+    "\ue15a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/energy_low_4.png",
+   "ascent": 5,
+   "height": 5,
+   "chars": [
+    "\ue162"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/energy_8.png",
+   "ascent": 5,
+   "height": 5,
+   "chars": [
+    "\ue15b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/energy_low_8.png",
+   "ascent": 5,
+   "height": 5,
+   "chars": [
+    "\ue163"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/energy_16.png",
+   "ascent": 5,
+   "height": 5,
+   "chars": [
+    "\ue15c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/energy_low_16.png",
+   "ascent": 5,
+   "height": 5,
+   "chars": [
+    "\ue164"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/energy_32.png",
+   "ascent": 5,
+   "height": 5,
+   "chars": [
+    "\ue15d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/energy_low_32.png",
+   "ascent": 5,
+   "height": 5,
+   "chars": [
+    "\ue165"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/energy_64.png",
+   "ascent": 5,
+   "height": 5,
+   "chars": [
+    "\ue15e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/energy_low_64.png",
+   "ascent": 5,
+   "height": 5,
+   "chars": [
+    "\ue166"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/dolphin.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    "\ue151"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/heavy.png",
+   "ascent": -73,
+   "height": 12,
+   "chars": [
+    "\ue152"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/tension_bg.png",
+   "height": 7,
+   "ascent": 6,
+   "chars": [
+    "\ue170"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/tension_safe_1.png",
+   "height": 5,
+   "ascent": 5,
+   "chars": [
+    "\ue178"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/tension_safe_2.png",
+   "height": 5,
+   "ascent": 5,
+   "chars": [
+    "\ue179"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/tension_safe_4.png",
+   "height": 5,
+   "ascent": 5,
+   "chars": [
+    "\ue17a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/tension_safe_8.png",
+   "height": 5,
+   "ascent": 5,
+   "chars": [
+    "\ue17b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/tension_safe_16.png",
+   "height": 5,
+   "ascent": 5,
+   "chars": [
+    "\ue17c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/tension_safe_32.png",
+   "height": 5,
+   "ascent": 5,
+   "chars": [
+    "\ue17d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/tension_danger_1.png",
+   "height": 5,
+   "ascent": 5,
+   "chars": [
+    "\ue188"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/tension_danger_2.png",
+   "height": 5,
+   "ascent": 5,
+   "chars": [
+    "\ue189"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/tension_danger_4.png",
+   "height": 5,
+   "ascent": 5,
+   "chars": [
+    "\ue18a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/tension_danger_8.png",
+   "height": 5,
+   "ascent": 5,
+   "chars": [
+    "\ue18b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/tension_danger_16.png",
+   "height": 5,
+   "ascent": 5,
+   "chars": [
+    "\ue18c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/fishing/tension_danger_32.png",
+   "height": 5,
+   "ascent": 5,
+   "chars": [
+    "\ue18d"
+   ]
+  }
+ ]
+}

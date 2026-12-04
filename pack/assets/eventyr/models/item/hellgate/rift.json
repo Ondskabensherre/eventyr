@@ -1,0 +1,40 @@
+{
+ "textures": {
+  "0": "eventyr:item/hellgate/rift",
+  "particle": "eventyr:item/hellgate/rift"
+ },
+ "elements": [
+  {
+   "from": [
+    -8,
+    8,
+    -8
+   ],
+   "to": [
+    24,
+    8.01,
+    24
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

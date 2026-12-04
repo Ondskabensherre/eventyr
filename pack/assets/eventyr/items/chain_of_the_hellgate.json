@@ -1,0 +1,24 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:display_context",
+  "cases": [
+   {
+    "when": [
+     "gui",
+     "ground",
+     "fixed",
+     "on_shelf"
+    ],
+    "model": {
+     "type": "minecraft:model",
+     "model": "eventyr:item/chain_of_the_hellgate"
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "eventyr:item/chain_of_the_hellgate_model3d"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+  "description": {
+    "text": "Stormcaller",
+    "color": "#F2C66D"
+  },
+  "supported_items": "#eventyr:enchantable/melee",
+  "weight": 1,
+  "max_level": 2,
+  "min_cost": {
+    "base": 25,
+    "per_level_above_first": 25
+  },
+  "max_cost": {
+    "base": 75,
+    "per_level_above_first": 25
+  },
+  "anvil_cost": 8,
+  "slots": [
+    "mainhand"
+  ],
+  "exclusive_set": "#eventyr:exclusive_set/melee_proc"
+}

@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "eventyr:item/fishing/fish/aurora_koi_albino"
+ }
+}

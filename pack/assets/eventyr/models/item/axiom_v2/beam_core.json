@@ -1,0 +1,159 @@
+{
+ "textures": {
+  "0": "eventyr:item/axiom_v2/beam_core",
+  "particle": "eventyr:item/axiom_v2/beam_core"
+ },
+ "elements": [
+  {
+   "from": [
+    4,
+    4,
+    0
+   ],
+   "to": [
+    12,
+    12,
+    16
+   ],
+   "light_emission": 15,
+   "faces": {
+    "up": {
+     "texture": "#0",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#0",
+     "uv": [
+      0,
+      16,
+      16,
+      0
+     ]
+    },
+    "east": {
+     "texture": "#0",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "rotation": 90
+    },
+    "west": {
+     "texture": "#0",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "rotation": 90
+    },
+    "north": {
+     "texture": "#0",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#0",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    4,
+    0
+   ],
+   "to": [
+    12,
+    12,
+    16
+   ],
+   "light_emission": 15,
+   "faces": {
+    "up": {
+     "texture": "#0",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#0",
+     "uv": [
+      0,
+      16,
+      16,
+      0
+     ]
+    },
+    "east": {
+     "texture": "#0",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "rotation": 90
+    },
+    "west": {
+     "texture": "#0",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "rotation": 90
+    },
+    "north": {
+     "texture": "#0",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#0",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   },
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": 45
+   }
+  }
+ ]
+}

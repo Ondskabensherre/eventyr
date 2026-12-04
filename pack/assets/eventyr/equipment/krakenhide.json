@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "eventyr:krakenhide"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "eventyr:krakenhide"
+   }
+  ]
+ }
+}

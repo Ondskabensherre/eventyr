@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "eventyr:briarthorn"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "eventyr:briarthorn"
+   }
+  ]
+ }
+}

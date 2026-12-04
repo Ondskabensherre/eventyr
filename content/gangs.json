@@ -1,0 +1,660 @@
+{
+  "settings": {
+    "check_seconds": 60,
+    "min_distance": 26,
+    "max_distance": 40,
+    "spawn_radius": 300,
+    "border_margin": 64,
+    "wipe_seconds": 180,
+    "idle_seconds": 420,
+    "abandon_seconds": 30,
+    "leash": 64,
+    "player_cooldown_seconds": 1200,
+    "max_active": 2,
+    "bar_radius": 48,
+    "crowd_cap": 12
+  },
+  "gangs": [
+    {
+      "id": "gutter_goblins",
+      "name": "The Gutter Goblins",
+      "color": "#9ACD32",
+      "dimension": "overworld",
+      "biomes": [],
+      "chance": 0.0,
+      "cooldown_seconds": 900,
+      "members": [
+        {
+          "mob": "gutter_shanker",
+          "count": 2,
+          "role": "fast dash-stabbers: sidestep the crouch"
+        },
+        {
+          "mob": "gutter_lobber",
+          "count": 2,
+          "role": "spear lobbers: a red ring marks the landing"
+        },
+        {
+          "mob": "gutter_bruiser",
+          "count": 1,
+          "role": "the brute: back off from the overhead club slam"
+        }
+      ],
+      "pet": "scrapling",
+      "arrive_text": "Cackling and the clatter of junk... the Gutter Goblins are raiding!",
+      "wipe_text": "The Gutter Goblins are routed! A little goblin pup tags along with the victors.",
+      "escape_text": "The Gutter Goblins scatter into the grass, giggling. Finish them faster next time.",
+      "description": "A scrappy goblin crew that roams the open lands looking for shiny things. Two shankers dash in, two lobbers throw spears from range and a fat bruiser swings a nail-studded club.",
+      "arrive_sounds": [
+        [
+          "entity.witch.celebrate",
+          1.6,
+          1.7
+        ],
+        [
+          "entity.piglin.celebrate",
+          1.5,
+          1.8
+        ]
+      ],
+      "chatter_sounds": [
+        [
+          "entity.witch.celebrate",
+          1.0,
+          1.8
+        ],
+        [
+          "entity.witch.ambient",
+          1.0,
+          1.9
+        ],
+        [
+          "entity.piglin.jealous",
+          1.0,
+          1.8
+        ]
+      ],
+      "wipe_sounds": [
+        [
+          "entity.witch.death",
+          1.2,
+          1.7
+        ]
+      ]
+    },
+    {
+      "id": "rimebite_pack",
+      "name": "The Rimebite Pack",
+      "color": "#9FE3FF",
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:snowy_plains",
+        "minecraft:ice_spikes",
+        "minecraft:snowy_taiga",
+        "minecraft:snowy_slopes",
+        "minecraft:grove",
+        "minecraft:frozen_river",
+        "minecraft:snowy_beach"
+      ],
+      "chance": 0.04,
+      "cooldown_seconds": 900,
+      "members": [
+        {
+          "mob": "rimebite_imp",
+          "count": 3,
+          "role": "giggling frost imps that spring at you"
+        },
+        {
+          "mob": "rime_hexer",
+          "count": 1,
+          "role": "the elder: ice shards from afar, a frost nova up close"
+        }
+      ],
+      "pet": "flurry",
+      "arrive_text": "Giggles on the wind and the crunch of tiny feet... the Rimebite Pack is hunting!",
+      "wipe_text": "The Rimebite Pack is broken! A fluffy imp kit decides you are its new family.",
+      "escape_text": "The Rimebite Pack vanishes into the snow. Finish them faster next time.",
+      "description": "Frost imps of the snowfields that hunt in a giggling pack, led by a hunched elder with an ice-crystal staff.",
+      "arrive_sounds": [
+        [
+          "entity.allay.ambient_without_item",
+          1.6,
+          1.3
+        ],
+        [
+          "entity.fox.screech",
+          1.2,
+          1.7
+        ]
+      ],
+      "chatter_sounds": [
+        [
+          "entity.allay.ambient_without_item",
+          1.0,
+          1.4
+        ],
+        [
+          "entity.vex.ambient",
+          0.8,
+          1.5
+        ],
+        [
+          "entity.fox.ambient",
+          1.0,
+          1.8
+        ]
+      ],
+      "wipe_sounds": [
+        [
+          "block.amethyst_cluster.break",
+          1.2,
+          0.8
+        ]
+      ]
+    },
+    {
+      "id": "bogcap_brood",
+      "name": "The Bogcap Brood",
+      "color": "#B07AA1",
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp",
+        "minecraft:mushroom_fields",
+        "minecraft:dark_forest",
+        "minecraft:pale_garden"
+      ],
+      "chance": 0.04,
+      "cooldown_seconds": 900,
+      "members": [
+        {
+          "mob": "bogcap_sprout",
+          "count": 2,
+          "role": "toddling sprouts that puff sour spore clouds"
+        },
+        {
+          "mob": "bogcap_elder",
+          "count": 1,
+          "role": "the elder: roots thorns through the ground and heals its sprouts"
+        }
+      ],
+      "pet": "sprig",
+      "arrive_text": "Something squelches and hums in the mud... the Bogcap Brood has sprouted!",
+      "wipe_text": "The Bogcap Brood is uprooted! A tiny sprout hops after you.",
+      "escape_text": "The Bogcap Brood sinks back into the mud. Finish them faster next time.",
+      "description": "A trio of mushroom folk from the swamps: two puffing sprouts and the old elder that keeps them alive. Down the elder first.",
+      "arrive_sounds": [
+        [
+          "entity.puffer_fish.blow_up",
+          1.4,
+          0.7
+        ],
+        [
+          "block.honey_block.slide",
+          1.4,
+          0.6
+        ]
+      ],
+      "chatter_sounds": [
+        [
+          "entity.slime.squish_small",
+          1.0,
+          1.3
+        ],
+        [
+          "entity.frog.ambient",
+          1.0,
+          1.4
+        ],
+        [
+          "entity.puffer_fish.blow_out",
+          0.8,
+          1.2
+        ]
+      ],
+      "wipe_sounds": [
+        [
+          "block.fungus.break",
+          1.2,
+          0.7
+        ]
+      ]
+    },
+    {
+      "id": "cinderwisp_swarm",
+      "name": "The Cinderwisp Swarm",
+      "color": "#FFA040",
+      "dimension": "nether",
+      "biomes": [
+        "minecraft:nether_wastes",
+        "minecraft:crimson_forest",
+        "minecraft:warped_forest",
+        "minecraft:soul_sand_valley",
+        "minecraft:basalt_deltas"
+      ],
+      "chance": 0.04,
+      "cooldown_seconds": 900,
+      "members": [
+        {
+          "mob": "ember_wisp",
+          "count": 3,
+          "role": "flitting flames that spit firebolts and pop when they die"
+        },
+        {
+          "mob": "cinder_warden",
+          "count": 1,
+          "role": "the lantern keeper: raises its arms before a ring of fire"
+        }
+      ],
+      "pet": "flicker",
+      "arrive_text": "A crackle of laughter in the heat... the Cinderwisp Swarm is circling!",
+      "wipe_text": "The Cinderwisp Swarm gutters out! One tiny ember keeps following you.",
+      "escape_text": "The Cinderwisp Swarm flickers away into the haze. Finish them faster next time.",
+      "description": "Living flames of the Nether herded by a hovering iron lantern. The wisps pop when they die: finish them from range.",
+      "arrive_sounds": [
+        [
+          "entity.blaze.ambient",
+          1.6,
+          1.6
+        ],
+        [
+          "entity.ghast.ambient",
+          1.0,
+          1.9
+        ]
+      ],
+      "chatter_sounds": [
+        [
+          "entity.blaze.ambient",
+          1.0,
+          1.8
+        ],
+        [
+          "block.fire.ambient",
+          1.2,
+          1.4
+        ],
+        [
+          "entity.vex.ambient",
+          0.8,
+          0.8
+        ]
+      ],
+      "wipe_sounds": [
+        [
+          "block.fire.extinguish",
+          1.2,
+          0.8
+        ]
+      ]
+    }
+  ],
+  "pets": [
+    {
+      "id": "scrapling",
+      "name": "Scrapling",
+      "rig": "pet_gutter_goblin",
+      "gang": "gutter_goblins",
+      "color": "#9ACD32",
+      "health": 7,
+      "hitbox": 0.6,
+      "speed": 0.3,
+      "perk": "magpie",
+      "perk_text": "Grabs dropped items near you and brings them to you.",
+      "params": {
+        "radius": 6,
+        "per_second": 3
+      },
+      "description": "A goblin pup in a tin-pot helmet that is far too big for it. It cannot resist anything shiny.",
+      "happy_sounds": [
+        [
+          "entity.witch.celebrate",
+          0.6,
+          2.0
+        ]
+      ],
+      "hurt_sounds": [
+        [
+          "entity.fox.hurt",
+          0.9,
+          1.7
+        ]
+      ],
+      "death_sounds": [
+        [
+          "entity.fox.death",
+          1.0,
+          1.6
+        ]
+      ],
+      "ambient_sounds": [
+        [
+          "entity.witch.ambient",
+          0.35,
+          2.0
+        ]
+      ]
+    },
+    {
+      "id": "flurry",
+      "name": "Flurry",
+      "rig": "pet_rimebite_imp",
+      "gang": "rimebite_pack",
+      "color": "#9FE3FF",
+      "health": 7,
+      "hitbox": 0.6,
+      "speed": 0.3,
+      "perk": "snowpuff",
+      "perk_text": "When you fall from a height it puffs a snow cloud under you: a moment of slow falling (once every 30 s).",
+      "params": {
+        "fall": 5,
+        "ticks": 30,
+        "cooldown": 600
+      },
+      "description": "A fluffy frost imp kit, mostly snowball and eyes. It giggles when it spins.",
+      "happy_sounds": [
+        [
+          "entity.allay.ambient_with_item",
+          0.6,
+          1.5
+        ]
+      ],
+      "hurt_sounds": [
+        [
+          "entity.allay.hurt",
+          0.9,
+          1.4
+        ]
+      ],
+      "death_sounds": [
+        [
+          "entity.allay.death",
+          1.0,
+          1.3
+        ]
+      ],
+      "ambient_sounds": [
+        [
+          "entity.allay.ambient_without_item",
+          0.3,
+          1.7
+        ]
+      ]
+    },
+    {
+      "id": "sprig",
+      "name": "Sprig",
+      "rig": "pet_bogcap",
+      "gang": "bogcap_brood",
+      "color": "#B07AA1",
+      "health": 7,
+      "hitbox": 0.6,
+      "speed": 0.3,
+      "perk": "green_thumb",
+      "perk_text": "Crops around you grow a little faster.",
+      "params": {
+        "radius": 4,
+        "every": 200,
+        "crops": 2
+      },
+      "description": "A tiny bogcap sprout with one stubborn leaf. Plants seem to like it.",
+      "happy_sounds": [
+        [
+          "entity.frog.ambient",
+          0.6,
+          1.6
+        ]
+      ],
+      "hurt_sounds": [
+        [
+          "entity.slime.hurt_small",
+          1.0,
+          1.4
+        ]
+      ],
+      "death_sounds": [
+        [
+          "entity.slime.death_small",
+          1.0,
+          1.2
+        ]
+      ],
+      "ambient_sounds": [
+        [
+          "entity.slime.squish_small",
+          0.3,
+          1.5
+        ]
+      ]
+    },
+    {
+      "id": "flicker",
+      "name": "Flicker",
+      "rig": "pet_ember_wisp",
+      "gang": "cinderwisp_swarm",
+      "color": "#FFA040",
+      "health": 7,
+      "hitbox": 0.6,
+      "speed": 0.3,
+      "perk": "hearth",
+      "perk_text": "Every 30 seconds it cooks up to 4 raw food (meat, fish, potatoes, kelp) in your inventory.",
+      "params": {
+        "every": 600,
+        "amount": 4
+      },
+      "description": "A tiny living flame with a soot mask. Warm, cheerful and terrified of water.",
+      "happy_sounds": [
+        [
+          "entity.blaze.ambient",
+          0.5,
+          2.0
+        ]
+      ],
+      "hurt_sounds": [
+        [
+          "entity.blaze.hurt",
+          0.8,
+          1.9
+        ]
+      ],
+      "death_sounds": [
+        [
+          "block.fire.extinguish",
+          1.0,
+          1.3
+        ]
+      ],
+      "ambient_sounds": [
+        [
+          "block.fire.ambient",
+          0.4,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "mini_hush_moth",
+      "name": "Mini Hush Moth",
+      "rig": "pet_mini_hush_moth",
+      "companion": true,
+      "color": "#B6AAE8",
+      "health": 7,
+      "hitbox": 0.35,
+      "speed": 0.3,
+      "perk": "light_glow",
+      "perk_text": "A faint lavender glow, visible to you only.",
+      "reward_event": "end:hush_moth",
+      "reward_chance": 0.02,
+      "source_text": "2% after defeating a Hush Moth in the outer End.",
+      "description": "A velvet-winged mothling with silver antennae and four moon eyes stitched into its wings.",
+      "happy_sounds": [
+        [
+          "entity.allay.ambient_with_item",
+          0.3,
+          1.7
+        ]
+      ]
+    },
+    {
+      "id": "prism_skipper_fry",
+      "name": "Prism Skipper Fry",
+      "rig": "pet_prism_skipper_fry",
+      "companion": true,
+      "color": "#78E7D9",
+      "health": 7,
+      "hitbox": 0.35,
+      "speed": 0.3,
+      "perk": "fishing_luck",
+      "perk_text": "+2% fishing luck while following within 16 blocks.",
+      "reward_event": "end:prism_skipper",
+      "reward_chance": 0.02,
+      "source_text": "2% after defeating a Prism Skipper in the outer End.",
+      "description": "A tiny glass fish with prismatic fan fins and a ruby heart tucked beneath its scales.",
+      "happy_sounds": [
+        [
+          "entity.allay.ambient_with_item",
+          0.3,
+          1.7
+        ]
+      ]
+    },
+    {
+      "id": "baby_kraken",
+      "name": "Baby Kraken",
+      "rig": "pet_baby_kraken",
+      "companion": true,
+      "color": "#B79AE5",
+      "health": 7,
+      "hitbox": 0.35,
+      "speed": 0.3,
+      "perk": "fishing_luck",
+      "perk_text": "+2% fishing luck while following within 16 blocks.",
+      "reward_event": "fishing:giant",
+      "reward_chance": 0.01,
+      "source_text": "1% per successfully landed giant fish; failed catches never roll.",
+      "description": "Eight curling, sucker-lined arms carry a striped plum mantle and two curious amber eyes.",
+      "happy_sounds": [
+        [
+          "entity.allay.ambient_with_item",
+          0.3,
+          1.7
+        ]
+      ]
+    },
+    {
+      "id": "lantern_spirit",
+      "name": "Ember Ferryman Lantern Spirit",
+      "rig": "pet_lantern_spirit",
+      "companion": true,
+      "color": "#FFC66B",
+      "health": 7,
+      "hitbox": 0.35,
+      "speed": 0.3,
+      "perk": "light_glow",
+      "perk_text": "A warm amber glow, visible to you only.",
+      "reward_event": "boss:cinderferryman",
+      "reward_chance": 0.02,
+      "source_text": "2% from Vhalzun, with at least 5% boss damage contributed.",
+      "description": "A living coal behind a little bronze ferry lantern, with a swaying handle and trailing smoke ribbons.",
+      "happy_sounds": [
+        [
+          "entity.allay.ambient_with_item",
+          0.3,
+          1.7
+        ]
+      ]
+    },
+    {
+      "id": "bellhart_fawn",
+      "name": "Bellhart Fawn",
+      "rig": "pet_bellhart_fawn",
+      "companion": true,
+      "color": "#CBD79F",
+      "health": 7,
+      "hitbox": 0.35,
+      "speed": 0.3,
+      "perk": "mining_sparkle",
+      "perk_text": "A few harmless sparkles when you break a block.",
+      "reward_event": "boss:bellhart",
+      "reward_chance": 0.02,
+      "source_text": "2% from Bellhart, with at least 5% boss damage contributed.",
+      "description": "A spotted bark fawn with budding copper antlers, leafy ears and a tiny swinging heart bell.",
+      "happy_sounds": [
+        [
+          "entity.allay.ambient_with_item",
+          0.3,
+          1.7
+        ]
+      ]
+    },
+    {
+      "id": "paper_sprite",
+      "name": "Paper Sprite",
+      "rig": "pet_paper_sprite",
+      "companion": true,
+      "color": "#E6DFBB",
+      "health": 7,
+      "hitbox": 0.35,
+      "speed": 0.3,
+      "perk": "none",
+      "perk_text": "Purely cosmetic.",
+      "reward_event": "boss:palimpsest",
+      "reward_chance": 0.02,
+      "source_text": "2% from The Unwritten, with at least 5% boss damage contributed.",
+      "description": "A folded parchment spirit with ink eyes, pleated wings and two loose bookmark tails.",
+      "happy_sounds": [
+        [
+          "entity.allay.ambient_with_item",
+          0.3,
+          1.7
+        ]
+      ]
+    },
+    {
+      "id": "gladiator_owlet",
+      "name": "Colosseum Gladiator Owlet",
+      "rig": "pet_gladiator_owlet",
+      "companion": true,
+      "color": "#DFC38A",
+      "health": 7,
+      "hitbox": 0.35,
+      "speed": 0.3,
+      "perk": "none",
+      "perk_text": "Purely cosmetic.",
+      "reward_event": null,
+      "reward_chance": 0,
+      "source_text": "Laurel Shrine: 200 Laurel Tokens after clearing wave 10.",
+      "description": "A round little owl in a bronze galea, with a crimson crest, cheek guards and scalloped flight feathers.",
+      "happy_sounds": [
+        [
+          "entity.allay.ambient_with_item",
+          0.3,
+          1.7
+        ]
+      ]
+    },
+    {
+      "id": "emerald_parrot",
+      "name": "Emerald Parrot",
+      "rig": "pet_emerald_parrot",
+      "companion": true,
+      "color": "#64DB99",
+      "health": 7,
+      "hitbox": 0.35,
+      "speed": 0.3,
+      "perk": "mining_sparkle",
+      "perk_text": "A few harmless sparkles when you break a block.",
+      "reward_event": null,
+      "reward_chance": 0,
+      "source_text": "/eshop Emerald Parrot Whistle: 64 emeralds. One whistle becomes one owner-bound charm.",
+      "description": "An emerald macaw with a hooked ivory beak, pale face mask, layered jade wings and a long sapphire tail.",
+      "happy_sounds": [
+        [
+          "entity.allay.ambient_with_item",
+          0.3,
+          1.7
+        ]
+      ]
+    }
+  ]
+}

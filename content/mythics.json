@@ -1,0 +1,1011 @@
+{
+  "controls": {
+    "attack": "Left-click",
+    "skill_1": "Right-click",
+    "skill_2": "Sneak + Right-click",
+    "skill_3": "F (swap hands)",
+    "ultimate": "Sneak + F, when the ultimate meter is full",
+    "note": "Mythics use all five main controls. Skyfire also uses Sneak + Left-click for Sunlance Descent; F starts Meteor Ride, F again or Sneak dismounts."
+  },
+  "ultimate_meter": {
+    "max": 100,
+    "per_damage_dealt": 1.0,
+    "per_damage_taken": 0.5,
+    "decay_after_seconds_idle": 30,
+    "hud": "Action bar: weapon glyph + 10-segment bar; the bar glows and the weapon hums (BLOCK_BEACON_AMBIENT, quiet) when full."
+  },
+  "combo": {
+    "window_ticks": 24,
+    "rule": "Left-clicks inside the window advance the combo 1 -> 2 -> 3. Waiting longer, taking knockback or switching items resets it. The 3rd hit is always the finisher with its own sound and effect.",
+    "visuals": "Each step swaps the item_model to a pose variant (e.g. <id>_swing1/_swing2/_finisher) for 4 ticks and draws its own slash arc from item displays + particles, so all three hits look different."
+  },
+  "bond_rules": [
+    {
+      "id": "one_copy",
+      "title": "Only one in the world",
+      "text": "Each of the thirteen mythics exists exactly once on the server. You may carry several different mythics; a second copy of the same one cannot exist."
+    },
+    {
+      "id": "first_claim",
+      "title": "First come",
+      "text": "A mythic can only drop from a boss, a boss's treasure hoard, a world boss or its quest while it does not exist yet. The moment someone picks it up, the whole server is told: '<Player> has claimed Serpentcoil.' After that, every one of those places gives a legendary instead, and a copy that turns up too late becomes that legendary too."
+    },
+    {
+      "id": "take_it",
+      "title": "Want it? Kill them",
+      "text": "The only way to get a mythic someone else has is to kill them. It goes into their corpse like everything else, and only the player who made the kill can take it out for the first 5 minutes. After that, anyone can."
+    },
+    {
+      "id": "mob_death",
+      "title": "Dying to anything else",
+      "text": "If the holder dies to a mob, lava, a fall or anything that is not a player, the mythic stays in their corpse and only they can take it back."
+    },
+    {
+      "id": "one_each",
+      "title": "Several different mythics",
+      "text": "You may claim, loot, pick up and carry any number of different mythics. There is still exactly one copy of each mythic in the world; duplicate copies turn to dust."
+    },
+    {
+      "id": "indestructible",
+      "title": "It cannot be destroyed or lost",
+      "text": "Lava, fire, cactus, explosions, the void and despawning do nothing to it. If it is ever about to be destroyed, it returns straight to its holder, or, if it was lying on the ground with no holder, it lands at the nearest safe spot and the server is told where."
+    },
+    {
+      "id": "no_hiding",
+      "title": "No hiding it",
+      "text": "A mythic cannot go into chests, barrels, shulker boxes, ender chests, bundles, hoppers, item frames or anything else. It lives in a player's inventory, a corpse, or on the ground."
+    },
+    {
+      "id": "anti_dupe",
+      "title": "Duping is impossible",
+      "text": "Every mythic carries a hidden serial number. If two ever show up, the extra one turns to dust instantly. Creative copies are not real mythics either."
+    },
+    {
+      "id": "teammates",
+      "title": "Teammates",
+      "text": "Teammates still cannot hurt each other. If you want your teammate's mythic, challenge them with /duel; if they accept, the winner can take it."
+    },
+    {
+      "id": "inactive",
+      "title": "Inactive holders",
+      "text": "If a holder is offline for 14 days (configurable), their mythic leaves them and goes back to its boss or quest, ready to be won again. The server is told."
+    },
+    {
+      "id": "lineage",
+      "title": "Lineage",
+      "text": "Every mythic remembers who held it and how it changed hands. The tooltip shows the last three holders and /wiki mythics shows the full history and who holds each of the eight right now."
+    },
+    {
+      "id": "legend",
+      "title": "Legend",
+      "text": "Kills made by everyone who has held a mythic add up. At 1,000 combined kills it Awakens permanently: new model, new effects and an upgraded finisher."
+    },
+    {
+      "id": "ultimate_uses",
+      "title": "Unlimited ultimates",
+      "text": "Ultimates are unlimited and are gated by combat meter. Only the Heliarch Strike, which destroys terrain, has limited shots: three by default, refilled for 60 diamonds with /recharge."
+    }
+  ],
+  "mythics": [
+    {
+      "item": "astraeons_verdict",
+      "epithet": "The Judging Star",
+      "whisper_on_claim": "You have been weighed. Now you weigh.",
+      "passive": {
+        "name": "Condemn",
+        "text": "Every hit marks the target Condemned (up to 3 stacks). Each stack makes them take 15% more damage from you.",
+        "mechanic": "Stack counter per target, 8 s, refreshed on hit; +15% damage per stack. Starfall Slam cashes the stacks in for 14 bonus damage each."
+      },
+      "combo": [
+        {
+          "name": "Overhead Cleave",
+          "text": "A wide downward arc.",
+          "mechanic": "Hits all enemies in a 100-degree, 4-block arc. Gold END_ROD trail along the arc."
+        },
+        {
+          "name": "Rising Arc",
+          "text": "An upward cut that pops lighter enemies into the air.",
+          "mechanic": "Arc as above; non-boss targets under 40 hp get +0.8 y velocity."
+        },
+        {
+          "name": "Starfall Slam",
+          "text": "Hop and slam; every Condemned stack detonates as light.",
+          "mechanic": "Caster +0.5 y, then on landing a 5-block ring; consumes Condemned stacks for 6 bonus damage each. Screen-wide ITEM_TOTEM flash for the caster only."
+        }
+      ],
+      "skill_1": {
+        "name": "Radiant Wave",
+        "text": "Launch a crescent of light down a long line.",
+        "mechanic": "Item ability slash_wave."
+      },
+      "skill_2": {
+        "name": "Final Verdict",
+        "text": "Raise the blade, then bring down a line of light that executes weakened enemies.",
+        "mechanic": "Signature final_verdict."
+      },
+      "skill_3": {
+        "name": "Dawn Parry",
+        "text": "Raise the blade for half a second. If you are hit, the attacker is stunned and blinded by a burst of light.",
+        "mechanic": "10-tick window; any melee or projectile hit is negated, the attacker gets slowness 5 + blindness 2 s and a 30-damage riposte of light. Cooldown 8 s, halved on a successful parry."
+      },
+      "ultimate": {
+        "name": "Heaven's Ledger",
+        "text": "Six judging spears crown you. Every enemy within 20 blocks is marked by a column of light, then struck one after another. Condemned enemies are hit hardest.",
+        "mechanic": "Six luminous spears crown the hovering caster; no time-of-day change. up to 14 enemies are struck for (300 + 14 per consumed Condemned stack) times power. The landing judgement hits within 10 blocks for (240 + 10 per stack) times power. All hits share one 90% player budget."
+      },
+      "awakening": {
+        "name": "Haloed",
+        "text": "A halo hovers over the blade, and Starfall Slam leaves pools of burning light for 4 seconds."
+      },
+      "playstyle": "Heavy holy greatsword. Every hit marks the enemy; then you cash the marks in with huge strikes of light.",
+      "power": 0.65,
+      "where_to_find": [
+        "Starwarden (boss) often drops it",
+        "The treasure hoard in the Starfall Sanctum",
+        "World bosses, rarely"
+      ]
+    },
+    {
+      "item": "serpentcoil_whip",
+      "epithet": "The Coiled Dark",
+      "whisper_on_claim": "It tightens around your arm, and does not let go.",
+      "passive": {
+        "name": "Long Reach",
+        "text": "The whip strikes up to 7 blocks away and every hit adds a venom stack.",
+        "mechanic": "Left-click raycast to 7 blocks replaces vanilla reach. Venom: 1 wither-damage per second per stack, max 5."
+      },
+      "combo": [
+        {
+          "name": "Lash",
+          "text": "A long crack of the whip.",
+          "mechanic": "4-tick windup, then a line hit at full reach on up to 3 enemies (0.9x weapon damage); whip drawn as a chain of 8 displays that snap out and back over 6 ticks, with an impact flash."
+        },
+        {
+          "name": "Backlash",
+          "text": "The return stroke pulls the target toward you.",
+          "mechanic": "Same line; target pulled 3 blocks toward the caster."
+        },
+        {
+          "name": "Coil Snap",
+          "text": "The whip wraps the target, holds it, then bursts all its venom at once.",
+          "mechanic": "Root 0.6 s while the coil tightens, then 0.8x weapon damage + 8 per venom stack and clears stacks."
+        }
+      ],
+      "skill_1": {
+        "name": "Void Lance",
+        "text": "Fire a piercing beam of void through everything in a line.",
+        "mechanic": "8-tick windup, then a beam along the look (ability range) dealing 2x the ability damage and 2 venom to everything in the line."
+      },
+      "skill_2": {
+        "name": "Constrict",
+        "text": "Coil the serpent's spine around a foe, lift it and squeeze.",
+        "mechanic": "Signature constrict."
+      },
+      "skill_3": {
+        "name": "Shed Skin",
+        "text": "Snap backwards out of danger, leaving a venomous husk that enemies attack instead.",
+        "mechanic": "Dash 6 blocks backwards. Spawns a husk (armor stand + caster's skin on a Mannequin, 2 s) that taunts mobs within 8 blocks, then bursts for venom stacks."
+      },
+      "ultimate": {
+        "name": "World Serpent",
+        "text": "A giant spectral serpent bursts out of the ground, coils around the target area, squeezes everything inside and strikes down into it.",
+        "mechanic": "A 16-display spectral serpent rises and coils at the aimed point. Three squeeze pulses deal 8 times power and add venom; the strike deals (460 + 6 per consumed venom stack) times power. Venom shares its originating cast budget; the ultimate keeps one 90% player cap."
+      },
+      "awakening": {
+        "name": "Ever-Coiled",
+        "text": "A serpent stays wrapped around your arm while you hold it, and Long Reach grows to 9 blocks."
+      },
+      "playstyle": "Long-range whip. Fight from 7 blocks away, stack venom on everything, then make it all burst at once.",
+      "power": 0.75,
+      "where_to_find": [
+        "Voidcoil (boss) often drops it",
+        "Deepmaw (boss), sometimes",
+        "The treasure hoard in the Serpent's Spire",
+        "World bosses, rarely"
+      ]
+    },
+    {
+      "item": "eclipse_tome",
+      "epithet": "The Moon's Second Face",
+      "whisper_on_claim": "The pages turn on their own. They have been waiting for night.",
+      "passive": {
+        "name": "Umbral",
+        "text": "In darkness or at night you hit 20% harder and slowly regenerate. In bright sunlight the pages dim and you hit 10% softer.",
+        "mechanic": "Light level at caster <= 7 or world time is night: +20% damage, regen 1. Sky light 15 at day: -10%."
+      },
+      "combo": [
+        {
+          "name": "Dusk Bolt",
+          "text": "A quick bolt of shadow.",
+          "mechanic": "4-tick windup, then a homing ink orb, 18 damage, small impact."
+        },
+        {
+          "name": "Dusk Bolt",
+          "text": "Another, slightly faster.",
+          "mechanic": "As above, faster, 22 damage."
+        },
+        {
+          "name": "Crescent",
+          "text": "A black crescent blade that cuts through every enemy in a line.",
+          "mechanic": "8-tick windup, then a piercing crescent (3 display bars), 30 damage to each enemy it cuts."
+        }
+      ],
+      "skill_1": {
+        "name": "Lunar Script",
+        "text": "The spell this tome casts changes with the phase of the moon.",
+        "mechanic": "Signature lunar_script."
+      },
+      "skill_2": {
+        "name": "Fade",
+        "text": "Step into the shadow and vanish. Your first attack out of it always crits.",
+        "mechanic": "6-tick windup, then an ink burst (16 damage and 2.5 s blindness within 6 blocks) and invisibility + speed for the ability duration; armor hidden while invisible; first hit x1.5."
+      },
+      "skill_3": {
+        "name": "Blood Nova",
+        "text": "Rupture the shadows around you, draining every enemy nearby.",
+        "mechanic": "Item ability blood_nova."
+      },
+      "ultimate": {
+        "name": "Total Eclipse",
+        "text": "The dark falls on every enemy, a corona of light rings a black moon in the sky and the moon slams down. A dome of night stays: enemies inside can barely see, the dark drains them, and your crescents blink you to your target.",
+        "mechanic": "At the aimed point (22 blocks): enemies within 28 get Darkness, a 16-bar corona and a black moon form 11 blocks up, then the moon falls: 75 damage within 12 blocks. Then 10 s, 24-block dome: enemies inside get darkness; 1.5x blood_nova damage pulse every 2 s. Crescent hits teleport the caster behind the target (1 s cooldown). You and allies inside get night vision."
+      },
+      "awakening": {
+        "name": "New Moon",
+        "text": "The tome floats open beside you, and Crescent splits into three."
+      },
+      "playstyle": "Shadow caster that is strongest at night. Vanish, reappear behind people, and drain them.",
+      "power": 0.8,
+      "where_to_find": [
+        "Starwarden (boss) often drops it",
+        "Quest: The Night the Sun Went Out (Buried Data Vault)",
+        "The treasure hoard in the Starfall Sanctum",
+        "World bosses, rarely"
+      ]
+    },
+    {
+      "item": "skyfire_scepter",
+      "epithet": "The Sun's Spite",
+      "whisper_on_claim": "It is warm, then hot, then it is yours.",
+      "passive": {
+        "name": "Inferno",
+        "text": "Casting builds Heat. Full Heat ignites six seconds of faster spells and larger blasts, with no self damage.",
+        "mechanic": "+20 Heat per cast. At 100 Heat, enter Inferno for 120 ticks: 25% more damage, larger areas, 5-tick combos instead of 6, shorter gathers and 20% shorter skill cooldowns. Inferno does not refresh itself. Heat cools after three idle seconds. Fire immunity during Inferno and Meteor Storm."
+      },
+      "combo": [
+        {
+          "name": "Ember",
+          "text": "Snap out a seeking ember that bursts even on a near miss.",
+          "mechanic": "One-tick gather; 4 blocks/tick, 48-block range, 0.8 collision radius and gentle aim assist. 30 times power damage in 3.5 blocks; six-tick firing gap, five in Inferno."
+        },
+        {
+          "name": "Ember",
+          "text": "A second seeking ember with a rising report.",
+          "mechanic": "Same damage, speed and radius as the first Ember."
+        },
+        {
+          "name": "Flare",
+          "text": "Unleash a broad rolling fan of solar flame.",
+          "mechanic": "Two-tick gather; 12-block, 100-degree cone. 50 times power damage. Solid walls block hits; Inferno widens and empowers it."
+        }
+      ],
+      "skill_1": {
+        "name": "Fireball",
+        "text": "A roaring, seeking sun bursts across the battlefield.",
+        "mechanic": "Right-click: two-tick gather, 4.2 blocks/tick, 56-block range, six-block blast; 57.6 raw damage. Cooldown 1.2 s, 0.95 s in Inferno. Shared ordinary PvP cap."
+      },
+      "skill_2": {
+        "name": "Skyfall",
+        "text": "Six fast meteors hammer your aimed enemy instead of scattering wide.",
+        "mechanic": "Sneak + Right-click: six meteors at three-tick intervals, 64.8 damage each in six blocks; 388.8 total if all hit. 18 s cooldown, 14.4 s in Inferno. Individual time-stop clocks, roofs block descent, one shared PvP allowance."
+      },
+      "skill_3": {
+        "name": "Meteor Ride",
+        "text": "F summons a burning meteor beneath you. Look to steer; F again or Sneak drops you safely and slams the meteor down.",
+        "mechanic": "Four-second flight ramps from 0.55 to 1.8 blocks/tick; smooth look steering, full-body wall/ceiling/chunk/border checks, fire wake and roar. 18 s cooldown. Dismount drops a time-stop-aware meteor: 100 times power damage in seven blocks. Fall protection until landing; quit/death/world change/disable clean up. Vanilla clients do not send F-release events; F toggles the ride."
+      },
+      "ultimate": {
+        "name": "Meteor Storm",
+        "text": "A giant sun gathers above a crimson canopy as thirty-six meteors rain down, then the battlefield erupts.",
+        "mechanic": "36 meteors at two-tick intervals in 6.5 blocks. Two thirds target enemies, others paint the arena. The finale erupts in 18 blocks after all meteors land. The final impact sends a burning shock front across the arena. Crimson sky canopy, layered roar/thunder, shock rings and shake. All hits share the existing 90%-health PvP cap; player burning is excluded. Unlimited uses; full combat meter required."
+      },
+      "awakening": {
+        "name": "Sunforged",
+        "text": "The scepter glows like a tiny sun; Ember leaves lingering solar embers at impact, dealing up to 12 times power additional damage within the same cast allowance."
+      },
+      "playstyle": "A rapid fire mage: seek, bombard, build Inferno and surf a meteor through the fight.",
+      "power": 0.9,
+      "where_to_find": [
+        "Quest: Skyfire Ascendant (Ashen Keep)",
+        "Ashking (boss), sometimes",
+        "The treasure hoard in the Throne of Cinders",
+        "World bosses, rarely"
+      ],
+      "extra_skill": {
+        "name": "Sunlance Descent",
+        "text": "Sneak + Left-click calls a white-hot spear from the sky onto your aimed enemy.",
+        "mechanic": "Three-tick gather, fast descending spear, 48-block targeting, 120 times power damage in seven blocks. 16 s cooldown, 12.8 s in Inferno. Independent time-stop clock and roof collisions. Always reachable, including with a full ultimate meter."
+      }
+    },
+    {
+      "item": "stillwatch_hourglass",
+      "epithet": "The Patient Hour",
+      "whisper_on_claim": "The sand stops. It will move again when you allow it.",
+      "passive": {
+        "name": "Borrowed Seconds",
+        "text": "The glass stores time. If you would die with enough stored, you are pulled back three seconds instead (once every 5 minutes).",
+        "mechanic": "+1 stored second every 10 s, max 5. Fatal damage with >= 3 stored: cancel, restore position and health from 3 s ago, spend 3. Ring of reversed clock particles."
+      },
+      "combo": [
+        {
+          "name": "Tick",
+          "text": "A fast arcane needle.",
+          "mechanic": "3-tick windup, then a hitscan needle, 16 damage."
+        },
+        {
+          "name": "Tock",
+          "text": "A needle that slows time around the target.",
+          "mechanic": "3-tick windup, then a hitscan needle, 18 damage and slowness 4 for 3 s."
+        },
+        {
+          "name": "Toll",
+          "text": "A bell rings, and everything around the target freezes for half a second.",
+          "mechanic": "6-tick bell windup, then 28 damage to the target and 10 to everything within 5 blocks; all of them freeze for 1.2 s."
+        }
+      ],
+      "skill_1": {
+        "name": "Homing Seconds",
+        "text": "Release seconds that seek out enemies on their own.",
+        "mechanic": "Item ability homing_missiles."
+      },
+      "skill_2": {
+        "name": "Stillwatch",
+        "text": "Stop time around you. A wall of grey glass rises around the area, a giant clock appears on the ground, mobs freeze, arrows hang in the air and every player inside sees frost at the edge of the screen. Damage you deal is saved up and lands all at once, harder, when time resumes.",
+        "mechanic": "Stillwatch time stop stores up to 120 times power per target, then releases at 1.4x through one normal 55% player budget. The existing freeze and visual field remain."
+      },
+      "skill_3": {
+        "name": "Hourglass Echo",
+        "text": "Turn the glass: everything you strike in the next five seconds strikes again when the sand runs out.",
+        "mechanic": "Five-second recording, then 50% echoes. One shared 55% player cap and a 120-times-power replay limit per target prevent crowd overlap multiplying damage."
+      },
+      "ultimate": {
+        "name": "Last Second",
+        "text": "The world turns black and time stops around you. Stack strikes on frozen enemies; time resumes in a chain of breaking glass.",
+        "mechanic": "Eight-second Last Second. Stored damage is limited to 200 times power per target, released at 1.6x (320 times power). One 90% player cap, with at most 40 damage labels. Does not replay Rewind or Midnight Strike."
+      },
+      "awakening": {
+        "name": "Unhurried",
+        "text": "Stillwatch reaches 14 blocks, and arrows frozen in it fly where you are looking when time resumes."
+      },
+      "playstyle": "Time mage. Freeze the fight, save up damage while time is stopped, and rewind your mistakes.",
+      "power": 1.0,
+      "where_to_find": [
+        "Quest: The Stillwatch Experiment (Arcanist's Tower)",
+        "Prismheart (boss), sometimes",
+        "The treasure hoard in the Geode Sanctum",
+        "World bosses, rarely"
+      ]
+    },
+    {
+      "item": "collapsing_star",
+      "epithet": "The Last Light Falling",
+      "whisper_on_claim": "Something enormous is falling inward. It has chosen you as its center.",
+      "passive": {
+        "name": "Gravity Well",
+        "text": "Enemies near you are slowly dragged inward, and arrows bend away from you.",
+        "mechanic": "Enemies within 5 blocks get 0.05 velocity toward the caster per tick. Arrows within 3 blocks deflected sideways."
+      },
+      "combo": [
+        {
+          "name": "Mote",
+          "text": "A small orbiting mote launched at the target.",
+          "mechanic": "4-tick windup, then a homing mote, 15 damage."
+        },
+        {
+          "name": "Mote",
+          "text": "Another mote.",
+          "mechanic": "As above."
+        },
+        {
+          "name": "Singularity Spark",
+          "text": "A tiny black orb that pulls everything in and pops.",
+          "mechanic": "8-tick windup, then a black orb; on impact a 1 s pull within 6 blocks, then a 30-damage implosion."
+        }
+      ],
+      "skill_1": {
+        "name": "Starbolt",
+        "text": "A heavy bolt of void.",
+        "mechanic": "Item ability bolt."
+      },
+      "skill_2": {
+        "name": "Black Hole",
+        "text": "Open a black hole that drags enemies in, holds them in its core and chews them up, then collapses.",
+        "mechanic": "Aimed up to 40 blocks. 0.5 s windup, then 5 s: a damped pull within 11 blocks holds enemies in the core, everything inside the event horizon (about 4.6 blocks) takes 6 damage every 0.25 s (9 in the very middle), debris copies of the ground spiral in. It collapses for 40 + 18 damage. Cooldown 30 s. Ordinary core bites share a 122 times power ceiling per victim; the final implosion keeps its separate damage inside the same PvP cast."
+      },
+      "skill_3": {
+        "name": "Event Horizon",
+        "text": "Become a tiny singularity: enemy projectiles near you are swallowed, then spat back out as void bolts.",
+        "mechanic": "Signature event_horizon."
+      },
+      "ultimate": {
+        "name": "Collapsing Star",
+        "text": "A black hole tears spectral copies of the ground into orbit, swallows enemies, then erupts in a supernova.",
+        "mechanic": "Three-second collapse: six 8-times-power pulses, then a 300-times-power supernova within 18 blocks. Up to 24 debris displays; one shared 90% player cap. Launches the caster with slow falling."
+      },
+      "awakening": {
+        "name": "Neutron Heart",
+        "text": "A tiny star orbits you while you hold it, and Supernova leaves a slowing field for 30 seconds."
+      },
+      "playstyle": "Gravity mage. Pull everything into one spot, then blow it all apart.",
+      "power": 0.8,
+      "where_to_find": [
+        "Quest: Heart of the Collapsing Star (Voidspire)",
+        "Voidcoil (boss), sometimes",
+        "The treasure hoard in the Serpent's Spire",
+        "World bosses, rarely"
+      ]
+    },
+    {
+      "item": "heliarch_uplink",
+      "epithet": "The Patient Sky",
+      "whisper_on_claim": "Uplink established. Heliarch platform responding. Awaiting target.",
+      "passive": {
+        "name": "Uplink",
+        "text": "Sky energy fills in 10 minutes per Strike under open sky. Three Strike shots per player; refill spent shots for 60 diamonds. The held lens has a silent status light and a faint glint.",
+        "mechanic": "See heliarch_strike CHARGE and LIMIT."
+      },
+      "combo": [
+        {
+          "name": "Pulse Shot",
+          "text": "A crisp white-core plasma tracer with cyan and gold optics, muzzle flash and crackling impact sparks.",
+          "mechanic": "4-tick charge, then hitscan 48 blocks, 24 damage; fixed white-core tracer with cyan/gold sheaths and an offset dark twin."
+        },
+        {
+          "name": "Pulse Shot",
+          "text": "A second crisp plasma tracer with the same muzzle flash and impact signature.",
+          "mechanic": "As above."
+        },
+        {
+          "name": "Overload Shot",
+          "text": "A brighter, thicker Overload tracer with a gold muzzle flash, a deeper report and a sharp impact that knocks targets back.",
+          "mechanic": "7-tick charge, then hitscan, 44 damage, knockback 1.6."
+        }
+      ],
+      "skill_1": {
+        "name": "Heliarch Strike",
+        "text": "Hold right-click to look through the scope and paint a target up to 300 blocks away, then left-click to fire. The sky goes dark, rings of light fall from space, and then a beam the width of a village bores straight down to bedrock: a 32-block-radius pit, everything in it gone, debris raining down and a shockwave that throws everything for 64 blocks. Needs a full 10-minute sky charge per shot. Three Strike shots per player; refill spent shots for 60 diamonds.",
+        "mechanic": "Signature heliarch_strike."
+      },
+      "skill_2": {
+        "name": "Target Designator",
+        "text": "Brackets close around an enemy during lock-on. A red outline and MARKED tag then track them for your team for 10 seconds.",
+        "mechanic": "Raycast 100 blocks; five-tick contracting reticle and acquisition readout, then 20 damage and slowness. Team-only red outline and overhead tag follow for 200 ticks; up to three marks, removed on expiry, target loss or caster cleanup."
+      },
+      "skill_3": {
+        "name": "Orbital Ping",
+        "text": "A red target ring contracts, then a white/cyan/gold precision beam drops from the sky with descending rings, sparks and a cooling hiss. Spends 10% sky energy.",
+        "mechanic": "Unchanged 12-tick red marker, then a five-layer sky column with an offset dark twin: 60 damage in 4 blocks. Requires and spends 10% stored sky energy; 60-tick cooldown. No terrain excavation."
+      },
+      "ultimate": {
+        "name": "Orbital Volley",
+        "text": "The sky darkens as red lock rings follow up to six enemies. Layered orbital beams strike them in sequence, each with a white core, cyan and gold sheaths, a dark silhouette, descending rings and a camera jolt. The volley counter shows each shot.",
+        "mechanic": "Orbital Volley: up to six marked enemies, one beam every six ticks, 440 times power within 3.5 blocks. One shared 90% player cap; 60-second cooldown and the existing no-meter status-report controls. Visuals use the existing 40-display cast allowance with reservations returned on beam removal; sky and effects restore on caster cleanup. The charged Heliarch Strike remains its largest spectacle; direct player damage shares one 90% cap, bosses take at most 400 times power."
+      },
+      "awakening": {
+        "name": "Twin Platforms",
+        "text": "A second platform comes online: after the main beam, the strike keeps firing for three seconds and follows your crosshair, carving a trench down to bedrock. It still counts as one shot."
+      },
+      "playstyle": "Tech sniper. Crisp plasma shots and team marks while sky energy charges; precision pings and sequential orbital volleys, then the charged Strike down to bedrock. Three Strike shots per player, refillable for 60 diamonds.",
+      "power": 0.95,
+      "where_to_find": [
+        "Craft it",
+        "Quest: The Patient Sky (Orbital Relay Station)",
+        "Siegeheart (boss), sometimes",
+        "The treasure hoard in the Silent Assembly",
+        "World bosses, rarely"
+      ]
+    },
+    {
+      "item": "whisperwind",
+      "epithet": "The Unseen Cut",
+      "whisper_on_claim": "You never saw it leave the sheath. Neither will they.",
+      "passive": {
+        "name": "Wind Edge",
+        "text": "After three seconds without attacking, your next hit opens two seconds of doubled Whisperwind damage. A chime and pale ring announce readiness; bright wind circles the blade while active.",
+        "mechanic": "The first connected hit starts the window, including a skill hit. Every cut, travelling blade, wind push, wave, afterimage and Tempest hit landing during it is doubled, within the usual player damage limits."
+      },
+      "combo": [
+        {
+          "name": "Cut",
+          "text": "Left-click: a heavy horizontal cut launches a long, piercing crescent of wind.",
+          "mechanic": "A broad close cut gathers a wind blade that travels twenty-six blocks with a generous cutting edge, piercing enemies along its path."
+        },
+        {
+          "name": "Cross Cut",
+          "text": "Two crossing cuts, each followed by its own piercing wind blade.",
+          "mechanic": "Two crossing arcs land in quick succession, followed by matching twenty-six-block wind blades."
+        },
+        {
+          "name": "Wind Severance",
+          "text": "The finisher sends a powerful blade of wind twenty-eight blocks forward.",
+          "mechanic": "The wind gathers briefly, then a piercing lance tears through the enemy line."
+        }
+      ],
+      "skill_1": {
+        "name": "Gale Push",
+        "text": "Right-click to blast a broad cone of wind forward, damaging enemies and driving them back.",
+        "mechanic": "A nine-block gust, crisp wind rings and a rushing whoosh. Bosses take the damage but only flinch. Cooldown five seconds."
+      },
+      "skill_2": {
+        "name": "Wind Wave",
+        "text": "Sneak + right-click to burst wind out in every direction. A huge sphere expands through nearby enemies, damaging and pushing each once.",
+        "mechanic": "The shell grows to fourteen blocks over one and a half seconds, starting where you cast it. Walls block hits; bosses resist the push. Wind Edge applies as it crosses each target. Cooldown eighteen seconds."
+      },
+      "skill_3": {
+        "name": "Wind Flight",
+        "text": "Press F to take off on the wind. Steer by looking; press F again or Shift to land. Pale wind ribbons stream behind you.",
+        "mechanic": "Uses the same smooth steering and speed ramp as Skyfire Meteor Ride. Flight lasts up to sixty seconds. Full-body collision, world borders and unloaded chunks stop travel safely. Switching weapons, death, quit or a world change ends flight; landing remains protected. Cooldown ten seconds after flight ends."
+      },
+      "ultimate": {
+        "name": "Tempest",
+        "text": "Sneak + F calls a colossal tornado over the point you aim at. Lightning-white veils spiral high above, pulling enemies into the storm, lifting them and crashing down in a final burst.",
+        "mechanic": "An eighteen-block storm radius and twenty-eight-block wind funnel. Six cutting pulses lead into the blade's strongest slam. Bosses only flinch; players have gentler lift and safe falls. Every hit shares the usual ultimate player damage allowance. The wind veils dissolve when the storm ends; world and personal time stay unchanged."
+      },
+      "awakening": {
+        "name": "Afterimage",
+        "text": "A faint afterimage of you repeats each combo hit half a second later."
+      },
+      "playstyle": "Let Wind Edge ready, fly into position, push the enemy line apart and cut through the damage window. Release Wind Wave when surrounded; build the meter for Tempest.",
+      "power": 0.58,
+      "where_to_find": [
+        "Quest: The Duelist Who Never Drew (Eye of the Tempest)",
+        "Stormwing (boss), sometimes",
+        "The treasure hoard in the Eye of the Tempest",
+        "World bosses, rarely"
+      ]
+    },
+    {
+      "item": "gavel_of_the_last_judge",
+      "wave": 2,
+      "power": 1.2,
+      "epithet": "The Court Without Appeal",
+      "whisper_on_claim": "The court is yours. Choose carefully.",
+      "passive": {
+        "name": "Due Process",
+        "text": "Every hit sentences the target: Guilty, Condemned, Doomed. Sentenced enemies deal 15% less damage to you.",
+        "mechanic": "Three stacks, eight seconds refreshed on hit. A floating balance tilts with the sentence."
+      },
+      "combo": [
+        {
+          "name": "Strike",
+          "text": "A heavy gavel strike.",
+          "mechanic": "Three-tick windup, four-block frontal arc, 25 damage times power."
+        },
+        {
+          "name": "Strike",
+          "text": "A returning strike adds another sentence.",
+          "mechanic": "Three-tick windup, four-block frontal arc, 29 damage times power."
+        },
+        {
+          "name": "Slam",
+          "text": "Sentences widen a booming stone shockwave.",
+          "mechanic": "Eight-tick windup, 44 damage times power. Radius four plus 0.4 per nearby sentence stack, capped at eight."
+        }
+      ],
+      "skill_1": {
+        "name": "Order in the Court",
+        "text": "A hard bang damages, knocks back and silences nearby enemies. Bosses stagger.",
+        "mechanic": "Five-block radius, ten-tick windup, 60 damage times power; silence two seconds, boss stagger 0.4 seconds. Cooldown ten seconds."
+      },
+      "skill_2": {
+        "name": "Trial",
+        "text": "A stone circle seals you and one enemy into a forced duel. You take 30% less damage inside.",
+        "mechanic": "Sneak + right-click a target within twelve blocks. Ten seconds or until death/disconnect. Outsiders cannot enter or attack either duelist. Cooldown thirty seconds."
+      },
+      "skill_3": {
+        "name": "Objection",
+        "text": "Deflect incoming attacks and return their damage within one shared retaliation budget.",
+        "mechanic": "The existing reflection window negates incoming hits. Returned damage shares one 55% player cap for the entire window; against each monster it returns at most 120 times power in total. No second armor pass and no reflection recursion."
+      },
+      "ultimate": {
+        "name": "Final Verdict",
+        "text": "A spectral court rises. The accused stands in a spotlight while you choose DEATH with left-click or PRISON with right-click. The selected plaque slams down, then the gavel delivers the sentence.",
+        "mechanic": "Choose Death or Prison for accused players. Mobs are executed; player Death removes 80% maximum health through the ultimate budget. Prison locks abilities for 25 seconds. Bosses receive a 240-times-power contempt hit at sentencing, without freezing, execution or prison."
+      },
+      "playstyle": "A heavy courtroom hammer: stack sentences, demand a duel, parry everything and choose the verdict.",
+      "where_to_find": [
+        "Mythic Crate from world bosses (15% personal chance)"
+      ]
+    },
+    {
+      "item": "the_fools_deck",
+      "wave": 2,
+      "power": 1.75,
+      "epithet": "Fate's Loaded Hand",
+      "whisper_on_claim": "The deck laughs. It has already seen your next move.",
+      "passive": {
+        "name": "Fated Draw",
+        "text": "Up to three cards float above your hand. Draw every fifteen seconds; kills draw immediately. One card in four is reversed.",
+        "mechanic": "Visible named hand, oldest card plays first. Reversed cards double effects and add a card-specific risk."
+      },
+      "combo": [
+        {
+          "name": "First Throw",
+          "text": "A fan of razor cards flies out and returns.",
+          "mechanic": "Three-tick windup, three display cards, eight damage each times power."
+        },
+        {
+          "name": "Second Throw",
+          "text": "Another snapping fan of cards.",
+          "mechanic": "Three-tick windup, three returning cards, eight damage each times power."
+        },
+        {
+          "name": "Buried Ace",
+          "text": "The third throw sticks into its victims and bursts.",
+          "mechanic": "Six-tick windup; three cards hit for nine damage each and stick for twelve ticks before a sixteen-damage splash. One shared player damage cap."
+        }
+      ],
+      "skill_1": {
+        "name": "Play",
+        "text": "Play the top card: Tower, Death, Sun, Moon, Star, Justice, Wheel of Fortune or Hanged Man.",
+        "mechanic": "Ten-tick windup. Tower: 95 damage lightning. Death: next hit executes below 40%, bosses lose 10% maximum health. Sun: 30 healing and Strength to team. Moon: invisibility and next hit triple. Star: eight homing stars at 14 damage. Justice: two seconds full reflection. Wheel: two non-Wheel random cards. Hanged Man: three-second freeze, bosses included. Reversed doubles these effects with a risk; cooldown 1.2 seconds."
+      },
+      "skill_2": {
+        "name": "Spread",
+        "text": "Burn your whole hand into a combined blast; more cards and matching cards make it larger and stronger. Works on bosses.",
+        "mechanic": "Fourteen-tick telegraph. Radius three plus card count; damage 32 per card (64 reversed) plus 24 per extra matching card, times power. Cooldown twelve seconds."
+      },
+      "skill_3": {
+        "name": "Card Armor",
+        "text": "Deflect incoming attacks and return their damage within one shared retaliation budget.",
+        "mechanic": "The existing reflection window negates incoming hits. Returned damage shares one 55% player cap for the entire window; against each monster it returns at most 120 times power in total. No second armor pass and no reflection recursion."
+      },
+      "ultimate": {
+        "name": "The World",
+        "text": "A giant ring of cards plays all eight fortunes at double power over eight seconds, then converges on the biggest enemy.",
+        "mechanic": "The giant ring plays eight doubled fortunes, one per second. Area cuts deal 8 times power. All pre-finale fortunes share at most 300 times power per target; convergence reserves a further 100 times power. Death, Moon, Stars, Wheel children and Justice retain their originating cast and share one 90% player budget. Boss Death is a bounded hit, never an uncapped health slice."
+      },
+      "playstyle": "A throwing deck with a visible hand. Read fate, combine matching cards and risk reversed fortunes.",
+      "where_to_find": [
+        "Mythic Crate from world bosses (15% personal chance)"
+      ]
+    },
+    {
+      "item": "world_tree_branch",
+      "epithet": "The Root of All Worlds",
+      "whisper_on_claim": "Even the oldest wood remembers how to grow.",
+      "passive": {
+        "name": "Living Wood",
+        "text": "On grass or dirt, slowly heal yourself and allies within six blocks. Every hit grows a slowing root on its target.",
+        "mechanic": "One health every two seconds on living soil. Hit roots slow for two seconds. Leaves drift from the branch; temporary display flowers bloom behind moving holders."
+      },
+      "combo": [
+        {
+          "name": "Branch Swing",
+          "text": "Sweep the living branch across your enemies.",
+          "mechanic": "Four-tick windup; 54 times power damage in a 4.5-block arc."
+        },
+        {
+          "name": "Returning Bough",
+          "text": "A second broad swing.",
+          "mechanic": "Four-tick windup; 54 times power damage."
+        },
+        {
+          "name": "Root Eruption",
+          "text": "Roots erupt beneath enemies and lift them.",
+          "mechanic": "Eight-tick windup; 92 times power damage and upward knockback. Bosses only flinch."
+        }
+      ],
+      "skill_1": {
+        "name": "Grasp",
+        "text": "Giant living trees bind and crush a seven-block area; Bark Skin shields and reflects.",
+        "mechanic": "Right-click: 12-tick warning at up to 24 blocks, then bind (boss 10 ticks, player 20, mob 40) and crush for 170 times power. Bark Skin activates for 5 seconds when ready; cooldown 18 seconds. Grasp cooldown 10 seconds."
+      },
+      "skill_2": {
+        "name": "Grove",
+        "text": "A healing forest lashes enemies with living roots.",
+        "mechanic": "Sneak-right: eight seven-block trees, ten-second Grove. Allies heal 2 HP/second within 9 blocks; enemies take 42 times power/second and slow. Cooldown 20 seconds."
+      },
+      "skill_3": {
+        "name": "Living Branch / Bark Skin",
+        "text": "F: ride a living vine-board for up to 60 seconds; F again lands. Grasp or takeoff raises reflective Bark Skin when ready.",
+        "mechanic": "Look to steer; exact Meteor Ride speed ramp, body sweep, border/duel bounds and landing fall protection. Ten-second cooldown after flight. Bark Skin lasts 5 seconds, shares Ward reduction budget and returns 10 times power per hit up to 60 times power per attacker; cooldown 18 seconds."
+      },
+      "ultimate": {
+        "name": "Yggdrasil Rises",
+        "text": "A colossal World Tree erupts, launches and binds every enemy in the area while healing allies.",
+        "mechanic": "Sneak+F: 2-second warning, 35-block tree, then 20 root-damage pulses to every enemy within 16 blocks over 10 seconds. Brief boss/player root caps and protected player launch. Heals allies 2 HP/second within 18 blocks. One 90% player damage budget for the whole ultimate."
+      },
+      "playstyle": "A living-wood guardian: root enemies, shelter your team and call the World Tree.",
+      "wave": 2,
+      "power": 1.25,
+      "where_to_find": [
+        "Mythic Crate from world bosses (15% personal chance)"
+      ]
+    },
+    {
+      "item": "gjallar_horn_of_ending",
+      "epithet": "The Last Sound Before Night",
+      "whisper_on_claim": "Five omens. One final warning. Then the sky answers.",
+      "passive": {
+        "name": "Omen",
+        "text": "Every kill cracks the sky above you. At five omens, the next hit calls a falling ember that blasts an area.",
+        "mechanic": "Five stored omens; next blow spends all five for a telegraphed, four-block ember impact dealing 60 times power damage."
+      },
+      "combo": [
+        {
+          "name": "Horn Swing",
+          "text": "Strike with the heavy horn, trailing a scorched crescent and a warm pressure front.",
+          "mechanic": "Four-tick windup, 45 times power damage."
+        },
+        {
+          "name": "Doom's Echo",
+          "text": "A returning horn strike sends a second ember-edged echo through the air.",
+          "mechanic": "Four-tick windup, 45 times power damage."
+        },
+        {
+          "name": "Deep Blast",
+          "text": "Three visible horn shockwaves throw enemies back through an expanding molten ring.",
+          "mechanic": "Ten-tick windup; seven-block cone, 78 times power damage, strong knockback and layered horn, rumble and thunder."
+        }
+      ],
+      "skill_1": {
+        "name": "Wolves of Ruin",
+        "text": "Six spectral fire wolves hunt, leap, bite and bleed their prey.",
+        "mechanic": "Right-click: 16-tick warning, six wolves for 10 seconds. Each bites for 22 times power every second, followed by three half-second bleed pulses of 4 times power. One shared player cap; 18-second cooldown."
+      },
+      "skill_2": {
+        "name": "Ash Fall",
+        "text": "A burning ash storm leaves lingering embers.",
+        "mechanic": "Sneak-right: 1-second warning, nine-block damage radius. Five seconds of 50 times power per second, then four seconds of 18 times power embers. One shared player cap; 18-second cooldown."
+      },
+      "skill_3": {
+        "name": "Last Warning",
+        "text": "A great horn blast staggers enemies and briefly exposes their armor.",
+        "mechanic": "F: 12-tick warning, radius 12, 100 times power. Brief stagger (boss 4 ticks, others 10), three-second fear/slow, 20% less armor for three seconds; Ward is unchanged. Cooldown 20 seconds."
+      },
+      "ultimate": {
+        "name": "Twilight of the Gods",
+        "text": "The sky burns; giant spectral wolf packs charge through falling fire before the final horn.",
+        "mechanic": "Sneak+F: two-second warning; eight 75-times-power meteors, four six-wolf spectral charges (80 times power each) and a 420-times-power finale within 18 blocks. One shared 90% player cap; the burning canopy fades without changing personal time."
+      },
+      "playstyle": "A doom herald: build omens, hunt with spectral wolves and sound the end of the world.",
+      "wave": 2,
+      "power": 0.96,
+      "where_to_find": [
+        "Mythic Crate from world bosses (15% personal chance)",
+        "Hall of the Last Horn in Nether basalt deltas, crimson forests and nether wastes: hoard chests (5% each, once for the first opener, only while Gjallar is unclaimed)",
+        "Surtaldr, the Last Herald, at the Hall of the Last Horn (25% personal boss drop for eligible fighters, only while Gjallar is unclaimed)"
+      ]
+    },
+    {
+      "item": "shadowblade_of_the_monarch",
+      "epithet": "The Army That Remembers",
+      "whisper_on_claim": "Your fallen enemies await one word.",
+      "passive": {
+        "name": "Lingering Shadow",
+        "text": "Creatures you kill while holding Shadowblade join your army automatically. A full army leaves an extractable shadow for sixty seconds. Stored shadows survive logout and restart.",
+        "mechanic": "Capture your kills within fourteen blocks, or seventy-two for virtual-health world bosses. Players and the private Watcher encounter cannot be captured. Soldiers preserve their real creature model, equipment, animations and moves at player height, with a dark body shroud; rigged creatures use black-violet materials. Normal, elite and boss shadows cost 1, 5 and 50 slots. Army storage 200 slots; field limit 200. Ordinary health/damage is 75% of originals. The existing owner-wide allowance is 14 times power damage per target per second, or 24 in the Domain, with one shared player budget per volley."
+      },
+      "combo": [
+        {
+          "name": "Shadow Slash",
+          "text": "Cut a dark arc through your enemies.",
+          "mechanic": "Three-tick windup; 27 times power damage."
+        },
+        {
+          "name": "Monarch's Cut",
+          "text": "A returning shadow slash.",
+          "mechanic": "Three-tick windup; 27 times power damage."
+        },
+        {
+          "name": "Black Crescent",
+          "text": "The third slash releases a piercing black crescent.",
+          "mechanic": "Eight-tick windup; 38 times power melee damage and a 22-block crescent dealing 42 times power damage, sharing one player cap."
+        }
+      ],
+      "skill_1": {
+        "name": "Arise",
+        "text": "Right-click raises a lingering shadow nearby into your army.",
+        "mechanic": "Right-click: arise, capturing your nearest lingering shadow within 12 blocks. Kills capture automatically; a full vault leaves a 60-second remnant recoverable by selecting a free vault and using the capture command."
+      },
+      "skill_2": {
+        "name": "Army",
+        "text": "Sneak-right or Q: choose a vault, summon or dismiss. Advanced options are under Settings.",
+        "mechanic": "Sneak-right only opens this menu. Left and Shift-left summon; right and Shift-right dismiss; Ctrl+Q twice releases one group. Release mode marks captures, then Review and Confirm delete them. Commands also require confirm for release. Each vault and the field allow 200 slots; boss shadows cost 50/100, fight 30 seconds and recover 5 minutes. Fallen recovery 60 seconds."
+      },
+      "skill_3": {
+        "name": "Shadow Travel",
+        "text": "F turns you into a flying shadow. Tap F again to drop out wherever you are, even mid-air.",
+        "mechanic": "F: ten seconds of free flight, hidden from players (they see a smoke silhouette), untouchable and unable to attack or interact. F again exits on the spot; the fall after an air exit deals no damage. Exits inside blocks are pushed to the nearest free space. 30-second cooldown; duel fighters stay inside the arena. Summon all is the Summon button in the army menu or /shadows summon all."
+      },
+      "ultimate": {
+        "name": "Monarch's Domain",
+        "text": "The ground turns black beneath a crown of spectral spires. Your army fights at full strength for fifteen seconds and an extra wave rises from the dark.",
+        "mechanic": "Two-second windup, black ground and eight spectral spires. Fifteen-second Domain: opener 130 times power, fifteen pulses of 6 times power, full-strength army and five temporary knights under existing slot limits. All soldiers together may deal at most 24 times power per target per second; ordinary army limit is 14 times power. Entire Domain, army and pulses share one 90% player cap."
+      },
+      "playstyle": "Capture enemies automatically, sneak-right or Q to manage and summon your army, F to travel as a shadow.",
+      "wave": 2,
+      "power": 0.55,
+      "where_to_find": [
+        "Mythic Crate from world bosses (15% personal chance)"
+      ]
+    },
+    {
+      "item": "chain_of_the_hellgate",
+      "epithet": "The Gate Below",
+      "whisper_on_claim": "Every chain ends at a gate. You hold the key now.",
+      "passive": {
+        "name": "Hellbound",
+        "text": "Your hits brand enemies with a burning chain mark: they are slowed and take extra damage from your chain moves.",
+        "mechanic": "Marks last five seconds; marked enemies take 30% more from the chain's moves."
+      },
+      "combo": [
+        {
+          "name": "Sickle Lash",
+          "text": "The chain flies out and sweeps a wide arc in front of you, the sickle leading and the links trailing like a whip.",
+          "mechanic": "6-block chain sweep, 120 degrees."
+        },
+        {
+          "name": "Return Lash",
+          "text": "The chain whips back the other way.",
+          "mechanic": "6-block chain sweep, 120 degrees."
+        },
+        {
+          "name": "Hellwrap",
+          "text": "The chain shoots to your target, coils round it, drags it to you and bursts into fire. With nothing to grab it cracks down in a burning line instead.",
+          "mechanic": "Up to 10 blocks. Bosses and big mobs are not dragged."
+        }
+      ],
+      "skill_1": {
+        "name": "Hellhook",
+        "text": "Throw the burning chain. Small enemies are wrapped and dragged to you, then the hook bites a second enemy nearby. Bosses and big mobs pull you to them; a wall or the ground zips you there.",
+        "mechanic": "Right-click, 18 blocks, 1.8 s cooldown."
+      },
+      "skill_2": {
+        "name": "Brimstone Slam",
+        "text": "Leap with the chain spinning overhead and slam down: six chains burst out of a burning crack, whip outward and sink.",
+        "mechanic": "Sneak + right-click, 7-block radius, 10 s cooldown."
+      },
+      "skill_3": {
+        "name": "Shackle",
+        "text": "Chains rise from burning sigils and coil round up to five enemies, hold them, then yank them together. Bosses are only slowed.",
+        "mechanic": "F, 12 blocks, 14 s cooldown."
+      },
+      "ultimate": {
+        "name": "Open the Hellgate",
+        "text": "The ground splits and a huge burning gate rises. Its doors open, chains shoot out to every enemy and drag them to the threshold, then the doors slam shut and the gate erupts in fire before it sinks back into the ground.",
+        "mechanic": "Sneak + F with a full meter. Seven seconds. Bosses are chained and burned, never dragged."
+      },
+      "playstyle": "A real chain-sickle: lash wide arcs, hook across the battlefield, drag enemies in and open the gate below.",
+      "power": 0.9,
+      "where_to_find": [
+        "Veyr, Keeper of the Banked Flame (boss, Court of Banked Flame in the Nether) often drops it",
+        "The treasure hoard in the Court of Banked Flame (Nether)"
+      ],
+      "awakening": {
+        "name": "Unchained",
+        "text": "The chain burns white-hot: Hellhook recharges faster and Shackle holds longer."
+      }
+    },
+    {
+      "item": "wyrmspine_glaive",
+      "epithet": "The Last Wingbeat",
+      "whisper_on_claim": "The dragon fell. Its spine remembered how to fly.",
+      "passive": {
+        "name": "Skyborn",
+        "text": "You never take fall damage while holding the glaive, and your hits deal 20% more while you are in the air.",
+        "mechanic": "Fall damage is cancelled while held. Airborne means gliding after Wingbeat or falling; the bonus applies to every hit of the kit."
+      },
+      "combo": [
+        {
+          "name": "Spine Thrust",
+          "text": "A long, narrow jab that pierces everything in a line.",
+          "mechanic": "Three-tick windup; 46 times power to every target in a 6.5-block line."
+        },
+        {
+          "name": "Tail Sweep",
+          "text": "A low sweep of the blade almost all the way around you.",
+          "mechanic": "Three-tick windup; 40 times power in a 210-degree, 4.8-block arc."
+        },
+        {
+          "name": "Wyrmfall",
+          "text": "An overhead cleave that splits the ground and leaves a breath scar.",
+          "mechanic": "Seven-tick windup; 86 times power along a 7-block line and 2.6 blocks around the impact, small lift on non-bosses, then a 2-second breath scar (8 times power per half second)."
+        }
+      ],
+      "skill_1": {
+        "name": "Dragon's Breath",
+        "text": "Right-click: breathe a violet stream for 1.5 seconds. It leaves a burning pool where it lands.",
+        "mechanic": "22 times power every 6 ticks in a 50-degree, 9-block cone; pool 3.2 blocks for 4 seconds at 10 times power per half second. Cooldown 12 seconds."
+      },
+      "skill_2": {
+        "name": "Wingbeat",
+        "text": "Sneak + right-click: spectral wings throw you into the air and knock enemies away; you glide down slowly.",
+        "mechanic": "36 times power within 5 blocks at take-off, non-bosses knocked back. Glide up to 3 seconds. Cooldown 10 seconds."
+      },
+      "skill_3": {
+        "name": "Wyrmdive / Spine Lunge",
+        "text": "F in the air: dive at where you look and crash down in a breath explosion. F on the ground: lunge forward through enemies.",
+        "mechanic": "Wyrmdive: 132 times power within 5 blocks (Skyborn included), non-bosses thrown up, 3-second breath pool; cooldown 8 seconds. Spine Lunge: 7-block dash, 50 times power to each enemy passed; cooldown 5 seconds."
+      },
+      "ultimate": {
+        "name": "Wyrm Ascendant",
+        "text": "A spectral bone dragon rises from the glaive, circles the field and breathes on it three times, then dives into the centre.",
+        "mechanic": "Sneak + F with a full meter. 20-block aim. Three breath strafes of 70 times power (3.4 blocks, each leaves a pool), then a dive for 320 times power within 10 blocks. About 9 seconds. Bosses only take the damage. One 90% player damage budget for the whole ultimate."
+      },
+      "awakening": {
+        "name": "Elder Wyrm",
+        "text": "The spine remembers its whole length: the wyrm grows longer and breathes hotter."
+      },
+      "playstyle": "An aerial dragon-knight: breathe, take wing, dive on your enemies and call the wyrm.",
+      "power": 1.0,
+      "where_to_find": [
+        "The Ender Dragon (after the Void Hydra): 4% for the player who lands the killing blow"
+      ]
+    },
+    {
+      "item": "hollow_star_orrery",
+      "epithet": "The Shell That Holds the Sky",
+      "whisper_on_claim": "It closed around a falling star. Now it decides which way is down.",
+      "passive": {
+        "name": "Shell Plating",
+        "text": "Up to three shell plates orbit you. A hit breaks one, takes 40% less damage, and the plate fires back at the attacker.",
+        "mechanic": "One plate grows back every 6 seconds. A broken plate fires a homing shell shot (14 times power) at the attacker."
+      },
+      "combo": [
+        {
+          "name": "Shell Shot",
+          "text": "A homing shell shot that makes its target float.",
+          "mechanic": "30 times power; non-bosses levitate briefly (players for half as long)."
+        },
+        {
+          "name": "Shell Shot",
+          "text": "A second homing shell shot.",
+          "mechanic": "30 times power; brief levitation."
+        },
+        {
+          "name": "Triad Volley",
+          "text": "Three shell shots fan out and hunt three different targets.",
+          "mechanic": "3 x 24 times power; levitation on each hit."
+        }
+      ],
+      "skill_1": {
+        "name": "Gravity Well",
+        "text": "Right-click: throw the star. It pulls enemies in for 3 seconds, then flips and launches them.",
+        "mechanic": "16 times power every half second within 7 blocks, then 80 times power and a launch. Bosses only take the damage. Cooldown 14 seconds."
+      },
+      "skill_2": {
+        "name": "Shell Lock",
+        "text": "Sneak + right-click: close yourself in the shell for 2 seconds, then burst it open in six homing shots.",
+        "mechanic": "75% less damage while closed (you are slowed). The burst fires 6 shots of 26 times power at the nearest enemies and refills Shell Plating. Cooldown 16 seconds."
+      },
+      "skill_3": {
+        "name": "Gravity Flip",
+        "text": "F: flip gravity under the enemy you look at. It shoots up, then slams down.",
+        "mechanic": "Up to 4 enemies within 3 blocks of the target. 70 times power on landing plus 30 times power to others nearby. Bosses are not lifted, they take the damage. Cooldown 10 seconds."
+      },
+      "ultimate": {
+        "name": "The Hollow Sky",
+        "text": "The star opens into a turning orrery above the field. Everything inside floats while shell shots rain down, then gravity returns all at once.",
+        "mechanic": "Sneak + F with a full meter. 14-block zone for about 7 seconds: non-bosses float, a shell shot (22 times power) every 6 ticks, then everyone is dropped and the orrery slams down for 220 times power. Bosses only take the damage. One 90% player damage budget for the whole ultimate."
+      },
+      "awakening": {
+        "name": "Second Star",
+        "text": "The shell holds a second star: plates grow back faster and the orrery turns brighter."
+      },
+      "playstyle": "A gravity mage: float your enemies, pull them together and drop the sky on them.",
+      "power": 1.0,
+      "where_to_find": [
+        "Riftshell Sentinel (End shulker elite at the Voidspire and Serpent's Spire): 1% per kill",
+        "The Ender Dragon (after the Void Hydra): 1.5% when the Wyrmspine Glaive does not drop"
+      ]
+    }
+  ],
+  "power_reference": {
+    "strongest_legendary": "hollowstep_rapier",
+    "legendary_dps": 46.0,
+    "target_ratio": 1.8,
+    "note": "power multiplies every damage number of that mythic (content and moveset code). Retune in tools/patches/30_mythics_patch.py."
+  }
+}

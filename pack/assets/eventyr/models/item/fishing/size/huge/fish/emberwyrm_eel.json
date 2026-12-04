@@ -1,0 +1,73 @@
+{
+ "parent": "eventyr:item/fishing/fish/emberwyrm_eel",
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    4.5,
+    1.75
+   ],
+   "scale": [
+    0.963,
+    0.963,
+    0.963
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    -90,
+    25
+   ],
+   "translation": [
+    3.005,
+    2.075,
+    1.13
+   ],
+   "scale": [
+    1.19,
+    1.19,
+    1.19
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    3.5,
+    0
+   ],
+   "scale": [
+    0.875,
+    0.875,
+    0.875
+   ]
+  },
+  "head": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    13,
+    7
+   ],
+   "scale": [
+    1.75,
+    1.75,
+    1.75
+   ]
+  }
+ }
+}

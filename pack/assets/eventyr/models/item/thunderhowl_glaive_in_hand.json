@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/spear_in_hand",
+ "textures": {
+  "layer0": "eventyr:item/thunderhowl_glaive_in_hand"
+ }
+}

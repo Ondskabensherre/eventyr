@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "eventyr:lodestone_prospector"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "eventyr:lodestone_prospector"
+   }
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:paper",
+      "components": {
+        "minecraft:item_model": "eventyr:collapsing_star"
+      }
+    },
+    "title": "Heart of the Collapsing Star",
+    "description": "Hold Heart of the Collapsing Star, The Last Light Falling",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "granted": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "eventyr:mythics/mythic_claim"
+}

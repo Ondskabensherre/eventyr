@@ -1,0 +1,6051 @@
+[
+  {
+    "id": "briarling",
+    "name": "Briarling",
+    "base": "ZOMBIE",
+    "tier": 1,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:forest",
+        "minecraft:birch_forest",
+        "minecraft:old_growth_birch_forest",
+        "minecraft:flower_forest",
+        "minecraft:cherry_grove",
+        "minecraft:plains",
+        "minecraft:sunflower_plains",
+        "minecraft:meadow"
+      ],
+      "min_y": 50,
+      "max_y": 320,
+      "structures": [
+        "overgrown_ruin"
+      ]
+    },
+    "replace_chance": 0.2,
+    "health": 26,
+    "damage": 4,
+    "speed": 0.25,
+    "scale": 0.9,
+    "armor": 2,
+    "glow_color": "#5FAF3A",
+    "abilities": [
+      {
+        "id": "earth_spikes",
+        "cooldown": 120,
+        "chance": 0.5,
+        "range": 8,
+        "params": {
+          "count": 3,
+          "damage": 4,
+          "range": 6
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:verdant_resin",
+        "chance": 0.5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:thornlash",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 8,
+    "description": "A shambling knot of roots and bark. It roots itself, then bursts thorns out of the ground in a line - sidestep, don't backpedal."
+  },
+  {
+    "id": "gloamshade_archer",
+    "name": "Gloamshade Archer",
+    "base": "SKELETON",
+    "tier": 1,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:dark_forest",
+        "minecraft:pale_garden"
+      ],
+      "min_y": 50,
+      "max_y": 320,
+      "structures": [
+        "overgrown_ruin"
+      ]
+    },
+    "replace_chance": 0.25,
+    "health": 24,
+    "damage": 4,
+    "speed": 0.27,
+    "scale": 1.0,
+    "armor": 1,
+    "abilities": [
+      {
+        "id": "invisibility",
+        "cooldown": 200,
+        "chance": 0.3,
+        "range": 16,
+        "params": {
+          "duration": 60
+        }
+      },
+      {
+        "id": "arrow_volley",
+        "cooldown": 100,
+        "chance": 0.6,
+        "range": 20,
+        "params": {
+          "arrows": 3,
+          "spread": 8,
+          "damage": 3
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:shadow_wisp",
+        "chance": 0.4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:bone",
+        "chance": 0.6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:gloamshade_shortbow",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 9,
+    "description": "Hides in dark-forest gloom and flickers invisible between volleys. Listen for the bowstring."
+  },
+  {
+    "id": "pinefang_direwolf",
+    "name": "Pinefang Direwolf",
+    "base": "WOLF",
+    "tier": 1,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:taiga",
+        "minecraft:old_growth_pine_taiga",
+        "minecraft:old_growth_spruce_taiga",
+        "minecraft:snowy_taiga"
+      ],
+      "min_y": 50,
+      "max_y": 320
+    },
+    "replace_chance": 0.15,
+    "health": 30,
+    "damage": 6,
+    "speed": 0.32,
+    "scale": 1.3,
+    "armor": 2,
+    "abilities": [
+      {
+        "id": "leap",
+        "cooldown": 80,
+        "chance": 0.6,
+        "range": 8,
+        "params": {
+          "power": 1.0
+        }
+      },
+      {
+        "id": "summon",
+        "cooldown": 600,
+        "chance": 0.3,
+        "range": 16,
+        "params": {
+          "entity": "WOLF",
+          "count": 2,
+          "duration": 300
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "minecraft:leather",
+        "chance": 0.6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:direfang_dagger",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:bone",
+        "chance": 0.4,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:frostbitten_pelt",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 10,
+    "description": "A taiga alpha that howls up its pack when hurt. Kill it fast or fight three."
+  },
+  {
+    "id": "bandit_cutthroat",
+    "name": "Bandit Cutthroat",
+    "base": "VINDICATOR",
+    "tier": 1,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:plains",
+        "minecraft:sunflower_plains",
+        "minecraft:meadow",
+        "minecraft:savanna",
+        "minecraft:savanna_plateau",
+        "minecraft:windswept_savanna"
+      ],
+      "min_y": 50,
+      "max_y": 320,
+      "structures": [
+        "bandit_camp"
+      ]
+    },
+    "replace_chance": 0.08,
+    "health": 32,
+    "damage": 6,
+    "speed": 0.3,
+    "scale": 1.0,
+    "armor": 3,
+    "abilities": [
+      {
+        "id": "dash",
+        "cooldown": 120,
+        "chance": 0.6,
+        "range": 8,
+        "params": {
+          "distance": 6,
+          "damage": 5
+        }
+      },
+      {
+        "id": "invisibility",
+        "cooldown": 300,
+        "chance": 0.3,
+        "range": 12,
+        "params": {
+          "duration": 40
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "minecraft:emerald",
+        "chance": 0.45,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:gold_nugget",
+        "chance": 0.5,
+        "min": 1,
+        "max": 4
+      },
+      {
+        "item": "minecraft:leather",
+        "chance": 0.4,
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "xp": 12,
+    "description": "Roadside raiders. They throw down smoke and dash in from where you were not looking."
+  },
+  {
+    "id": "sandscour_mummy",
+    "name": "Sandscour Mummy",
+    "base": "HUSK",
+    "tier": 1,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:desert"
+      ],
+      "min_y": 50,
+      "max_y": 320,
+      "structures": [
+        "sandsworn_crypt"
+      ]
+    },
+    "replace_chance": 0.25,
+    "health": 30,
+    "damage": 5,
+    "speed": 0.24,
+    "scale": 1.0,
+    "armor": 3,
+    "abilities": [
+      {
+        "id": "poison_cloud",
+        "cooldown": 200,
+        "chance": 0.7,
+        "range": 4,
+        "params": {
+          "radius": 3,
+          "duration": 60,
+          "amplifier": 0
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:scarab_carapace",
+        "chance": 0.5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:duneglass_khopesh",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 9,
+    "description": "Wrapped dead that exhale tomb-rot when you get close. Fight it at spear's length."
+  },
+  {
+    "id": "dune_stalker",
+    "name": "Dune Stalker",
+    "base": "CAVE_SPIDER",
+    "tier": 1,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:desert",
+        "minecraft:badlands",
+        "minecraft:eroded_badlands",
+        "minecraft:wooded_badlands"
+      ],
+      "min_y": 50,
+      "max_y": 320,
+      "structures": [
+        "sandsworn_crypt"
+      ]
+    },
+    "replace_chance": 0.15,
+    "health": 22,
+    "damage": 4,
+    "speed": 0.32,
+    "scale": 1.8,
+    "armor": 1,
+    "abilities": [
+      {
+        "id": "burrow",
+        "cooldown": 200,
+        "chance": 0.6,
+        "range": 12,
+        "params": {
+          "duration": 40
+        }
+      },
+      {
+        "id": "leap",
+        "cooldown": 100,
+        "chance": 0.5,
+        "range": 8,
+        "params": {
+          "power": 1.1
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:venom_gland",
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:scarab_carapace",
+        "chance": 0.2,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 9,
+    "description": "A sand scorpion that dives under the dunes and erupts beneath you. Keep moving when it vanishes."
+  },
+  {
+    "id": "mesa_bonecaller",
+    "name": "Mesa Bonecaller",
+    "base": "SKELETON",
+    "tier": 1,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:badlands",
+        "minecraft:eroded_badlands",
+        "minecraft:wooded_badlands",
+        "minecraft:savanna",
+        "minecraft:savanna_plateau",
+        "minecraft:windswept_savanna"
+      ],
+      "min_y": 50,
+      "max_y": 320
+    },
+    "replace_chance": 0.15,
+    "health": 26,
+    "damage": 4,
+    "speed": 0.25,
+    "scale": 1.0,
+    "armor": 2,
+    "abilities": [
+      {
+        "id": "summon",
+        "cooldown": 400,
+        "chance": 0.6,
+        "range": 16,
+        "params": {
+          "entity": "SKELETON",
+          "count": 2,
+          "duration": 400
+        }
+      },
+      {
+        "id": "bolt",
+        "cooldown": 60,
+        "chance": 0.7,
+        "range": 20,
+        "params": {
+          "damage": 4,
+          "element": "shadow"
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "minecraft:bone",
+        "chance": 0.8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:bonecaller_rattle",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:gold_nugget",
+        "chance": 0.4,
+        "min": 1,
+        "max": 4
+      },
+      {
+        "item": "eventyr:scarab_carapace",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 11,
+    "description": "A sun-bleached necromancer. Its skeletons crumble when it dies - always go for the caller."
+  },
+  {
+    "id": "frostbitten_revenant",
+    "name": "Frostbitten Revenant",
+    "base": "STRAY",
+    "tier": 1,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:snowy_plains",
+        "minecraft:ice_spikes",
+        "minecraft:snowy_taiga",
+        "minecraft:snowy_slopes",
+        "minecraft:grove",
+        "minecraft:frozen_river"
+      ],
+      "min_y": 50,
+      "max_y": 320,
+      "structures": [
+        "frostbound_watchtower",
+        "glacial_seat"
+      ]
+    },
+    "replace_chance": 0.25,
+    "health": 28,
+    "damage": 5,
+    "speed": 0.25,
+    "scale": 1.0,
+    "armor": 2,
+    "abilities": [
+      {
+        "id": "ice_shards",
+        "cooldown": 100,
+        "chance": 0.7,
+        "range": 14,
+        "params": {
+          "count": 3,
+          "damage": 3,
+          "spread": 10
+        }
+      },
+      {
+        "id": "frost_nova",
+        "cooldown": 240,
+        "chance": 1.0,
+        "range": 3,
+        "params": {
+          "radius": 3,
+          "damage": 3,
+          "freeze": 30
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:frostbitten_pelt",
+        "chance": 0.5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:frostbite_hatchet",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:everfrost_core",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 10,
+    "description": "Frozen dead of the tundra. Shoots ice fans at range and freezes anyone who closes in."
+  },
+  {
+    "id": "galebound_harrier",
+    "name": "Galebound Harrier",
+    "base": "BREEZE",
+    "tier": 2,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:windswept_hills",
+        "minecraft:windswept_forest",
+        "minecraft:windswept_gravelly_hills",
+        "minecraft:meadow",
+        "minecraft:stony_peaks"
+      ],
+      "min_y": 60,
+      "max_y": 320,
+      "structures": [
+        "eye_of_the_tempest"
+      ]
+    },
+    "replace_chance": 0.12,
+    "health": 24,
+    "damage": 4,
+    "speed": 0.3,
+    "scale": 1.0,
+    "armor": 1,
+    "abilities": [
+      {
+        "id": "leap",
+        "cooldown": 80,
+        "chance": 0.6,
+        "range": 10,
+        "params": {
+          "power": 1.2
+        }
+      },
+      {
+        "id": "bolt",
+        "cooldown": 60,
+        "chance": 0.8,
+        "range": 20,
+        "params": {
+          "damage": 5,
+          "element": "storm"
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:gale_feather",
+        "chance": 0.45,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:galeshot_bow",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:breeze_rod",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 12,
+    "description": "A wind spirit that hops between ledges, peppering you with storm bolts. Ranged weapons recommended."
+  },
+  {
+    "id": "frostforged_ogre",
+    "name": "Frostforged Ogre",
+    "base": "ZOMBIE",
+    "tier": 3,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:frozen_peaks",
+        "minecraft:jagged_peaks",
+        "minecraft:snowy_peaks",
+        "minecraft:stony_peaks"
+      ],
+      "min_y": 90,
+      "max_y": 320,
+      "structures": [
+        "frostbound_watchtower"
+      ]
+    },
+    "replace_chance": 0.15,
+    "health": 70,
+    "damage": 9,
+    "speed": 0.23,
+    "scale": 1.7,
+    "armor": 6,
+    "glow_color": "#9FE7FF",
+    "abilities": [
+      {
+        "id": "ground_slam",
+        "cooldown": 160,
+        "chance": 1.0,
+        "range": 4,
+        "params": {
+          "radius": 4,
+          "damage": 8
+        }
+      },
+      {
+        "id": "charge",
+        "cooldown": 220,
+        "chance": 0.6,
+        "range": 12,
+        "params": {
+          "distance": 10,
+          "damage": 8,
+          "knockback": 1.6
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:rimeheart_shard",
+        "chance": 0.5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:rimecleaver",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 30,
+    "description": "A towering brute of the peaks. Raises both fists before it slams - that's your cue to leave the circle."
+  },
+  {
+    "id": "bogwitch",
+    "name": "Bogwitch",
+    "base": "WITCH",
+    "tier": 1,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp"
+      ],
+      "min_y": 50,
+      "max_y": 320,
+      "structures": [
+        "mirefen_shrine"
+      ]
+    },
+    "replace_chance": 0.2,
+    "health": 30,
+    "damage": 4,
+    "speed": 0.25,
+    "scale": 1.0,
+    "armor": 1,
+    "abilities": [
+      {
+        "id": "poison_cloud",
+        "cooldown": 160,
+        "chance": 0.7,
+        "range": 10,
+        "params": {
+          "radius": 4,
+          "duration": 80,
+          "amplifier": 0
+        }
+      },
+      {
+        "id": "heal",
+        "cooldown": 300,
+        "chance": 0.5,
+        "range": 20,
+        "params": {
+          "amount": 6
+        }
+      },
+      {
+        "id": "summon_minions",
+        "cooldown": 600,
+        "chance": 0.4,
+        "range": 16,
+        "params": {
+          "mob": "mire_lurker",
+          "count": 2
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:bog_heart",
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:mirefen_wand",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 14,
+    "description": "Brews clouds of bog-poison, heals herself and calls lurkers from the mud. Interrupt her early."
+  },
+  {
+    "id": "mire_lurker",
+    "name": "Mire Lurker",
+    "base": "BOGGED",
+    "tier": 1,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp"
+      ],
+      "min_y": 50,
+      "max_y": 320,
+      "structures": [
+        "mirefen_shrine"
+      ]
+    },
+    "replace_chance": 0.2,
+    "health": 24,
+    "damage": 4,
+    "speed": 0.25,
+    "scale": 1.0,
+    "armor": 1,
+    "abilities": [
+      {
+        "id": "burrow",
+        "cooldown": 240,
+        "chance": 0.5,
+        "range": 10,
+        "params": {
+          "duration": 40
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:bog_heart",
+        "chance": 0.4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:bone",
+        "chance": 0.5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:bogjaw_hide",
+        "chance": 0.08,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 8,
+    "description": "A moss-grown archer that sinks into the mire and surfaces behind you."
+  },
+  {
+    "id": "vinecoil_stalker",
+    "name": "Vinecoil Stalker",
+    "base": "SPIDER",
+    "tier": 1,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:jungle",
+        "minecraft:sparse_jungle",
+        "minecraft:bamboo_jungle"
+      ],
+      "min_y": 50,
+      "max_y": 320,
+      "structures": [
+        "vinewrapped_ruin"
+      ]
+    },
+    "replace_chance": 0.25,
+    "health": 26,
+    "damage": 5,
+    "speed": 0.32,
+    "scale": 1.2,
+    "armor": 1,
+    "abilities": [
+      {
+        "id": "web_trap",
+        "cooldown": 160,
+        "chance": 0.6,
+        "range": 8,
+        "params": {
+          "radius": 2
+        }
+      },
+      {
+        "id": "leap",
+        "cooldown": 80,
+        "chance": 0.6,
+        "range": 8,
+        "params": {
+          "power": 1.1
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:venom_gland",
+        "chance": 0.5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:venomtooth",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 10,
+    "description": "A canopy spider that pins you with webs, then leaps. Break line of sight in the undergrowth."
+  },
+  {
+    "id": "brinewretch",
+    "name": "Brinewretch",
+    "base": "DROWNED",
+    "tier": 2,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:ocean",
+        "minecraft:lukewarm_ocean",
+        "minecraft:warm_ocean",
+        "minecraft:cold_ocean",
+        "minecraft:frozen_ocean",
+        "minecraft:beach",
+        "minecraft:river"
+      ],
+      "min_y": 30,
+      "max_y": 80,
+      "structures": [
+        "sunken_reliquary"
+      ]
+    },
+    "replace_chance": 0.2,
+    "health": 28,
+    "damage": 5,
+    "speed": 0.27,
+    "scale": 1.0,
+    "armor": 2,
+    "abilities": [
+      {
+        "id": "grapple",
+        "cooldown": 200,
+        "chance": 0.5,
+        "range": 18,
+        "params": {
+          "range": 18
+        }
+      },
+      {
+        "id": "dash",
+        "cooldown": 120,
+        "chance": 0.5,
+        "range": 8,
+        "params": {
+          "distance": 6,
+          "damage": 4
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "minecraft:prismarine_shard",
+        "chance": 0.3,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:brinewretch_harpoon",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:prismarine_crystals",
+        "chance": 0.25,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:shark_tooth",
+        "chance": 0.08,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 10,
+    "description": "A shore-drowned with a rope harpoon. It reels itself to you - stay off the beach at night."
+  },
+  {
+    "id": "drowned_corsair",
+    "name": "Drowned Corsair",
+    "base": "DROWNED",
+    "tier": 6,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:deep_ocean",
+        "minecraft:deep_lukewarm_ocean",
+        "minecraft:deep_cold_ocean",
+        "minecraft:deep_frozen_ocean"
+      ],
+      "min_y": -64,
+      "max_y": 70,
+      "structures": [
+        "sunken_reliquary",
+        "leviathans_maw"
+      ]
+    },
+    "replace_chance": 0.15,
+    "health": 80,
+    "damage": 12,
+    "speed": 0.3,
+    "scale": 1.1,
+    "armor": 8,
+    "abilities": [
+      {
+        "id": "dash",
+        "cooldown": 120,
+        "chance": 0.6,
+        "range": 10,
+        "params": {
+          "distance": 8,
+          "damage": 8
+        }
+      },
+      {
+        "id": "whirlwind",
+        "cooldown": 200,
+        "chance": 0.6,
+        "range": 3,
+        "params": {
+          "radius": 3,
+          "damage": 5,
+          "duration": 40
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:drowned_scale",
+        "chance": 0.5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:corsairs_saber",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:leviathan_scale",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tidal_heart",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:maelstrom_scepter",
+        "chance": 0.008,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 40,
+    "description": "A pirate dead for centuries, still in a hurry. Lunges, then spins - back off when it plants its feet."
+  },
+  {
+    "id": "abyssal_lurker",
+    "name": "Abyssal Lurker",
+    "base": "GUARDIAN",
+    "tier": 6,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:deep_ocean",
+        "minecraft:deep_lukewarm_ocean",
+        "minecraft:deep_cold_ocean",
+        "minecraft:deep_frozen_ocean"
+      ],
+      "min_y": -64,
+      "max_y": 40,
+      "structures": [
+        "sunken_reliquary"
+      ]
+    },
+    "replace_chance": 0.1,
+    "health": 70,
+    "damage": 10,
+    "speed": 0.3,
+    "scale": 1.4,
+    "armor": 8,
+    "glow_color": "#2A8FA8",
+    "abilities": [
+      {
+        "id": "piercing_beam",
+        "cooldown": 100,
+        "chance": 0.7,
+        "range": 20,
+        "params": {
+          "damage": 10,
+          "range": 20
+        }
+      },
+      {
+        "id": "vortex",
+        "cooldown": 300,
+        "chance": 0.5,
+        "range": 8,
+        "params": {
+          "radius": 6,
+          "strength": 0.5,
+          "duration": 40
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:abyssal_pearl",
+        "chance": 0.4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:drowned_scale",
+        "chance": 0.3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:lurkers_eye_wand",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:maelstrom_scepter",
+        "chance": 0.008,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 40,
+    "description": "A deep-sea eye that charges a beam and drags swimmers into its spines. Break line of sight on the charge."
+  },
+  {
+    "id": "rustbound_miner",
+    "name": "Rustbound Miner",
+    "base": "ZOMBIE",
+    "tier": 2,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "*"
+      ],
+      "min_y": -64,
+      "max_y": 40
+    },
+    "replace_chance": 0.15,
+    "health": 34,
+    "damage": 6,
+    "speed": 0.25,
+    "scale": 1.0,
+    "armor": 4,
+    "equipment": {
+      "mainhand": "eventyr:copper_pickaxe"
+    },
+    "abilities": [
+      {
+        "id": "fireball",
+        "cooldown": 160,
+        "chance": 0.5,
+        "range": 14,
+        "params": {
+          "damage": 6,
+          "power": 1.0
+        }
+      },
+      {
+        "id": "magnet_hook",
+        "cooldown": 200,
+        "chance": 0.5,
+        "range": 10,
+        "params": {
+          "range": 10,
+          "damage": 2
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:rustbound_cog",
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:raw_magnetite",
+        "chance": 0.35,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:raw_iron",
+        "chance": 0.3,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:rustbound_cleaver",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 14,
+    "description": "A dead miner with a lodestone hook and a bag of blasting powder. It yanks you close, then lights the fuse."
+  },
+  {
+    "id": "hollow_broodling",
+    "name": "Hollow Broodling",
+    "base": "CAVE_SPIDER",
+    "tier": 2,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "*"
+      ],
+      "min_y": -64,
+      "max_y": 30,
+      "structures": [
+        "silkhollow_den"
+      ]
+    },
+    "replace_chance": 0.15,
+    "health": 16,
+    "damage": 3,
+    "speed": 0.34,
+    "scale": 1.0,
+    "armor": 0,
+    "abilities": [
+      {
+        "id": "web_trap",
+        "cooldown": 200,
+        "chance": 0.5,
+        "range": 6,
+        "params": {
+          "radius": 2
+        }
+      },
+      {
+        "id": "leap",
+        "cooldown": 80,
+        "chance": 0.6,
+        "range": 8,
+        "params": {
+          "power": 1.0
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:hollow_silk",
+        "chance": 0.4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:broodfang",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:skarnveil_fang",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 7,
+    "description": "Silkmother's children. One is a nuisance; the nest is a death sentence."
+  },
+  {
+    "id": "glowcap_slime",
+    "name": "Glowcap Slime",
+    "base": "SLIME",
+    "tier": 2,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "*"
+      ],
+      "min_y": -64,
+      "max_y": 40
+    },
+    "replace_chance": 0.12,
+    "health": 20,
+    "damage": 4,
+    "speed": 0.25,
+    "scale": 1.0,
+    "armor": 0,
+    "glow_color": "#7CFFB2",
+    "abilities": [
+      {
+        "id": "poison_cloud",
+        "cooldown": 200,
+        "chance": 0.5,
+        "range": 4,
+        "params": {
+          "radius": 2,
+          "duration": 60,
+          "amplifier": 0
+        }
+      },
+      {
+        "id": "explode_on_death",
+        "cooldown": 0,
+        "chance": 1.0,
+        "range": 0,
+        "params": {
+          "power": 1.0
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:glowcap_spore",
+        "chance": 0.5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:glowspore_wand",
+        "chance": 0.05,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 6,
+    "description": "A fungus-infested slime that pops in a spore cloud when killed. Kill it at range."
+  },
+  {
+    "id": "shardling",
+    "name": "Shardling",
+    "base": "SILVERFISH",
+    "tier": 3,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "*"
+      ],
+      "min_y": -64,
+      "max_y": 0,
+      "structures": [
+        "resonant_grotto",
+        "geode_sanctum"
+      ]
+    },
+    "replace_chance": 0.2,
+    "health": 20,
+    "damage": 5,
+    "speed": 0.3,
+    "scale": 1.4,
+    "armor": 6,
+    "glow_color": "#B57EDC",
+    "abilities": [
+      {
+        "id": "bolt",
+        "cooldown": 60,
+        "chance": 0.7,
+        "range": 12,
+        "params": {
+          "damage": 5,
+          "element": "arcane"
+        }
+      },
+      {
+        "id": "burrow",
+        "cooldown": 200,
+        "chance": 0.4,
+        "range": 10,
+        "params": {
+          "duration": 40
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:geode_core",
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:amethyst_shard",
+        "chance": 0.5,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:splintershard",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:resonant_heart",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 12,
+    "description": "A living cluster of amethyst that skitters through stone and spits crystal."
+  },
+  {
+    "id": "lushroot_horror",
+    "name": "Lushroot Horror",
+    "base": "ZOMBIE",
+    "tier": 3,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:lush_caves"
+      ],
+      "min_y": -64,
+      "max_y": 60
+    },
+    "replace_chance": 0.3,
+    "health": 50,
+    "damage": 8,
+    "speed": 0.24,
+    "scale": 1.3,
+    "armor": 4,
+    "abilities": [
+      {
+        "id": "grapple",
+        "cooldown": 160,
+        "chance": 0.6,
+        "range": 12,
+        "params": {
+          "range": 12
+        }
+      },
+      {
+        "id": "poison_cloud",
+        "cooldown": 240,
+        "chance": 0.5,
+        "range": 4,
+        "params": {
+          "radius": 3,
+          "duration": 80,
+          "amplifier": 1
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:lush_bloom",
+        "chance": 0.5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:rootbinder_whip",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:verdant_resin",
+        "chance": 0.3,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:slime_ball",
+        "chance": 0.3,
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "xp": 22,
+    "description": "A flowering corpse that lashes vines to drag you into its spore bloom."
+  },
+  {
+    "id": "sculk_revenant",
+    "name": "Sculk Revenant",
+    "base": "ZOMBIE",
+    "tier": 4,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:deep_dark"
+      ],
+      "min_y": -64,
+      "max_y": 0,
+      "structures": [
+        "sealed_deepvault",
+        "hushed_amphitheater"
+      ]
+    },
+    "replace_chance": 0.4,
+    "health": 60,
+    "damage": 10,
+    "speed": 0.26,
+    "scale": 1.1,
+    "armor": 6,
+    "glow_color": "#0F5E6E",
+    "abilities": [
+      {
+        "id": "sonic_blast",
+        "cooldown": 160,
+        "chance": 0.6,
+        "range": 14,
+        "params": {
+          "damage": 8,
+          "range": 14
+        }
+      },
+      {
+        "id": "leap",
+        "cooldown": 100,
+        "chance": 0.5,
+        "range": 8,
+        "params": {
+          "power": 1.1
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:sculk_sinew",
+        "chance": 0.5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:deepsteel_ingot",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hushfang",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:echoing_heart",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 30,
+    "description": "A miner the sculk ate and wore. Its chest glows before it screams a sonic blast."
+  },
+  {
+    "id": "hushwing",
+    "name": "Hushwing",
+    "base": "VEX",
+    "tier": 4,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:deep_dark"
+      ],
+      "min_y": -64,
+      "max_y": 0,
+      "structures": [
+        "sealed_deepvault"
+      ]
+    },
+    "replace_chance": 0.2,
+    "health": 24,
+    "damage": 7,
+    "speed": 0.3,
+    "scale": 1.0,
+    "armor": 2,
+    "abilities": [
+      {
+        "id": "life_drain",
+        "cooldown": 100,
+        "chance": 0.7,
+        "range": 10,
+        "params": {
+          "damage": 3,
+          "range": 10
+        }
+      },
+      {
+        "id": "invisibility",
+        "cooldown": 300,
+        "chance": 0.4,
+        "range": 16,
+        "params": {
+          "duration": 60
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:sculk_sinew",
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hushwing_quill",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:echo_shard",
+        "chance": 0.08,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 20,
+    "description": "A silent moth-spirit of the deep dark that drains life while invisible."
+  },
+  {
+    "id": "deepbound_sentinel",
+    "name": "Deepbound Sentinel",
+    "base": "WITHER_SKELETON",
+    "tier": 4,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:deep_dark"
+      ],
+      "min_y": -64,
+      "max_y": 0,
+      "structures": [
+        "sealed_deepvault"
+      ]
+    },
+    "replace_chance": 0.15,
+    "health": 90,
+    "damage": 12,
+    "speed": 0.24,
+    "scale": 1.2,
+    "armor": 10,
+    "abilities": [
+      {
+        "id": "charge",
+        "cooldown": 200,
+        "chance": 0.6,
+        "range": 12,
+        "params": {
+          "distance": 10,
+          "damage": 10,
+          "knockback": 1.6
+        }
+      },
+      {
+        "id": "shield",
+        "cooldown": 400,
+        "chance": 0.5,
+        "range": 16,
+        "params": {
+          "absorption": 10,
+          "duration": 100
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:deepsteel_ingot",
+        "chance": 0.5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:sculk_sinew",
+        "chance": 0.3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:sentinels_glaive",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 40,
+    "description": "An ancient city guard still on patrol. Lowers its glaive before it charges; shields when hurt."
+  },
+  {
+    "id": "cinderfiend",
+    "name": "Cinderfiend",
+    "base": "BLAZE",
+    "tier": 5,
+    "region": {
+      "dimension": "nether",
+      "biomes": [
+        "minecraft:nether_wastes"
+      ],
+      "min_y": 0,
+      "max_y": 128,
+      "structures": [
+        "ashen_keep"
+      ]
+    },
+    "replace_chance": 0.2,
+    "health": 60,
+    "damage": 9,
+    "speed": 0.28,
+    "scale": 1.2,
+    "armor": 6,
+    "abilities": [
+      {
+        "id": "fireball",
+        "cooldown": 80,
+        "chance": 0.7,
+        "range": 24,
+        "params": {
+          "damage": 7,
+          "power": 1.2
+        }
+      },
+      {
+        "id": "fire_ring",
+        "cooldown": 240,
+        "chance": 0.7,
+        "range": 4,
+        "params": {
+          "radius": 4,
+          "damage": 5,
+          "seconds": 3
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:infernal_cinder",
+        "chance": 0.5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:cinderfiend_wand",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 30,
+    "description": "A blaze grown fat on wastes-fire. Keeps you at range, then rings itself in flame."
+  },
+  {
+    "id": "crimson_ravager",
+    "name": "Crimson Ravager",
+    "base": "HOGLIN",
+    "tier": 5,
+    "region": {
+      "dimension": "nether",
+      "biomes": [
+        "minecraft:crimson_forest"
+      ],
+      "min_y": 0,
+      "max_y": 128,
+      "structures": [
+        "warped_shrine"
+      ]
+    },
+    "replace_chance": 0.25,
+    "health": 90,
+    "damage": 12,
+    "speed": 0.3,
+    "scale": 1.3,
+    "armor": 8,
+    "abilities": [
+      {
+        "id": "charge",
+        "cooldown": 160,
+        "chance": 0.7,
+        "range": 14,
+        "params": {
+          "distance": 12,
+          "damage": 10,
+          "knockback": 2.0
+        }
+      },
+      {
+        "id": "enrage",
+        "cooldown": 0,
+        "chance": 1.0,
+        "range": 16,
+        "params": {
+          "below": 0.3,
+          "strength": 1,
+          "speed": 1
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:crimson_ichor",
+        "chance": 0.5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:porkchop",
+        "chance": 0.6,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:crimson_tusk",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 35,
+    "description": "A blood-red hoglin that paws the ground before charging. Sidestep, then punish - it enrages near death."
+  },
+  {
+    "id": "warpspore_stalker",
+    "name": "Warpspore Stalker",
+    "base": "ENDERMAN",
+    "tier": 5,
+    "region": {
+      "dimension": "nether",
+      "biomes": [
+        "minecraft:warped_forest"
+      ],
+      "min_y": 0,
+      "max_y": 128,
+      "structures": [
+        "warped_shrine"
+      ]
+    },
+    "replace_chance": 0.3,
+    "health": 70,
+    "damage": 11,
+    "speed": 0.3,
+    "scale": 1.0,
+    "armor": 4,
+    "abilities": [
+      {
+        "id": "teleport_behind",
+        "cooldown": 120,
+        "chance": 0.6,
+        "range": 16,
+        "params": {
+          "range": 16
+        }
+      },
+      {
+        "id": "poison_cloud",
+        "cooldown": 200,
+        "chance": 0.5,
+        "range": 4,
+        "params": {
+          "radius": 3,
+          "duration": 60,
+          "amplifier": 0
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:warped_spore",
+        "chance": 0.5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:warpstep_dagger",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:ender_pearl",
+        "chance": 0.25,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 35,
+    "description": "Appears behind you in a puff of warped spores. Turn around when you hear the pop."
+  },
+  {
+    "id": "wailing_soulghast",
+    "name": "Wailing Soulghast",
+    "base": "GHAST",
+    "tier": 5,
+    "region": {
+      "dimension": "nether",
+      "biomes": [
+        "minecraft:soul_sand_valley"
+      ],
+      "min_y": 0,
+      "max_y": 128,
+      "structures": [
+        "throne_of_cinders"
+      ]
+    },
+    "replace_chance": 0.15,
+    "health": 60,
+    "damage": 8,
+    "speed": 0.25,
+    "scale": 0.8,
+    "armor": 2,
+    "abilities": [
+      {
+        "id": "homing_missiles",
+        "cooldown": 120,
+        "chance": 0.7,
+        "range": 30,
+        "params": {
+          "count": 3,
+          "damage": 5,
+          "range": 30
+        }
+      },
+      {
+        "id": "life_drain",
+        "cooldown": 160,
+        "chance": 0.5,
+        "range": 10,
+        "params": {
+          "damage": 4,
+          "range": 10
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:soul_ember",
+        "chance": 0.5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:ghast_tear",
+        "chance": 0.3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:soulwail_tome",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:cinder_crown_shard",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hollowmoon_reaper",
+        "chance": 0.006,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 35,
+    "description": "A small ghast of blue fire that fires seeking soul-flames."
+  },
+  {
+    "id": "magmaborn_brute",
+    "name": "Magmaborn Brute",
+    "base": "MAGMA_CUBE",
+    "tier": 5,
+    "region": {
+      "dimension": "nether",
+      "biomes": [
+        "minecraft:basalt_deltas"
+      ],
+      "min_y": 0,
+      "max_y": 128,
+      "structures": [
+        "kharzuls_crucible"
+      ]
+    },
+    "replace_chance": 0.25,
+    "health": 80,
+    "damage": 10,
+    "speed": 0.3,
+    "scale": 1.0,
+    "armor": 8,
+    "glow_color": "#FF6A00",
+    "abilities": [
+      {
+        "id": "ground_slam",
+        "cooldown": 160,
+        "chance": 0.7,
+        "range": 4,
+        "params": {
+          "radius": 4,
+          "damage": 9
+        }
+      },
+      {
+        "id": "fire_ring",
+        "cooldown": 260,
+        "chance": 0.5,
+        "range": 4,
+        "params": {
+          "radius": 4,
+          "damage": 5,
+          "seconds": 3
+        }
+      },
+      {
+        "id": "explode_on_death",
+        "cooldown": 0,
+        "chance": 1.0,
+        "range": 0,
+        "params": {
+          "power": 1.5
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:magma_core",
+        "chance": 0.5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:magmacore_maul",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:forge_heart",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 35,
+    "description": "A basalt-shelled magma cube that slams and bursts when it dies. Don't finish it in melee."
+  },
+  {
+    "id": "ashbound_knight",
+    "name": "Ashbound Knight",
+    "base": "PIGLIN_BRUTE",
+    "tier": 5,
+    "region": {
+      "dimension": "nether",
+      "biomes": [
+        "minecraft:nether_wastes",
+        "minecraft:soul_sand_valley"
+      ],
+      "min_y": 0,
+      "max_y": 128,
+      "structures": [
+        "ashen_keep",
+        "throne_of_cinders"
+      ]
+    },
+    "replace_chance": 0.05,
+    "health": 110,
+    "damage": 14,
+    "speed": 0.28,
+    "scale": 1.1,
+    "armor": 12,
+    "equipment": {
+      "mainhand": "eventyr:ashbound_executioner"
+    },
+    "abilities": [
+      {
+        "id": "whirlwind",
+        "cooldown": 200,
+        "chance": 0.6,
+        "range": 3,
+        "params": {
+          "radius": 3,
+          "damage": 6,
+          "duration": 40
+        }
+      },
+      {
+        "id": "shield",
+        "cooldown": 400,
+        "chance": 0.5,
+        "range": 16,
+        "params": {
+          "absorption": 12,
+          "duration": 100
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:hellforged_ingot",
+        "chance": 0.5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:gold_ingot",
+        "chance": 0.4,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:cinder_crown_shard",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 50,
+    "description": "Sworn guard of the Ashen Keep in blackened plate. Spins when surrounded, shields when hurt."
+  },
+  {
+    "id": "crypt_ghoul",
+    "name": "Crypt Ghoul",
+    "base": "ZOMBIE",
+    "tier": 3,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "*"
+      ],
+      "min_y": -64,
+      "max_y": 320,
+      "structures": [
+        "barrow_crypt",
+        "sandsworn_crypt"
+      ]
+    },
+    "replace_chance": 0.0,
+    "health": 45,
+    "damage": 7,
+    "speed": 0.3,
+    "scale": 1.0,
+    "armor": 3,
+    "abilities": [
+      {
+        "id": "leap",
+        "cooldown": 80,
+        "chance": 0.7,
+        "range": 8,
+        "params": {
+          "power": 1.1
+        }
+      },
+      {
+        "id": "life_drain",
+        "cooldown": 160,
+        "chance": 0.5,
+        "range": 8,
+        "params": {
+          "damage": 3,
+          "range": 8
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "minecraft:bone",
+        "chance": 0.6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:rotten_flesh",
+        "chance": 0.8,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:blood_ruby",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ghoulclaw",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 18,
+    "description": "Fast, starving, and always in packs. Fight in a corridor."
+  },
+  {
+    "id": "bloodbound_acolyte",
+    "name": "Bloodbound Acolyte",
+    "base": "EVOKER",
+    "tier": 4,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "*"
+      ],
+      "min_y": -64,
+      "max_y": 320,
+      "structures": [
+        "barrow_crypt"
+      ]
+    },
+    "replace_chance": 0.0,
+    "health": 60,
+    "damage": 8,
+    "speed": 0.27,
+    "scale": 1.0,
+    "armor": 4,
+    "glow_color": "#8B0000",
+    "abilities": [
+      {
+        "id": "blood_nova",
+        "cooldown": 200,
+        "chance": 0.6,
+        "range": 5,
+        "params": {
+          "radius": 5,
+          "damage": 6,
+          "heal_percent": 0.3
+        }
+      },
+      {
+        "id": "summon_minions",
+        "cooldown": 500,
+        "chance": 0.6,
+        "range": 16,
+        "params": {
+          "mob": "crypt_ghoul",
+          "count": 2
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:blood_ruby",
+        "chance": 0.5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:experience_bottle",
+        "chance": 0.3,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:arcane_dust",
+        "chance": 0.2,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 35,
+    "description": "A cultist that raises ghouls and bursts in a healing blood nova. Kill it first."
+  },
+  {
+    "id": "shrine_spirit",
+    "name": "Shrine Spirit",
+    "base": "VEX",
+    "tier": 2,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "*"
+      ],
+      "min_y": -64,
+      "max_y": 320,
+      "structures": [
+        "mirefen_shrine",
+        "vinewrapped_ruin"
+      ]
+    },
+    "replace_chance": 0.0,
+    "health": 22,
+    "damage": 5,
+    "speed": 0.3,
+    "scale": 1.0,
+    "armor": 1,
+    "glow_color": "#FFF5C0",
+    "abilities": [
+      {
+        "id": "holy_smite",
+        "cooldown": 160,
+        "chance": 0.6,
+        "range": 12,
+        "params": {
+          "radius": 2,
+          "damage": 6
+        }
+      },
+      {
+        "id": "heal_pulse",
+        "cooldown": 300,
+        "chance": 0.5,
+        "range": 16,
+        "params": {
+          "amount": 4,
+          "radius": 8
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:sanctified_ash",
+        "chance": 0.5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:glowstone_dust",
+        "chance": 0.4,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:arcane_dust",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 14,
+    "description": "Guardian light of abandoned shrines. It calls down columns of light - watch the ground glow."
+  },
+  {
+    "id": "arcane_sentry",
+    "name": "Arcane Sentry",
+    "base": "ILLUSIONER",
+    "tier": 3,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "*"
+      ],
+      "min_y": -64,
+      "max_y": 320,
+      "structures": [
+        "arcanist_tower"
+      ]
+    },
+    "replace_chance": 0.0,
+    "health": 50,
+    "damage": 7,
+    "speed": 0.27,
+    "scale": 1.0,
+    "armor": 3,
+    "abilities": [
+      {
+        "id": "blink",
+        "cooldown": 160,
+        "chance": 0.5,
+        "range": 16,
+        "params": {
+          "distance": 10
+        }
+      },
+      {
+        "id": "homing_missiles",
+        "cooldown": 120,
+        "chance": 0.7,
+        "range": 24,
+        "params": {
+          "count": 3,
+          "damage": 4,
+          "range": 24
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:arcane_dust",
+        "chance": 0.5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:lapis_lazuli",
+        "chance": 0.5,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:experience_bottle",
+        "chance": 0.2,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 25,
+    "description": "The tower's animated guardian. Blinks away when cornered and fires seeking bolts."
+  },
+  {
+    "id": "stormcaller_harbinger",
+    "name": "Stormcaller Harbinger",
+    "base": "BREEZE",
+    "tier": 6,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:frozen_peaks",
+        "minecraft:jagged_peaks",
+        "minecraft:snowy_peaks",
+        "minecraft:stony_peaks"
+      ],
+      "min_y": 120,
+      "max_y": 320,
+      "structures": [
+        "eye_of_the_tempest"
+      ]
+    },
+    "replace_chance": 0.06,
+    "health": 70,
+    "damage": 10,
+    "speed": 0.3,
+    "scale": 1.3,
+    "armor": 6,
+    "glow_color": "#FFE45C",
+    "abilities": [
+      {
+        "id": "call_lightning",
+        "cooldown": 200,
+        "chance": 0.6,
+        "range": 16,
+        "params": {
+          "count": 2
+        }
+      },
+      {
+        "id": "lightning_chain",
+        "cooldown": 160,
+        "chance": 0.6,
+        "range": 8,
+        "params": {
+          "targets": 3,
+          "damage": 6,
+          "range": 8
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:storm_glass",
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:charged_lodestone",
+        "chance": 0.25,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:stormcallers_rod",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tempest_core",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 45,
+    "description": "A storm-wreathed breeze of the highest peaks. Lightning falls where its eyes flash."
+  },
+  {
+    "id": "voidstrider",
+    "name": "Voidstrider",
+    "base": "ENDERMAN",
+    "tier": 7,
+    "region": {
+      "dimension": "end",
+      "biomes": [
+        "minecraft:end_highlands",
+        "minecraft:end_midlands",
+        "minecraft:small_end_islands",
+        "minecraft:end_barrens"
+      ],
+      "min_y": 0,
+      "max_y": 256,
+      "structures": [
+        "voidspire"
+      ]
+    },
+    "replace_chance": 0.3,
+    "health": 90,
+    "damage": 14,
+    "speed": 0.32,
+    "scale": 1.1,
+    "armor": 6,
+    "abilities": [
+      {
+        "id": "teleport_behind",
+        "cooldown": 120,
+        "chance": 0.6,
+        "range": 16,
+        "params": {
+          "range": 16
+        }
+      },
+      {
+        "id": "vortex",
+        "cooldown": 300,
+        "chance": 0.4,
+        "range": 8,
+        "params": {
+          "radius": 6,
+          "strength": 0.6,
+          "duration": 40
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:void_essence",
+        "chance": 0.5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ender_alloy",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidstriders_kris",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hollowmoon_reaper",
+        "chance": 0.006,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 50,
+    "description": "A tall void-walker that blinks behind you and drags you toward the island's edge."
+  },
+  {
+    "id": "riftshell_sentinel",
+    "name": "Riftshell Sentinel",
+    "base": "SHULKER",
+    "tier": 7,
+    "region": {
+      "dimension": "end",
+      "biomes": [
+        "minecraft:end_highlands",
+        "minecraft:end_midlands"
+      ],
+      "min_y": 0,
+      "max_y": 256,
+      "structures": [
+        "voidspire",
+        "serpents_spire"
+      ]
+    },
+    "replace_chance": 0.1,
+    "health": 60,
+    "damage": 10,
+    "speed": 0.0,
+    "scale": 1.2,
+    "armor": 16,
+    "abilities": [
+      {
+        "id": "homing_missiles",
+        "cooldown": 100,
+        "chance": 0.7,
+        "range": 20,
+        "params": {
+          "count": 2,
+          "damage": 6,
+          "range": 20
+        }
+      },
+      {
+        "id": "shield",
+        "cooldown": 400,
+        "chance": 0.5,
+        "range": 16,
+        "params": {
+          "absorption": 10,
+          "duration": 100
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:riftshell_fragment",
+        "chance": 0.5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:ender_alloy",
+        "chance": 0.25,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:riftshell_tome",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:voidfang",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:void_heart",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:hollow_star_orrery",
+        "chance": 0.01,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 45,
+    "description": "An armored shell that fires twin seekers and seals itself when hurt."
+  },
+  {
+    "id": "voidmite",
+    "name": "Voidmite",
+    "base": "ENDERMITE",
+    "tier": 7,
+    "region": {
+      "dimension": "end",
+      "biomes": [
+        "minecraft:end_highlands",
+        "minecraft:end_midlands",
+        "minecraft:small_end_islands",
+        "minecraft:end_barrens"
+      ],
+      "min_y": 0,
+      "max_y": 256,
+      "structures": [
+        "voidspire",
+        "serpents_spire"
+      ]
+    },
+    "replace_chance": 0.1,
+    "health": 16,
+    "damage": 6,
+    "speed": 0.35,
+    "scale": 1.2,
+    "armor": 2,
+    "abilities": [
+      {
+        "id": "blink",
+        "cooldown": 100,
+        "chance": 0.5,
+        "range": 10,
+        "params": {
+          "distance": 6
+        }
+      },
+      {
+        "id": "explode_on_death",
+        "cooldown": 0,
+        "chance": 1.0,
+        "range": 0,
+        "params": {
+          "power": 0.8
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:void_essence",
+        "chance": 0.4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:ender_pearl",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 10,
+    "description": "Swarming void-lice that pop on death. Never fight them at the edge."
+  },
+  {
+    "id": "astral_sentinel",
+    "name": "Astral Sentinel",
+    "base": "WITHER_SKELETON",
+    "tier": 8,
+    "region": {
+      "dimension": "end",
+      "biomes": [
+        "minecraft:end_highlands",
+        "minecraft:end_midlands",
+        "minecraft:small_end_islands",
+        "minecraft:end_barrens"
+      ],
+      "min_y": 0,
+      "max_y": 256,
+      "structures": [
+        "starfall_sanctum"
+      ]
+    },
+    "replace_chance": 0.0,
+    "health": 160,
+    "damage": 18,
+    "speed": 0.3,
+    "scale": 1.3,
+    "armor": 14,
+    "glow_color": "#FFD700",
+    "abilities": [
+      {
+        "id": "holy_smite",
+        "cooldown": 140,
+        "chance": 0.7,
+        "range": 14,
+        "params": {
+          "radius": 3,
+          "damage": 12
+        }
+      },
+      {
+        "id": "dash",
+        "cooldown": 160,
+        "chance": 0.6,
+        "range": 10,
+        "params": {
+          "distance": 8,
+          "damage": 10
+        }
+      },
+      {
+        "id": "shield",
+        "cooldown": 400,
+        "chance": 0.5,
+        "range": 16,
+        "params": {
+          "absorption": 16,
+          "duration": 100
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:astral_dust",
+        "chance": 0.6,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:seraphs_wand",
+        "chance": 0.02,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:star_fragment",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:celestial_ingot",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:starlace_shuriken",
+        "chance": 0.01,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 80,
+    "description": "A starlit knight guarding the Sanctum. Its halo flares before each smite."
+  },
+  {
+    "id": "duskwing",
+    "name": "Duskwing",
+    "base": "PHANTOM",
+    "tier": 3,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "*"
+      ],
+      "min_y": 60,
+      "max_y": 320
+    },
+    "replace_chance": 0.2,
+    "health": 30,
+    "damage": 7,
+    "speed": 0.3,
+    "scale": 1.3,
+    "armor": 2,
+    "abilities": [
+      {
+        "id": "dash",
+        "cooldown": 140,
+        "chance": 0.6,
+        "range": 16,
+        "params": {
+          "distance": 10,
+          "damage": 6
+        }
+      },
+      {
+        "id": "bolt",
+        "cooldown": 80,
+        "chance": 0.5,
+        "range": 20,
+        "params": {
+          "damage": 5,
+          "element": "shadow"
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:phantom_silk",
+        "chance": 0.5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:phantom_membrane",
+        "chance": 0.4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:duskwing_recurve",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 15,
+    "description": "A large night-flyer that dives in a straight line - step aside at the last moment."
+  },
+  {
+    "id": "scrap_crawler",
+    "name": "Scrap Crawler",
+    "base": "SILVERFISH",
+    "tier": 2,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "*"
+      ],
+      "min_y": -64,
+      "max_y": 320,
+      "structures": [
+        "derelict_foundry",
+        "buried_data_vault",
+        "silent_assembly"
+      ]
+    },
+    "replace_chance": 0.0,
+    "health": 18,
+    "damage": 4,
+    "speed": 0.3,
+    "scale": 1.3,
+    "armor": 4,
+    "glow_color": "#FF9E2C",
+    "abilities": [
+      {
+        "id": "burrow",
+        "cooldown": 200,
+        "chance": 0.5,
+        "range": 10,
+        "params": {
+          "duration": 30
+        }
+      },
+      {
+        "id": "explode_on_death",
+        "cooldown": 0,
+        "chance": 1.0,
+        "range": 0,
+        "params": {
+          "power": 1.0
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:scrap_circuit",
+        "chance": 0.5,
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "xp": 8,
+    "description": "Scuttling scrap-bots that swarm in packs and pop when broken. Fight them at range."
+  },
+  {
+    "id": "welder_drone",
+    "name": "Welder Drone",
+    "base": "VEX",
+    "tier": 3,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "*"
+      ],
+      "min_y": -64,
+      "max_y": 320,
+      "structures": [
+        "derelict_foundry",
+        "orbital_relay_station"
+      ]
+    },
+    "replace_chance": 0.0,
+    "health": 26,
+    "damage": 6,
+    "speed": 0.3,
+    "scale": 1.0,
+    "armor": 4,
+    "glow_color": "#FFD27F",
+    "abilities": [
+      {
+        "id": "bolt",
+        "cooldown": 40,
+        "chance": 0.7,
+        "range": 16,
+        "params": {
+          "damage": 5,
+          "element": "fire"
+        }
+      },
+      {
+        "id": "dash",
+        "cooldown": 140,
+        "chance": 0.5,
+        "range": 8,
+        "params": {
+          "distance": 6,
+          "damage": 5
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:scrap_circuit",
+        "chance": 0.3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:power_cell",
+        "chance": 0.2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:welding_lance",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 15,
+    "description": "A hovering repair drone gone feral. Its torch spits fire bolts, then it dives."
+  },
+  {
+    "id": "foundry_sentinel",
+    "name": "Foundry Sentinel",
+    "base": "IRON_GOLEM",
+    "tier": 4,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "*"
+      ],
+      "min_y": -64,
+      "max_y": 320,
+      "structures": [
+        "derelict_foundry",
+        "silent_assembly"
+      ]
+    },
+    "replace_chance": 0.0,
+    "health": 110,
+    "damage": 12,
+    "speed": 0.24,
+    "scale": 1.1,
+    "armor": 12,
+    "abilities": [
+      {
+        "id": "charge",
+        "cooldown": 200,
+        "chance": 0.6,
+        "range": 12,
+        "params": {
+          "distance": 10,
+          "damage": 10,
+          "knockback": 1.6
+        }
+      },
+      {
+        "id": "ground_slam",
+        "cooldown": 160,
+        "chance": 0.7,
+        "range": 4,
+        "params": {
+          "radius": 4,
+          "damage": 10
+        }
+      },
+      {
+        "id": "shield",
+        "cooldown": 400,
+        "chance": 0.5,
+        "range": 16,
+        "params": {
+          "absorption": 12,
+          "duration": 100
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:alloy_plate",
+        "chance": 0.5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:sentinel_piledriver",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:war_engine_core",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:targeting_array",
+        "chance": 0.1,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 45,
+    "description": "A guardian robot of the foundry. Its chest vents glow orange before it charges."
+  },
+  {
+    "id": "archivist_unit",
+    "name": "Archivist Unit",
+    "base": "SKELETON",
+    "tier": 4,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "*"
+      ],
+      "min_y": -64,
+      "max_y": 320,
+      "structures": [
+        "buried_data_vault"
+      ]
+    },
+    "replace_chance": 0.0,
+    "health": 60,
+    "damage": 9,
+    "speed": 0.26,
+    "scale": 1.0,
+    "armor": 8,
+    "glow_color": "#7FE3FF",
+    "abilities": [
+      {
+        "id": "piercing_beam",
+        "cooldown": 120,
+        "chance": 0.7,
+        "range": 20,
+        "params": {
+          "damage": 8,
+          "range": 20
+        }
+      },
+      {
+        "id": "blink",
+        "cooldown": 200,
+        "chance": 0.5,
+        "range": 8,
+        "params": {
+          "distance": 8
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:power_cell",
+        "chance": 0.5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:alloy_plate",
+        "chance": 0.2,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:archivists_codex",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 35,
+    "description": "A thin data-keeper robot that scans, blinks away and fires a beam. Its eye flashes before the beam."
+  },
+  {
+    "id": "plasma_turret",
+    "name": "Plasma Turret",
+    "base": "BLAZE",
+    "tier": 6,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "*"
+      ],
+      "min_y": -64,
+      "max_y": 320,
+      "structures": [
+        "orbital_relay_station",
+        "silent_assembly"
+      ]
+    },
+    "replace_chance": 0.0,
+    "health": 70,
+    "damage": 10,
+    "speed": 0.0,
+    "scale": 1.0,
+    "armor": 10,
+    "glow_color": "#FF4FD8",
+    "abilities": [
+      {
+        "id": "bolt",
+        "cooldown": 20,
+        "chance": 0.8,
+        "range": 20,
+        "params": {
+          "damage": 8,
+          "element": "fire"
+        }
+      },
+      {
+        "id": "shield",
+        "cooldown": 400,
+        "chance": 0.5,
+        "range": 20,
+        "params": {
+          "absorption": 10,
+          "duration": 100
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:plasma_core",
+        "chance": 0.5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:turret_core_wand",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 40,
+    "description": "A fixed defence turret. It never moves; it never needs to. Use cover."
+  },
+  {
+    "id": "sky_interceptor",
+    "name": "Sky Interceptor",
+    "base": "BREEZE",
+    "tier": 6,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "*"
+      ],
+      "min_y": -64,
+      "max_y": 320,
+      "structures": [
+        "orbital_relay_station"
+      ]
+    },
+    "replace_chance": 0.0,
+    "health": 60,
+    "damage": 10,
+    "speed": 0.34,
+    "scale": 1.0,
+    "armor": 6,
+    "glow_color": "#9DFFDA",
+    "abilities": [
+      {
+        "id": "dash",
+        "cooldown": 120,
+        "chance": 0.6,
+        "range": 12,
+        "params": {
+          "distance": 10,
+          "damage": 8
+        }
+      },
+      {
+        "id": "lightning_chain",
+        "cooldown": 160,
+        "chance": 0.6,
+        "range": 8,
+        "params": {
+          "targets": 3,
+          "damage": 6,
+          "range": 8
+        }
+      },
+      {
+        "id": "repel",
+        "cooldown": 300,
+        "chance": 0.4,
+        "range": 6,
+        "params": {
+          "radius": 5,
+          "strength": 1.2,
+          "targets": "projectiles"
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:plasma_core",
+        "chance": 0.3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:gravitic_coil",
+        "chance": 0.25,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:interceptor_disc",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 45,
+    "description": "An agile patrol drone. It deflects arrows back at you - close the distance or use magic."
+  },
+  {
+    "id": "gutter_shanker",
+    "name": "Gutter Shanker",
+    "base": "ZOMBIE",
+    "tier": 1,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:plains",
+        "minecraft:sunflower_plains",
+        "minecraft:meadow",
+        "minecraft:forest",
+        "minecraft:birch_forest",
+        "minecraft:flower_forest",
+        "minecraft:savanna",
+        "minecraft:savanna_plateau",
+        "minecraft:windswept_savanna",
+        "minecraft:badlands",
+        "minecraft:wooded_badlands",
+        "minecraft:taiga"
+      ],
+      "min_y": 40,
+      "max_y": 320,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 20,
+    "damage": 4,
+    "speed": 0.3,
+    "scale": 0.7,
+    "armor": 1,
+    "abilities": [
+      {
+        "id": "dash",
+        "cooldown": 90,
+        "chance": 0.7,
+        "range": 9,
+        "params": {
+          "distance": 7,
+          "damage": 5
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "minecraft:emerald",
+        "chance": 0.35,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:gold_nugget",
+        "chance": 0.5,
+        "min": 1,
+        "max": 3
+      }
+    ],
+    "xp": 10,
+    "description": "A wiry goblin with a rusty shiv and no manners. It wiggles and cackles before it dashes through you: step aside when it crouches."
+  },
+  {
+    "id": "gutter_lobber",
+    "name": "Gutter Lobber",
+    "base": "SKELETON",
+    "tier": 1,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:plains",
+        "minecraft:sunflower_plains",
+        "minecraft:meadow",
+        "minecraft:forest",
+        "minecraft:birch_forest",
+        "minecraft:flower_forest",
+        "minecraft:savanna",
+        "minecraft:savanna_plateau",
+        "minecraft:windswept_savanna",
+        "minecraft:badlands",
+        "minecraft:wooded_badlands",
+        "minecraft:taiga"
+      ],
+      "min_y": 40,
+      "max_y": 320,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 16,
+    "damage": 3,
+    "speed": 0.27,
+    "scale": 0.7,
+    "armor": 0,
+    "abilities": [
+      {
+        "id": "gang_spear",
+        "cooldown": 60,
+        "chance": 1.0,
+        "range": 20,
+        "params": {
+          "damage": 6,
+          "radius": 1.4,
+          "flight": 18,
+          "warn": 14
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "minecraft:emerald",
+        "chance": 0.35,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:stick",
+        "chance": 0.6,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:gold_nugget",
+        "chance": 0.4,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:arrow",
+        "chance": 0.5,
+        "min": 2,
+        "max": 5
+      }
+    ],
+    "xp": 10,
+    "description": "Keeps its distance and lobs crude spears. A red ring marks where each spear will land: keep moving and close in."
+  },
+  {
+    "id": "gutter_bruiser",
+    "name": "Gutter Bruiser",
+    "base": "ZOMBIE",
+    "tier": 1,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:plains",
+        "minecraft:sunflower_plains",
+        "minecraft:meadow",
+        "minecraft:forest",
+        "minecraft:birch_forest",
+        "minecraft:flower_forest",
+        "minecraft:savanna",
+        "minecraft:savanna_plateau",
+        "minecraft:windswept_savanna",
+        "minecraft:badlands",
+        "minecraft:wooded_badlands",
+        "minecraft:taiga"
+      ],
+      "min_y": 40,
+      "max_y": 320,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 50,
+    "damage": 7,
+    "speed": 0.22,
+    "scale": 0.85,
+    "armor": 4,
+    "abilities": [
+      {
+        "id": "ground_slam",
+        "cooldown": 140,
+        "chance": 1.0,
+        "range": 5,
+        "params": {
+          "radius": 4,
+          "damage": 9
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "minecraft:emerald",
+        "chance": 0.6,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:scarab_carapace",
+        "chance": 0.3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 20,
+    "description": "The fat one with the club. It hauls the club over its head for a slow, huge slam: back off, then punish."
+  },
+  {
+    "id": "rimebite_imp",
+    "name": "Rimebite Imp",
+    "base": "ZOMBIE",
+    "tier": 1,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:snowy_plains",
+        "minecraft:ice_spikes",
+        "minecraft:snowy_taiga",
+        "minecraft:snowy_slopes",
+        "minecraft:grove",
+        "minecraft:frozen_river",
+        "minecraft:snowy_beach"
+      ],
+      "min_y": 40,
+      "max_y": 320,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 16,
+    "damage": 4,
+    "speed": 0.33,
+    "scale": 0.55,
+    "armor": 0,
+    "glow_color": "#BFEFFF",
+    "abilities": [
+      {
+        "id": "leap",
+        "cooldown": 90,
+        "chance": 0.7,
+        "range": 10,
+        "params": {
+          "power": 1.0
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:frostbitten_pelt",
+        "chance": 0.4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:snowball",
+        "chance": 0.6,
+        "min": 1,
+        "max": 4
+      },
+      {
+        "item": "eventyr:yeti_fur",
+        "chance": 0.06,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 8,
+    "description": "A frost imp no taller than a fence post, all teeth and giggles. It springs at you from range."
+  },
+  {
+    "id": "rime_hexer",
+    "name": "Rime Hexer",
+    "base": "SKELETON",
+    "tier": 2,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:snowy_plains",
+        "minecraft:ice_spikes",
+        "minecraft:snowy_taiga",
+        "minecraft:snowy_slopes",
+        "minecraft:grove",
+        "minecraft:frozen_river",
+        "minecraft:snowy_beach"
+      ],
+      "min_y": 40,
+      "max_y": 320,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 30,
+    "damage": 4,
+    "speed": 0.25,
+    "scale": 0.75,
+    "armor": 1,
+    "glow_color": "#9FE3FF",
+    "abilities": [
+      {
+        "id": "ice_shards",
+        "cooldown": 70,
+        "chance": 1.0,
+        "range": 16,
+        "params": {
+          "count": 4,
+          "damage": 4,
+          "spread": 18
+        }
+      },
+      {
+        "id": "frost_nova",
+        "cooldown": 160,
+        "chance": 1.0,
+        "range": 4,
+        "params": {
+          "radius": 4,
+          "damage": 4,
+          "freeze": 40
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:frostbitten_pelt",
+        "chance": 0.6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:rimeheart_shard",
+        "chance": 0.08,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 16,
+    "description": "The pack's hunched elder. It spits shards of ice from afar and bursts into a frost nova if you crowd it."
+  },
+  {
+    "id": "bogcap_sprout",
+    "name": "Bogcap Sprout",
+    "base": "ZOMBIE",
+    "tier": 1,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp",
+        "minecraft:mushroom_fields",
+        "minecraft:dark_forest",
+        "minecraft:pale_garden"
+      ],
+      "min_y": 40,
+      "max_y": 320,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 18,
+    "damage": 3,
+    "speed": 0.24,
+    "scale": 0.5,
+    "armor": 0,
+    "abilities": [
+      {
+        "id": "poison_cloud",
+        "cooldown": 140,
+        "chance": 1.0,
+        "range": 4,
+        "params": {
+          "radius": 2.5,
+          "duration": 60,
+          "amplifier": 0
+        }
+      },
+      {
+        "id": "leap",
+        "cooldown": 100,
+        "chance": 0.5,
+        "range": 9,
+        "params": {
+          "power": 0.8
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:glowcap_spore",
+        "chance": 0.5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:verdant_resin",
+        "chance": 0.3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 8,
+    "description": "A toddling mushroom that puffs a sour spore cloud when it gets close. Fight it from the edge of the cloud."
+  },
+  {
+    "id": "bogcap_elder",
+    "name": "Bogcap Elder",
+    "base": "ZOMBIE",
+    "tier": 2,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp",
+        "minecraft:mushroom_fields",
+        "minecraft:dark_forest",
+        "minecraft:pale_garden"
+      ],
+      "min_y": 40,
+      "max_y": 320,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 48,
+    "damage": 6,
+    "speed": 0.2,
+    "scale": 1.0,
+    "armor": 3,
+    "abilities": [
+      {
+        "id": "earth_spikes",
+        "cooldown": 120,
+        "chance": 1.0,
+        "range": 9,
+        "params": {
+          "count": 5,
+          "damage": 6,
+          "range": 8
+        }
+      },
+      {
+        "id": "heal_pulse",
+        "cooldown": 220,
+        "chance": 1.0,
+        "range": 12,
+        "params": {
+          "radius": 8,
+          "amount": 6
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:bog_heart",
+        "chance": 0.5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:glowcap_spore",
+        "chance": 0.6,
+        "min": 1,
+        "max": 3
+      }
+    ],
+    "xp": 22,
+    "description": "An old cap with a crooked staff. It roots thorns through the ground in a line and pulses to heal its sprouts: take it down first."
+  },
+  {
+    "id": "ember_wisp",
+    "name": "Ember Wisp",
+    "base": "VEX",
+    "tier": 5,
+    "region": {
+      "dimension": "nether",
+      "biomes": [
+        "minecraft:nether_wastes",
+        "minecraft:crimson_forest",
+        "minecraft:warped_forest",
+        "minecraft:soul_sand_valley",
+        "minecraft:basalt_deltas"
+      ],
+      "min_y": 0,
+      "max_y": 128,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 24,
+    "damage": 6,
+    "speed": 0.25,
+    "scale": 1.0,
+    "armor": 2,
+    "glow_color": "#FFB347",
+    "abilities": [
+      {
+        "id": "bolt",
+        "cooldown": 70,
+        "chance": 1.0,
+        "range": 16,
+        "params": {
+          "damage": 6,
+          "element": "fire"
+        }
+      },
+      {
+        "id": "explode_on_death",
+        "cooldown": 0,
+        "chance": 1.0,
+        "range": 0,
+        "params": {
+          "power": 0.8
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:infernal_cinder",
+        "chance": 0.4,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:blaze_powder",
+        "chance": 0.4,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:soul_ember",
+        "chance": 0.08,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 22,
+    "description": "A giggling flame with a soot-black face. It flits through walls, spits firebolts and pops when it dies: do not finish it at point-blank range."
+  },
+  {
+    "id": "cinder_warden",
+    "name": "Cinder Warden",
+    "base": "BLAZE",
+    "tier": 5,
+    "region": {
+      "dimension": "nether",
+      "biomes": [
+        "minecraft:nether_wastes",
+        "minecraft:crimson_forest",
+        "minecraft:warped_forest",
+        "minecraft:soul_sand_valley",
+        "minecraft:basalt_deltas"
+      ],
+      "min_y": 0,
+      "max_y": 128,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 80,
+    "damage": 9,
+    "speed": 0.23,
+    "scale": 1.0,
+    "armor": 6,
+    "glow_color": "#FF7A2A",
+    "abilities": [
+      {
+        "id": "fire_ring",
+        "cooldown": 160,
+        "chance": 1.0,
+        "range": 6,
+        "params": {
+          "radius": 5,
+          "damage": 6,
+          "seconds": 3
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:infernal_cinder",
+        "chance": 0.7,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:soul_ember",
+        "chance": 0.15,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 40,
+    "description": "A lantern-bodied keeper that herds the wisps. It raises its lantern before a ring of fire: get out of the circle or jump through it."
+  },
+  {
+    "id": "giant_squid",
+    "name": "Giant Squid",
+    "base": "DOLPHIN",
+    "tier": 6,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:deep_ocean",
+        "minecraft:deep_lukewarm_ocean",
+        "minecraft:deep_cold_ocean",
+        "minecraft:deep_frozen_ocean"
+      ],
+      "min_y": -64,
+      "max_y": 70,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 450,
+    "damage": 12,
+    "speed": 1.15,
+    "scale": 3.0,
+    "armor": 12,
+    "abilities": [
+      {
+        "id": "vortex",
+        "cooldown": 360,
+        "chance": 0.6,
+        "range": 10,
+        "params": {
+          "radius": 8,
+          "strength": 0.55,
+          "duration": 60
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:giant_squid_beak",
+        "chance": 1.0,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:abyssal_ink",
+        "chance": 1.0,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:giant_tentacle",
+        "chance": 1.0,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:ink_sac",
+        "chance": 1.0,
+        "min": 4,
+        "max": 10
+      },
+      {
+        "item": "minecraft:glow_ink_sac",
+        "chance": 0.6,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "minecraft:nautilus_shell",
+        "chance": 0.5,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:heart_of_the_sea",
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tidal_heart",
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tidegrasp",
+        "chance": 0.07,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 420,
+    "description": "A squid as big as a ship. It hunts boats from below: it rips the rider out, drags the boat under and squeezes. Hit it hard to break free. Its ink blinds and it can stir up a whirlpool."
+  },
+  {
+    "id": "orca",
+    "name": "Orca",
+    "base": "DOLPHIN",
+    "tier": 5,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:ocean",
+        "minecraft:cold_ocean",
+        "minecraft:deep_cold_ocean",
+        "minecraft:frozen_ocean",
+        "minecraft:deep_frozen_ocean",
+        "minecraft:deep_ocean"
+      ],
+      "min_y": -64,
+      "max_y": 70,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 70,
+    "damage": 9,
+    "speed": 1.6,
+    "scale": 1.9,
+    "armor": 6,
+    "abilities": [],
+    "drops": [
+      {
+        "item": "eventyr:blackfin_hide",
+        "chance": 0.55,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:bone",
+        "chance": 0.6,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:prismarine_shard",
+        "chance": 0.4,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:breachfin_glaive",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 45,
+    "description": "Black-and-white hunters that come in pods of two or three. They circle you, then take turns ramming. They can knock you right out of a boat."
+  },
+  {
+    "id": "great_white",
+    "name": "Great White",
+    "base": "DOLPHIN",
+    "tier": 5,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:ocean",
+        "minecraft:warm_ocean",
+        "minecraft:lukewarm_ocean",
+        "minecraft:deep_lukewarm_ocean",
+        "minecraft:deep_ocean"
+      ],
+      "min_y": -64,
+      "max_y": 70,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 95,
+    "damage": 11,
+    "speed": 1.4,
+    "scale": 1.8,
+    "armor": 7,
+    "abilities": [],
+    "drops": [
+      {
+        "item": "eventyr:shark_tooth",
+        "chance": 1.0,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:sharkskin",
+        "chance": 0.5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:bone",
+        "chance": 0.6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:bloodwake_cleaver",
+        "chance": 0.04,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 50,
+    "description": "A huge shark that smells blood from far away. It goes after whoever is already hurt, and its bite makes you bleed. Heal up before you swim."
+  },
+  {
+    "id": "deepsong_whale",
+    "name": "Deepsong Whale",
+    "base": "DOLPHIN",
+    "tier": 6,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:deep_ocean",
+        "minecraft:deep_lukewarm_ocean",
+        "minecraft:deep_cold_ocean",
+        "minecraft:deep_frozen_ocean",
+        "minecraft:ocean"
+      ],
+      "min_y": -64,
+      "max_y": 70,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 800,
+    "damage": 0,
+    "speed": 0.9,
+    "scale": 6.0,
+    "armor": 16,
+    "abilities": [],
+    "drops": [
+      {
+        "item": "eventyr:whale_blubber",
+        "chance": 1.0,
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "eventyr:whalebone",
+        "chance": 1.0,
+        "min": 3,
+        "max": 6
+      },
+      {
+        "item": "eventyr:ambergris",
+        "chance": 0.6,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:songpearl",
+        "chance": 0.3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:prismarine_crystals",
+        "chance": 1.0,
+        "min": 4,
+        "max": 10
+      },
+      {
+        "item": "minecraft:nautilus_shell",
+        "chance": 0.6,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:hymn_of_the_deep",
+        "chance": 0.06,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 300,
+    "description": "A gentle giant. It sings deep songs that heal swimmers nearby and rises to the surface to blow a spout of water. It never attacks, but it is very hard to kill and only slaps back with its tail."
+  },
+  {
+    "id": "lanternjaw",
+    "name": "Lanternjaw",
+    "base": "DOLPHIN",
+    "tier": 6,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:deep_ocean",
+        "minecraft:deep_lukewarm_ocean",
+        "minecraft:deep_cold_ocean",
+        "minecraft:deep_frozen_ocean"
+      ],
+      "min_y": -64,
+      "max_y": 40,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 85,
+    "damage": 14,
+    "speed": 1.0,
+    "scale": 1.6,
+    "armor": 8,
+    "abilities": [],
+    "drops": [
+      {
+        "item": "eventyr:lantern_lure",
+        "chance": 0.5,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:lanternjaw_fang",
+        "chance": 0.7,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "minecraft:glow_ink_sac",
+        "chance": 0.6,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:lure_of_the_deep",
+        "chance": 0.03,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 45,
+    "description": "A deep-sea hunter with a glowing lure on its head. In the dark the lure pulls swimmers closer and closer, then the huge jaws snap shut. Swim away from the light."
+  },
+  {
+    "id": "driftbell",
+    "name": "Driftbell",
+    "base": "SQUID",
+    "tier": 4,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:ocean",
+        "minecraft:warm_ocean",
+        "minecraft:lukewarm_ocean",
+        "minecraft:deep_lukewarm_ocean",
+        "minecraft:deep_ocean"
+      ],
+      "min_y": -64,
+      "max_y": 70,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 16,
+    "damage": 0,
+    "speed": 0.7,
+    "scale": 0.8,
+    "armor": 0,
+    "glow_color": "#9FE8FF",
+    "abilities": [
+      {
+        "id": "lightning_chain",
+        "cooldown": 120,
+        "chance": 0.5,
+        "range": 6,
+        "params": {
+          "targets": 2,
+          "damage": 3,
+          "range": 5
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:driftbell_gel",
+        "chance": 0.6,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:charged_bell",
+        "chance": 0.08,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:slime_ball",
+        "chance": 0.3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 8,
+    "description": "Glowing jellyfish that drift in swarms. Touching one stings and poisons you, and a swarm can zap you with little arcs of lightning. Swim around them, not through them."
+  },
+  {
+    "id": "barkhide_stag",
+    "name": "Barkhide Stag",
+    "base": "HOGLIN",
+    "tier": 2,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:forest",
+        "minecraft:birch_forest",
+        "minecraft:old_growth_birch_forest",
+        "minecraft:flower_forest",
+        "minecraft:dark_forest",
+        "minecraft:taiga",
+        "minecraft:old_growth_pine_taiga",
+        "minecraft:old_growth_spruce_taiga"
+      ],
+      "min_y": 50,
+      "max_y": 320,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 60,
+    "damage": 7,
+    "speed": 0.32,
+    "scale": 1.1,
+    "armor": 4,
+    "abilities": [
+      {
+        "id": "charge",
+        "cooldown": 160,
+        "chance": 0.6,
+        "range": 12,
+        "params": {
+          "distance": 10,
+          "damage": 7,
+          "knockback": 1.6
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:barkhide_pelt",
+        "chance": 1.0,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:mossy_antler",
+        "chance": 0.6,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:leather",
+        "chance": 0.6,
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "xp": 20,
+    "description": "A huge stag with moss on its antlers and bark-like hide. It lowers its head, paws the ground and charges. Step aside at the last moment."
+  },
+  {
+    "id": "sand_wyrm",
+    "name": "Sand Wyrm",
+    "base": "SPIDER",
+    "tier": 3,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:desert"
+      ],
+      "min_y": 50,
+      "max_y": 320,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 70,
+    "damage": 8,
+    "speed": 0.3,
+    "scale": 1.5,
+    "armor": 6,
+    "abilities": [],
+    "drops": [
+      {
+        "item": "eventyr:wyrm_scale",
+        "chance": 1.0,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:dune_pearl",
+        "chance": 0.3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:gold_nugget",
+        "chance": 0.5,
+        "min": 2,
+        "max": 6
+      },
+      {
+        "item": "eventyr:dunewyrm_fang",
+        "chance": 0.04,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 30,
+    "description": "A giant worm that swims through sand. Watch for a moving ripple in the ground: it bursts up under you and throws you into the air. Hit it while it is above ground."
+  },
+  {
+    "id": "rimeback_yeti",
+    "name": "Rimeback Yeti",
+    "base": "POLAR_BEAR",
+    "tier": 3,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:snowy_plains",
+        "minecraft:ice_spikes",
+        "minecraft:snowy_slopes",
+        "minecraft:grove",
+        "minecraft:snowy_taiga",
+        "minecraft:frozen_river"
+      ],
+      "min_y": 50,
+      "max_y": 320,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 90,
+    "damage": 9,
+    "speed": 0.3,
+    "scale": 1.25,
+    "armor": 6,
+    "abilities": [
+      {
+        "id": "ground_slam",
+        "cooldown": 160,
+        "chance": 0.5,
+        "range": 5,
+        "params": {
+          "radius": 4,
+          "damage": 8
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:yeti_fur",
+        "chance": 1.0,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:glacier_tusk",
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:snowball",
+        "chance": 0.6,
+        "min": 2,
+        "max": 6
+      },
+      {
+        "item": "eventyr:avalanche_fists",
+        "chance": 0.04,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 35,
+    "description": "A shaggy white giant with frost on its back. It roars, rips chunks of ice out of the ground and throws them, then slams the snow when you get close."
+  },
+  {
+    "id": "cragtalon_roc",
+    "name": "Cragtalon Roc",
+    "base": "PHANTOM",
+    "tier": 4,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:jagged_peaks",
+        "minecraft:frozen_peaks",
+        "minecraft:stony_peaks",
+        "minecraft:snowy_peaks",
+        "minecraft:windswept_hills",
+        "minecraft:windswept_gravelly_hills"
+      ],
+      "min_y": 90,
+      "max_y": 320,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 60,
+    "damage": 8,
+    "speed": 0.3,
+    "scale": 2.6,
+    "armor": 4,
+    "abilities": [
+      {
+        "id": "dash",
+        "cooldown": 140,
+        "chance": 0.4,
+        "range": 14,
+        "params": {
+          "distance": 8,
+          "damage": 6
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:roc_plume",
+        "chance": 1.0,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "eventyr:stormtalon",
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:feather",
+        "chance": 0.8,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "eventyr:skytalon_longbow",
+        "chance": 0.04,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 35,
+    "description": "A giant mountain bird. It dives at you, grabs you in its talons and carries you up into the sky. Hit it to make it let go before it gets too high."
+  },
+  {
+    "id": "jadecoil_serpent",
+    "name": "Jadecoil Serpent",
+    "base": "SPIDER",
+    "tier": 3,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:jungle",
+        "minecraft:sparse_jungle",
+        "minecraft:bamboo_jungle"
+      ],
+      "min_y": 50,
+      "max_y": 320,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 55,
+    "damage": 7,
+    "speed": 0.3,
+    "scale": 1.3,
+    "armor": 4,
+    "abilities": [
+      {
+        "id": "poison_cloud",
+        "cooldown": 200,
+        "chance": 0.5,
+        "range": 8,
+        "params": {
+          "radius": 3,
+          "duration": 80,
+          "amplifier": 0
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:jade_scale",
+        "chance": 1.0,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:coiled_venom",
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:venom_gland",
+        "chance": 0.3,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:jadecoil_whip",
+        "chance": 0.04,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 30,
+    "description": "A long green snake that hides in the jungle trees. It spits venom and wraps around you, squeezing until you hit it hard enough to break free."
+  },
+  {
+    "id": "bogjaw_crocodile",
+    "name": "Bogjaw Crocodile",
+    "base": "HOGLIN",
+    "tier": 2,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp"
+      ],
+      "min_y": 50,
+      "max_y": 320,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 55,
+    "damage": 7,
+    "speed": 0.28,
+    "scale": 0.9,
+    "armor": 6,
+    "abilities": [
+      {
+        "id": "leap",
+        "cooldown": 120,
+        "chance": 0.6,
+        "range": 7,
+        "params": {
+          "power": 1.0
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:bogjaw_hide",
+        "chance": 0.65,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:swamp_ivory",
+        "chance": 0.25,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:bone",
+        "chance": 0.5,
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "xp": 20,
+    "description": "It lies still in swamp water with only its eyes showing. Get close and it lunges, bites and rolls you around. Keep away from murky water."
+  },
+  {
+    "id": "gravelmaw_behemoth",
+    "name": "Gravelmaw Behemoth",
+    "base": "RAVAGER",
+    "tier": 5,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:badlands",
+        "minecraft:eroded_badlands",
+        "minecraft:wooded_badlands"
+      ],
+      "min_y": 50,
+      "max_y": 320,
+      "structures": []
+    },
+    "replace_chance": 0.0,
+    "health": 400,
+    "damage": 14,
+    "speed": 0.27,
+    "scale": 1.35,
+    "armor": 14,
+    "abilities": [
+      {
+        "id": "ground_slam",
+        "cooldown": 200,
+        "chance": 0.6,
+        "range": 6,
+        "params": {
+          "radius": 6,
+          "damage": 12
+        }
+      },
+      {
+        "id": "earth_spikes",
+        "cooldown": 160,
+        "chance": 0.6,
+        "range": 14,
+        "params": {
+          "count": 8,
+          "damage": 9,
+          "range": 12
+        }
+      },
+      {
+        "id": "charge",
+        "cooldown": 240,
+        "chance": 0.5,
+        "range": 18,
+        "params": {
+          "distance": 14,
+          "damage": 12,
+          "knockback": 2.0
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:behemoth_plate",
+        "chance": 1.0,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "eventyr:behemoth_heart",
+        "chance": 1.0,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "minecraft:gold_ingot",
+        "chance": 1.0,
+        "min": 3,
+        "max": 8
+      },
+      {
+        "item": "minecraft:emerald",
+        "chance": 1.0,
+        "min": 3,
+        "max": 6
+      },
+      {
+        "item": "minecraft:experience_bottle",
+        "chance": 1.0,
+        "min": 3,
+        "max": 6
+      },
+      {
+        "item": "eventyr:gravelmaw_sunderer",
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 500,
+    "description": "A rare beast as big as a house, covered in plates of red rock. It shakes the ground, calls down falling rocks and charges through anything. A real fight for a team of two."
+  },
+  {
+    "id": "soulglass_penitent",
+    "name": "Soulglass Penitent",
+    "base": "SKELETON",
+    "tier": 4,
+    "region": {
+      "dimension": "nether",
+      "biomes": [
+        "*"
+      ],
+      "min_y": 20,
+      "max_y": 120,
+      "structures": [
+        "soulglass_hospice"
+      ]
+    },
+    "replace_chance": 0,
+    "health": 58,
+    "damage": 8,
+    "speed": 0.25,
+    "scale": 1,
+    "armor": 4,
+    "equipment": {
+      "mainhand": "eventyr:copper_longbow"
+    },
+    "abilities": [],
+    "drops": [
+      {
+        "item": "eventyr:soulglass_fragment",
+        "chance": 1,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 25,
+    "description": "Soulglass Penitent guards the soulglass hospice. Structure-only guard; guaranteed local crafting material."
+  },
+  {
+    "id": "quartz_keener",
+    "name": "Quartz Keener",
+    "base": "WITHER_SKELETON",
+    "tier": 4,
+    "region": {
+      "dimension": "nether",
+      "biomes": [
+        "*"
+      ],
+      "min_y": 20,
+      "max_y": 120,
+      "structures": [
+        "soulglass_hospice"
+      ]
+    },
+    "replace_chance": 0,
+    "health": 64,
+    "damage": 8,
+    "speed": 0.25,
+    "scale": 1,
+    "armor": 5,
+    "equipment": {},
+    "abilities": [],
+    "drops": [
+      {
+        "item": "eventyr:mourning_quartz",
+        "chance": 1,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 25,
+    "description": "Quartz Keener guards the soulglass hospice. Structure-only guard; guaranteed local crafting material."
+  },
+  {
+    "id": "ember_moth",
+    "name": "Ember Moth",
+    "base": "BLAZE",
+    "tier": 4,
+    "region": {
+      "dimension": "nether",
+      "biomes": [
+        "*"
+      ],
+      "min_y": 20,
+      "max_y": 120,
+      "structures": [
+        "soulglass_hospice"
+      ]
+    },
+    "replace_chance": 0,
+    "health": 42,
+    "damage": 6,
+    "speed": 0.21,
+    "scale": 0.85,
+    "armor": 2,
+    "equipment": {},
+    "abilities": [],
+    "drops": [
+      {
+        "item": "eventyr:ashen_thread",
+        "chance": 1,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 25,
+    "description": "Ember Moth guards the soulglass hospice. Structure-only guard; guaranteed local crafting material."
+  },
+  {
+    "id": "basalt_weaver",
+    "name": "Basalt Weaver",
+    "base": "CAVE_SPIDER",
+    "tier": 5,
+    "region": {
+      "dimension": "nether",
+      "biomes": [
+        "*"
+      ],
+      "min_y": 20,
+      "max_y": 120,
+      "structures": [
+        "basalt_loom"
+      ]
+    },
+    "replace_chance": 0,
+    "health": 66,
+    "damage": 8,
+    "speed": 0.26,
+    "scale": 1,
+    "armor": 6,
+    "equipment": {},
+    "abilities": [],
+    "drops": [
+      {
+        "item": "eventyr:basalt_fiber",
+        "chance": 1,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 25,
+    "description": "Basalt Weaver guards the basalt loom. Structure-only guard; guaranteed local crafting material."
+  },
+  {
+    "id": "kiln_lancer",
+    "name": "Kiln Lancer",
+    "base": "WITHER_SKELETON",
+    "tier": 5,
+    "region": {
+      "dimension": "nether",
+      "biomes": [
+        "*"
+      ],
+      "min_y": 20,
+      "max_y": 120,
+      "structures": [
+        "basalt_loom",
+        "hall_of_the_last_horn"
+      ]
+    },
+    "replace_chance": 0,
+    "health": 85,
+    "damage": 10,
+    "speed": 0.25,
+    "scale": 1,
+    "armor": 8,
+    "equipment": {},
+    "abilities": [],
+    "drops": [
+      {
+        "item": "eventyr:kiln_salt",
+        "chance": 1,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 25,
+    "description": "Kiln Lancer guards the basalt loom. Structure-only guard; guaranteed local crafting material."
+  },
+  {
+    "id": "cinder_spooler",
+    "name": "Cinder Spooler",
+    "base": "SKELETON",
+    "tier": 5,
+    "region": {
+      "dimension": "nether",
+      "biomes": [
+        "*"
+      ],
+      "min_y": 20,
+      "max_y": 120,
+      "structures": [
+        "basalt_loom",
+        "hall_of_the_last_horn"
+      ]
+    },
+    "replace_chance": 0,
+    "health": 70,
+    "damage": 9,
+    "speed": 0.24,
+    "scale": 1,
+    "armor": 6,
+    "equipment": {
+      "mainhand": "eventyr:copper_longbow"
+    },
+    "abilities": [],
+    "drops": [
+      {
+        "item": "eventyr:tempered_scale",
+        "chance": 1,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 25,
+    "description": "Cinder Spooler guards the basalt loom. Structure-only guard; guaranteed local crafting material."
+  },
+  {
+    "id": "banked_sentinel",
+    "name": "Banked Sentinel",
+    "base": "PIGLIN_BRUTE",
+    "tier": 5,
+    "region": {
+      "dimension": "nether",
+      "biomes": [
+        "*"
+      ],
+      "min_y": 20,
+      "max_y": 120,
+      "structures": [
+        "court_of_banked_flame",
+        "hall_of_the_last_horn"
+      ]
+    },
+    "replace_chance": 0,
+    "health": 125,
+    "damage": 12,
+    "speed": 0.24,
+    "scale": 1.15,
+    "armor": 10,
+    "equipment": {},
+    "abilities": [
+      {
+        "id": "shield",
+        "cooldown": 300,
+        "chance": 1,
+        "range": 12,
+        "params": {
+          "absorption": 6,
+          "duration": 60
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:banked_ember",
+        "chance": 1,
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "xp": 45,
+    "description": "Banked Sentinel guards the court of banked flame. Elite: slow pursuit, visible shield, guaranteed local material.",
+    "glow_color": "#F7B46A"
+  },
+  {
+    "id": "ashveil_duelist",
+    "name": "Ashveil Duelist",
+    "base": "WITHER_SKELETON",
+    "tier": 6,
+    "region": {
+      "dimension": "nether",
+      "biomes": [
+        "*"
+      ],
+      "min_y": 20,
+      "max_y": 120,
+      "structures": [
+        "court_of_banked_flame"
+      ]
+    },
+    "replace_chance": 0,
+    "health": 140,
+    "damage": 12,
+    "speed": 0.28,
+    "scale": 1.15,
+    "armor": 10,
+    "equipment": {
+      "head": "eventyr:ashveil_helmet"
+    },
+    "abilities": [
+      {
+        "id": "shield",
+        "cooldown": 320,
+        "chance": 1,
+        "range": 8,
+        "params": {
+          "absorption": 6,
+          "duration": 60
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:tempered_scale",
+        "chance": 1,
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "xp": 45,
+    "description": "Ashveil Duelist guards the court of banked flame. Elite: slow pursuit, visible shield, guaranteed local material.",
+    "glow_color": "#8DE7EE"
+  },
+  {
+    "id": "reed_pikeman",
+    "name": "Reed Pikeman",
+    "base": "ZOMBIE",
+    "tier": 2,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:swamp"
+      ],
+      "min_y": 50,
+      "max_y": 100,
+      "structures": []
+    },
+    "replace_chance": 0.09,
+    "health": 38,
+    "damage": 6,
+    "speed": 0.25,
+    "scale": 1.0,
+    "armor": 4,
+    "crest": false,
+    "equipment": {
+      "head": "eventyr:ironclad_helmet",
+      "chest": "eventyr:ironclad_chestplate",
+      "legs": "eventyr:ironclad_leggings",
+      "feet": "eventyr:ironclad_boots",
+      "mainhand": "eventyr:iron_longsword"
+    },
+    "abilities": [
+      {
+        "id": "field_lance",
+        "cooldown": 160,
+        "chance": 1,
+        "range": 9,
+        "params": {
+          "damage": 5,
+          "range": 7,
+          "width": 0.7,
+          "warn": 18,
+          "color": 7584138
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:verdant_resin",
+        "chance": 0.65,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:reedwarden_helmet",
+        "chance": 0.025,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_durability_1",
+        "chance": 0.04,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 14,
+    "description": "An equipped regional hunter. A bright fixed lane warns its thrust; sidestep the rails. Specials lock at the start, hit once, and leave a recovery opening.",
+    "cosmetic_equipment": true
+  },
+  {
+    "id": "mangrove_mourner",
+    "name": "Mangrove Mourner",
+    "base": "SKELETON",
+    "tier": 2,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:mangrove_swamp"
+      ],
+      "min_y": 45,
+      "max_y": 100,
+      "structures": []
+    },
+    "replace_chance": 0.09,
+    "health": 34,
+    "damage": 5,
+    "speed": 0.25,
+    "scale": 1.0,
+    "armor": 4,
+    "crest": false,
+    "equipment": {
+      "head": "eventyr:reedwarden_helmet",
+      "chest": "eventyr:reedwarden_chestplate",
+      "legs": "eventyr:reedwarden_leggings",
+      "feet": "eventyr:reedwarden_boots",
+      "mainhand": "eventyr:copper_longbow"
+    },
+    "abilities": [
+      {
+        "id": "field_sweep",
+        "cooldown": 220,
+        "chance": 1,
+        "range": 4,
+        "params": {
+          "damage": 5,
+          "range": 3,
+          "width": 0.7,
+          "warn": 18,
+          "color": 14269554
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:verdant_resin",
+        "chance": 0.65,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:reedwarden_boots",
+        "chance": 0.025,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 14,
+    "description": "An equipped regional hunter. A ground seal warns its sweep; leave the circle. Specials lock at the start, hit once, and leave a recovery opening.",
+    "cosmetic_equipment": true
+  },
+  {
+    "id": "ochre_outlaw",
+    "name": "Ochre Outlaw",
+    "base": "ZOMBIE",
+    "tier": 2,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:savanna",
+        "minecraft:windswept_savanna",
+        "minecraft:badlands"
+      ],
+      "min_y": 50,
+      "max_y": 180,
+      "structures": []
+    },
+    "replace_chance": 0.09,
+    "health": 40,
+    "damage": 6,
+    "speed": 0.25,
+    "scale": 1.0,
+    "armor": 4,
+    "crest": false,
+    "equipment": {
+      "head": "eventyr:copperweave_helmet",
+      "chest": "eventyr:copperweave_chestplate",
+      "legs": "eventyr:copperweave_leggings",
+      "feet": "eventyr:copperweave_boots",
+      "mainhand": "eventyr:iron_longsword"
+    },
+    "abilities": [
+      {
+        "id": "field_lance",
+        "cooldown": 160,
+        "chance": 1,
+        "range": 9,
+        "params": {
+          "damage": 5,
+          "range": 7,
+          "width": 0.7,
+          "warn": 18,
+          "color": 14193749
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:scarab_carapace",
+        "chance": 0.65,
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "xp": 14,
+    "description": "An equipped regional hunter. A bright fixed lane warns its thrust; sidestep the rails. Specials lock at the start, hit once, and leave a recovery opening.",
+    "cosmetic_equipment": true
+  },
+  {
+    "id": "chalk_lancer",
+    "name": "Chalk Lancer",
+    "base": "SKELETON",
+    "tier": 3,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:desert",
+        "minecraft:eroded_badlands"
+      ],
+      "min_y": 50,
+      "max_y": 180,
+      "structures": []
+    },
+    "replace_chance": 0.09,
+    "health": 50,
+    "damage": 7,
+    "speed": 0.25,
+    "scale": 1.0,
+    "armor": 5,
+    "crest": false,
+    "equipment": {
+      "head": "eventyr:prismguard_helmet",
+      "chest": "eventyr:prismguard_chestplate",
+      "legs": "eventyr:prismguard_leggings",
+      "feet": "eventyr:prismguard_boots",
+      "mainhand": "eventyr:iron_longsword"
+    },
+    "abilities": [
+      {
+        "id": "field_sweep",
+        "cooldown": 220,
+        "chance": 1,
+        "range": 4,
+        "params": {
+          "damage": 6,
+          "range": 3,
+          "width": 0.7,
+          "warn": 18,
+          "color": 15655365
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:scarab_carapace",
+        "chance": 0.65,
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "xp": 17,
+    "description": "An equipped regional hunter. A ground seal warns its sweep; leave the circle. Specials lock at the start, hit once, and leave a recovery opening.",
+    "cosmetic_equipment": true
+  },
+  {
+    "id": "snowveil_watcher",
+    "name": "Snowveil Watcher",
+    "base": "STRAY",
+    "tier": 3,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:snowy_taiga",
+        "minecraft:snowy_plains",
+        "minecraft:grove"
+      ],
+      "min_y": 50,
+      "max_y": 280,
+      "structures": []
+    },
+    "replace_chance": 0.09,
+    "health": 48,
+    "damage": 7,
+    "speed": 0.25,
+    "scale": 1.0,
+    "armor": 5,
+    "crest": false,
+    "equipment": {
+      "head": "eventyr:prismguard_helmet",
+      "chest": "eventyr:prismguard_chestplate",
+      "legs": "eventyr:prismguard_leggings",
+      "feet": "eventyr:prismguard_boots",
+      "mainhand": "eventyr:copper_longbow"
+    },
+    "abilities": [
+      {
+        "id": "field_lance",
+        "cooldown": 160,
+        "chance": 1,
+        "range": 9,
+        "params": {
+          "damage": 6,
+          "range": 7,
+          "width": 0.7,
+          "warn": 18,
+          "color": 11855871
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:frostbitten_pelt",
+        "chance": 0.65,
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "xp": 17,
+    "description": "An equipped regional hunter. A bright fixed lane warns its thrust; sidestep the rails. Specials lock at the start, hit once, and leave a recovery opening.",
+    "cosmetic_equipment": true
+  },
+  {
+    "id": "pale_writhe",
+    "name": "Pale Writhe",
+    "base": "ZOMBIE",
+    "tier": 3,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:pale_garden",
+        "minecraft:dark_forest"
+      ],
+      "min_y": 50,
+      "max_y": 180,
+      "structures": []
+    },
+    "replace_chance": 0.09,
+    "health": 52,
+    "damage": 7,
+    "speed": 0.25,
+    "scale": 1.0,
+    "armor": 5,
+    "crest": false,
+    "equipment": {
+      "head": "eventyr:wildstalker_helmet",
+      "chest": "eventyr:wildstalker_chestplate",
+      "legs": "eventyr:wildstalker_leggings",
+      "feet": "eventyr:wildstalker_boots",
+      "mainhand": "eventyr:iron_longsword"
+    },
+    "abilities": [
+      {
+        "id": "field_sweep",
+        "cooldown": 220,
+        "chance": 1,
+        "range": 4,
+        "params": {
+          "damage": 6,
+          "range": 3,
+          "width": 0.7,
+          "warn": 18,
+          "color": 14341609
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:lush_bloom",
+        "chance": 0.65,
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "xp": 17,
+    "description": "An equipped regional hunter. A ground seal warns its sweep; leave the circle. Specials lock at the start, hit once, and leave a recovery opening.",
+    "cosmetic_equipment": true
+  },
+  {
+    "id": "dripstone_stalwart",
+    "name": "Dripstone Stalwart",
+    "base": "ZOMBIE",
+    "tier": 3,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:dripstone_caves"
+      ],
+      "min_y": -40,
+      "max_y": 48,
+      "structures": []
+    },
+    "replace_chance": 0.09,
+    "health": 60,
+    "damage": 8,
+    "speed": 0.25,
+    "scale": 1.0,
+    "armor": 5,
+    "crest": false,
+    "equipment": {
+      "head": "eventyr:ironclad_helmet",
+      "chest": "eventyr:ironclad_chestplate",
+      "legs": "eventyr:ironclad_leggings",
+      "feet": "eventyr:ironclad_boots",
+      "mainhand": "eventyr:iron_longsword"
+    },
+    "abilities": [
+      {
+        "id": "field_lance",
+        "cooldown": 160,
+        "chance": 1,
+        "range": 9,
+        "params": {
+          "damage": 6,
+          "range": 7,
+          "width": 0.7,
+          "warn": 18,
+          "color": 12753784
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:raw_magnetite",
+        "chance": 0.65,
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "xp": 17,
+    "description": "An equipped regional hunter. A bright fixed lane warns its thrust; sidestep the rails. Specials lock at the start, hit once, and leave a recovery opening.",
+    "cosmetic_equipment": true
+  },
+  {
+    "id": "sporebound_keeper",
+    "name": "Sporebound Keeper",
+    "base": "ZOMBIE",
+    "tier": 3,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:lush_caves"
+      ],
+      "min_y": -32,
+      "max_y": 48,
+      "structures": []
+    },
+    "replace_chance": 0.09,
+    "health": 54,
+    "damage": 7,
+    "speed": 0.25,
+    "scale": 1.0,
+    "armor": 5,
+    "crest": false,
+    "equipment": {
+      "head": "eventyr:wildstalker_helmet",
+      "chest": "eventyr:wildstalker_chestplate",
+      "legs": "eventyr:wildstalker_leggings",
+      "feet": "eventyr:wildstalker_boots",
+      "mainhand": "eventyr:iron_longsword"
+    },
+    "abilities": [
+      {
+        "id": "field_sweep",
+        "cooldown": 220,
+        "chance": 1,
+        "range": 4,
+        "params": {
+          "damage": 6,
+          "range": 3,
+          "width": 0.7,
+          "warn": 18,
+          "color": 8970146
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:lush_bloom",
+        "chance": 0.65,
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "xp": 17,
+    "description": "An equipped regional hunter. A ground seal warns its sweep; leave the circle. Specials lock at the start, hit once, and leave a recovery opening.",
+    "cosmetic_equipment": true
+  },
+  {
+    "id": "geode_echo",
+    "name": "Geode Echo",
+    "base": "SKELETON",
+    "tier": 4,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "*"
+      ],
+      "min_y": -64,
+      "max_y": 0,
+      "structures": []
+    },
+    "replace_chance": 0.09,
+    "health": 62,
+    "damage": 9,
+    "speed": 0.25,
+    "scale": 1.0,
+    "armor": 6,
+    "crest": false,
+    "equipment": {
+      "head": "eventyr:geodebound_helmet",
+      "chest": "eventyr:geodebound_chestplate",
+      "legs": "eventyr:geodebound_leggings",
+      "feet": "eventyr:geodebound_boots",
+      "mainhand": "eventyr:copper_longbow"
+    },
+    "abilities": [
+      {
+        "id": "field_lance",
+        "cooldown": 160,
+        "chance": 1,
+        "range": 9,
+        "params": {
+          "damage": 7,
+          "range": 7,
+          "width": 0.7,
+          "warn": 18,
+          "color": 12296688
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:geode_core",
+        "chance": 0.65,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:geodebound_helmet",
+        "chance": 0.02,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:geodebound_boots",
+        "chance": 0.02,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_efficiency_2",
+        "chance": 0.02,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 20,
+    "description": "An equipped regional hunter. A bright fixed lane warns its thrust; sidestep the rails. Specials lock at the start, hit once, and leave a recovery opening.",
+    "cosmetic_equipment": true
+  },
+  {
+    "id": "deep_silt_guard",
+    "name": "Deep Silt Guard",
+    "base": "ZOMBIE",
+    "tier": 4,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:deep_dark"
+      ],
+      "min_y": -64,
+      "max_y": 0,
+      "structures": []
+    },
+    "replace_chance": 0.09,
+    "health": 86,
+    "damage": 10,
+    "speed": 0.25,
+    "scale": 1.0,
+    "armor": 6,
+    "crest": false,
+    "equipment": {
+      "head": "eventyr:hushsteel_helmet",
+      "chest": "eventyr:hushsteel_chestplate",
+      "legs": "eventyr:hushsteel_leggings",
+      "feet": "eventyr:hushsteel_boots",
+      "mainhand": "eventyr:iron_longsword"
+    },
+    "abilities": [
+      {
+        "id": "field_sweep",
+        "cooldown": 220,
+        "chance": 1,
+        "range": 4,
+        "params": {
+          "damage": 7,
+          "range": 3,
+          "width": 0.7,
+          "warn": 18,
+          "color": 6141883
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:sculk_sinew",
+        "chance": 0.65,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:geodebound_leggings",
+        "chance": 0.02,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 20,
+    "description": "An equipped regional hunter. A ground seal warns its sweep; leave the circle. Specials lock at the start, hit once, and leave a recovery opening.",
+    "cosmetic_equipment": true
+  },
+  {
+    "id": "endglass_exile",
+    "name": "Endglass Exile",
+    "base": "ENDERMAN",
+    "tier": 7,
+    "region": {
+      "dimension": "end",
+      "biomes": [
+        "minecraft:end_highlands",
+        "minecraft:end_midlands",
+        "minecraft:end_barrens"
+      ],
+      "min_y": 0,
+      "max_y": 180,
+      "structures": []
+    },
+    "replace_chance": 0.16,
+    "health": 100,
+    "damage": 13,
+    "speed": 0.25,
+    "scale": 1.0,
+    "armor": 9,
+    "crest": false,
+    "equipment": {
+      "head": "eventyr:duskweave_helmet",
+      "chest": "eventyr:duskweave_chestplate",
+      "legs": "eventyr:duskweave_leggings",
+      "feet": "eventyr:duskweave_boots",
+      "mainhand": "eventyr:voidsteel_blade"
+    },
+    "abilities": [
+      {
+        "id": "field_lance",
+        "cooldown": 160,
+        "chance": 1,
+        "range": 9,
+        "params": {
+          "damage": 10,
+          "range": 7,
+          "width": 0.7,
+          "warn": 18,
+          "color": 12294371
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:void_essence",
+        "chance": 0.65,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:duskweave_helmet",
+        "chance": 0.02,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:tool_vein_3",
+        "chance": 0.01,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 29,
+    "description": "An equipped regional hunter. A bright fixed lane warns its thrust; sidestep the rails. Specials lock at the start, hit once, and leave a recovery opening.",
+    "cosmetic_equipment": true
+  },
+  {
+    "id": "chorus_mourner",
+    "name": "Chorus Mourner",
+    "base": "ENDERMAN",
+    "tier": 7,
+    "region": {
+      "dimension": "end",
+      "biomes": [
+        "minecraft:end_highlands",
+        "minecraft:end_midlands",
+        "minecraft:end_barrens"
+      ],
+      "min_y": 0,
+      "max_y": 180,
+      "structures": []
+    },
+    "replace_chance": 0.16,
+    "health": 94,
+    "damage": 12,
+    "speed": 0.25,
+    "scale": 1.0,
+    "armor": 9,
+    "crest": false,
+    "equipment": {
+      "head": "eventyr:duskweave_helmet",
+      "chest": "eventyr:duskweave_chestplate",
+      "legs": "eventyr:duskweave_leggings",
+      "feet": "eventyr:duskweave_boots",
+      "mainhand": "eventyr:voidsteel_blade"
+    },
+    "abilities": [
+      {
+        "id": "field_sweep",
+        "cooldown": 220,
+        "chance": 1,
+        "range": 4,
+        "params": {
+          "damage": 10,
+          "range": 3,
+          "width": 0.7,
+          "warn": 18,
+          "color": 14669732
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:ender_alloy",
+        "chance": 0.65,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:duskweave_boots",
+        "chance": 0.02,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 29,
+    "description": "An equipped regional hunter. A ground seal warns its sweep; leave the circle. Specials lock at the start, hit once, and leave a recovery opening.",
+    "cosmetic_equipment": true
+  },
+  {
+    "id": "reed_crowned_marshal",
+    "name": "Reed-Crowned Marshal",
+    "base": "ZOMBIE",
+    "tier": 3,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp"
+      ],
+      "min_y": 50,
+      "max_y": 100,
+      "structures": []
+    },
+    "replace_chance": 0.018,
+    "health": 105,
+    "damage": 9,
+    "speed": 0.24,
+    "scale": 1.12,
+    "armor": 5,
+    "glow_color": "#D9BC72",
+    "crest": true,
+    "equipment": {
+      "head": "eventyr:reedwarden_helmet",
+      "chest": "eventyr:reedwarden_chestplate",
+      "legs": "eventyr:reedwarden_leggings",
+      "feet": "eventyr:reedwarden_boots",
+      "mainhand": "eventyr:iron_longsword"
+    },
+    "abilities": [
+      {
+        "id": "field_lance",
+        "cooldown": 160,
+        "chance": 1,
+        "range": 9,
+        "params": {
+          "damage": 6,
+          "range": 7,
+          "width": 0.7,
+          "warn": 24,
+          "color": 14269554
+        }
+      },
+      {
+        "id": "field_sweep",
+        "cooldown": 220,
+        "chance": 1,
+        "range": 4,
+        "params": {
+          "damage": 6,
+          "range": 3,
+          "width": 0.7,
+          "warn": 24,
+          "color": 14269554
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:verdant_resin",
+        "chance": 0.65,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:reedwarden_chestplate",
+        "chance": 0.06,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:reedwarden_leggings",
+        "chance": 0.06,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:chipped_aquamarine",
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 29,
+    "description": "A scarce champion with two floating heraldic plates. A bright fixed lane warns its thrust; sidestep the rails. It can answer with the other pattern. Specials lock at the start, hit once, and leave a recovery opening.",
+    "cosmetic_equipment": true
+  },
+  {
+    "id": "chalk_banneret",
+    "name": "Chalk Banneret",
+    "base": "HUSK",
+    "tier": 4,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:desert",
+        "minecraft:eroded_badlands"
+      ],
+      "min_y": 50,
+      "max_y": 180,
+      "structures": []
+    },
+    "replace_chance": 0.018,
+    "health": 125,
+    "damage": 10,
+    "speed": 0.24,
+    "scale": 1.12,
+    "armor": 6,
+    "glow_color": "#EEE1C5",
+    "crest": true,
+    "equipment": {
+      "head": "eventyr:geodebound_helmet",
+      "chest": "eventyr:geodebound_chestplate",
+      "legs": "eventyr:geodebound_leggings",
+      "feet": "eventyr:geodebound_boots",
+      "mainhand": "eventyr:iron_longsword"
+    },
+    "abilities": [
+      {
+        "id": "field_sweep",
+        "cooldown": 220,
+        "chance": 1,
+        "range": 4,
+        "params": {
+          "damage": 7,
+          "range": 3,
+          "width": 0.7,
+          "warn": 24,
+          "color": 15655365
+        }
+      },
+      {
+        "id": "field_lance",
+        "cooldown": 160,
+        "chance": 1,
+        "range": 9,
+        "params": {
+          "damage": 7,
+          "range": 7,
+          "width": 0.7,
+          "warn": 24,
+          "color": 15655365
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:scarab_carapace",
+        "chance": 0.65,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:clear_zircon",
+        "chance": 0.08,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 32,
+    "description": "A scarce champion with two floating heraldic plates. A ground seal warns its sweep; leave the circle. It can answer with the other pattern. Specials lock at the start, hit once, and leave a recovery opening.",
+    "cosmetic_equipment": true
+  },
+  {
+    "id": "geode_preceptor",
+    "name": "Geode Preceptor",
+    "base": "SKELETON",
+    "tier": 4,
+    "region": {
+      "dimension": "overworld",
+      "biomes": [
+        "minecraft:dripstone_caves",
+        "minecraft:lush_caves"
+      ],
+      "min_y": -40,
+      "max_y": 20,
+      "structures": []
+    },
+    "replace_chance": 0.018,
+    "health": 138,
+    "damage": 10,
+    "speed": 0.24,
+    "scale": 1.12,
+    "armor": 6,
+    "glow_color": "#BBA1F0",
+    "crest": true,
+    "equipment": {
+      "head": "eventyr:geodebound_helmet",
+      "chest": "eventyr:geodebound_chestplate",
+      "legs": "eventyr:geodebound_leggings",
+      "feet": "eventyr:geodebound_boots",
+      "mainhand": "eventyr:copper_longbow"
+    },
+    "abilities": [
+      {
+        "id": "field_lance",
+        "cooldown": 160,
+        "chance": 1,
+        "range": 9,
+        "params": {
+          "damage": 7,
+          "range": 7,
+          "width": 0.7,
+          "warn": 24,
+          "color": 12296688
+        }
+      },
+      {
+        "id": "field_sweep",
+        "cooldown": 220,
+        "chance": 1,
+        "range": 4,
+        "params": {
+          "damage": 7,
+          "range": 3,
+          "width": 0.7,
+          "warn": 24,
+          "color": 12296688
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:geode_core",
+        "chance": 0.65,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:geodebound_chestplate",
+        "chance": 0.06,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:clear_aquamarine",
+        "chance": 0.08,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 32,
+    "description": "A scarce champion with two floating heraldic plates. A bright fixed lane warns its thrust; sidestep the rails. It can answer with the other pattern. Specials lock at the start, hit once, and leave a recovery opening.",
+    "cosmetic_equipment": true
+  },
+  {
+    "id": "horizon_marshal",
+    "name": "Horizon Marshal",
+    "base": "ENDERMAN",
+    "tier": 8,
+    "region": {
+      "dimension": "end",
+      "biomes": [
+        "minecraft:end_highlands",
+        "minecraft:end_midlands",
+        "minecraft:end_barrens"
+      ],
+      "min_y": 0,
+      "max_y": 180,
+      "structures": []
+    },
+    "replace_chance": 0.045,
+    "health": 210,
+    "damage": 17,
+    "speed": 0.24,
+    "scale": 1.12,
+    "armor": 10,
+    "glow_color": "#E8C7FF",
+    "crest": true,
+    "equipment": {
+      "head": "eventyr:duskweave_helmet",
+      "chest": "eventyr:duskweave_chestplate",
+      "legs": "eventyr:duskweave_leggings",
+      "feet": "eventyr:duskweave_boots",
+      "mainhand": "eventyr:voidsteel_blade"
+    },
+    "abilities": [
+      {
+        "id": "field_sweep",
+        "cooldown": 220,
+        "chance": 1,
+        "range": 4,
+        "params": {
+          "damage": 11,
+          "range": 3,
+          "width": 0.7,
+          "warn": 24,
+          "color": 15255551
+        }
+      },
+      {
+        "id": "field_lance",
+        "cooldown": 160,
+        "chance": 1,
+        "range": 9,
+        "params": {
+          "damage": 11,
+          "range": 7,
+          "width": 0.7,
+          "warn": 24,
+          "color": 15255551
+        }
+      }
+    ],
+    "drops": [
+      {
+        "item": "eventyr:astral_dust",
+        "chance": 0.65,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "eventyr:duskweave_chestplate",
+        "chance": 0.06,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:duskweave_leggings",
+        "chance": 0.06,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:flawless_zircon",
+        "chance": 0.025,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item": "eventyr:flawless_aquamarine",
+        "chance": 0.025,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "xp": 44,
+    "description": "A scarce champion with two floating heraldic plates. A ground seal warns its sweep; leave the circle. It can answer with the other pattern. Specials lock at the start, hit once, and leave a recovery opening.",
+    "cosmetic_equipment": true
+  }
+]

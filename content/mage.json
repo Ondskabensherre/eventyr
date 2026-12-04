@@ -1,0 +1,110 @@
+{
+  "_note": "The Wandering Mage (dk.gabby.eventyr.mage). Hot-reloadable with /eventyr reload content. Prices are in emeralds; 1 emerald block = 9 emeralds, the shop takes both and gives change. Never list mythics here.",
+  "settings": {
+    "check_seconds": 60,
+    "chance_per_check": 0.035,
+    "first_check_delay_seconds": 300,
+    "cooldown_minutes": 90,
+    "player_cooldown_minutes": 120,
+    "stay_seconds": 600,
+    "warn_seconds": 60,
+    "min_distance": 14,
+    "max_distance": 22,
+    "spawn_radius": 300,
+    "border_margin": 64,
+    "colosseum_margin": 24,
+    "announce_radius": 96,
+    "roam_radius": 8,
+    "health": 160,
+    "speed": 0.17,
+    "angry_seconds": 10,
+    "spell_interval_ticks": [28, 44],
+    "max_viewers_distance": 8
+  },
+  "spells": {
+    "bolt": { "weight": 5, "telegraph_ticks": 13, "damage": 6.0, "speed": 0.9, "range": 24, "radius": 1.1 },
+    "rune": { "weight": 3, "telegraph_ticks": 24, "damage": 9.0, "radius": 3.0, "knock_up": 0.75 },
+    "repulse": { "weight": 3, "telegraph_ticks": 19, "damage": 5.0, "radius": 4.5, "knock": 1.3 }
+  },
+  "on_kill": {
+    "_note": "Owner decision: killing him gives NOTHING. Keep these at zero/empty unless the owner changes his mind.",
+    "emeralds_min": 0,
+    "emeralds_max": 0,
+    "stock_item_chance": 0.0,
+    "trophies": [],
+    "xp": 0,
+    "message": "The Wandering Mage crumbles into violet dust. His wares crumble with him. You got nothing."
+  },
+  "stock": {
+    "common_rolls": [5, 7],
+    "epic_chance": 0.22,
+    "legendary_chance": 0.125,
+    "common": [
+      { "item": "eventyr:linen_bandage", "weight": 6, "qty": [4, 8], "price": 2 },
+      { "item": "eventyr:swiftroot_tonic", "weight": 6, "qty": [2, 4], "price": 4 },
+      { "item": "eventyr:smoke_pouch", "weight": 5, "qty": [2, 3], "price": 6 },
+      { "item": "eventyr:glowcap_draught", "weight": 5, "qty": [2, 3], "price": 7 },
+      { "item": "eventyr:ironskin_salve", "weight": 5, "qty": [2, 3], "price": 8 },
+      { "item": "eventyr:frostbomb", "weight": 4, "qty": [2, 3], "price": 12 },
+      { "item": "eventyr:mending_incense", "weight": 4, "qty": [1, 2], "price": 14 },
+      { "item": "eventyr:berserkers_brew", "weight": 3, "qty": [1, 2], "price": 20 },
+      { "item": "eventyr:warpspore_phial", "weight": 3, "qty": [1, 2], "price": 22 },
+      { "item": "eventyr:rift_pearl", "weight": 2, "qty": [1, 2], "price": 36 },
+
+      { "enchant": "eventyr:lifebloom", "level": 2, "weight": 3, "qty": [1, 1], "price": 24 },
+      { "enchant": "eventyr:echo", "level": 2, "weight": 3, "qty": [1, 1], "price": 30 },
+      { "enchant": "eventyr:swiftcast", "level": 2, "weight": 3, "qty": [1, 1], "price": 30 },
+      { "enchant": "eventyr:springheel", "level": 3, "weight": 3, "qty": [1, 1], "price": 22 },
+      { "enchant": "eventyr:magnetism", "level": 1, "weight": 3, "qty": [1, 1], "price": 18 },
+      { "enchant": "eventyr:prospector", "level": 3, "weight": 2, "qty": [1, 1], "price": 40 },
+      { "enchant": "eventyr:second_wind", "level": 1, "weight": 2, "qty": [1, 1], "price": 54 },
+      { "enchant": "eventyr:anglers_fortune", "level": 3, "weight": 2, "qty": [1, 1], "price": 36 },
+      { "enchant": "minecraft:mending", "level": 1, "weight": 2, "qty": [1, 1], "price": 45 },
+      { "enchant": "minecraft:unbreaking", "level": 3, "weight": 3, "qty": [1, 1], "price": 20 },
+
+      { "map": "arcanist_tower", "weight": 3, "qty": [1, 1], "price": 12 },
+      { "map": "barrow_crypt", "weight": 2, "qty": [1, 1], "price": 14 },
+      { "map": "sealed_deepvault", "weight": 2, "qty": [1, 1], "price": 18 },
+      { "map": "sunken_reliquary", "weight": 2, "qty": [1, 1], "price": 18 },
+      { "map": "voidspire", "weight": 1, "qty": [1, 1], "price": 27 },
+      { "map": "starfall_sanctum", "weight": 1, "qty": [1, 1], "price": 36 },
+
+      { "item": "eventyr:arcane_dust", "weight": 5, "qty": [3, 6], "price": 5 },
+      { "item": "eventyr:storm_glass", "weight": 4, "qty": [2, 4], "price": 6 },
+      { "item": "eventyr:soul_ember", "weight": 4, "qty": [2, 4], "price": 6 },
+      { "item": "eventyr:abyssal_pearl", "weight": 4, "qty": [2, 4], "price": 7 },
+      { "item": "eventyr:void_essence", "weight": 3, "qty": [2, 4], "price": 8 },
+      { "item": "eventyr:geode_core", "weight": 3, "qty": [2, 3], "price": 8 },
+      { "item": "eventyr:deepsteel_ingot", "weight": 3, "qty": [1, 3], "price": 14 },
+      { "item": "eventyr:blood_ruby", "weight": 3, "qty": [1, 3], "price": 14 },
+      { "item": "eventyr:hellforged_ingot", "weight": 2, "qty": [1, 2], "price": 18 },
+      { "item": "eventyr:charged_lodestone", "weight": 2, "qty": [1, 2], "price": 22 },
+      { "item": "eventyr:ender_alloy", "weight": 2, "qty": [1, 2], "price": 27 },
+      { "item": "eventyr:astral_dust", "weight": 1, "qty": [1, 2], "price": 32 }
+    ],
+    "epic": [
+      { "item": "eventyr:skarnveil_fang", "weight": 4, "qty": [1, 1], "price": 36 },
+      { "item": "eventyr:everfrost_core", "weight": 4, "qty": [1, 1], "price": 45 },
+      { "item": "eventyr:resonant_heart", "weight": 4, "qty": [1, 1], "price": 45 },
+      { "item": "eventyr:echoing_heart", "weight": 3, "qty": [1, 1], "price": 54 },
+      { "item": "eventyr:forge_heart", "weight": 3, "qty": [1, 1], "price": 63 },
+      { "item": "eventyr:tidal_heart", "weight": 2, "qty": [1, 1], "price": 72 },
+      { "item": "eventyr:tempest_core", "weight": 2, "qty": [1, 1], "price": 72 },
+      { "item": "eventyr:void_heart", "weight": 1, "qty": [1, 1], "price": 90 }
+    ],
+    "legendary": [
+      { "item": "eventyr:star_fragment", "weight": 1, "qty": [1, 1], "price": 162 },
+      { "item": "eventyr:celestial_ingot", "weight": 1, "qty": [1, 1], "price": 189 }
+    ]
+  },
+  "lines": {
+    "arrive": ["Ah, travellers! The road was kind to bring me here.", "Emeralds, friends. Only emeralds. The stars take nothing else.", "Look, but do not poke the satchel. It bites."],
+    "leave_warn": "The Wandering Mage starts packing his satchel. One minute left!",
+    "leave": "The Wandering Mage tips his hat and vanishes in a puff of violet smoke.",
+    "angry": "HOW DARE YOU. No wares for anyone!",
+    "angry_leave": "The Wandering Mage storms off in a furious flash. The shop is gone.",
+    "sold_out": "Sold out, I'm afraid.",
+    "poor": "Not enough emeralds, friend. Blocks count too.",
+    "legendary": "Ohh, you have a keen eye. That one fell from the very stars."
+  }
+}

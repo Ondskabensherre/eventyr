@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "eventyr:duskweave"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "eventyr:duskweave"
+   }
+  ]
+ }
+}

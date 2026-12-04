@@ -1,0 +1,23 @@
+{
+  "description": {
+    "text": "Lifebloom",
+    "color": "#B9A7FF"
+  },
+  "supported_items": "#eventyr:enchantable/martial",
+  "weight": 5,
+  "max_level": 3,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 50,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "mainhand"
+  ],
+  "primary_items": "#eventyr:enchantable/martial",
+  "exclusive_set": "#eventyr:exclusive_set/sustain"
+}

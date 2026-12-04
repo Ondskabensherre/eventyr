@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "eventyr:geodebound"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "eventyr:geodebound"
+   }
+  ]
+ }
+}

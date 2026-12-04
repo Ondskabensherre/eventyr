@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "eventyr:echo",
+    "eventyr:frostbite",
+    "eventyr:lifebloom",
+    "eventyr:ricochet",
+    "eventyr:springheel",
+    "eventyr:magnetism",
+    "eventyr:prospector",
+    "eventyr:vein_seeker",
+    "eventyr:swiftcast",
+    "eventyr:soul_siphon",
+    "eventyr:overcharge",
+    "eventyr:anglers_fortune"
+  ]
+}

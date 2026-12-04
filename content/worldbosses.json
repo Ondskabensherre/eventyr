@@ -1,0 +1,3878 @@
+{
+  "schedule": {
+    "min_hours": 1.5,
+    "max_hours": 1.5,
+    "warning_minutes": 10,
+    "fight_minutes": 30,
+    "victory_grace_seconds": 50,
+    "min_players": 1,
+    "min_distance": 60,
+    "max_distance": 200,
+    "empowered_chance": 0.1,
+    "interval_minutes": 90,
+    "rotation": [
+      "ostravar",
+      "kaelthyr",
+      "gorrmoth",
+      "nocthera",
+      "twin_wardens",
+      "aurelion",
+      "kragh",
+      "vespera",
+      "malakar",
+      "shrike_galewing",
+      "tidewrought_leviathan",
+      "ashen_colossus"
+    ]
+  },
+  "scaling": {
+    "max_players": 6,
+    "health_per_player": 0.45,
+    "damage_per_player": 0.05,
+    "minions_per_player": 0.5,
+    "reward_share": 0.03,
+    "range": 72
+  },
+  "rewards_table": "worldboss_rewards",
+  "bosses": [
+    {
+      "id": "ostravar",
+      "name": "Skybreaker",
+      "title": "the Skyborne Colossus",
+      "arena_name": "The Shattered Skyhold",
+      "style": "sky_island",
+      "placement": "near_spawn",
+      "base": "IRON_GOLEM",
+      "flying": false,
+      "tier": 7,
+      "health": 11414,
+      "damage": 18.23,
+      "armor": 0.15,
+      "scale": 2.0,
+      "speed": 0.24,
+      "boss_bar_color": "GREEN",
+      "color": "#8FD16A",
+      "music": "worldboss_ostravar",
+      "max_minions": 5,
+      "minions": [
+        "galebound_harrier",
+        "duskwing"
+      ],
+      "description": "A colossus of earth and root that tore itself and its island out of the ground ages ago and has drifted through the clouds ever since. It hurls pieces of its own island, stamps out shockwaves you must jump, and in its fury calls the gale to throw climbers off the edge.",
+      "phases": [
+        {
+          "hp_below": 1.0,
+          "name": "The Island Stirs",
+          "speed_mult": 1.0,
+          "attacks": [
+            {
+              "id": "slam",
+              "cooldown": 180,
+              "telegraph": 28,
+              "params": {
+                "radius": 6,
+                "damage": 28.71,
+                "knockup": 0.6
+              },
+              "original_telegraph": 30
+            },
+            {
+              "id": "boulders",
+              "cooldown": 220,
+              "telegraph": 34,
+              "params": {
+                "per_target": 1,
+                "random": 1,
+                "radius": 3.5,
+                "damage": 31.9,
+                "block": "minecraft:mossy_cobblestone"
+              },
+              "original_telegraph": 34
+            },
+            {
+              "id": "shockwave",
+              "cooldown": 260,
+              "telegraph": 28,
+              "params": {
+                "rings": 1,
+                "radius": 20,
+                "damage": 22.33,
+                "speed": 0.7
+              },
+              "original_telegraph": 26
+            }
+          ]
+        },
+        {
+          "hp_below": 0.66,
+          "name": "Roots of the Sky",
+          "speed_mult": 1.1,
+          "attacks": [
+            {
+              "id": "shockwave",
+              "cooldown": 220,
+              "telegraph": 28,
+              "params": {
+                "rings": 2,
+                "radius": 20,
+                "damage": 23.93,
+                "speed": 0.75
+              },
+              "original_telegraph": 24
+            },
+            {
+              "id": "boulders",
+              "cooldown": 200,
+              "telegraph": 34,
+              "params": {
+                "per_target": 1,
+                "random": 3,
+                "radius": 3.5,
+                "damage": 35.09,
+                "block": "minecraft:mossy_cobblestone"
+              },
+              "original_telegraph": 30
+            },
+            {
+              "id": "minions",
+              "cooldown": 600,
+              "telegraph": 36,
+              "params": {
+                "count": 2,
+                "per_player": 0.5
+              },
+              "original_telegraph": 40
+            },
+            {
+              "id": "slam",
+              "cooldown": 160,
+              "telegraph": 34,
+              "params": {
+                "radius": 7,
+                "damage": 31.9,
+                "knockup": 0.7
+              },
+              "original_telegraph": 26
+            },
+            {
+              "id": "sky_rend",
+              "cooldown": 300,
+              "telegraph": 34,
+              "params": {
+                "damage": 35.09,
+                "duration": 72,
+                "range": 28
+              }
+            }
+          ]
+        },
+        {
+          "hp_below": 0.33,
+          "name": "Gale of the Fallen Isle",
+          "speed_mult": 1.25,
+          "attacks": [
+            {
+              "id": "gust",
+              "cooldown": 300,
+              "telegraph": 36,
+              "params": {
+                "strength": 2.2,
+                "damage": 9.57
+              },
+              "original_telegraph": 40
+            },
+            {
+              "id": "shockwave",
+              "cooldown": 200,
+              "telegraph": 28,
+              "params": {
+                "rings": 3,
+                "radius": 22,
+                "damage": 25.52,
+                "speed": 0.8
+              },
+              "original_telegraph": 22
+            },
+            {
+              "id": "boulders",
+              "cooldown": 170,
+              "telegraph": 34,
+              "params": {
+                "per_target": 2,
+                "random": 3,
+                "radius": 3.5,
+                "damage": 38.28,
+                "block": "minecraft:mossy_cobblestone"
+              },
+              "original_telegraph": 28
+            },
+            {
+              "id": "minions",
+              "cooldown": 560,
+              "telegraph": 32,
+              "params": {
+                "count": 2,
+                "per_player": 0.5
+              },
+              "original_telegraph": 36
+            },
+            {
+              "id": "sky_rend",
+              "cooldown": 300,
+              "telegraph": 34,
+              "params": {
+                "damage": 36.69,
+                "duration": 72,
+                "range": 28
+              }
+            }
+          ]
+        }
+      ],
+      "rewards": {
+        "xp": 450,
+        "materials": [
+          {
+            "item": "eventyr:gale_feather",
+            "min": 6,
+            "max": 10
+          },
+          {
+            "item": "eventyr:geode_core",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:celestial_ingot",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:astral_dust",
+            "min": 6,
+            "max": 10
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:ostravar_display_trophy",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "bonus": [
+          {
+            "item": "eventyr:tempest_core",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:charged_lodestone",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "item": "eventyr:resonant_heart",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "exclusives": [
+          "eventyr:cloudbreaker_halberd",
+          "eventyr:windborne_keystone",
+          "eventyr:wildmaw_scythe"
+        ],
+        "exclusive_chance": 0.28,
+        "legendary_chance": 0.04,
+        "signature": "eventyr:skybreakers_oath",
+        "armor": [
+          "eventyr:stormcaller_helmet",
+          "eventyr:stormcaller_chestplate",
+          "eventyr:stormcaller_leggings",
+          "eventyr:stormcaller_boots"
+        ],
+        "rare_signature": [
+          "eventyr:skybreakers_oath"
+        ],
+        "rare_signature_chance": 0.07
+      },
+      "dialogue": {
+        "warning": "Stone remembers the ground. I come to return the favour.",
+        "intro": "You climbed my sky. Now learn how far it is to fall.",
+        "phase_2": "My roots drink the clouds. Your strength is nothing to them.",
+        "phase_3": "Wind! Throw these crawlers from my back!",
+        "low_health": "The island cracks... but it will not fall alone.",
+        "player_killed": "Another pebble, brushed from the mountain.",
+        "death": "At last... I can rest upon the earth again.",
+        "escape": "The clouds close. The Skyhold drifts on without you."
+      },
+      "task33_review": true,
+      "gear": {
+        "armor_set": "stormcaller",
+        "tier": 6,
+        "tool": "stormcaller_pickaxe"
+      },
+      "health_per_player": 0.5,
+      "damage_per_player": 0.06,
+      "loot_armor_tier": 7,
+      "trophy": "eventyr:ostravar_display_trophy"
+    },
+    {
+      "id": "kaelthyr",
+      "name": "Stormcrown",
+      "title": "the Stormcrowned",
+      "arena_name": "The Thunderwheel",
+      "style": "storm_platform",
+      "placement": "near_spawn",
+      "base": "PHANTOM",
+      "flying": true,
+      "tier": 7,
+      "health": 12049,
+      "damage": 17.21,
+      "armor": 0.1,
+      "scale": 4.0,
+      "speed": 0.35,
+      "boss_bar_color": "BLUE",
+      "color": "#7FD8FF",
+      "music": "worldboss_kaelthyr",
+      "max_minions": 4,
+      "minions": [
+        "stormcaller_harbinger",
+        "sky_interceptor"
+      ],
+      "description": "A thunderbird the size of a storm front that nests on a copper wheel above the clouds. It circles out of reach, raking the wheel with lightning lanes and chain lightning; every so often it lands to rest - that is the moment to strike. In the end it pulls the whole storm in, and only the eye is safe.",
+      "phases": [
+        {
+          "hp_below": 1.0,
+          "name": "The Gathering Storm",
+          "speed_mult": 1.0,
+          "attacks": [
+            {
+              "id": "lanes",
+              "cooldown": 200,
+              "telegraph": 31,
+              "params": {
+                "count": 3,
+                "width": 1.6,
+                "damage": 28.71,
+                "style": "lightning"
+              },
+              "original_telegraph": 34
+            },
+            {
+              "id": "chain_lightning",
+              "cooldown": 240,
+              "telegraph": 28,
+              "params": {
+                "damage": 22.33,
+                "jumps": 4,
+                "range": 7
+              },
+              "original_telegraph": 30
+            },
+            {
+              "id": "dive",
+              "cooldown": 260,
+              "telegraph": 34,
+              "params": {
+                "damage": 31.9,
+                "width": 2.2
+              },
+              "original_telegraph": 32
+            },
+            {
+              "id": "perch",
+              "cooldown": 420,
+              "telegraph": 28,
+              "params": {
+                "seconds": 7,
+                "bonus": 0.3
+              },
+              "original_telegraph": 20
+            }
+          ]
+        },
+        {
+          "hp_below": 0.66,
+          "name": "Static Crown",
+          "speed_mult": 1.15,
+          "attacks": [
+            {
+              "id": "orbs",
+              "cooldown": 260,
+              "telegraph": 28,
+              "params": {
+                "count": 2,
+                "per_player": 0.5,
+                "damage": 25.52,
+                "speed": 0.32,
+                "life": 140
+              },
+              "original_telegraph": 26
+            },
+            {
+              "id": "lanes",
+              "cooldown": 180,
+              "telegraph": 34,
+              "params": {
+                "count": 5,
+                "width": 1.6,
+                "damage": 30.3,
+                "style": "lightning"
+              },
+              "original_telegraph": 30
+            },
+            {
+              "id": "dive",
+              "cooldown": 220,
+              "telegraph": 34,
+              "params": {
+                "damage": 35.09,
+                "width": 2.4
+              },
+              "original_telegraph": 28
+            },
+            {
+              "id": "minions",
+              "cooldown": 640,
+              "telegraph": 36,
+              "params": {
+                "count": 1,
+                "per_player": 0.4
+              },
+              "original_telegraph": 40
+            },
+            {
+              "id": "perch",
+              "cooldown": 460,
+              "telegraph": 28,
+              "params": {
+                "seconds": 6,
+                "bonus": 0.3
+              },
+              "original_telegraph": 20
+            },
+            {
+              "id": "storm_cross",
+              "cooldown": 300,
+              "telegraph": 34,
+              "params": {
+                "damage": 35.09,
+                "duration": 72,
+                "range": 28
+              }
+            }
+          ]
+        },
+        {
+          "hp_below": 0.33,
+          "name": "Eye of the Storm",
+          "speed_mult": 1.3,
+          "attacks": [
+            {
+              "id": "safe_zone",
+              "cooldown": 420,
+              "telegraph": 63,
+              "params": {
+                "mode": "center",
+                "safe_radius": 5,
+                "damage": 54.23,
+                "effect": "SLOWNESS"
+              },
+              "original_telegraph": 70
+            },
+            {
+              "id": "chain_lightning",
+              "cooldown": 200,
+              "telegraph": 28,
+              "params": {
+                "damage": 25.52,
+                "jumps": 6,
+                "range": 7
+              },
+              "original_telegraph": 26
+            },
+            {
+              "id": "orbs",
+              "cooldown": 240,
+              "telegraph": 28,
+              "params": {
+                "count": 3,
+                "per_player": 0.5,
+                "damage": 28.71,
+                "speed": 0.36,
+                "life": 140
+              },
+              "original_telegraph": 24
+            },
+            {
+              "id": "lanes",
+              "cooldown": 170,
+              "telegraph": 34,
+              "params": {
+                "count": 6,
+                "width": 1.6,
+                "damage": 31.9,
+                "style": "lightning"
+              },
+              "original_telegraph": 28
+            },
+            {
+              "id": "perch",
+              "cooldown": 500,
+              "telegraph": 28,
+              "params": {
+                "seconds": 6,
+                "bonus": 0.3
+              },
+              "original_telegraph": 20
+            },
+            {
+              "id": "storm_cross",
+              "cooldown": 300,
+              "telegraph": 34,
+              "params": {
+                "damage": 36.69,
+                "duration": 72,
+                "range": 28
+              }
+            }
+          ]
+        }
+      ],
+      "rewards": {
+        "xp": 450,
+        "materials": [
+          {
+            "item": "eventyr:storm_glass",
+            "min": 4,
+            "max": 8
+          },
+          {
+            "item": "eventyr:charged_lodestone",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "item": "eventyr:celestial_ingot",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:astral_dust",
+            "min": 6,
+            "max": 10
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:kaelthyr_display_trophy",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "bonus": [
+          {
+            "item": "eventyr:tempest_core",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:plasma_core",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:gale_feather",
+            "min": 4,
+            "max": 8
+          }
+        ],
+        "exclusives": [
+          "eventyr:thunderquill",
+          "eventyr:galeheart_locket",
+          "eventyr:tempestrend",
+          "eventyr:thundercleft"
+        ],
+        "exclusive_chance": 0.28,
+        "legendary_chance": 0.04,
+        "signature": "eventyr:stormcrowns_verdict",
+        "armor": [
+          "eventyr:stormcaller_helmet",
+          "eventyr:stormcaller_chestplate",
+          "eventyr:stormcaller_leggings",
+          "eventyr:stormcaller_boots"
+        ],
+        "rare_signature": [
+          "eventyr:stormcrowns_verdict"
+        ],
+        "rare_signature_chance": 0.07
+      },
+      "dialogue": {
+        "warning": "The sky darkens. The wheel turns. Stormcrown wakes.",
+        "intro": "Small things, climbing toward thunder. How brave. How brief.",
+        "phase_2": "Feel the crown of the storm. It hungers.",
+        "phase_3": "Run to the eye, little sparks. If you can.",
+        "low_health": "My feathers burn... the storm will remember you!",
+        "player_killed": "Struck down. The sky keeps no graves.",
+        "death": "The storm... breaks. Quiet... at last.",
+        "escape": "The wheel spins on. The storm moves elsewhere."
+      },
+      "task33_review": true,
+      "gear": {
+        "armor_set": "stormcaller",
+        "tier": 6,
+        "tool": "stormcaller_pickaxe"
+      },
+      "health_per_player": 0.5,
+      "damage_per_player": 0.06,
+      "loot_armor_tier": 7,
+      "trophy": "eventyr:kaelthyr_display_trophy"
+    },
+    {
+      "id": "gorrmoth",
+      "name": "Cratermaw",
+      "title": "the Ember Below",
+      "arena_name": "The Caldera of Ash",
+      "style": "crater",
+      "placement": "near_spawn",
+      "base": "RAVAGER",
+      "flying": false,
+      "tier": 7,
+      "health": 21561,
+      "damage": 23.29,
+      "armor": 0.2,
+      "scale": 1.6,
+      "speed": 0.28,
+      "boss_bar_color": "RED",
+      "color": "#FF7A2A",
+      "music": "worldboss_gorrmoth",
+      "max_minions": 8,
+      "minions": [
+        "magmaborn_brute",
+        "cinderfiend"
+      ],
+      "description": "A titan of cooling lava that sleeps in the deep mantle until something cracks the crust. It rises in a caldera torn out of the earth and lifted into the sky, filling it with geysers, molten sweeps you must hop and finally a rain of meteors. Stay off the magma veins.",
+      "phases": [
+        {
+          "hp_below": 1.0,
+          "name": "The Crust Splits",
+          "speed_mult": 1.0,
+          "attacks": [
+            {
+              "id": "geysers",
+              "cooldown": 200,
+              "telegraph": 28,
+              "params": {
+                "count": 4,
+                "per_player": 1,
+                "radius": 2.5,
+                "damage": 33.02
+              },
+              "original_telegraph": 30
+            },
+            {
+              "id": "slam",
+              "cooldown": 180,
+              "telegraph": 34,
+              "params": {
+                "radius": 6,
+                "damage": 36.68,
+                "knockup": 0.5
+              },
+              "original_telegraph": 28
+            },
+            {
+              "id": "lanes",
+              "cooldown": 240,
+              "telegraph": 29,
+              "params": {
+                "count": 3,
+                "width": 1.8,
+                "damage": 33.02,
+                "style": "fire"
+              },
+              "original_telegraph": 32
+            },
+            {
+              "id": "minions",
+              "cooldown": 360,
+              "telegraph": 40,
+              "params": {
+                "count": 3,
+                "per_player": 0.8
+              }
+            }
+          ]
+        },
+        {
+          "hp_below": 0.66,
+          "name": "Rivers of Fire",
+          "speed_mult": 1.1,
+          "attacks": [
+            {
+              "id": "sweep",
+              "cooldown": 280,
+              "telegraph": 32,
+              "params": {
+                "radius": 18,
+                "damage": 33.02,
+                "turns": 1,
+                "duration": 60
+              },
+              "original_telegraph": 36
+            },
+            {
+              "id": "geysers",
+              "cooldown": 190,
+              "telegraph": 34,
+              "params": {
+                "count": 6,
+                "per_player": 1,
+                "radius": 2.5,
+                "damage": 36.68
+              },
+              "original_telegraph": 28
+            },
+            {
+              "id": "slam",
+              "cooldown": 170,
+              "telegraph": 34,
+              "params": {
+                "radius": 7,
+                "damage": 40.35,
+                "knockup": 0.6
+              },
+              "original_telegraph": 26
+            },
+            {
+              "id": "molten_fault",
+              "cooldown": 300,
+              "telegraph": 34,
+              "params": {
+                "damage": 40.35,
+                "duration": 72,
+                "range": 28
+              }
+            },
+            {
+              "id": "minions",
+              "cooldown": 360,
+              "telegraph": 40,
+              "params": {
+                "count": 3,
+                "per_player": 0.8
+              }
+            }
+          ]
+        },
+        {
+          "hp_below": 0.33,
+          "name": "Meteor Dusk",
+          "speed_mult": 1.25,
+          "attacks": [
+            {
+              "id": "boulders",
+              "cooldown": 200,
+              "telegraph": 34,
+              "params": {
+                "per_target": 2,
+                "random": 5,
+                "radius": 4,
+                "damage": 47.69,
+                "block": "minecraft:magma_block"
+              },
+              "original_telegraph": 30
+            },
+            {
+              "id": "sweep",
+              "cooldown": 240,
+              "telegraph": 34,
+              "params": {
+                "radius": 18,
+                "damage": 36.68,
+                "turns": 2,
+                "duration": 80
+              },
+              "original_telegraph": 32
+            },
+            {
+              "id": "geysers",
+              "cooldown": 180,
+              "telegraph": 34,
+              "params": {
+                "count": 7,
+                "per_player": 1,
+                "radius": 2.5,
+                "damage": 40.35
+              },
+              "original_telegraph": 26
+            },
+            {
+              "id": "molten_fault",
+              "cooldown": 300,
+              "telegraph": 34,
+              "params": {
+                "damage": 42.19,
+                "duration": 72,
+                "range": 28
+              }
+            },
+            {
+              "id": "minions",
+              "cooldown": 360,
+              "telegraph": 40,
+              "params": {
+                "count": 3,
+                "per_player": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "rewards": {
+        "xp": 500,
+        "materials": [
+          {
+            "item": "eventyr:magma_core",
+            "min": 3,
+            "max": 6
+          },
+          {
+            "item": "eventyr:hellforged_ingot",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:celestial_ingot",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:astral_dust",
+            "min": 6,
+            "max": 10
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:gorrmoth_display_trophy",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "bonus": [
+          {
+            "item": "eventyr:forge_heart",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:cinder_crown_shard",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:infernal_cinder",
+            "min": 4,
+            "max": 8
+          }
+        ],
+        "exclusives": [
+          "eventyr:calderamaw_maul",
+          "eventyr:ashen_heartstone",
+          "eventyr:cinderfang",
+          "eventyr:glacier_splitter"
+        ],
+        "exclusive_chance": 0.28,
+        "legendary_chance": 0.04,
+        "signature": "eventyr:heart_of_the_caldera",
+        "armor": [
+          "eventyr:hellforged_helmet",
+          "eventyr:hellforged_chestplate",
+          "eventyr:hellforged_leggings",
+          "eventyr:hellforged_boots"
+        ],
+        "rare_signature": [
+          "eventyr:heart_of_the_caldera"
+        ],
+        "rare_signature_chance": 0.07
+      },
+      "dialogue": {
+        "warning": "The ground groans. Something molten wakes beneath you.",
+        "intro": "You cracked the crust. Now drink what pours out.",
+        "phase_2": "Rivers of fire! Let them run through you!",
+        "phase_3": "The sky will burn and fall upon your heads!",
+        "low_health": "My heart cools... no! Burn brighter!",
+        "player_killed": "Ash. You were always going to be ash.",
+        "death": "Cold... so cold... the fire... goes out...",
+        "escape": "Cratermaw sinks into the mantle. The caldera cools."
+      },
+      "task33_review": true,
+      "gear": {
+        "armor_set": "hellforged",
+        "tier": 6,
+        "tool": "cinderjaw_bore"
+      },
+      "health_per_player": 0.5,
+      "damage_per_player": 0.06,
+      "loot_armor_tier": 7,
+      "trophy": "eventyr:gorrmoth_display_trophy"
+    },
+    {
+      "id": "nocthera",
+      "name": "Duskmother",
+      "title": "the Eclipse Matron",
+      "arena_name": "The Eclipse Altar",
+      "style": "eclipse_altar",
+      "placement": "above_spawn",
+      "base": "WITHER_SKELETON",
+      "flying": true,
+      "tier": 8,
+      "health": 13770,
+      "damage": 20.25,
+      "armor": 0.2,
+      "scale": 1.8,
+      "speed": 0.3,
+      "boss_bar_color": "PURPLE",
+      "color": "#B57CFF",
+      "music": "worldboss_nocthera",
+      "max_minions": 4,
+      "minions": [
+        "voidmite",
+        "astral_sentinel"
+      ],
+      "description": "The mother of eclipses, who wears a black sun as her crown. She descends on an altar directly above spawn, blinks between shadows, sends crescent blades across the altar and opens void rifts. When her eclipse reaches totality only the circles of last light keep you alive.",
+      "phases": [
+        {
+          "hp_below": 1.0,
+          "name": "First Contact",
+          "speed_mult": 1.0,
+          "attacks": [
+            {
+              "id": "crescents",
+              "cooldown": 180,
+              "telegraph": 28,
+              "params": {
+                "count": 3,
+                "damage": 28.71,
+                "speed": 0.9,
+                "spread": 30
+              },
+              "original_telegraph": 28
+            },
+            {
+              "id": "blink",
+              "cooldown": 240,
+              "telegraph": 34,
+              "params": {
+                "radius": 5,
+                "damage": 31.9
+              },
+              "original_telegraph": 26
+            },
+            {
+              "id": "vortex",
+              "cooldown": 300,
+              "telegraph": 31,
+              "params": {
+                "radius": 9,
+                "strength": 0.22,
+                "duration": 60,
+                "damage": 12.76
+              },
+              "original_telegraph": 34
+            }
+          ]
+        },
+        {
+          "hp_below": 0.7,
+          "name": "Penumbra",
+          "speed_mult": 1.1,
+          "attacks": [
+            {
+              "id": "crescents",
+              "cooldown": 160,
+              "telegraph": 34,
+              "params": {
+                "count": 5,
+                "damage": 30.3,
+                "speed": 0.95,
+                "spread": 50
+              },
+              "original_telegraph": 26
+            },
+            {
+              "id": "minions",
+              "cooldown": 620,
+              "telegraph": 36,
+              "params": {
+                "count": 2,
+                "per_player": 0.4
+              },
+              "original_telegraph": 40
+            },
+            {
+              "id": "blink",
+              "cooldown": 220,
+              "telegraph": 34,
+              "params": {
+                "radius": 5.5,
+                "damage": 33.5
+              },
+              "original_telegraph": 24
+            },
+            {
+              "id": "safe_zone",
+              "cooldown": 460,
+              "telegraph": 72,
+              "params": {
+                "mode": "circles",
+                "circles": 3,
+                "safe_radius": 3,
+                "damage": 47.85,
+                "effect": "DARKNESS"
+              },
+              "original_telegraph": 80
+            },
+            {
+              "id": "eclipse_beam",
+              "cooldown": 300,
+              "telegraph": 34,
+              "params": {
+                "damage": 35.09,
+                "duration": 72,
+                "range": 28
+              }
+            }
+          ]
+        },
+        {
+          "hp_below": 0.4,
+          "name": "Umbra",
+          "speed_mult": 1.2,
+          "attacks": [
+            {
+              "id": "vortex",
+              "cooldown": 260,
+              "telegraph": 28,
+              "params": {
+                "radius": 11,
+                "strength": 0.26,
+                "duration": 70,
+                "damage": 15.95
+              },
+              "original_telegraph": 30
+            },
+            {
+              "id": "crescents",
+              "cooldown": 150,
+              "telegraph": 34,
+              "params": {
+                "count": 6,
+                "damage": 31.9,
+                "speed": 1.0,
+                "spread": 70
+              },
+              "original_telegraph": 24
+            },
+            {
+              "id": "blink",
+              "cooldown": 200,
+              "telegraph": 34,
+              "params": {
+                "radius": 6,
+                "damage": 35.09
+              },
+              "original_telegraph": 22
+            },
+            {
+              "id": "safe_zone",
+              "cooldown": 420,
+              "telegraph": 67,
+              "params": {
+                "mode": "circles",
+                "circles": 3,
+                "safe_radius": 3,
+                "damage": 51.04,
+                "effect": "DARKNESS"
+              },
+              "original_telegraph": 74
+            },
+            {
+              "id": "eclipse_beam",
+              "cooldown": 300,
+              "telegraph": 34,
+              "params": {
+                "damage": 36.69,
+                "duration": 72,
+                "range": 28
+              }
+            }
+          ]
+        },
+        {
+          "hp_below": 0.15,
+          "name": "Totality",
+          "speed_mult": 1.3,
+          "attacks": [
+            {
+              "id": "safe_zone",
+              "cooldown": 360,
+              "telegraph": 59,
+              "params": {
+                "mode": "circles",
+                "circles": 2,
+                "safe_radius": 3,
+                "damage": 57.42,
+                "effect": "DARKNESS"
+              },
+              "original_telegraph": 66
+            },
+            {
+              "id": "crescents",
+              "cooldown": 140,
+              "telegraph": 34,
+              "params": {
+                "count": 7,
+                "damage": 33.5,
+                "speed": 1.05,
+                "spread": 90
+              },
+              "original_telegraph": 22
+            },
+            {
+              "id": "minions",
+              "cooldown": 520,
+              "telegraph": 32,
+              "params": {
+                "count": 2,
+                "per_player": 0.4
+              },
+              "original_telegraph": 36
+            },
+            {
+              "id": "vortex",
+              "cooldown": 260,
+              "telegraph": 28,
+              "params": {
+                "radius": 11,
+                "strength": 0.28,
+                "duration": 70,
+                "damage": 19.14
+              },
+              "original_telegraph": 28
+            },
+            {
+              "id": "eclipse_beam",
+              "cooldown": 300,
+              "telegraph": 34,
+              "params": {
+                "damage": 38.28,
+                "duration": 72,
+                "range": 28
+              }
+            }
+          ]
+        }
+      ],
+      "rewards": {
+        "xp": 600,
+        "materials": [
+          {
+            "item": "eventyr:void_essence",
+            "min": 4,
+            "max": 8
+          },
+          {
+            "item": "eventyr:astral_dust",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:celestial_ingot",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:nocthera_display_trophy",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "bonus": [
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:celestial_ingot",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:voidfang",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "exclusives": [
+          "eventyr:umbral_crescent",
+          "eventyr:penumbral_sigil",
+          "eventyr:eclipse_khopesh"
+        ],
+        "exclusive_chance": 0.26,
+        "legendary_chance": 0.05,
+        "signature": "eventyr:duskmothers_requiem",
+        "armor": [
+          "eventyr:voidplate_helmet",
+          "eventyr:voidplate_chestplate",
+          "eventyr:voidplate_leggings",
+          "eventyr:voidplate_boots"
+        ],
+        "rare_signature": [
+          "eventyr:duskmothers_requiem"
+        ],
+        "rare_signature_chance": 0.07
+      },
+      "dialogue": {
+        "warning": "The sun falters above spawn. A shadow descends to meet you.",
+        "intro": "Look up, children. The light was only ever borrowed.",
+        "phase_2": "The penumbra spreads. Hold your little lights close.",
+        "phase_3": "Umbra. There is no shadow I cannot step through.",
+        "phase_4": "Totality. Find the last light, or join the dark.",
+        "low_health": "The sun returns... no. Not yet. Not yet!",
+        "player_killed": "One more light, gently put out.",
+        "death": "Dawn... I had forgotten how it burns...",
+        "escape": "The eclipse passes. She will darken the sky again."
+      },
+      "task33_review": true,
+      "gear": {
+        "armor_set": "voidplate",
+        "tier": 7,
+        "tool": "voidsteel_pickaxe"
+      },
+      "loot_armor_tier": 8,
+      "trophy": "eventyr:nocthera_display_trophy"
+    },
+    {
+      "id": "twin_wardens",
+      "name": "The Twin Wardens",
+      "title": "Ignis and Glacies",
+      "arena_name": "The Crucible of Opposites",
+      "style": "twin_court",
+      "placement": "near_spawn",
+      "base": "ZOMBIE",
+      "flying": false,
+      "tier": 8,
+      "health": 21561,
+      "damage": 23.29,
+      "armor": 0.18,
+      "scale": 2,
+      "speed": 0.27,
+      "boss_bar_color": "RED",
+      "color": "#FFB778",
+      "music": "worldboss_twin_wardens",
+      "max_minions": 8,
+      "minions": [
+        "rimebite_imp",
+        "ember_wisp"
+      ],
+      "description": "Ignis and Glacies. Read the weapons, dodge the windups, and punish the recovery.",
+      "phases": [
+        {
+          "name": "Apart, Yet Bound",
+          "hp_below": 1,
+          "speed_mult": 1,
+          "attacks": [
+            {
+              "id": "spear_combo",
+              "cooldown": 130,
+              "telegraph": 28,
+              "params": {
+                "damage": 25.68
+              }
+            },
+            {
+              "id": "minions",
+              "cooldown": 360,
+              "telegraph": 40,
+              "params": {
+                "count": 3,
+                "per_player": 0.8
+              }
+            }
+          ]
+        },
+        {
+          "name": "The Chain Draws Tight",
+          "hp_below": 0.7,
+          "speed_mult": 1.1,
+          "attacks": [
+            {
+              "id": "chain_rope",
+              "cooldown": 240,
+              "telegraph": 40,
+              "params": {
+                "duration": 180
+              }
+            },
+            {
+              "id": "spear_combo",
+              "cooldown": 120,
+              "telegraph": 28,
+              "params": {
+                "damage": 29.35
+              }
+            },
+            {
+              "id": "minions",
+              "cooldown": 360,
+              "telegraph": 40,
+              "params": {
+                "count": 3,
+                "per_player": 0.8
+              }
+            }
+          ]
+        },
+        {
+          "name": "Steam Colossus",
+          "hp_below": 0.01,
+          "speed_mult": 1.35,
+          "attacks": [
+            {
+              "id": "war_charge",
+              "cooldown": 170,
+              "telegraph": 34,
+              "params": {
+                "damage": 40.35
+              }
+            },
+            {
+              "id": "solar_slam",
+              "cooldown": 190,
+              "telegraph": 34,
+              "params": {
+                "damage": 49.52
+              }
+            },
+            {
+              "id": "war_cleave",
+              "cooldown": 160,
+              "telegraph": 34,
+              "params": {
+                "damage": 44.02
+              }
+            },
+            {
+              "id": "minions",
+              "cooldown": 360,
+              "telegraph": 40,
+              "params": {
+                "count": 3,
+                "per_player": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "rewards": {
+        "xp": 700,
+        "materials": [
+          {
+            "item": "eventyr:void_essence",
+            "min": 4,
+            "max": 8
+          },
+          {
+            "item": "eventyr:astral_dust",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:celestial_ingot",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:twin_wardens_display_trophy",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "bonus": [
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:celestial_ingot",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:voidfang",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "exclusives": [],
+        "exclusive_chance": 0,
+        "legendary_chance": 0.04,
+        "signature": "eventyr:oath_of_opposites",
+        "armor": [
+          "eventyr:vanguard_exosuit_helmet",
+          "eventyr:vanguard_exosuit_chestplate",
+          "eventyr:vanguard_exosuit_leggings",
+          "eventyr:vanguard_exosuit_boots"
+        ],
+        "rare_signature": [
+          "eventyr:oath_of_opposites"
+        ],
+        "rare_signature_chance": 0.07
+      },
+      "dialogue": {
+        "warning": "Fire and frost have sworn the same oath.",
+        "intro": "Ignis: Burn. Glacies: Endure. Together: Kneel.",
+        "phase_2": "Pull the chain tight, brother. Let them learn to jump.",
+        "phase_3": "One oath. One body. ALL SHALL BOIL.",
+        "revive": "Our oath outlives the fallen. Rise again!",
+        "low_health": "The chain is breaking!",
+        "player_killed": "Two wardens. One judgment.",
+        "death": "At last... the oath is ended.",
+        "escape": "Our watch continues."
+      },
+      "task33_review": true,
+      "gear": {
+        "armor_set": "vanguard_exosuit",
+        "tier": 7,
+        "tool": "voidsteel_drill"
+      },
+      "health_per_player": 0.5,
+      "damage_per_player": 0.06,
+      "loot_armor_tier": 8,
+      "trophy": "eventyr:twin_wardens_display_trophy"
+    },
+    {
+      "id": "aurelion",
+      "name": "Aurelion",
+      "title": "the Sun God",
+      "arena_name": "The Court of Dawn",
+      "style": "sun_court",
+      "placement": "near_spawn",
+      "base": "ZOMBIE",
+      "flying": false,
+      "tier": 8,
+      "health": 21561,
+      "damage": 23.29,
+      "armor": 0.18,
+      "scale": 2,
+      "speed": 0.27,
+      "boss_bar_color": "YELLOW",
+      "color": "#FFD166",
+      "music": "worldboss_aurelion",
+      "max_minions": 8,
+      "minions": [
+        "shrine_spirit",
+        "arcane_sentry"
+      ],
+      "description": "the Sun God. Read the weapons, dodge the windups, and punish the recovery.",
+      "phases": [
+        {
+          "name": "Dawn",
+          "hp_below": 1,
+          "speed_mult": 1,
+          "attacks": [
+            {
+              "id": "spear_combo",
+              "cooldown": 95,
+              "telegraph": 28,
+              "params": {
+                "damage": 27.52
+              }
+            },
+            {
+              "id": "shield_bash",
+              "cooldown": 160,
+              "telegraph": 28,
+              "params": {}
+            },
+            {
+              "id": "minions",
+              "cooldown": 360,
+              "telegraph": 40,
+              "params": {
+                "count": 3,
+                "per_player": 0.8
+              }
+            }
+          ]
+        },
+        {
+          "name": "Zenith",
+          "hp_below": 0.72,
+          "speed_mult": 1.12,
+          "attacks": [
+            {
+              "id": "spear_combo",
+              "cooldown": 100,
+              "telegraph": 28,
+              "params": {
+                "damage": 31.18
+              }
+            },
+            {
+              "id": "sun_throw",
+              "cooldown": 180,
+              "telegraph": 34,
+              "params": {
+                "damage": 40.35
+              }
+            },
+            {
+              "id": "solar_dash",
+              "cooldown": 180,
+              "telegraph": 34,
+              "params": {
+                "damage": 38.52
+              }
+            },
+            {
+              "id": "solar_slam",
+              "cooldown": 220,
+              "telegraph": 34,
+              "params": {
+                "damage": 45.86
+              }
+            },
+            {
+              "id": "minions",
+              "cooldown": 360,
+              "telegraph": 40,
+              "params": {
+                "count": 3,
+                "per_player": 0.8
+              }
+            }
+          ]
+        },
+        {
+          "name": "Wrath of the Sun",
+          "hp_below": 0.42,
+          "speed_mult": 1.25,
+          "attacks": [
+            {
+              "id": "flame_sweep",
+              "cooldown": 110,
+              "telegraph": 34,
+              "params": {
+                "damage": 44.02
+              }
+            },
+            {
+              "id": "sun_counter",
+              "cooldown": 240,
+              "telegraph": 28,
+              "params": {
+                "duration": 45
+              }
+            },
+            {
+              "id": "solar_dash",
+              "cooldown": 140,
+              "telegraph": 34,
+              "params": {
+                "damage": 40.35
+              }
+            },
+            {
+              "id": "minions",
+              "cooldown": 360,
+              "telegraph": 40,
+              "params": {
+                "count": 3,
+                "per_player": 0.8
+              }
+            }
+          ]
+        },
+        {
+          "name": "Last Light",
+          "hp_below": 0.16,
+          "speed_mult": 1.5,
+          "attacks": [
+            {
+              "id": "last_light",
+              "cooldown": 280,
+              "telegraph": 34,
+              "params": {
+                "damage": 51.36,
+                "duration": 112
+              }
+            },
+            {
+              "id": "spear_combo",
+              "cooldown": 90,
+              "telegraph": 34,
+              "params": {
+                "damage": 34.84
+              }
+            },
+            {
+              "id": "flame_sweep",
+              "cooldown": 100,
+              "telegraph": 34,
+              "params": {
+                "damage": 47.69
+              }
+            },
+            {
+              "id": "minions",
+              "cooldown": 360,
+              "telegraph": 40,
+              "params": {
+                "count": 3,
+                "per_player": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "rewards": {
+        "xp": 700,
+        "materials": [
+          {
+            "item": "eventyr:void_essence",
+            "min": 4,
+            "max": 8
+          },
+          {
+            "item": "eventyr:astral_dust",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:celestial_ingot",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:aurelion_display_trophy",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "bonus": [
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:celestial_ingot",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:voidfang",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "exclusives": [],
+        "exclusive_chance": 0,
+        "legendary_chance": 0.04,
+        "signature": "eventyr:spear_of_aurelion",
+        "armor": [
+          "eventyr:voidplate_helmet",
+          "eventyr:voidplate_chestplate",
+          "eventyr:voidplate_leggings",
+          "eventyr:voidplate_boots"
+        ],
+        "rare_signature": [
+          "eventyr:spear_of_aurelion"
+        ],
+        "rare_signature_chance": 0.07
+      },
+      "dialogue": {
+        "warning": "Dawn brings judgment to the unworthy.",
+        "intro": "Come closer. Let us see what your courage is worth.",
+        "phase_2": "ZENITH. My spear shall cross the heavens and return.",
+        "phase_3": "Enough shelter. Let the sun become a blade.",
+        "phase_4": "LAST LIGHT! I will burn the hours that remain!",
+        "low_health": "Even a god... casts a final shadow.",
+        "player_killed": "You mistook warmth for mercy.",
+        "death": "Carry my dawn... beyond this night.",
+        "escape": "The sun will rise again."
+      },
+      "task33_review": true,
+      "gear": {
+        "armor_set": "voidplate",
+        "tier": 7,
+        "tool": "voidsteel_pickaxe"
+      },
+      "health_per_player": 0.5,
+      "damage_per_player": 0.06,
+      "loot_armor_tier": 8,
+      "trophy": "eventyr:aurelion_display_trophy"
+    },
+    {
+      "id": "kragh",
+      "name": "Kragh",
+      "title": "God of War",
+      "arena_name": "The Red Tribunal",
+      "style": "war_court",
+      "placement": "near_spawn",
+      "base": "ZOMBIE",
+      "flying": false,
+      "tier": 8,
+      "health": 21561,
+      "damage": 23.29,
+      "armor": 0.18,
+      "scale": 2,
+      "speed": 0.27,
+      "boss_bar_color": "RED",
+      "color": "#FF573D",
+      "music": "worldboss_kragh",
+      "max_minions": 8,
+      "minions": [
+        "bloodbound_acolyte",
+        "crimson_ravager"
+      ],
+      "description": "God of War. Read the weapons, dodge the windups, and punish the recovery.",
+      "phases": [
+        {
+          "name": "The First Challenge",
+          "hp_below": 1,
+          "speed_mult": 1,
+          "attacks": [
+            {
+              "id": "war_combo",
+              "cooldown": 110,
+              "telegraph": 28,
+              "params": {
+                "damage": 29.35
+              }
+            },
+            {
+              "id": "shield_bash",
+              "cooldown": 170,
+              "telegraph": 28,
+              "params": {}
+            },
+            {
+              "id": "minions",
+              "cooldown": 360,
+              "telegraph": 40,
+              "params": {
+                "count": 3,
+                "per_player": 0.8
+              }
+            }
+          ]
+        },
+        {
+          "name": "Fourfold Blood Oath",
+          "hp_below": 0.74,
+          "speed_mult": 1.1,
+          "attacks": [
+            {
+              "id": "war_combo",
+              "cooldown": 100,
+              "telegraph": 28,
+              "params": {
+                "damage": 33.02
+              }
+            },
+            {
+              "id": "war_cleave",
+              "cooldown": 150,
+              "telegraph": 34,
+              "params": {
+                "damage": 40.35
+              }
+            },
+            {
+              "id": "minions",
+              "cooldown": 360,
+              "telegraph": 40,
+              "params": {
+                "count": 3,
+                "per_player": 0.8
+              }
+            }
+          ]
+        },
+        {
+          "name": "Red Dominion",
+          "hp_below": 0.45,
+          "speed_mult": 1.24,
+          "attacks": [
+            {
+              "id": "war_charge",
+              "cooldown": 160,
+              "telegraph": 34,
+              "params": {
+                "damage": 42.19
+              }
+            },
+            {
+              "id": "war_cleave",
+              "cooldown": 130,
+              "telegraph": 34,
+              "params": {
+                "damage": 45.86
+              }
+            },
+            {
+              "id": "minions",
+              "cooldown": 360,
+              "telegraph": 40,
+              "params": {
+                "count": 3,
+                "per_player": 0.8
+              }
+            }
+          ]
+        },
+        {
+          "name": "War Without End",
+          "hp_below": 0.18,
+          "speed_mult": 1.4,
+          "attacks": [
+            {
+              "id": "war_onslaught",
+              "cooldown": 120,
+              "telegraph": 34,
+              "params": {
+                "damage": 36.68
+              }
+            },
+            {
+              "id": "war_charge",
+              "cooldown": 140,
+              "telegraph": 34,
+              "params": {
+                "damage": 45.86
+              }
+            },
+            {
+              "id": "war_cleave",
+              "cooldown": 110,
+              "telegraph": 34,
+              "params": {
+                "damage": 49.52
+              }
+            },
+            {
+              "id": "minions",
+              "cooldown": 360,
+              "telegraph": 40,
+              "params": {
+                "count": 3,
+                "per_player": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "rewards": {
+        "xp": 700,
+        "materials": [
+          {
+            "item": "eventyr:void_essence",
+            "min": 4,
+            "max": 8
+          },
+          {
+            "item": "eventyr:astral_dust",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:celestial_ingot",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:kragh_display_trophy",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "bonus": [
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:celestial_ingot",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:voidfang",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "exclusives": [],
+        "exclusive_chance": 0,
+        "legendary_chance": 0.04,
+        "signature": "eventyr:kraghs_last_argument",
+        "armor": [
+          "eventyr:voidplate_helmet",
+          "eventyr:voidplate_chestplate",
+          "eventyr:voidplate_leggings",
+          "eventyr:voidplate_boots"
+        ],
+        "rare_signature": [
+          "eventyr:kraghs_last_argument"
+        ],
+        "rare_signature_chance": 0.07
+      },
+      "dialogue": {
+        "warning": "Four weapons. A thousand wars. One challenger remains.",
+        "intro": "Sword. Axe. Hammer. Shield. Choose what kills you.",
+        "phase_2": "Every wound is a promise. I WILL KEEP THEM ALL.",
+        "phase_3": "My blood is the drum. Strike it harder!",
+        "phase_4": "No retreat. No peace. WAR WITHOUT END!",
+        "low_health": "A worthy... war...",
+        "player_killed": "Another name upon my shield.",
+        "death": "Then take my hammer. Give them a war worth remembering.",
+        "escape": "Sharpen your weapons. I shall return."
+      },
+      "task33_review": true,
+      "gear": {
+        "armor_set": "voidplate",
+        "tier": 7,
+        "tool": "voidsteel_pickaxe"
+      },
+      "health_per_player": 0.5,
+      "damage_per_player": 0.06,
+      "loot_armor_tier": 8,
+      "trophy": "eventyr:kragh_display_trophy"
+    },
+    {
+      "id": "alderkain",
+      "name": "Alderkain",
+      "title": "The Thorn Regent",
+      "enabled": false,
+      "base": "WITHER_SKELETON",
+      "tier": 8,
+      "health": 10800,
+      "damage": 0,
+      "armor": 0.15,
+      "scale": 1.4,
+      "speed": 0.29,
+      "boss_bar_color": "GREEN",
+      "minions": [],
+      "phases": [
+        {
+          "hp_below": 1,
+          "name": "The Closed Garden",
+          "speed_mult": 1.0,
+          "attacks": [
+            {
+              "id": "reserve_briar_lance",
+              "cooldown": 170,
+              "params": {
+                "damage": 24
+              },
+              "telegraph": 34
+            },
+            {
+              "id": "reserve_hedge_shears",
+              "cooldown": 190,
+              "params": {
+                "damage": 24
+              },
+              "telegraph": 34
+            }
+          ]
+        },
+        {
+          "hp_below": 0.66,
+          "name": "Thorns Draw Blood",
+          "speed_mult": 1.06,
+          "attacks": [
+            {
+              "id": "reserve_briar_lance",
+              "cooldown": 170,
+              "params": {
+                "damage": 27
+              },
+              "telegraph": 34
+            },
+            {
+              "id": "reserve_hedge_shears",
+              "cooldown": 190,
+              "params": {
+                "damage": 27
+              },
+              "telegraph": 34
+            },
+            {
+              "id": "reserve_root_crown",
+              "cooldown": 210,
+              "params": {
+                "damage": 27
+              },
+              "telegraph": 40
+            }
+          ]
+        },
+        {
+          "hp_below": 0.3,
+          "name": "The Crown Splinters",
+          "speed_mult": 1.12,
+          "attacks": [
+            {
+              "id": "reserve_hedge_shears",
+              "cooldown": 190,
+              "params": {
+                "damage": 30
+              },
+              "telegraph": 34
+            },
+            {
+              "id": "reserve_root_crown",
+              "cooldown": 210,
+              "params": {
+                "damage": 30
+              },
+              "telegraph": 40
+            },
+            {
+              "id": "reserve_thorns_return",
+              "cooldown": 230,
+              "params": {
+                "damage": 30
+              },
+              "telegraph": 40
+            }
+          ]
+        }
+      ],
+      "description": "Sidestep the fixed spear lane. Two shearing diagonals strike together; retreat or stand between them. The outer crown strikes first; leave the centre before its delayed burst. A thorn lane returns after 30 ticks; cross it after the first stroke.",
+      "reserve_items": [
+        "regents_briar"
+      ],
+      "arena_name": "The Thorn Regent Court",
+      "style": "sky_island",
+      "placement": "near_spawn",
+      "flying": false,
+      "music": "A measured duel: iron, bells and answering steel",
+      "dialogue": {
+        "intro": "Read my weapon. Meet me on equal ground.",
+        "phase_2": "Thorns Draw Blood. Keep your footing.",
+        "phase_3": "The Crown Splinters. One last answer.",
+        "death": "The field is yours.",
+        "escape": "We will finish this another day."
+      },
+      "color": "#88BD61",
+      "max_minions": 0,
+      "rewards": {
+        "signature": "eventyr:regents_briar",
+        "xp": 700,
+        "materials": [
+          {
+            "item": "eventyr:ender_alloy",
+            "min": 6,
+            "max": 10
+          },
+          {
+            "item": "eventyr:astral_dust",
+            "min": 6,
+            "max": 10
+          },
+          {
+            "item": "eventyr:celestial_ingot",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:alderkain_display_trophy",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "bonus": [
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "exclusives": [
+          "eventyr:flawless_onyx"
+        ],
+        "exclusive_chance": 0.28,
+        "legendary_chance": 0.04,
+        "armor": [
+          "eventyr:starforged_helmet",
+          "eventyr:starforged_chestplate",
+          "eventyr:starforged_leggings",
+          "eventyr:starforged_boots"
+        ],
+        "rare_signature": [
+          "eventyr:regents_briar"
+        ],
+        "rare_signature_chance": 0.07
+      },
+      "loot_armor_tier": 8,
+      "trophy": "eventyr:alderkain_display_trophy"
+    },
+    {
+      "id": "ferravoss",
+      "name": "Ferravoss",
+      "title": "The Furnace Duelist",
+      "enabled": false,
+      "base": "WITHER_SKELETON",
+      "tier": 8,
+      "health": 11700,
+      "damage": 0,
+      "armor": 0.15,
+      "scale": 1.4,
+      "speed": 0.29,
+      "boss_bar_color": "RED",
+      "minions": [],
+      "phases": [
+        {
+          "hp_below": 1,
+          "name": "Cold Iron",
+          "speed_mult": 1.0,
+          "attacks": [
+            {
+              "id": "reserve_anvil_verdict",
+              "cooldown": 170,
+              "params": {
+                "damage": 24
+              },
+              "telegraph": 34
+            },
+            {
+              "id": "reserve_bellows_cut",
+              "cooldown": 190,
+              "params": {
+                "damage": 24
+              },
+              "telegraph": 34
+            }
+          ]
+        },
+        {
+          "hp_below": 0.66,
+          "name": "The Open Bellows",
+          "speed_mult": 1.06,
+          "attacks": [
+            {
+              "id": "reserve_anvil_verdict",
+              "cooldown": 170,
+              "params": {
+                "damage": 27
+              },
+              "telegraph": 34
+            },
+            {
+              "id": "reserve_bellows_cut",
+              "cooldown": 190,
+              "params": {
+                "damage": 27
+              },
+              "telegraph": 34
+            },
+            {
+              "id": "reserve_crucible_step",
+              "cooldown": 210,
+              "params": {
+                "damage": 27
+              },
+              "telegraph": 40
+            }
+          ]
+        },
+        {
+          "hp_below": 0.3,
+          "name": "White Heat",
+          "speed_mult": 1.12,
+          "attacks": [
+            {
+              "id": "reserve_bellows_cut",
+              "cooldown": 190,
+              "params": {
+                "damage": 30
+              },
+              "telegraph": 34
+            },
+            {
+              "id": "reserve_crucible_step",
+              "cooldown": 210,
+              "params": {
+                "damage": 30
+              },
+              "telegraph": 40
+            },
+            {
+              "id": "reserve_furnace_echo",
+              "cooldown": 230,
+              "params": {
+                "damage": 30
+              },
+              "telegraph": 40
+            }
+          ]
+        }
+      ],
+      "description": "Leave the fixed hammer impact in front of the duelist. Circle behind the wide forward furnace sweep. Two offset forge rings strike in sequence; their centres are safe. Jump the low ring, then leave the separately marked hammer impact.",
+      "reserve_items": [
+        "furnace_rebuttal"
+      ],
+      "arena_name": "The Furnace Duelist Court",
+      "style": "sky_island",
+      "placement": "near_spawn",
+      "flying": false,
+      "music": "A measured duel: iron, bells and answering steel",
+      "dialogue": {
+        "intro": "Read my weapon. Meet me on equal ground.",
+        "phase_2": "The Open Bellows. Keep your footing.",
+        "phase_3": "White Heat. One last answer.",
+        "death": "The field is yours.",
+        "escape": "We will finish this another day."
+      },
+      "color": "#F9A147",
+      "max_minions": 0,
+      "rewards": {
+        "signature": "eventyr:furnace_rebuttal",
+        "xp": 700,
+        "materials": [
+          {
+            "item": "eventyr:ender_alloy",
+            "min": 6,
+            "max": 10
+          },
+          {
+            "item": "eventyr:astral_dust",
+            "min": 6,
+            "max": 10
+          },
+          {
+            "item": "eventyr:celestial_ingot",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:ferravoss_display_trophy",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "bonus": [
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "exclusives": [
+          "eventyr:flawless_onyx"
+        ],
+        "exclusive_chance": 0.28,
+        "legendary_chance": 0.04,
+        "armor": [
+          "eventyr:starforged_helmet",
+          "eventyr:starforged_chestplate",
+          "eventyr:starforged_leggings",
+          "eventyr:starforged_boots"
+        ],
+        "rare_signature": [
+          "eventyr:furnace_rebuttal"
+        ],
+        "rare_signature_chance": 0.07
+      },
+      "loot_armor_tier": 8,
+      "trophy": "eventyr:ferravoss_display_trophy"
+    },
+    {
+      "id": "caelith",
+      "name": "Caelith",
+      "title": "The Mirror Lancer",
+      "enabled": false,
+      "base": "WITHER_SKELETON",
+      "tier": 8,
+      "health": 12600,
+      "damage": 0,
+      "armor": 0.15,
+      "scale": 1.4,
+      "speed": 0.29,
+      "boss_bar_color": "BLUE",
+      "minions": [],
+      "phases": [
+        {
+          "hp_below": 1,
+          "name": "One Reflection",
+          "speed_mult": 1.0,
+          "attacks": [
+            {
+              "id": "reserve_mirror_point",
+              "cooldown": 170,
+              "params": {
+                "damage": 24
+              },
+              "telegraph": 34
+            },
+            {
+              "id": "reserve_prism_fork",
+              "cooldown": 190,
+              "params": {
+                "damage": 24
+              },
+              "telegraph": 34
+            }
+          ]
+        },
+        {
+          "hp_below": 0.66,
+          "name": "A Fractured Image",
+          "speed_mult": 1.06,
+          "attacks": [
+            {
+              "id": "reserve_mirror_point",
+              "cooldown": 170,
+              "params": {
+                "damage": 27
+              },
+              "telegraph": 34
+            },
+            {
+              "id": "reserve_prism_fork",
+              "cooldown": 190,
+              "params": {
+                "damage": 27
+              },
+              "telegraph": 34
+            },
+            {
+              "id": "reserve_silver_exchange",
+              "cooldown": 210,
+              "params": {
+                "damage": 27
+              },
+              "telegraph": 40
+            }
+          ]
+        },
+        {
+          "hp_below": 0.3,
+          "name": "The Last True Face",
+          "speed_mult": 1.12,
+          "attacks": [
+            {
+              "id": "reserve_prism_fork",
+              "cooldown": 190,
+              "params": {
+                "damage": 30
+              },
+              "telegraph": 34
+            },
+            {
+              "id": "reserve_silver_exchange",
+              "cooldown": 210,
+              "params": {
+                "damage": 30
+              },
+              "telegraph": 40
+            },
+            {
+              "id": "reserve_broken_reflection",
+              "cooldown": 230,
+              "params": {
+                "damage": 30
+              },
+              "telegraph": 40
+            }
+          ]
+        }
+      ],
+      "description": "A narrow central thrust precedes two wider side thrusts; dodge in, then out. Avoid the two parallel mirror rails; the middle remains open. Leave the fixed silver mark; the second mark is behind it. Dodge the first diagonal, then the opposite diagonal 30 ticks later.",
+      "reserve_items": [
+        "mirror_partisan"
+      ],
+      "arena_name": "The Mirror Lancer Court",
+      "style": "sky_island",
+      "placement": "near_spawn",
+      "flying": false,
+      "music": "A measured duel: iron, bells and answering steel",
+      "dialogue": {
+        "intro": "Read my weapon. Meet me on equal ground.",
+        "phase_2": "A Fractured Image. Keep your footing.",
+        "phase_3": "The Last True Face. One last answer.",
+        "death": "The field is yours.",
+        "escape": "We will finish this another day."
+      },
+      "color": "#A9E2EF",
+      "max_minions": 0,
+      "rewards": {
+        "signature": "eventyr:mirror_partisan",
+        "xp": 700,
+        "materials": [
+          {
+            "item": "eventyr:ender_alloy",
+            "min": 6,
+            "max": 10
+          },
+          {
+            "item": "eventyr:astral_dust",
+            "min": 6,
+            "max": 10
+          },
+          {
+            "item": "eventyr:celestial_ingot",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:caelith_display_trophy",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "bonus": [
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "exclusives": [
+          "eventyr:flawless_onyx"
+        ],
+        "exclusive_chance": 0.28,
+        "legendary_chance": 0.04,
+        "armor": [
+          "eventyr:starforged_helmet",
+          "eventyr:starforged_chestplate",
+          "eventyr:starforged_leggings",
+          "eventyr:starforged_boots"
+        ],
+        "rare_signature": [
+          "eventyr:mirror_partisan"
+        ],
+        "rare_signature_chance": 0.07
+      },
+      "loot_armor_tier": 8,
+      "trophy": "eventyr:caelith_display_trophy"
+    },
+    {
+      "id": "vespera",
+      "name": "Empress Vespera",
+      "title": "of the Hive",
+      "enabled": true,
+      "gear_aware": true,
+      "base": "HUSK",
+      "tier": 8,
+      "health": 55000,
+      "damage": 0,
+      "armor": 0.15,
+      "scale": 1.7,
+      "speed": 0.26,
+      "boss_bar_color": "YELLOW",
+      "color": "#E7B73D",
+      "flying": true,
+      "arena_name": "The Amber Conservatory",
+      "style": "sky_island",
+      "placement": "near_spawn",
+      "minions": [],
+      "max_minions": 6,
+      "health_per_player": 1.0,
+      "damage_per_player": 0.05,
+      "gear": {
+        "armor_set": "hiveguard",
+        "tier": 7,
+        "tool": "hiveguard_drill"
+      },
+      "description": "A regal wasp-queen conducts shield walls, pincer attacks and winning drone formations. Leave amber circles; allies smash honey traps in three hits. At low health she sheds her royal armor and attacks from the air. Stand in the calm eye of Swarm Storm.",
+      "phases": [
+        {
+          "name": "The Gilded Procession",
+          "hp_below": 1,
+          "speed_mult": 1.0,
+          "attacks": [
+            {
+              "id": "hive_baton",
+              "cooldown": 180,
+              "telegraph": 38,
+              "params": {
+                "damage": 23
+              }
+            },
+            {
+              "id": "hive_conduct",
+              "cooldown": 225,
+              "telegraph": 38,
+              "params": {
+                "damage": 23
+              }
+            },
+            {
+              "id": "hive_wave",
+              "cooldown": 270,
+              "telegraph": 40,
+              "params": {
+                "damage": 23
+              }
+            }
+          ]
+        },
+        {
+          "name": "Pincer Symphony",
+          "hp_below": 0.8,
+          "speed_mult": 1.04,
+          "attacks": [
+            {
+              "id": "hive_pincer",
+              "cooldown": 180,
+              "telegraph": 38,
+              "params": {
+                "damage": 25
+              }
+            },
+            {
+              "id": "hive_honey",
+              "cooldown": 225,
+              "telegraph": 38,
+              "params": {
+                "damage": 25
+              }
+            },
+            {
+              "id": "hive_conduct",
+              "cooldown": 270,
+              "telegraph": 38,
+              "params": {
+                "damage": 25
+              }
+            }
+          ]
+        },
+        {
+          "name": "The Amber Court",
+          "hp_below": 0.6,
+          "speed_mult": 1.08,
+          "attacks": [
+            {
+              "id": "hive_honey",
+              "cooldown": 180,
+              "telegraph": 38,
+              "params": {
+                "damage": 27
+              }
+            },
+            {
+              "id": "hive_baton",
+              "cooldown": 225,
+              "telegraph": 38,
+              "params": {
+                "damage": 27
+              }
+            },
+            {
+              "id": "hive_wave",
+              "cooldown": 270,
+              "telegraph": 40,
+              "params": {
+                "damage": 27
+              }
+            }
+          ]
+        },
+        {
+          "name": "The Crown Unarmored",
+          "hp_below": 0.4,
+          "speed_mult": 1.12,
+          "attacks": [
+            {
+              "id": "hive_molt",
+              "cooldown": 180,
+              "telegraph": 38,
+              "params": {
+                "damage": 29
+              }
+            },
+            {
+              "id": "hive_dive",
+              "cooldown": 225,
+              "telegraph": 38,
+              "params": {
+                "damage": 29
+              }
+            },
+            {
+              "id": "hive_wave",
+              "cooldown": 270,
+              "telegraph": 40,
+              "params": {
+                "damage": 29
+              }
+            }
+          ]
+        },
+        {
+          "name": "Swarm Requiem",
+          "hp_below": 0.2,
+          "speed_mult": 1.16,
+          "attacks": [
+            {
+              "id": "hive_storm",
+              "cooldown": 180,
+              "telegraph": 38,
+              "params": {
+                "damage": 31
+              }
+            },
+            {
+              "id": "hive_dive",
+              "cooldown": 225,
+              "telegraph": 38,
+              "params": {
+                "damage": 31
+              }
+            },
+            {
+              "id": "hive_honey",
+              "cooldown": 270,
+              "telegraph": 38,
+              "params": {
+                "damage": 31
+              }
+            }
+          ]
+        }
+      ],
+      "rewards": {
+        "xp": 900,
+        "materials": [
+          {
+            "item": "eventyr:astral_dust",
+            "min": 5,
+            "max": 9
+          },
+          {
+            "item": "eventyr:celestial_ingot",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:vespera_display_trophy",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "bonus": [
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "exclusives": [],
+        "exclusive_chance": 0,
+        "legendary_chance": 0.04,
+        "rare_signature": [
+          "eventyr:hive_crown_helmet",
+          "eventyr:hive_crown_chestplate",
+          "eventyr:hive_crown_leggings",
+          "eventyr:hive_crown_boots"
+        ],
+        "rare_signature_chance": 0.07,
+        "armor": [
+          "eventyr:hiveguard_helmet",
+          "eventyr:hiveguard_chestplate",
+          "eventyr:hiveguard_leggings",
+          "eventyr:hiveguard_boots"
+        ]
+      },
+      "dialogue": {
+        "intro": "One gesture. A thousand wings. Dance.",
+        "death": "The crown falls. The sky remembers.",
+        "escape": "The storm will bring us back.",
+        "phase_2": "Pincer Symphony! Read the ground. Keep moving.",
+        "phase_3": "The Amber Court! Read the ground. Keep moving.",
+        "phase_4": "The Crown Unarmored! Read the ground. Keep moving.",
+        "phase_5": "Swarm Requiem! Read the ground. Keep moving."
+      },
+      "loot_armor_tier": 8,
+      "trophy": "eventyr:vespera_display_trophy"
+    },
+    {
+      "id": "malakar",
+      "name": "Malakar",
+      "title": "the Ossuary King",
+      "enabled": true,
+      "gear_aware": true,
+      "base": "HUSK",
+      "tier": 8,
+      "health": 55000,
+      "damage": 0,
+      "armor": 0.15,
+      "scale": 1.7,
+      "speed": 0.26,
+      "boss_bar_color": "BLUE",
+      "color": "#D5D3AD",
+      "flying": false,
+      "arena_name": "The Ossuary Nave",
+      "style": "sky_island",
+      "placement": "near_spawn",
+      "minions": [],
+      "max_minions": 6,
+      "health_per_player": 1.0,
+      "damage_per_player": 0.05,
+      "gear": {
+        "armor_set": "ossuary",
+        "tier": 7,
+        "tool": "ossuary_drill"
+      },
+      "description": "A skeletal king carries a cathedral in his ribs. Smash fallen bone knights before they rebuild. Four additional arms pull bones from marked ground into weapons. At the last phase the cathedral collapses and reassembles as a bone dragon. Sidestep its long breath.",
+      "phases": [
+        {
+          "name": "The Funeral Cathedral",
+          "hp_below": 1,
+          "speed_mult": 1.0,
+          "attacks": [
+            {
+              "id": "bone_bell",
+              "cooldown": 180,
+              "telegraph": 38,
+              "params": {
+                "damage": 23
+              }
+            },
+            {
+              "id": "bone_sweep",
+              "cooldown": 225,
+              "telegraph": 38,
+              "params": {
+                "damage": 23
+              }
+            },
+            {
+              "id": "bone_wave",
+              "cooldown": 270,
+              "telegraph": 40,
+              "params": {
+                "damage": 23
+              }
+            }
+          ]
+        },
+        {
+          "name": "Six Hands of the King",
+          "hp_below": 0.8,
+          "speed_mult": 1.04,
+          "attacks": [
+            {
+              "id": "bone_sixfold",
+              "cooldown": 180,
+              "telegraph": 38,
+              "params": {
+                "damage": 25
+              }
+            },
+            {
+              "id": "bone_sweep",
+              "cooldown": 225,
+              "telegraph": 38,
+              "params": {
+                "damage": 25
+              }
+            },
+            {
+              "id": "bone_wave",
+              "cooldown": 270,
+              "telegraph": 40,
+              "params": {
+                "damage": 25
+              }
+            }
+          ]
+        },
+        {
+          "name": "The Arena Becomes a Body",
+          "hp_below": 0.6,
+          "speed_mult": 1.08,
+          "attacks": [
+            {
+              "id": "bone_forge",
+              "cooldown": 180,
+              "telegraph": 38,
+              "params": {
+                "damage": 27
+              }
+            },
+            {
+              "id": "ossuary_rain",
+              "cooldown": 225,
+              "telegraph": 38,
+              "params": {
+                "damage": 27
+              }
+            },
+            {
+              "id": "bone_wave",
+              "cooldown": 270,
+              "telegraph": 40,
+              "params": {
+                "damage": 27
+              }
+            }
+          ]
+        },
+        {
+          "name": "The Nave Collapses",
+          "hp_below": 0.4,
+          "speed_mult": 1.12,
+          "attacks": [
+            {
+              "id": "bone_collapse",
+              "cooldown": 180,
+              "telegraph": 38,
+              "params": {
+                "damage": 29
+              }
+            },
+            {
+              "id": "bone_sixfold",
+              "cooldown": 225,
+              "telegraph": 38,
+              "params": {
+                "damage": 29
+              }
+            },
+            {
+              "id": "ossuary_rain",
+              "cooldown": 270,
+              "telegraph": 38,
+              "params": {
+                "damage": 29
+              }
+            }
+          ]
+        },
+        {
+          "name": "The Ossuary Wyrm",
+          "hp_below": 0.2,
+          "speed_mult": 1.16,
+          "attacks": [
+            {
+              "id": "dragon_breath",
+              "cooldown": 180,
+              "telegraph": 38,
+              "params": {
+                "damage": 31
+              }
+            },
+            {
+              "id": "dragon_tail",
+              "cooldown": 225,
+              "telegraph": 38,
+              "params": {
+                "damage": 31
+              }
+            },
+            {
+              "id": "ossuary_rain",
+              "cooldown": 270,
+              "telegraph": 38,
+              "params": {
+                "damage": 31
+              }
+            },
+            {
+              "id": "bone_wave",
+              "cooldown": 315,
+              "telegraph": 40,
+              "params": {
+                "damage": 31
+              }
+            }
+          ]
+        }
+      ],
+      "rewards": {
+        "xp": 900,
+        "materials": [
+          {
+            "item": "eventyr:astral_dust",
+            "min": 5,
+            "max": 9
+          },
+          {
+            "item": "eventyr:celestial_ingot",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:malakar_display_trophy",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "bonus": [
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "exclusives": [],
+        "exclusive_chance": 0,
+        "legendary_chance": 0.04,
+        "rare_signature": [
+          "eventyr:ossuary_greataxe"
+        ],
+        "rare_signature_chance": 0.07,
+        "armor": [
+          "eventyr:ossuary_helmet",
+          "eventyr:ossuary_chestplate",
+          "eventyr:ossuary_leggings",
+          "eventyr:ossuary_boots"
+        ]
+      },
+      "dialogue": {
+        "intro": "Your bones shall finish my cathedral.",
+        "death": "The crown falls. The sky remembers.",
+        "escape": "The storm will bring us back.",
+        "phase_2": "Six Hands of the King! Read the ground. Keep moving.",
+        "phase_3": "The Arena Becomes a Body! Read the ground. Keep moving.",
+        "phase_4": "The Nave Collapses! Read the ground. Keep moving.",
+        "phase_5": "The Ossuary Wyrm! Read the ground. Keep moving."
+      },
+      "loot_armor_tier": 8,
+      "trophy": "eventyr:malakar_display_trophy"
+    },
+    {
+      "id": "shrike_galewing",
+      "name": "Shrike and Galewing",
+      "title": "Hearts of the Storm",
+      "enabled": true,
+      "gear_aware": true,
+      "base": "HUSK",
+      "tier": 8,
+      "health": 55000,
+      "damage": 0,
+      "armor": 0.15,
+      "scale": 1.7,
+      "speed": 0.26,
+      "boss_bar_color": "BLUE",
+      "color": "#6BCDE0",
+      "flying": true,
+      "arena_name": "The Broken Jetstream",
+      "style": "sky_island",
+      "placement": "near_spawn",
+      "minions": [],
+      "max_minions": 6,
+      "health_per_player": 1.0,
+      "damage_per_player": 0.05,
+      "gear": {
+        "armor_set": "galehunter",
+        "tier": 7,
+        "tool": "galehunter_drill"
+      },
+      "description": "A raptor-masked duelist rides a huge storm raptor. Dodge blue dives, talon lifts and wind strafes. At 60% they separate: Shrike duels while Galewing swoops to rescue him. Kill either partner first and the survivor goes berserk. Both must fall.",
+      "phases": [
+        {
+          "name": "Riders of the Front",
+          "hp_below": 1,
+          "speed_mult": 1.0,
+          "attacks": [
+            {
+              "id": "storm_dive",
+              "cooldown": 180,
+              "telegraph": 38,
+              "params": {
+                "damage": 23
+              }
+            },
+            {
+              "id": "storm_strafe",
+              "cooldown": 225,
+              "telegraph": 38,
+              "params": {
+                "damage": 23
+              }
+            },
+            {
+              "id": "storm_wave",
+              "cooldown": 270,
+              "telegraph": 40,
+              "params": {
+                "damage": 23
+              }
+            }
+          ]
+        },
+        {
+          "name": "The Hunting Talons",
+          "hp_below": 0.8,
+          "speed_mult": 1.04,
+          "attacks": [
+            {
+              "id": "storm_talon",
+              "cooldown": 180,
+              "telegraph": 38,
+              "params": {
+                "damage": 25
+              }
+            },
+            {
+              "id": "storm_strafe",
+              "cooldown": 225,
+              "telegraph": 38,
+              "params": {
+                "damage": 25
+              }
+            },
+            {
+              "id": "storm_dive",
+              "cooldown": 270,
+              "telegraph": 38,
+              "params": {
+                "damage": 25
+              }
+            }
+          ]
+        },
+        {
+          "name": "The Unseated Blade",
+          "hp_below": 0.6,
+          "speed_mult": 1.08,
+          "attacks": [
+            {
+              "id": "shrike_duel",
+              "cooldown": 180,
+              "telegraph": 38,
+              "params": {
+                "damage": 27
+              }
+            },
+            {
+              "id": "galewing_rescue",
+              "cooldown": 225,
+              "telegraph": 38,
+              "params": {
+                "damage": 27
+              }
+            },
+            {
+              "id": "storm_wave",
+              "cooldown": 270,
+              "telegraph": 40,
+              "params": {
+                "damage": 27
+              }
+            }
+          ]
+        },
+        {
+          "name": "Two Hearts of the Storm",
+          "hp_below": 0.4,
+          "speed_mult": 1.12,
+          "attacks": [
+            {
+              "id": "storm_split",
+              "cooldown": 180,
+              "telegraph": 38,
+              "params": {
+                "damage": 29
+              }
+            },
+            {
+              "id": "storm_talon",
+              "cooldown": 225,
+              "telegraph": 38,
+              "params": {
+                "damage": 29
+              }
+            },
+            {
+              "id": "shrike_duel",
+              "cooldown": 270,
+              "telegraph": 38,
+              "params": {
+                "damage": 29
+              }
+            }
+          ]
+        },
+        {
+          "name": "The Last Wingbeat",
+          "hp_below": 0.2,
+          "speed_mult": 1.16,
+          "attacks": [
+            {
+              "id": "storm_chase",
+              "cooldown": 180,
+              "telegraph": 38,
+              "params": {
+                "damage": 31
+              }
+            },
+            {
+              "id": "storm_split",
+              "cooldown": 225,
+              "telegraph": 38,
+              "params": {
+                "damage": 31
+              }
+            },
+            {
+              "id": "storm_dive",
+              "cooldown": 270,
+              "telegraph": 38,
+              "params": {
+                "damage": 31
+              }
+            },
+            {
+              "id": "storm_wave",
+              "cooldown": 315,
+              "telegraph": 40,
+              "params": {
+                "damage": 31
+              }
+            }
+          ]
+        }
+      ],
+      "rewards": {
+        "xp": 900,
+        "materials": [
+          {
+            "item": "eventyr:astral_dust",
+            "min": 5,
+            "max": 9
+          },
+          {
+            "item": "eventyr:celestial_ingot",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "item": "eventyr:shrike_galewing_display_trophy",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "bonus": [
+          {
+            "item": "eventyr:void_heart",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "exclusives": [],
+        "exclusive_chance": 0,
+        "legendary_chance": 0.04,
+        "rare_signature": [
+          "eventyr:storm_raptor_key"
+        ],
+        "rare_signature_chance": 0.07,
+        "mobility_signature": "eventyr:storm_kestrel_key",
+        "mobility_signature_chance": 0.025,
+        "armor": [
+          "eventyr:galehunter_helmet",
+          "eventyr:galehunter_chestplate",
+          "eventyr:galehunter_leggings",
+          "eventyr:galehunter_boots"
+        ]
+      },
+      "dialogue": {
+        "intro": "Two hearts. One storm. Follow if you dare.",
+        "death": "The crown falls. The sky remembers.",
+        "escape": "The storm will bring us back.",
+        "phase_2": "The Hunting Talons! Read the ground. Keep moving.",
+        "phase_3": "The Unseated Blade! Read the ground. Keep moving.",
+        "phase_4": "Two Hearts of the Storm! Read the ground. Keep moving.",
+        "phase_5": "The Last Wingbeat! Read the ground. Keep moving."
+      },
+      "loot_armor_tier": 8,
+      "trophy": "eventyr:shrike_galewing_display_trophy"
+    },
+    {
+      "id": "tidewrought_leviathan",
+      "name": "The Tidewrought Leviathan",
+      "title": "Keeper of the Drowned Meridian",
+      "enabled": true,
+      "gear_aware": true,
+      "base": "IRON_GOLEM",
+      "tier": 8,
+      "health": 55000,
+      "damage": 0,
+      "armor": 0,
+      "scale": 1,
+      "speed": 0.17,
+      "health_per_player": 1.0,
+      "damage_per_player": 0.05,
+      "boss_bar_color": "BLUE",
+      "color": "#78E4D7",
+      "flying": false,
+      "arena_name": "The Wreckbound Meridian",
+      "style": "wreck_sea",
+      "placement": "near_spawn",
+      "music": "worldboss_tidewrought_leviathan",
+      "minions": [],
+      "max_minions": 0,
+      "description": "An armored sea leviathan surfaces among floating shipwrecks. Jump its expanding tidal crest, leave fixed whirlpool marks, clear the breach landing circle and weave between crosscurrents. Five phases at 100/80/60/40/20% health. Gear-aware health budgets roughly six minutes for one to six fighters. Every positive contributor rolls a 7% Undertow Trident and a separate 2.5% Tidewake Skiff key. Neither is guaranteed. The skiff binds to its first captain; /seaskiff recall needs open water.",
+      "phases": [
+        {
+          "name": "The Wrecks Remember",
+          "hp_below": 1,
+          "speed_mult": 1.0,
+          "attacks": [
+            {
+              "id": "tide_wave",
+              "cooldown": 190,
+              "telegraph": 48,
+              "params": {
+                "damage": 24,
+                "radius": 6
+              }
+            },
+            {
+              "id": "tide_whirlpool",
+              "cooldown": 225,
+              "telegraph": 48,
+              "params": {
+                "damage": 24,
+                "radius": 3
+              }
+            },
+            {
+              "id": "tide_breach",
+              "cooldown": 260,
+              "telegraph": 48,
+              "params": {
+                "damage": 24,
+                "radius": 6
+              }
+            }
+          ]
+        },
+        {
+          "name": "The Drowned Compass",
+          "hp_below": 0.8,
+          "speed_mult": 1.035,
+          "attacks": [
+            {
+              "id": "tide_whirlpool",
+              "cooldown": 190,
+              "telegraph": 48,
+              "params": {
+                "damage": 26,
+                "radius": 3
+              }
+            },
+            {
+              "id": "tide_crosscurrent",
+              "cooldown": 225,
+              "telegraph": 48,
+              "params": {
+                "damage": 26,
+                "radius": 6
+              }
+            },
+            {
+              "id": "tide_wave",
+              "cooldown": 260,
+              "telegraph": 48,
+              "params": {
+                "damage": 26,
+                "radius": 6
+              }
+            }
+          ]
+        },
+        {
+          "name": "A Sea Without Shore",
+          "hp_below": 0.6,
+          "speed_mult": 1.07,
+          "attacks": [
+            {
+              "id": "tide_breach",
+              "cooldown": 190,
+              "telegraph": 48,
+              "params": {
+                "damage": 28,
+                "radius": 6
+              }
+            },
+            {
+              "id": "tide_whirlpool",
+              "cooldown": 225,
+              "telegraph": 48,
+              "params": {
+                "damage": 28,
+                "radius": 3
+              }
+            },
+            {
+              "id": "tide_crosscurrent",
+              "cooldown": 260,
+              "telegraph": 48,
+              "params": {
+                "damage": 28,
+                "radius": 6
+              }
+            }
+          ]
+        },
+        {
+          "name": "Keelbreaker Ascendant",
+          "hp_below": 0.4,
+          "speed_mult": 1.105,
+          "attacks": [
+            {
+              "id": "tide_crosscurrent",
+              "cooldown": 190,
+              "telegraph": 48,
+              "params": {
+                "damage": 30,
+                "radius": 6
+              }
+            },
+            {
+              "id": "tide_breach",
+              "cooldown": 225,
+              "telegraph": 48,
+              "params": {
+                "damage": 30,
+                "radius": 6
+              }
+            },
+            {
+              "id": "tide_wave",
+              "cooldown": 260,
+              "telegraph": 48,
+              "params": {
+                "damage": 30,
+                "radius": 6
+              }
+            }
+          ]
+        },
+        {
+          "name": "The Last Great Tide",
+          "hp_below": 0.2,
+          "speed_mult": 1.1400000000000001,
+          "attacks": [
+            {
+              "id": "tide_breach",
+              "cooldown": 190,
+              "telegraph": 48,
+              "params": {
+                "damage": 32,
+                "radius": 6
+              }
+            },
+            {
+              "id": "tide_wave",
+              "cooldown": 225,
+              "telegraph": 48,
+              "params": {
+                "damage": 32,
+                "radius": 6
+              }
+            },
+            {
+              "id": "tide_whirlpool",
+              "cooldown": 260,
+              "telegraph": 48,
+              "params": {
+                "damage": 32,
+                "radius": 3
+              }
+            },
+            {
+              "id": "tide_crosscurrent",
+              "cooldown": 295,
+              "telegraph": 48,
+              "params": {
+                "damage": 32,
+                "radius": 6
+              }
+            }
+          ]
+        }
+      ],
+      "rewards": {
+        "xp": 1000,
+        "materials": [
+          {
+            "item": "eventyr:astral_dust",
+            "min": 5,
+            "max": 9
+          },
+          {
+            "item": "eventyr:celestial_ingot",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:drowned_compass",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "bonus": [
+          {
+            "item": "eventyr:astral_dust",
+            "min": 2,
+            "max": 4
+          }
+        ],
+        "exclusives": [],
+        "exclusive_chance": 0,
+        "legendary_chance": 0.04,
+        "rare_signature": [
+          "eventyr:undertow_trident"
+        ],
+        "rare_signature_chance": 0.07,
+        "mobility_signature": "eventyr:tidewake_skiff_key",
+        "mobility_signature_chance": 0.025
+      },
+      "loot_armor_tier": 8,
+      "journal": [
+        "Jump the expanding white tidal crest. Blue rails are crosscurrents: stand between them.",
+        "Whirlpools mark three old positions and pull only after the warning. Leave their circles.",
+        "The breach has a fixed landing circle: the leap lasts one second after the warning. Clear its rim.",
+        "The sea is a shallow contained basin. Connected wreck decks and gangways offer firm footing.",
+        "Every positive contributor rolls a 7% Undertow Trident and a separate 2.5% Tidewake Skiff key. Neither is guaranteed. The skiff binds to its first captain; /seaskiff recall needs open water."
+      ],
+      "dialogue": {
+        "intro": "Every keel returns to me.",
+        "death": "The compass points home.",
+        "escape": "Another wreck for the deep.",
+        "phase_2": "The Drowned Compass. Jump the expanding white tidal crest. Blue rails are crosscurrents: stand between them.",
+        "phase_3": "A Sea Without Shore. Whirlpools mark three old positions and pull only after the warning. Leave their circles.",
+        "phase_4": "Keelbreaker Ascendant. The breach has a fixed landing circle: the leap lasts one second after the warning. Clear its rim.",
+        "phase_5": "The Last Great Tide. The sea is a shallow contained basin. Connected wreck decks and gangways offer firm footing."
+      }
+    },
+    {
+      "id": "ashen_colossus",
+      "name": "The Ashen Colossus",
+      "title": "The First Forge Still Burning",
+      "enabled": true,
+      "gear_aware": true,
+      "base": "IRON_GOLEM",
+      "tier": 8,
+      "health": 55000,
+      "damage": 0,
+      "armor": 0,
+      "scale": 1,
+      "speed": 0.19,
+      "health_per_player": 1.0,
+      "damage_per_player": 0.05,
+      "boss_bar_color": "RED",
+      "color": "#FFA551",
+      "flying": false,
+      "arena_name": "The Scorched Crucible",
+      "style": "scorched_badlands",
+      "placement": "near_spawn",
+      "music": "worldboss_ashen_colossus",
+      "minions": [],
+      "max_minions": 0,
+      "description": "A walking lava forge crowned with broken basalt anvils. Dodge falling magma pillars, weave between ground faults and alternate centre/outside/centre during its three-beat eruption. Five phases at 100/80/60/40/20% health. Gear-aware health budgets roughly six minutes for one to six fighters. Every positive contributor rolls a 7% First Forge Maul. Qualified material shares also include an Embercrown Reliquary cosmetic. The maul is boss rarity; right-click draws a warned forge fault.",
+      "phases": [
+        {
+          "name": "The Sleeping Crucible",
+          "hp_below": 1,
+          "speed_mult": 1.0,
+          "attacks": [
+            {
+              "id": "ashen_pillars",
+              "cooldown": 190,
+              "telegraph": 52,
+              "params": {
+                "damage": 24,
+                "radius": 3
+              }
+            },
+            {
+              "id": "ashen_split",
+              "cooldown": 225,
+              "telegraph": 48,
+              "params": {
+                "damage": 24,
+                "radius": 6
+              }
+            },
+            {
+              "id": "ashen_hammer",
+              "cooldown": 260,
+              "telegraph": 48,
+              "params": {
+                "damage": 24,
+                "radius": 6
+              }
+            }
+          ]
+        },
+        {
+          "name": "Faults Beneath the Crown",
+          "hp_below": 0.8,
+          "speed_mult": 1.035,
+          "attacks": [
+            {
+              "id": "ashen_split",
+              "cooldown": 190,
+              "telegraph": 48,
+              "params": {
+                "damage": 26,
+                "radius": 6
+              }
+            },
+            {
+              "id": "ashen_pillars",
+              "cooldown": 225,
+              "telegraph": 52,
+              "params": {
+                "damage": 26,
+                "radius": 3
+              }
+            },
+            {
+              "id": "ashen_hammer",
+              "cooldown": 260,
+              "telegraph": 48,
+              "params": {
+                "damage": 26,
+                "radius": 6
+              }
+            }
+          ]
+        },
+        {
+          "name": "The Furnace Walks",
+          "hp_below": 0.6,
+          "speed_mult": 1.07,
+          "attacks": [
+            {
+              "id": "ashen_eruption",
+              "cooldown": 190,
+              "telegraph": 52,
+              "params": {
+                "damage": 28,
+                "radius": 6
+              }
+            },
+            {
+              "id": "ashen_pillars",
+              "cooldown": 225,
+              "telegraph": 52,
+              "params": {
+                "damage": 28,
+                "radius": 3
+              }
+            },
+            {
+              "id": "ashen_split",
+              "cooldown": 260,
+              "telegraph": 48,
+              "params": {
+                "damage": 28,
+                "radius": 6
+              }
+            }
+          ]
+        },
+        {
+          "name": "Anvil of the Badlands",
+          "hp_below": 0.4,
+          "speed_mult": 1.105,
+          "attacks": [
+            {
+              "id": "ashen_hammer",
+              "cooldown": 190,
+              "telegraph": 48,
+              "params": {
+                "damage": 30,
+                "radius": 6
+              }
+            },
+            {
+              "id": "ashen_eruption",
+              "cooldown": 225,
+              "telegraph": 52,
+              "params": {
+                "damage": 30,
+                "radius": 6
+              }
+            },
+            {
+              "id": "ashen_pillars",
+              "cooldown": 260,
+              "telegraph": 52,
+              "params": {
+                "damage": 30,
+                "radius": 3
+              }
+            }
+          ]
+        },
+        {
+          "name": "The Mountain Erupts",
+          "hp_below": 0.2,
+          "speed_mult": 1.1400000000000001,
+          "attacks": [
+            {
+              "id": "ashen_eruption",
+              "cooldown": 190,
+              "telegraph": 52,
+              "params": {
+                "damage": 32,
+                "radius": 6
+              }
+            },
+            {
+              "id": "ashen_split",
+              "cooldown": 225,
+              "telegraph": 48,
+              "params": {
+                "damage": 32,
+                "radius": 6
+              }
+            },
+            {
+              "id": "ashen_pillars",
+              "cooldown": 260,
+              "telegraph": 52,
+              "params": {
+                "damage": 32,
+                "radius": 3
+              }
+            },
+            {
+              "id": "ashen_hammer",
+              "cooldown": 295,
+              "telegraph": 48,
+              "params": {
+                "damage": 32,
+                "radius": 6
+              }
+            }
+          ]
+        }
+      ],
+      "rewards": {
+        "xp": 1000,
+        "materials": [
+          {
+            "item": "eventyr:astral_dust",
+            "min": 5,
+            "max": 9
+          },
+          {
+            "item": "eventyr:celestial_ingot",
+            "min": 2,
+            "max": 4
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:embercrown_reliquary",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "bonus": [
+          {
+            "item": "eventyr:astral_dust",
+            "min": 2,
+            "max": 4
+          }
+        ],
+        "exclusives": [],
+        "exclusive_chance": 0,
+        "legendary_chance": 0.04,
+        "rare_signature": [
+          "eventyr:first_forge_maul"
+        ],
+        "rare_signature_chance": 0.07
+      },
+      "loot_armor_tier": 8,
+      "journal": [
+        "Magma pillars fall onto three fixed marks. Their warning lasts 2.6 seconds. Clear the orange circles.",
+        "Ground Split draws three fault lanes. Stand between their rails; the court itself is never destroyed.",
+        "Eruption alternates outer ring, centre, outer ring. Each follow-up has a fresh 1.8-second warning.",
+        "The hammer strike marks its target before it falls. Step beyond the circle; armor and Ward apply.",
+        "Every positive contributor rolls a 7% First Forge Maul. Qualified material shares also include an Embercrown Reliquary cosmetic. The maul is boss rarity; right-click draws a warned forge fault."
+      ],
+      "dialogue": {
+        "intro": "I forged this mountain. I will forge your ending.",
+        "death": "At last... the furnace rests.",
+        "escape": "The mountain keeps its fire.",
+        "phase_2": "Faults Beneath the Crown. Magma pillars fall onto three fixed marks. Their warning lasts 2.6 seconds. Clear the orange circles.",
+        "phase_3": "The Furnace Walks. Ground Split draws three fault lanes. Stand between their rails; the court itself is never destroyed.",
+        "phase_4": "Anvil of the Badlands. Eruption alternates outer ring, centre, outer ring. Each follow-up has a fresh 1.8-second warning.",
+        "phase_5": "The Mountain Erupts. The hammer strike marks its target before it falls. Step beyond the circle; armor and Ward apply."
+      }
+    }
+  ]
+}

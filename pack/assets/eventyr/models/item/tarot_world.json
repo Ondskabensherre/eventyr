@@ -1,0 +1,190 @@
+{
+ "textures": {
+  "front": "eventyr:item/tarot_world",
+  "back": "eventyr:item/tarot_back",
+  "particle": "eventyr:item/tarot_back"
+ },
+ "gui_light": "front",
+ "elements": [
+  {
+   "from": [
+    3.4285714285714284,
+    0,
+    7.875
+   ],
+   "to": [
+    12.571428571428571,
+    16,
+    8.125
+   ],
+   "shade": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#front"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#back"
+    },
+    "east": {
+     "uv": [
+      0.5,
+      0,
+      1,
+      16
+     ],
+     "texture": "#back"
+    },
+    "west": {
+     "uv": [
+      0.5,
+      0,
+      1,
+      16
+     ],
+     "texture": "#back"
+    },
+    "up": {
+     "uv": [
+      0,
+      0.5,
+      16,
+      1
+     ],
+     "texture": "#back"
+    },
+    "down": {
+     "uv": [
+      0,
+      0.5,
+      16,
+      1
+     ],
+     "texture": "#back"
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "scale": [
+    0.95,
+    0.95,
+    0.95
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    0
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    0,
+    -12
+   ],
+   "translation": [
+    1,
+    1,
+    0
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    0,
+    12
+   ],
+   "translation": [
+    1,
+    1,
+    0
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  },
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    2,
+    0
+   ],
+   "scale": [
+    0.75,
+    0.75,
+    0.75
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    2,
+    0
+   ],
+   "scale": [
+    0.75,
+    0.75,
+    0.75
+   ]
+  }
+ }
+}

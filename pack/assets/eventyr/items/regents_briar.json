@@ -1,0 +1,1 @@
+{"model": {"type": "minecraft:select", "property": "minecraft:display_context", "cases": [{"when": ["gui", "ground", "fixed"], "model": {"type": "minecraft:model", "model": "eventyr:item/regents_briar"}}], "fallback": {"type": "minecraft:model", "model": "eventyr:item/regents_briar_hand"}}}

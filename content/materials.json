@@ -1,0 +1,1271 @@
+[
+  {
+    "id": "verdant_resin",
+    "name": "Verdant Resin",
+    "tier": 1,
+    "rarity": "common",
+    "description": "Sticky sap bled from a briarling's bark.",
+    "source": "Dropped by Briarling (50%). Found in Overgrown Ruin chests.",
+    "base": "HONEYCOMB"
+  },
+  {
+    "id": "scarab_carapace",
+    "name": "Scarab Carapace",
+    "tier": 1,
+    "rarity": "common",
+    "description": "A sun-baked beetle shell, hard as bronze.",
+    "source": "Dropped by Sandscour Mummy (50%), Dune Stalker (20%). Found in Sandsworn Crypt chests; vanilla desert pyramid chests.",
+    "base": "RABBIT_HIDE"
+  },
+  {
+    "id": "bog_heart",
+    "name": "Bog Heart",
+    "tier": 1,
+    "rarity": "common",
+    "description": "A pulsing knot of swamp-muck that never stops beating.",
+    "source": "Dropped by Bogwitch (45%), Mire Lurker (25%). Found in Mirefen Shrine chests.",
+    "base": "SLIME_BALL"
+  },
+  {
+    "id": "frostbitten_pelt",
+    "name": "Frostbitten Pelt",
+    "tier": 1,
+    "rarity": "common",
+    "description": "Fur stiff with ice that will not thaw.",
+    "source": "Dropped by Frostbitten Revenant (50%). Boss drop: Rimefather, The Frost Titan. Found in Frostbound Watchtower chests; The Glacial Seat chests.",
+    "base": "RABBIT_HIDE"
+  },
+  {
+    "id": "venom_gland",
+    "name": "Venom Gland",
+    "tier": 1,
+    "rarity": "common",
+    "description": "A swollen sac of jungle venom. Handle by the stem.",
+    "source": "Dropped by Dune Stalker (35%), Vinecoil Stalker (50%). Found in Vinewrapped Ruin chests; Silkhollow Den chests; vanilla jungle temple chests.",
+    "base": "SPIDER_EYE"
+  },
+  {
+    "id": "shadow_wisp",
+    "name": "Shadow Wisp",
+    "tier": 1,
+    "rarity": "common",
+    "description": "A scrap of living dusk that squirms in sunlight.",
+    "source": "Dropped by Gloamshade Archer (40%).",
+    "base": "INK_SAC"
+  },
+  {
+    "id": "gale_feather",
+    "name": "Gale Feather",
+    "tier": 2,
+    "rarity": "common",
+    "description": "A harrier feather that always points into the wind.",
+    "source": "Dropped by Galebound Harrier (45%). Found in Eye of the Tempest chests; vanilla trial chambers chests.",
+    "base": "FEATHER"
+  },
+  {
+    "id": "glowcap_spore",
+    "name": "Glowcap Spore",
+    "tier": 2,
+    "rarity": "common",
+    "description": "Luminous fungal dust from cave slimes.",
+    "source": "Dropped by Glowcap Slime (50%).",
+    "base": "GLOWSTONE_DUST"
+  },
+  {
+    "id": "hollow_silk",
+    "name": "Hollow Silk",
+    "tier": 2,
+    "rarity": "common",
+    "description": "Broodmother silk, strong enough to hang a man in armor.",
+    "source": "Dropped by Hollow Broodling (40%). Boss drop: Silkmother, The Hollow Mother. Found in Silkhollow Den chests.",
+    "base": "STRING"
+  },
+  {
+    "id": "rustbound_cog",
+    "name": "Rustbound Cog",
+    "tier": 2,
+    "rarity": "common",
+    "description": "A rusted gear from a long-dead mining machine.",
+    "source": "Dropped by Rustbound Miner (45%). Found in vanilla abandoned mineshaft, simple dungeon chests.",
+    "base": "IRON_NUGGET"
+  },
+  {
+    "id": "raw_magnetite",
+    "name": "Raw Magnetite",
+    "tier": 2,
+    "rarity": "common",
+    "description": "A heavy black ore that grabs at iron. The heart of every lodestone weapon.",
+    "source": "Dropped by Rustbound Miner (35%). Found in vanilla abandoned mineshaft, simple dungeon chests.",
+    "base": "IRON_NUGGET"
+  },
+  {
+    "id": "sanctified_ash",
+    "name": "Sanctified Ash",
+    "tier": 2,
+    "rarity": "common",
+    "description": "Ash from shrine fires that never went out.",
+    "source": "Dropped by Shrine Spirit (50%). Found in Vinewrapped Ruin chests; Mirefen Shrine chests.",
+    "base": "GUNPOWDER"
+  },
+  {
+    "id": "arcane_dust",
+    "name": "Arcane Dust",
+    "tier": 2,
+    "rarity": "common",
+    "description": "Glittering residue of spells that misfired.",
+    "source": "Dropped by Arcane Sentry (50%). Found in Arcanist's Tower chests; vanilla stronghold corridor, stronghold crossing, stronghold library chests.",
+    "base": "GLOWSTONE_DUST"
+  },
+  {
+    "id": "skarnveil_fang",
+    "name": "Fang of Silkmother",
+    "tier": 2,
+    "rarity": "uncommon",
+    "description": "The Hollow Mother's venom fang. Trophy of the first titan.",
+    "source": "Dropped by Hollow Broodling (15%). Boss drop: Silkmother, The Hollow Mother.",
+    "base": "BONE"
+  },
+  {
+    "id": "geode_core",
+    "name": "Geode Core",
+    "tier": 3,
+    "rarity": "uncommon",
+    "description": "The resonant heart of a living geode.",
+    "source": "Dropped by Shardling (35%). Boss drop: Prismheart, The Geode Sovereign. Found in Resonant Grotto chests; Geode Sanctum chests; vanilla stronghold corridor, stronghold crossing, stronghold library chests.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "rimeheart_shard",
+    "name": "Rimeheart Shard",
+    "tier": 3,
+    "rarity": "uncommon",
+    "description": "A sliver of an ogre's frozen heart.",
+    "source": "Dropped by Frostforged Ogre (50%). Boss drop: Rimefather, The Frost Titan. Found in Frostbound Watchtower chests; The Glacial Seat chests.",
+    "base": "QUARTZ"
+  },
+  {
+    "id": "lush_bloom",
+    "name": "Lush Bloom",
+    "tier": 3,
+    "rarity": "uncommon",
+    "description": "A glowing flower torn from a lush-cave horror.",
+    "source": "Dropped by Lushroot Horror (50%). Found in Resonant Grotto chests; Geode Sanctum chests.",
+    "base": "GLOW_INK_SAC"
+  },
+  {
+    "id": "phantom_silk",
+    "name": "Phantom Silk",
+    "tier": 3,
+    "rarity": "uncommon",
+    "description": "Night-flyer membrane spun into thread.",
+    "source": "Dropped by Duskwing (50%).",
+    "base": "PHANTOM_MEMBRANE"
+  },
+  {
+    "id": "everfrost_core",
+    "name": "Everfrost Core",
+    "tier": 3,
+    "rarity": "rare",
+    "description": "Rimefather's frozen heart. It chills the hand through a glove.",
+    "source": "Dropped by Frostbitten Revenant (15%). Boss drop: Rimefather, The Frost Titan.",
+    "base": "PRISMARINE_CRYSTALS"
+  },
+  {
+    "id": "resonant_heart",
+    "name": "Resonant Heart",
+    "tier": 3,
+    "rarity": "rare",
+    "description": "The Geode Sovereign's heart, still humming its note.",
+    "source": "Dropped by Shardling (15%). Boss drop: Prismheart, The Geode Sovereign.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "sculk_sinew",
+    "name": "Sculk Sinew",
+    "tier": 4,
+    "rarity": "uncommon",
+    "description": "A twitching strand of sculk tissue.",
+    "source": "Dropped by Sculk Revenant (50%), Hushwing (30%), Deepbound Sentinel (30%). Boss drop: Murmurwake, The Sculk Herald. Found in Sealed Deepvault chests; Hushed Amphitheater chests; vanilla ancient city, ancient city ice box chests.",
+    "base": "ECHO_SHARD"
+  },
+  {
+    "id": "deepsteel_ingot",
+    "name": "Deepsteel Ingot",
+    "tier": 4,
+    "rarity": "uncommon",
+    "description": "Dense, silent metal smelted by the ancient city's builders.",
+    "source": "Dropped by Sculk Revenant (10%), Deepbound Sentinel (50%). Boss drop: Murmurwake, The Sculk Herald. Found in Sealed Deepvault chests; Hushed Amphitheater chests; vanilla ancient city, ancient city ice box chests.",
+    "base": "IRON_INGOT"
+  },
+  {
+    "id": "blood_ruby",
+    "name": "Blood Ruby",
+    "tier": 4,
+    "rarity": "uncommon",
+    "description": "A crystallised drop of cult offering.",
+    "source": "Dropped by Crypt Ghoul (10%), Bloodbound Acolyte (50%). Found in Barrow Crypt chests.",
+    "base": "REDSTONE"
+  },
+  {
+    "id": "echoing_heart",
+    "name": "Echoing Heart",
+    "tier": 4,
+    "rarity": "rare",
+    "description": "Murmurwake's heart. Hold it to your ear and hear every sound it ever swallowed.",
+    "source": "Dropped by Sculk Revenant (15%). Boss drop: Murmurwake, The Sculk Herald.",
+    "base": "ECHO_SHARD"
+  },
+  {
+    "id": "infernal_cinder",
+    "name": "Infernal Cinder",
+    "tier": 5,
+    "rarity": "rare",
+    "description": "A coal that burns without fuel.",
+    "source": "Dropped by Cinderfiend (50%). Found in Ashen Keep chests; vanilla bastion bridge, bastion hoglin stable, bastion other, bastion treasure, nether bridge chests; vanilla ruined portal chests.",
+    "base": "BLAZE_POWDER"
+  },
+  {
+    "id": "crimson_ichor",
+    "name": "Crimson Ichor",
+    "tier": 5,
+    "rarity": "rare",
+    "description": "Thick red fluid from a crimson ravager.",
+    "source": "Dropped by Crimson Ravager (50%). Found in Fungal Shrine chests.",
+    "base": "FERMENTED_SPIDER_EYE"
+  },
+  {
+    "id": "warped_spore",
+    "name": "Warped Spore",
+    "tier": 5,
+    "rarity": "rare",
+    "description": "Teal spores that bend space where they settle.",
+    "source": "Dropped by Warpspore Stalker (50%). Found in Fungal Shrine chests.",
+    "base": "LAPIS_LAZULI"
+  },
+  {
+    "id": "soul_ember",
+    "name": "Soul Ember",
+    "tier": 5,
+    "rarity": "rare",
+    "description": "A blue flame that whispers names.",
+    "source": "Dropped by Wailing Soulghast (50%). Boss drop: Ashking, The Cinder King. Found in Throne of Cinders chests.",
+    "base": "GHAST_TEAR"
+  },
+  {
+    "id": "magma_core",
+    "name": "Magma Core",
+    "tier": 5,
+    "rarity": "rare",
+    "description": "The molten heart of a basalt brute.",
+    "source": "Dropped by Magmaborn Brute (50%). Boss drop: Anvilheart, The Molten Forge-Colossus. Found in Anvilheart's Crucible chests.",
+    "base": "MAGMA_CREAM"
+  },
+  {
+    "id": "hellforged_ingot",
+    "name": "Hellforged Ingot",
+    "tier": 5,
+    "rarity": "rare",
+    "description": "Steel folded in nether fire by the Ashen Keep's smiths.",
+    "source": "Dropped by Ashbound Knight (50%). Boss drop: Anvilheart, The Molten Forge-Colossus, Ashking, The Cinder King. Found in Ashen Keep chests; Anvilheart's Crucible chests; Throne of Cinders chests; vanilla bastion bridge, bastion hoglin stable, bastion other, bastion treasure, nether bridge chests.",
+    "base": "NETHER_BRICK"
+  },
+  {
+    "id": "forge_heart",
+    "name": "Forge Heart",
+    "tier": 5,
+    "rarity": "epic",
+    "description": "Anvilheart's furnace-heart, still glowing white.",
+    "source": "Dropped by Magmaborn Brute (15%). Boss drop: Anvilheart, The Molten Forge-Colossus.",
+    "base": "FIRE_CHARGE"
+  },
+  {
+    "id": "cinder_crown_shard",
+    "name": "Cinder Crown Shard",
+    "tier": 5,
+    "rarity": "epic",
+    "description": "A shard of the Cinder King's burning crown.",
+    "source": "Dropped by Ashbound Knight (15%), Wailing Soulghast (15%). Boss drop: Ashking, The Cinder King.",
+    "base": "BLAZE_ROD"
+  },
+  {
+    "id": "abyssal_pearl",
+    "name": "Abyssal Pearl",
+    "tier": 6,
+    "rarity": "rare",
+    "description": "A pearl grown under crushing pressure.",
+    "source": "Dropped by Abyssal Lurker (40%). Boss drop: Deepmaw, The Drowned Leviathan. Found in Sunken Reliquary chests; Leviathan's Maw chests; vanilla buried treasure chests.",
+    "base": "NAUTILUS_SHELL"
+  },
+  {
+    "id": "drowned_scale",
+    "name": "Drowned Scale",
+    "tier": 6,
+    "rarity": "rare",
+    "description": "A scale of the deep, hard as plate.",
+    "source": "Dropped by Drowned Corsair (50%), Abyssal Lurker (30%). Found in Sunken Reliquary chests; Leviathan's Maw chests; vanilla shipwreck map, shipwreck supply, shipwreck treasure, underwater ruin big, underwater ruin small chests.",
+    "base": "PRISMARINE_SHARD"
+  },
+  {
+    "id": "storm_glass",
+    "name": "Storm Glass",
+    "tier": 6,
+    "rarity": "rare",
+    "description": "Glass fused by lightning on the highest peaks.",
+    "source": "Dropped by Stormcaller Harbinger (45%). Boss drop: Stormwing, Eye of the Tempest. Found in Eye of the Tempest chests.",
+    "base": "QUARTZ"
+  },
+  {
+    "id": "charged_lodestone",
+    "name": "Charged Lodestone",
+    "tier": 6,
+    "rarity": "rare",
+    "description": "Magnetite struck by lightning until its pull doubled.",
+    "source": "Dropped by Stormcaller Harbinger (25%). Boss drop: Stormwing, Eye of the Tempest. Found in Eye of the Tempest chests.",
+    "base": "IRON_NUGGET"
+  },
+  {
+    "id": "leviathan_scale",
+    "name": "Leviathan Scale",
+    "tier": 6,
+    "rarity": "epic",
+    "description": "A scale of Deepmaw, wide as a shield.",
+    "source": "Dropped by Drowned Corsair (15%). Boss drop: Deepmaw, The Drowned Leviathan.",
+    "base": "TURTLE_SCUTE"
+  },
+  {
+    "id": "tidal_heart",
+    "name": "Tidal Heart",
+    "tier": 6,
+    "rarity": "epic",
+    "description": "Deepmaw's heart. It rises and falls with the tide.",
+    "source": "Dropped by Drowned Corsair (15%). Boss drop: Deepmaw, The Drowned Leviathan.",
+    "base": "HEART_OF_THE_SEA"
+  },
+  {
+    "id": "tempest_core",
+    "name": "Tempest Core",
+    "tier": 6,
+    "rarity": "epic",
+    "description": "The spinning eye of Stormwing's storm.",
+    "source": "Dropped by Stormcaller Harbinger (15%). Boss drop: Stormwing, Eye of the Tempest.",
+    "base": "BREEZE_ROD"
+  },
+  {
+    "id": "void_essence",
+    "name": "Void Essence",
+    "tier": 7,
+    "rarity": "epic",
+    "description": "A puff of nothing that is somehow heavy.",
+    "source": "Dropped by Voidstrider (50%), Voidmite (25%). Boss drop: Voidcoil, The Void Serpent. Found in Voidspire chests; Serpent's Spire chests; vanilla end city treasure chests.",
+    "base": "POPPED_CHORUS_FRUIT"
+  },
+  {
+    "id": "riftshell_fragment",
+    "name": "Riftshell Fragment",
+    "tier": 7,
+    "rarity": "epic",
+    "description": "Shell shard from a riftshell sentinel.",
+    "source": "Dropped by Riftshell Sentinel (50%). Found in Voidspire chests.",
+    "base": "SHULKER_SHELL"
+  },
+  {
+    "id": "ender_alloy",
+    "name": "Ender Alloy",
+    "tier": 7,
+    "rarity": "epic",
+    "description": "Metal from the outer islands that phases slightly when struck.",
+    "source": "Dropped by Voidstrider (10%), Riftshell Sentinel (25%). Boss drop: Voidcoil, The Void Serpent. Found in Voidspire chests; Serpent's Spire chests; vanilla end city treasure chests.",
+    "base": "NETHERITE_INGOT"
+  },
+  {
+    "id": "voidfang",
+    "name": "Voidfang",
+    "tier": 7,
+    "rarity": "legendary",
+    "description": "One of Voidcoil's teeth, sharper than the edge of the world.",
+    "source": "Dropped by Riftshell Sentinel (10%). Boss drop: Voidcoil, The Void Serpent.",
+    "base": "PHANTOM_MEMBRANE"
+  },
+  {
+    "id": "void_heart",
+    "name": "Void Heart",
+    "tier": 7,
+    "rarity": "legendary",
+    "description": "Voidcoil's heart, a hole in the shape of a heart.",
+    "source": "Dropped by Riftshell Sentinel (10%). Boss drop: Voidcoil, The Void Serpent.",
+    "base": "DRAGON_BREATH"
+  },
+  {
+    "id": "astral_dust",
+    "name": "Astral Dust",
+    "tier": 8,
+    "rarity": "legendary",
+    "description": "Dust shed by the sentinels of the Starfall Sanctum.",
+    "source": "Dropped by Astral Sentinel (60%). Boss drop: Starwarden, The Unbound Star. Found in Starfall Sanctum chests.",
+    "base": "GLOWSTONE_DUST"
+  },
+  {
+    "id": "star_fragment",
+    "name": "Star Fragment",
+    "tier": 8,
+    "rarity": "legendary",
+    "description": "A piece of the Unbound Star itself.",
+    "source": "Dropped by Astral Sentinel (10%). Boss drop: Starwarden, The Unbound Star.",
+    "base": "NETHER_STAR"
+  },
+  {
+    "id": "celestial_ingot",
+    "name": "Celestial Ingot",
+    "tier": 8,
+    "rarity": "legendary",
+    "description": "Starmetal smelted from Starwarden's broken armor.",
+    "source": "Dropped by Astral Sentinel (10%). Boss drop: Starwarden, The Unbound Star.",
+    "base": "GOLD_INGOT"
+  },
+  {
+    "id": "scrap_circuit",
+    "name": "Scrap Circuit",
+    "tier": 2,
+    "rarity": "common",
+    "description": "A cracked circuit board from a dead machine. Still warm, somehow.",
+    "source": "Dropped by Scrap Crawler (50%), Welder Drone (30%). Found in Derelict Foundry chests; Buried Data Vault chests.",
+    "base": "REDSTONE"
+  },
+  {
+    "id": "alloy_plate",
+    "name": "Alloy Plate",
+    "tier": 3,
+    "rarity": "uncommon",
+    "description": "Armor plating from the foundry robots, lighter than iron and twice as hard.",
+    "source": "Dropped by Foundry Sentinel (50%), Archivist Unit (20%). Boss drop: Siegeheart, The Last War Engine. Found in Derelict Foundry chests; Buried Data Vault chests; The Silent Assembly chests.",
+    "base": "IRON_INGOT"
+  },
+  {
+    "id": "power_cell",
+    "name": "Power Cell",
+    "tier": 4,
+    "rarity": "uncommon",
+    "description": "A humming cylinder of stored lightning, recovered from the data vaults.",
+    "source": "Dropped by Welder Drone (20%), Archivist Unit (50%). Found in Buried Data Vault chests; Orbital Relay Station chests.",
+    "base": "COPPER_INGOT"
+  },
+  {
+    "id": "plasma_core",
+    "name": "Plasma Core",
+    "tier": 6,
+    "rarity": "rare",
+    "description": "A bottled star-fire that powered the sky stations.",
+    "source": "Dropped by Plasma Turret (50%), Sky Interceptor (30%). Boss drop: Siegeheart, The Last War Engine. Found in Orbital Relay Station chests; The Silent Assembly chests.",
+    "base": "FIRE_CHARGE"
+  },
+  {
+    "id": "gravitic_coil",
+    "name": "Gravitic Coil",
+    "tier": 7,
+    "rarity": "epic",
+    "description": "A coil that makes nearby objects forget which way is down.",
+    "source": "Dropped by Sky Interceptor (25%). Boss drop: Siegeheart, The Last War Engine. Found in Orbital Relay Station chests; The Silent Assembly chests.",
+    "base": "ECHO_SHARD"
+  },
+  {
+    "id": "war_engine_core",
+    "name": "War Engine Core",
+    "tier": 7,
+    "rarity": "legendary",
+    "description": "Siegeheart's reactor heart. It ticks like a countdown.",
+    "source": "Dropped by Foundry Sentinel (10%). Boss drop: Siegeheart, The Last War Engine.",
+    "base": "HEART_OF_THE_SEA"
+  },
+  {
+    "id": "targeting_array",
+    "name": "Targeting Array",
+    "tier": 7,
+    "rarity": "legendary",
+    "description": "The war engine's eye, still linked to something high above the clouds.",
+    "source": "Dropped by Foundry Sentinel (10%). Boss drop: Siegeheart, The Last War Engine.",
+    "base": "SPYGLASS"
+  },
+  {
+    "id": "giant_squid_beak",
+    "name": "Giant Squid Beak",
+    "tier": 6,
+    "rarity": "epic",
+    "description": "A hooked black beak that can crack a boat in half.",
+    "source": "Dropped by the Giant Squid (always).",
+    "base": "NAUTILUS_SHELL"
+  },
+  {
+    "id": "abyssal_ink",
+    "name": "Abyssal Ink",
+    "tier": 6,
+    "rarity": "rare",
+    "description": "Ink so dark it swallows light for a few seconds.",
+    "source": "Dropped by the Giant Squid (always).",
+    "base": "INK_SAC"
+  },
+  {
+    "id": "giant_tentacle",
+    "name": "Giant Tentacle",
+    "tier": 6,
+    "rarity": "rare",
+    "description": "A rubbery arm lined with toothed suckers. It still twitches.",
+    "source": "Dropped by the Giant Squid (always).",
+    "base": "RABBIT_HIDE"
+  },
+  {
+    "id": "blackfin_hide",
+    "name": "Blackfin Hide",
+    "tier": 5,
+    "rarity": "rare",
+    "description": "Smooth black-and-white orca hide. Water slides right off it.",
+    "source": "Dropped by Orcas (55%).",
+    "base": "RABBIT_HIDE"
+  },
+  {
+    "id": "shark_tooth",
+    "name": "Shark Tooth",
+    "tier": 5,
+    "rarity": "uncommon",
+    "description": "A serrated triangle of a tooth. Great Whites lose and regrow them all the time.",
+    "source": "Dropped by the Great White (always, 1-3).",
+    "base": "PRISMARINE_SHARD"
+  },
+  {
+    "id": "sharkskin",
+    "name": "Sharkskin",
+    "tier": 5,
+    "rarity": "rare",
+    "description": "Rough like sandpaper one way, smooth the other.",
+    "source": "Dropped by the Great White (50%).",
+    "base": "RABBIT_HIDE"
+  },
+  {
+    "id": "whale_blubber",
+    "name": "Whale Blubber",
+    "tier": 6,
+    "rarity": "uncommon",
+    "description": "Thick, warm fat that keeps a whale cozy in icy water.",
+    "source": "Dropped by the Deepsong Whale (always, 4-8).",
+    "base": "SLIME_BALL"
+  },
+  {
+    "id": "whalebone",
+    "name": "Whalebone",
+    "tier": 6,
+    "rarity": "rare",
+    "description": "Huge, light and springy bone from a whale's jaw.",
+    "source": "Dropped by the Deepsong Whale (always, 3-6).",
+    "base": "BONE"
+  },
+  {
+    "id": "ambergris",
+    "name": "Ambergris",
+    "tier": 6,
+    "rarity": "epic",
+    "description": "A waxy grey lump that smells like the sea and old wood. Very rare and very valuable.",
+    "source": "Dropped by the Deepsong Whale (60%, 1-2).",
+    "base": "HONEYCOMB"
+  },
+  {
+    "id": "songpearl",
+    "name": "Songpearl",
+    "tier": 6,
+    "rarity": "legendary",
+    "description": "A pearl that hums the whale's song when you hold it to your ear.",
+    "source": "Dropped by the Deepsong Whale (30%).",
+    "base": "HEART_OF_THE_SEA"
+  },
+  {
+    "id": "lantern_lure",
+    "name": "Lantern Lure",
+    "tier": 6,
+    "rarity": "rare",
+    "description": "The glowing bulb a Lanternjaw dangles in the dark. It never stops shining.",
+    "source": "Dropped by the Lanternjaw (50%).",
+    "base": "GLOW_INK_SAC"
+  },
+  {
+    "id": "lanternjaw_fang",
+    "name": "Lanternjaw Fang",
+    "tier": 6,
+    "rarity": "uncommon",
+    "description": "A long, see-through needle of a tooth.",
+    "source": "Dropped by the Lanternjaw (70%, 1-2).",
+    "base": "PRISMARINE_SHARD"
+  },
+  {
+    "id": "driftbell_gel",
+    "name": "Driftbell Gel",
+    "tier": 4,
+    "rarity": "common",
+    "description": "Cool, wobbly jelly that tingles on your skin.",
+    "source": "Dropped by Driftbells (60%).",
+    "base": "SLIME_BALL"
+  },
+  {
+    "id": "charged_bell",
+    "name": "Charged Bell",
+    "tier": 4,
+    "rarity": "rare",
+    "description": "A Driftbell's bell-shaped core. It crackles with stored lightning.",
+    "source": "Dropped by Driftbells (8%).",
+    "base": "PRISMARINE_CRYSTALS"
+  },
+  {
+    "id": "mossy_antler",
+    "name": "Mossy Antler",
+    "tier": 2,
+    "rarity": "uncommon",
+    "description": "A branching antler with moss growing in every fork.",
+    "source": "Dropped by the Barkhide Stag (60%).",
+    "base": "BONE"
+  },
+  {
+    "id": "barkhide_pelt",
+    "name": "Barkhide Pelt",
+    "tier": 2,
+    "rarity": "common",
+    "description": "A tough brown hide that looks a lot like tree bark.",
+    "source": "Dropped by the Barkhide Stag (always, 1-2).",
+    "base": "RABBIT_HIDE"
+  },
+  {
+    "id": "wyrm_scale",
+    "name": "Wyrm Scale",
+    "tier": 3,
+    "rarity": "uncommon",
+    "description": "A sand-colored scale, smooth as polished stone.",
+    "source": "Dropped by the Sand Wyrm (always, 1-3).",
+    "base": "TURTLE_SCUTE"
+  },
+  {
+    "id": "dune_pearl",
+    "name": "Dune Pearl",
+    "tier": 3,
+    "rarity": "rare",
+    "description": "A pearl of fused sand found inside a Sand Wyrm's gullet.",
+    "source": "Dropped by the Sand Wyrm (30%).",
+    "base": "QUARTZ"
+  },
+  {
+    "id": "yeti_fur",
+    "name": "Yeti Fur",
+    "tier": 3,
+    "rarity": "common",
+    "description": "Thick white fur that stays warm even when wet.",
+    "source": "Dropped by the Rimeback Yeti (always, 1-3).",
+    "base": "RABBIT_HIDE"
+  },
+  {
+    "id": "glacier_tusk",
+    "name": "Glacier Tusk",
+    "tier": 3,
+    "rarity": "rare",
+    "description": "A blue-white tusk, cold enough to frost your fingers.",
+    "source": "Dropped by the Rimeback Yeti (35%).",
+    "base": "BONE"
+  },
+  {
+    "id": "roc_plume",
+    "name": "Roc Plume",
+    "tier": 4,
+    "rarity": "uncommon",
+    "description": "A feather as long as your arm, light as air.",
+    "source": "Dropped by the Cragtalon Roc (always, 1-3).",
+    "base": "FEATHER"
+  },
+  {
+    "id": "stormtalon",
+    "name": "Stormtalon",
+    "tier": 4,
+    "rarity": "rare",
+    "description": "A hooked talon that sparks when it scrapes stone.",
+    "source": "Dropped by the Cragtalon Roc (35%).",
+    "base": "FLINT"
+  },
+  {
+    "id": "jade_scale",
+    "name": "Jade Scale",
+    "tier": 3,
+    "rarity": "uncommon",
+    "description": "A green scale that shines like polished jade.",
+    "source": "Dropped by the Jadecoil Serpent (always, 1-2).",
+    "base": "TURTLE_SCUTE"
+  },
+  {
+    "id": "coiled_venom",
+    "name": "Coiled Venom",
+    "tier": 3,
+    "rarity": "rare",
+    "description": "A venom sac that is still squeezing itself.",
+    "source": "Dropped by the Jadecoil Serpent (35%).",
+    "base": "FERMENTED_SPIDER_EYE"
+  },
+  {
+    "id": "bogjaw_hide",
+    "name": "Bogjaw Hide",
+    "tier": 2,
+    "rarity": "uncommon",
+    "description": "Knobbly, mud-brown crocodile hide. Arrows bounce off it.",
+    "source": "Dropped by the Bogjaw Crocodile (65%).",
+    "base": "RABBIT_HIDE"
+  },
+  {
+    "id": "swamp_ivory",
+    "name": "Swamp Ivory",
+    "tier": 2,
+    "rarity": "rare",
+    "description": "A yellowed crocodile tooth, hard as stone.",
+    "source": "Dropped by the Bogjaw Crocodile (25%).",
+    "base": "BONE"
+  },
+  {
+    "id": "behemoth_plate",
+    "name": "Behemoth Plate",
+    "tier": 5,
+    "rarity": "epic",
+    "description": "A slab of rock-hard armor plate from the Gravelmaw Behemoth's back.",
+    "source": "Dropped by the Gravelmaw Behemoth (always, 2-4).",
+    "base": "IRON_INGOT"
+  },
+  {
+    "id": "behemoth_heart",
+    "name": "Behemoth Heart",
+    "tier": 5,
+    "rarity": "legendary",
+    "description": "A heavy heart that still thuds like a drum. The ground shakes a little around it.",
+    "source": "Dropped by the Gravelmaw Behemoth (always).",
+    "base": "MAGMA_CREAM"
+  },
+  {
+    "id": "gutterking_gold",
+    "name": "Gutterking's Gold",
+    "tier": 3,
+    "rarity": "rare",
+    "base": "GOLD_NUGGET",
+    "description": "Gold coins with a goblin's bite marks in every one.",
+    "source": "Dropped by King Gristlecrown (always, 2-4)."
+  },
+  {
+    "id": "junk_crown_jewel",
+    "name": "Junk Crown Jewel",
+    "tier": 3,
+    "rarity": "epic",
+    "base": "EMERALD",
+    "description": "The biggest gem from the goblin king's crown. It is mostly glass. Mostly.",
+    "source": "Dropped by King Gristlecrown (always)."
+  },
+  {
+    "id": "ghostsail_cloth",
+    "name": "Ghostsail Cloth",
+    "tier": 4,
+    "rarity": "rare",
+    "base": "PHANTOM_MEMBRANE",
+    "description": "A scrap of sail from a ship that sank long ago. It still moves in a wind you cannot feel.",
+    "source": "Dropped by Captain Saltgrave (always, 2-4)."
+  },
+  {
+    "id": "saltgrave_doubloon",
+    "name": "Saltgrave's Doubloon",
+    "tier": 4,
+    "rarity": "epic",
+    "base": "GOLD_NUGGET",
+    "description": "A cold gold coin. Flip it and it always lands on the skull.",
+    "source": "Dropped by Captain Saltgrave (always, 1-2)."
+  },
+  {
+    "id": "kraken_ink_gland",
+    "name": "Kraken Ink Gland",
+    "tier": 6,
+    "rarity": "rare",
+    "base": "INK_SAC",
+    "description": "A sack of ink so black it seems to swallow light.",
+    "source": "Dropped by the Kraken (always, 2-4)."
+  },
+  {
+    "id": "kraken_beak",
+    "name": "Kraken Beak",
+    "tier": 6,
+    "rarity": "epic",
+    "base": "FLINT",
+    "description": "The Kraken's hooked beak, hard as obsidian and sharp as a blade.",
+    "source": "Dropped by the Kraken (always)."
+  },
+  {
+    "id": "tyrant_plume",
+    "name": "Tyrant Plume",
+    "tier": 6,
+    "rarity": "rare",
+    "base": "FEATHER",
+    "description": "A long storm-grey feather. It tugs upward in your hand.",
+    "source": "Dropped by Vyrmgale (always, 2-4)."
+  },
+  {
+    "id": "tyrant_talon",
+    "name": "Tyrant Talon",
+    "tier": 6,
+    "rarity": "epic",
+    "base": "BONE",
+    "description": "A hooked talon as long as your arm. It hums when the wind blows.",
+    "source": "Dropped by Vyrmgale (always)."
+  },
+  {
+    "id": "chronogear",
+    "name": "Chronogear",
+    "tier": 7,
+    "rarity": "epic",
+    "base": "CLOCK",
+    "description": "A brass gear that turns by itself, a little too fast, then a little too slow.",
+    "source": "Dropped by Old Tock (always, 2-4)."
+  },
+  {
+    "id": "mainspring_coil",
+    "name": "Mainspring Coil",
+    "tier": 7,
+    "rarity": "rare",
+    "base": "COPPER_INGOT",
+    "description": "A tightly wound spring of blue steel. Do not let go of the end.",
+    "source": "Dropped by Old Tock (always, 1-2)."
+  },
+  {
+    "id": "chipped_garnet",
+    "name": "Chipped Garnet",
+    "tier": 2,
+    "rarity": "uncommon",
+    "description": "A deep red gem. In a weapon it adds damage. In armor it adds health. Cracked, but some power is left. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "clear_garnet",
+    "name": "Clear Garnet",
+    "tier": 4,
+    "rarity": "rare",
+    "description": "A deep red gem. In a weapon it adds damage. In armor it adds health. A clean, bright cut. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "flawless_garnet",
+    "name": "Flawless Garnet",
+    "tier": 6,
+    "rarity": "epic",
+    "description": "A deep red gem. In a weapon it adds damage. In armor it adds health. Not a single flaw. As strong as gems get. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "chipped_sapphire",
+    "name": "Chipped Sapphire",
+    "tier": 2,
+    "rarity": "uncommon",
+    "description": "A cold blue gem. In a weapon it adds crit chance. In armor it adds toughness. Cracked, but some power is left. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "clear_sapphire",
+    "name": "Clear Sapphire",
+    "tier": 4,
+    "rarity": "rare",
+    "description": "A cold blue gem. In a weapon it adds crit chance. In armor it adds toughness. A clean, bright cut. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "flawless_sapphire",
+    "name": "Flawless Sapphire",
+    "tier": 6,
+    "rarity": "epic",
+    "description": "A cold blue gem. In a weapon it adds crit chance. In armor it adds toughness. Not a single flaw. As strong as gems get. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "chipped_topaz",
+    "name": "Chipped Topaz",
+    "tier": 2,
+    "rarity": "uncommon",
+    "description": "A bright yellow gem. Weapons swing faster, armor makes you quicker, tools mine faster. Cracked, but some power is left. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "clear_topaz",
+    "name": "Clear Topaz",
+    "tier": 4,
+    "rarity": "rare",
+    "description": "A bright yellow gem. Weapons swing faster, armor makes you quicker, tools mine faster. A clean, bright cut. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "flawless_topaz",
+    "name": "Flawless Topaz",
+    "tier": 6,
+    "rarity": "epic",
+    "description": "A bright yellow gem. Weapons swing faster, armor makes you quicker, tools mine faster. Not a single flaw. As strong as gems get. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "chipped_peridot",
+    "name": "Chipped Peridot",
+    "tier": 2,
+    "rarity": "uncommon",
+    "description": "A fresh green gem. Weapons heal you a little on hit. Armor makes healing stronger. Cracked, but some power is left. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "clear_peridot",
+    "name": "Clear Peridot",
+    "tier": 4,
+    "rarity": "rare",
+    "description": "A fresh green gem. Weapons heal you a little on hit. Armor makes healing stronger. A clean, bright cut. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "flawless_peridot",
+    "name": "Flawless Peridot",
+    "tier": 6,
+    "rarity": "epic",
+    "description": "A fresh green gem. Weapons heal you a little on hit. Armor makes healing stronger. Not a single flaw. As strong as gems get. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "chipped_onyx",
+    "name": "Chipped Onyx",
+    "tier": 2,
+    "rarity": "uncommon",
+    "description": "A black stone. Weapons hit bosses and elites harder. Armor gets more armor. Cracked, but some power is left. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "clear_onyx",
+    "name": "Clear Onyx",
+    "tier": 4,
+    "rarity": "rare",
+    "description": "A black stone. Weapons hit bosses and elites harder. Armor gets more armor. A clean, bright cut. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "flawless_onyx",
+    "name": "Flawless Onyx",
+    "tier": 6,
+    "rarity": "epic",
+    "description": "A black stone. Weapons hit bosses and elites harder. Armor gets more armor. Not a single flaw. As strong as gems get. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "chipped_opal",
+    "name": "Chipped Opal",
+    "tier": 2,
+    "rarity": "uncommon",
+    "description": "A milky gem full of colours. It adds luck to anything you set it in. Cracked, but some power is left. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "clear_opal",
+    "name": "Clear Opal",
+    "tier": 4,
+    "rarity": "rare",
+    "description": "A milky gem full of colours. It adds luck to anything you set it in. A clean, bright cut. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "flawless_opal",
+    "name": "Flawless Opal",
+    "tier": 6,
+    "rarity": "epic",
+    "description": "A milky gem full of colours. It adds luck to anything you set it in. Not a single flaw. As strong as gems get. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "chipped_sunstone",
+    "name": "Chipped Sunstone",
+    "tier": 2,
+    "rarity": "uncommon",
+    "description": "A warm orange gem. Weapons can set foes on fire. Armor shields you from fire. Cracked, but some power is left. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "clear_sunstone",
+    "name": "Clear Sunstone",
+    "tier": 4,
+    "rarity": "rare",
+    "description": "A warm orange gem. Weapons can set foes on fire. Armor shields you from fire. A clean, bright cut. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "flawless_sunstone",
+    "name": "Flawless Sunstone",
+    "tier": 6,
+    "rarity": "epic",
+    "description": "A warm orange gem. Weapons can set foes on fire. Armor shields you from fire. Not a single flaw. As strong as gems get. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "chipped_moonstone",
+    "name": "Chipped Moonstone",
+    "tier": 2,
+    "rarity": "uncommon",
+    "description": "A pale glowing gem. Weapons deal more ability damage. Armor holds you steady. Cracked, but some power is left. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "clear_moonstone",
+    "name": "Clear Moonstone",
+    "tier": 4,
+    "rarity": "rare",
+    "description": "A pale glowing gem. Weapons deal more ability damage. Armor holds you steady. A clean, bright cut. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "flawless_moonstone",
+    "name": "Flawless Moonstone",
+    "tier": 6,
+    "rarity": "epic",
+    "description": "A pale glowing gem. Weapons deal more ability damage. Armor holds you steady. Not a single flaw. As strong as gems get. Set it at a Reforge Anvil.",
+    "source": "Rare drop from Magnetite, Blood Ruby and Star Ore, from bosses and from sunken treasure. Fuse 3 at a Reforge Anvil for a better grade.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "axiom_shard",
+    "name": "Axiom Shard",
+    "tier": 8,
+    "rarity": "immortal",
+    "description": "A splinter of one of the world's rules. It hums in seven colours and pulls toward mythic weapons.",
+    "source": "Dropped by the Starwarden (0.1%). What it is for, you will have to find out.",
+    "base": "AMETHYST_SHARD"
+  },
+  {
+    "id": "soulglass_fragment",
+    "name": "Soulglass Fragment",
+    "tier": 4,
+    "rarity": "rare",
+    "base": "AMETHYST_SHARD",
+    "description": "A trapped blue flame behind translucent glass.",
+    "source": "Soulglass Penitents; Soulglass Hospice caches."
+  },
+  {
+    "id": "ashen_thread",
+    "name": "Ashen Thread",
+    "tier": 4,
+    "rarity": "rare",
+    "base": "STRING",
+    "description": "Thread spun from the last warmth of a soul.",
+    "source": "Ember Moths; Soulglass Hospice and Basalt Loom caches."
+  },
+  {
+    "id": "basalt_fiber",
+    "name": "Basalt Fiber",
+    "tier": 5,
+    "rarity": "rare",
+    "base": "NETHER_BRICK",
+    "description": "Black mineral thread, flexible until struck.",
+    "source": "Basalt Weavers; Basalt Loom caches."
+  },
+  {
+    "id": "kiln_salt",
+    "name": "Kiln Salt",
+    "tier": 5,
+    "rarity": "rare",
+    "base": "QUARTZ",
+    "description": "White crystals used to quench Nether steel.",
+    "source": "Kiln Lancers; Basalt Loom and Banked Flame caches."
+  },
+  {
+    "id": "banked_ember",
+    "name": "Banked Ember",
+    "tier": 5,
+    "rarity": "rare",
+    "base": "BLAZE_POWDER",
+    "description": "A flame folded inward, waiting for an answer.",
+    "source": "Banked Sentinels; Court of Banked Flame caches."
+  },
+  {
+    "id": "mourning_quartz",
+    "name": "Mourning Quartz",
+    "tier": 4,
+    "rarity": "rare",
+    "base": "QUARTZ",
+    "description": "A faint bell sounds when this quartz is tapped.",
+    "source": "Quartz Keeners; Soulglass Hospice caches."
+  },
+  {
+    "id": "tempered_scale",
+    "name": "Tempered Scale",
+    "tier": 5,
+    "rarity": "rare",
+    "base": "FLINT",
+    "description": "An overlapping plate from an ashveil coat.",
+    "source": "Cinder Spoolers and Ashveil Duelists; Basalt Loom caches."
+  },
+  {
+    "id": "veyrite_seal",
+    "name": "Veyrite Seal",
+    "tier": 6,
+    "rarity": "epic",
+    "base": "PRISMARINE_CRYSTALS",
+    "description": "The cooled impression of Veyr's blade. Three forge his signature mace.",
+    "source": "Guaranteed personal reward from Veyr, Keeper of the Banked Flame (5% contribution). Never in generic crates."
+  },
+  {
+    "id": "chipped_zircon",
+    "name": "Chipped Zircon",
+    "tier": 2,
+    "rarity": "uncommon",
+    "base": "AMETHYST_SHARD",
+    "description": "Weapons gain critical chance; armor gains movement speed. Set at the existing Reforge Anvil. RNG only; cannot be fused.",
+    "source": "RNG only: sandsworn_crypt_loot; regional champions."
+  },
+  {
+    "id": "clear_zircon",
+    "name": "Clear Zircon",
+    "tier": 4,
+    "rarity": "rare",
+    "base": "AMETHYST_SHARD",
+    "description": "Weapons gain critical chance; armor gains movement speed. Set at the existing Reforge Anvil. RNG only; cannot be fused.",
+    "source": "RNG only: sealed_deepvault_loot; regional champions."
+  },
+  {
+    "id": "flawless_zircon",
+    "name": "Flawless Zircon",
+    "tier": 7,
+    "rarity": "epic",
+    "base": "AMETHYST_SHARD",
+    "description": "Weapons gain critical chance; armor gains movement speed. Set at the existing Reforge Anvil. RNG only; cannot be fused.",
+    "source": "RNG only: starfall_hoard; regional champions."
+  },
+  {
+    "id": "chipped_aquamarine",
+    "name": "Chipped Aquamarine",
+    "tier": 2,
+    "rarity": "uncommon",
+    "base": "AMETHYST_SHARD",
+    "description": "Weapons gain ability damage; armor improves received healing. Set at the existing Reforge Anvil. RNG only; cannot be fused.",
+    "source": "RNG only: mirefen_shrine_loot; regional champions."
+  },
+  {
+    "id": "clear_aquamarine",
+    "name": "Clear Aquamarine",
+    "tier": 4,
+    "rarity": "rare",
+    "base": "AMETHYST_SHARD",
+    "description": "Weapons gain ability damage; armor improves received healing. Set at the existing Reforge Anvil. RNG only; cannot be fused.",
+    "source": "RNG only: sunken_reliquary_loot; regional champions."
+  },
+  {
+    "id": "flawless_aquamarine",
+    "name": "Flawless Aquamarine",
+    "tier": 7,
+    "rarity": "epic",
+    "base": "AMETHYST_SHARD",
+    "description": "Weapons gain ability damage; armor improves received healing. Set at the existing Reforge Anvil. RNG only; cannot be fused.",
+    "source": "RNG only: tempest_hoard; regional champions."
+  },
+  {
+    "id": "vaelith_trophy",
+    "name": "Vaelith Oathscale",
+    "tier": 8,
+    "rarity": "boss",
+    "base": "PRISMARINE_CRYSTALS",
+    "description": "Three trophies craft Horizon Oathblade.",
+    "source": "Guaranteed personal drop from Vaelith for at least 5% damage contribution."
+  },
+  {
+    "id": "vorun_trophy",
+    "name": "Vorun Maw Shard",
+    "tier": 8,
+    "rarity": "boss",
+    "base": "PRISMARINE_CRYSTALS",
+    "description": "Three trophies craft Starless Fang.",
+    "source": "Guaranteed personal drop from Vorun for at least 5% damage contribution."
+  },
+  {
+    "id": "elysara_trophy",
+    "name": "Elysara Crown Petal",
+    "tier": 8,
+    "rarity": "boss",
+    "base": "PRISMARINE_CRYSTALS",
+    "description": "Three trophies craft Last Chorus.",
+    "source": "Guaranteed personal drop from Elysara for at least 5% damage contribution."
+  },
+  {
+    "id": "glasswake_prism",
+    "name": "Glasswake Prism",
+    "tier": 8,
+    "rarity": "epic",
+    "description": "A relic of the last sky. Used in Horizon equipment or the Glasswake Ray harness.",
+    "source": "Prism Skippers, Reef Clasps and the Tuning Garden",
+    "base": "PRISMARINE_CRYSTALS"
+  },
+  {
+    "id": "fallen_star_pearl",
+    "name": "Fallen Star Pearl",
+    "tier": 8,
+    "rarity": "epic",
+    "description": "A relic of the last sky. Used in Horizon equipment or the Glasswake Ray harness.",
+    "source": "Cinder Orbits and the Keelwarden",
+    "base": "PRISMARINE_CRYSTALS"
+  },
+  {
+    "id": "hush_filament",
+    "name": "Hush Filament",
+    "tier": 8,
+    "rarity": "epic",
+    "description": "A relic of the last sky. Used in Horizon equipment or the Glasswake Ray harness.",
+    "source": "Hush Moths and the Cantor of Absence",
+    "base": "STRING"
+  },
+  {
+    "id": "covenant_scale",
+    "name": "Covenant Scale",
+    "tier": 8,
+    "rarity": "epic",
+    "description": "A relic of the last sky. Used in Horizon equipment or the Glasswake Ray harness.",
+    "source": "Every contributor to the Ender Dragon",
+    "base": "PRISMARINE_SHARD"
+  },
+  {
+    "id": "keel_sigil",
+    "name": "Keel Sigil",
+    "tier": 8,
+    "rarity": "epic",
+    "description": "A relic of the last sky. Used in Horizon equipment or the Glasswake Ray harness.",
+    "source": "Every contributor to the Keelwarden",
+    "base": "NAUTILUS_SHELL"
+  },
+  {
+    "id": "hush_sigil",
+    "name": "Hush Sigil",
+    "tier": 8,
+    "rarity": "epic",
+    "description": "A relic of the last sky. Used in Horizon equipment or the Glasswake Ray harness.",
+    "source": "Every contributor to the Cantor of Absence",
+    "base": "ECHO_SHARD"
+  },
+  {
+    "id": "triune_scale",
+    "name": "Triune Scale",
+    "tier": 8,
+    "rarity": "epic",
+    "description": "Three elemental seams in a single scale. Crafts Triune Fang (3 scales) and T8 Hydrascale armor (4 scales plus the matching Starforged piece). Also used in Horizon equipment and Glasswake Ray harnesses.",
+    "source": "Guaranteed in each Hydra reward crate",
+    "base": "PRISMARINE_SHARD"
+  }
+]

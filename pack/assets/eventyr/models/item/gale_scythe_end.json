@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/handheld",
+ "textures": {
+  "layer0": "eventyr:item/gale_scythe_end"
+ }
+}

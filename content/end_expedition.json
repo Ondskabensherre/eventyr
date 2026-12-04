@@ -1,0 +1,122 @@
+{
+  "rewards": {
+    "prism_skipper": {
+      "glasswake_prism": 2
+    },
+    "reef_clasp": {
+      "glasswake_prism": 2
+    },
+    "cinder_orbit": {
+      "fallen_star_pearl": 2
+    },
+    "hush_moth": {
+      "hush_filament": 2
+    },
+    "keelwarden": {
+      "keel_sigil": 1,
+      "fallen_star_pearl": 8
+    },
+    "cantor_of_absence": {
+      "hush_sigil": 1,
+      "hush_filament": 8
+    },
+    "ender_dragon": {
+      "covenant_scale": 4,
+      "ender_alloy": 8,
+      "astral_dust": 12
+    },
+    "tuning_garden": {
+      "glasswake_prism": 12,
+      "star_fragment": 2
+    },
+    "hydra": {
+      "triune_scale": 4
+    }
+  },
+  "pages": [
+    {
+      "id": "end_journey",
+      "name": "Beyond the Dragon",
+      "how": "Enter the End or use /endjourney.",
+      "text": "Defeat the Dragon and its three star anchors. Explore fresh outer islands beyond the gateways. Gather Glasswake Prisms, Fallen Star Pearls and Hush Filaments. Touch landmark lodestones: the Tuning Garden is a memory score, the Fallen Observatory houses the Keelwarden, and the Silent Nave houses the Cantor of Absence. Bring both sigils to a clear main-island shore and use /endjourney hydra. Hydra is the final End boss: its Triune Scales finish Horizon gear and its Titan Seal Shard points to the Pantheon, which remains sealed until its own release."
+    },
+    {
+      "id": "glasswake_reef",
+      "name": "Glasswake Reef",
+      "how": "Explore fresh outer islands.",
+      "text": "Turquoise crystal sails, copper coral and a luminous reef floor. Prism Skippers telegraph long needle rails; Reef Clasps open their jaws before clamping. Both feed Glasswake Prisms into End equipment. Solve the Tuning Garden score for a prism cache. The reef track is eventyr:music.region_glasswake_reef."
+    },
+    {
+      "id": "sunken_firmament",
+      "name": "The Sunken Firmament",
+      "how": "Cross the 512-block province bands in the outer End.",
+      "text": "Amber beacons and verdigris charts surround a fallen observatory. Cinder Orbits lock starfall circles. Defeat the Keelwarden to claim its sigil and pearls. The region track is eventyr:music.region_sunken_firmament."
+    },
+    {
+      "id": "hush_cathedral",
+      "name": "The Hush Cathedral",
+      "how": "Explore the violet outer province.",
+      "text": "Ivory ribs and violet organ towers stand in the silence. Hush Moths ring hollow warnings: step inside the ring. The Cantor of Absence guards the Silent Nave. Its sigil opens the Hydra path. The region track is eventyr:music.region_hush_cathedral."
+    },
+    {
+      "id": "tuning_garden",
+      "name": "The Tuning Garden",
+      "how": "Touch the lodestone beneath the five crystal sails.",
+      "text": "Read the four-note score in chat, then play the four colored notes in sequence. Wrong notes reset the score. Every explorer earns one cache per garden: twelve Glasswake Prisms and two Star Fragments. The score changes with the site coordinates."
+    },
+    {
+      "id": "fallen_observatory",
+      "name": "The Fallen Observatory",
+      "how": "Look for the enormous broken copper meridians.",
+      "text": "A forty-one-block observation deck, spiral stair, four beacon columns and an incomplete astrolabe. Touch its central lodestone to challenge the Keelwarden. The central arena is clear; leave amber warning rails and circles."
+    },
+    {
+      "id": "silent_nave",
+      "name": "The Silent Nave",
+      "how": "Follow the ivory buttresses and unequal violet towers.",
+      "text": "A forty-one-block nave under pointed ribs and a broken rose window. Touch its central lodestone to awaken the Cantor. Its warning rings have safe hollows. Guardians rest twenty minutes after a victory."
+    },
+    {
+      "id": "prism_skipper",
+      "name": "Prism Skipper",
+      "how": "Found in Glasswake Reef.",
+      "text": "A vertical crystal-backed reef animal with a long needle mouth and two translucent fans. Prism Needle locks a green rail for two seconds before striking. Drop: two Glasswake Prisms. Resonant elites have 75% more health and drop four."
+    },
+    {
+      "id": "reef_clasp",
+      "name": "Reef Clasp",
+      "how": "Found in Glasswake Reef.",
+      "text": "A low horseshoe shell with six legs, stalked eyes and two enormous hinged jaws. Carapace Clamp warns a short cone before closing. Drop: Glasswake Prisms; Resonant elites carry twice the usual material."
+    },
+    {
+      "id": "cinder_orbit",
+      "name": "Cinder Orbit",
+      "how": "Found in the Sunken Firmament.",
+      "text": "A broken astrolabe still orbiting a warm meteor heart. Its brass meridians rotate independently. Starfall locks a circle at your old position: keep moving when it sounds. Drop: Fallen Star Pearls."
+    },
+    {
+      "id": "hush_moth",
+      "name": "Hush Moth",
+      "how": "Found in Hush Cathedral.",
+      "text": "A bone-thoraxed moth with broad violet, eye-marked wings. It casts a hollow ring: shelter close or leave its outer edge. Drop: Hush Filaments. Resonant elites have larger bodies and more material."
+    },
+    {
+      "id": "keelwarden",
+      "name": "The Keelwarden",
+      "how": "Touch the Fallen Observatory lodestone.",
+      "text": "A walking shipwreck with six rowing limbs, a luminous spiral shell and split prow jaws. Three phases: Waking Relic, Fractured Oath, Last Resonance. Locked parallel rails, sequential starfall circles, then outer ring and inner detonation. Heavy warnings last at least two seconds. Every contributor receives a Keel Sigil and eight Fallen Star Pearls, including offline contributors. Bring the sigil and the Cantor seal to the Hydra shore. Theme: eventyr:music.boss_keelwarden."
+    },
+    {
+      "id": "cantor_of_absence",
+      "name": "Cantor of Absence",
+      "how": "Touch the Silent Nave lodestone.",
+      "text": "A suspended pipe-organ creature with three unequal throats, a hollow iris, silk vanes and dangling bone roots. Three phases. Its cross strikes one direction then the other; three hollow bells follow; the final vowel empties the altar. Every contributor receives a Hush Sigil and eight Hush Filaments. Theme: eventyr:music.boss_cantor_of_absence."
+    },
+    {
+      "id": "ender_dragon",
+      "name": "The Ender Dragon: Covenant of Wings",
+      "how": "Enter the main End island.",
+      "text": "Three phases: Covenant of Wings, Three Star Anchors, The Fallen Sky. The dragon measures party gear and warns locked breath rails, starfall circles and crossing echoes. At two-thirds health, three reachable crystals anchor an 80% shield: destroy them. Every contributor, including crystal breakers, receives four Covenant Scales, eight Ender Alloy and twelve Astral Dust through the durable reward journal. Defeat it to open the gateways, then earn both outer guardian sigils before awakening Hydra. Repeat dragon victories can hand off directly once the party carries both seals. Theme: eventyr:music.boss_ender_dragon."
+    }
+  ]
+}

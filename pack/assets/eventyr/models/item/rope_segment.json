@@ -1,0 +1,107 @@
+{
+ "textures": {
+  "0": "eventyr:item/rope_segment",
+  "particle": "eventyr:item/rope_segment"
+ },
+ "elements": [
+  {
+   "from": [
+    7.5,
+    0,
+    7.5
+   ],
+   "to": [
+    8.5,
+    16,
+    8.5
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      6,
+      0,
+      9,
+      1
+     ],
+     "texture": "#0"
+    },
+    "north": {
+     "uv": [
+      9,
+      0,
+      12,
+      1
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      3,
+      0,
+      6,
+      1
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      9,
+      0,
+      12,
+      1
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      9,
+      0,
+      12,
+      1
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ],
+ "display": {
+  "fixed": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "gui": {
+   "rotation": [
+    30,
+    45,
+    0
+   ],
+   "scale": [
+    0.6,
+    0.6,
+    0.6
+   ]
+  }
+ }
+}

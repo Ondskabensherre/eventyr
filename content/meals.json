@@ -1,0 +1,3769 @@
+{
+ "version": 1,
+ "settings": {
+  "feast_servings": 4,
+  "feast_minutes": 12,
+  "feast_radius": 3.5,
+  "max_units": 6,
+  "pot_cook_particles": true,
+  "quality": {
+   "rarity": {
+    "uncommon": 0.05,
+    "rare": 0.15,
+    "legendary": 0.3,
+    "mythical": 0.4,
+    "exotic": 0.5
+   },
+   "variant": 0.1,
+   "max": 0.6,
+   "max_seconds": 900
+  },
+  "caps": {
+   "damage": 0.2,
+   "resist": 0.2,
+   "cooldown": 0.25,
+   "max_health": 12,
+   "speed": 0.15,
+   "knockback_resist": 0.5,
+   "jump": 0.5,
+   "safe_fall": 8,
+   "swim": 1.0,
+   "haste": 1,
+   "regen": 1.0,
+   "xp": 0.5,
+   "mob_drops": 0.5,
+   "fishing_luck": 60,
+   "fishing_zone": 0.12,
+   "fishing_lure": 30,
+   "fishing_double": 0.25,
+   "flight_energy": 0.75,
+   "venom": 0.5,
+   "full_belly": 0.6,
+   "ore_glow": 14
+  },
+  "cook_bases": [
+   "tropical_fish",
+   "pufferfish"
+  ],
+  "pot": {
+   "shape": [
+    "I I",
+    "ICI",
+    " I "
+   ],
+   "key": {
+    "I": "minecraft:iron_ingot",
+    "C": "minecraft:campfire"
+   }
+  }
+ },
+ "cooked": {
+  "nutrition_mult": 1.35,
+  "nutrition_bonus": 4.0,
+  "saturation_mult": 1.5,
+  "saturation_bonus": 5.0,
+  "max_nutrition": 12,
+  "max_saturation": 14.4
+ },
+ "fish": {
+  "mudscale_carp": {
+   "name": "Mudscale Carp",
+   "rarity": "common",
+   "shape": "fish",
+   "tags": [
+    "bottom"
+   ],
+   "food": true,
+   "nutrition": 3,
+   "saturation": 2.4,
+   "weight": [
+    1.0,
+    6.5
+   ]
+  },
+  "silverdart_minnow": {
+   "name": "Silverdart Minnow",
+   "rarity": "common",
+   "shape": "fish",
+   "tags": [
+    "tiny"
+   ],
+   "food": true,
+   "nutrition": 1,
+   "saturation": 0.6,
+   "weight": [
+    0.05,
+    0.35
+   ]
+  },
+  "reedgill_perch": {
+   "name": "Reedgill Perch",
+   "rarity": "common",
+   "shape": "fish",
+   "tags": [],
+   "food": true,
+   "nutrition": 3,
+   "saturation": 2.4,
+   "weight": [
+    0.2,
+    2.2
+   ]
+  },
+  "pebblespeck_trout": {
+   "name": "Pebblespeck Trout",
+   "rarity": "common",
+   "shape": "fish",
+   "tags": [],
+   "food": true,
+   "nutrition": 3,
+   "saturation": 3.0,
+   "weight": [
+    0.4,
+    4.0
+   ]
+  },
+  "sandbar_flatfin": {
+   "name": "Sandbar Flatfin",
+   "rarity": "common",
+   "shape": "flat",
+   "tags": [
+    "bottom",
+    "flat"
+   ],
+   "food": true,
+   "nutrition": 3,
+   "saturation": 2.4,
+   "weight": [
+    0.5,
+    5.0
+   ]
+  },
+  "glassback_herring": {
+   "name": "Glassback Herring",
+   "rarity": "common",
+   "shape": "fish",
+   "tags": [],
+   "food": true,
+   "nutrition": 2,
+   "saturation": 1.8,
+   "weight": [
+    0.2,
+    1.0
+   ]
+  },
+  "sunstripe_tang": {
+   "name": "Sunstripe Tang",
+   "rarity": "common",
+   "shape": "fish",
+   "tags": [
+    "reef"
+   ],
+   "food": true,
+   "nutrition": 2,
+   "saturation": 1.8,
+   "weight": [
+    0.3,
+    1.6
+   ]
+  },
+  "bog_loach": {
+   "name": "Bog Loach",
+   "rarity": "common",
+   "shape": "eel",
+   "tags": [
+    "bottom",
+    "eel"
+   ],
+   "food": true,
+   "nutrition": 2,
+   "saturation": 1.2,
+   "weight": [
+    0.1,
+    0.8
+   ]
+  },
+  "pale_blindfish": {
+   "name": "Pale Blindfish",
+   "rarity": "common",
+   "shape": "fish",
+   "tags": [
+    "deep"
+   ],
+   "food": true,
+   "nutrition": 2,
+   "saturation": 2.0,
+   "weight": [
+    0.1,
+    1.2
+   ]
+  },
+  "rimefin_cod": {
+   "name": "Rimefin Cod",
+   "rarity": "common",
+   "shape": "fish",
+   "tags": [],
+   "food": true,
+   "nutrition": 4,
+   "saturation": 3.6,
+   "weight": [
+    1.0,
+    8.0
+   ]
+  },
+  "rootsnap_snapper": {
+   "name": "Rootsnap Snapper",
+   "rarity": "common",
+   "shape": "fish",
+   "tags": [
+    "predator"
+   ],
+   "food": true,
+   "nutrition": 3,
+   "saturation": 2.8,
+   "weight": [
+    0.5,
+    4.5
+   ]
+  },
+  "fangtooth_pacu": {
+   "name": "Fangtooth Pacu",
+   "rarity": "common",
+   "shape": "fish",
+   "tags": [
+    "predator"
+   ],
+   "food": true,
+   "nutrition": 3,
+   "saturation": 2.8,
+   "weight": [
+    0.5,
+    3.5
+   ]
+  },
+  "duskmouth_bass": {
+   "name": "Duskmouth Bass",
+   "rarity": "common",
+   "shape": "fish",
+   "tags": [
+    "predator"
+   ],
+   "food": true,
+   "nutrition": 4,
+   "saturation": 3.2,
+   "weight": [
+    0.6,
+    5.5
+   ]
+  },
+  "whiskered_mudcat": {
+   "name": "Whiskered Mudcat",
+   "rarity": "common",
+   "shape": "fish",
+   "tags": [
+    "bottom",
+    "night"
+   ],
+   "food": true,
+   "nutrition": 4,
+   "saturation": 3.2,
+   "weight": [
+    1.0,
+    12.0
+   ]
+  },
+  "glowtail_eel": {
+   "name": "Glowtail Eel",
+   "rarity": "uncommon",
+   "shape": "eel",
+   "tags": [
+    "night",
+    "deep",
+    "eel"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    0.5,
+    4.0
+   ]
+  },
+  "prismscale_trout": {
+   "name": "Prismscale Trout",
+   "rarity": "uncommon",
+   "shape": "fish",
+   "tags": [],
+   "food": true,
+   "nutrition": 4,
+   "saturation": 4.0,
+   "weight": [
+    0.5,
+    5.0
+   ]
+  },
+  "lotus_koi": {
+   "name": "Lotus Koi",
+   "rarity": "uncommon",
+   "shape": "fish",
+   "tags": [
+    "koi"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    1.0,
+    9.0
+   ]
+  },
+  "moonshell_crab": {
+   "name": "Moonshell Crab",
+   "rarity": "uncommon",
+   "shape": "crab",
+   "tags": [
+    "bottom",
+    "night",
+    "crab"
+   ],
+   "food": true,
+   "nutrition": 4,
+   "saturation": 4.4,
+   "weight": [
+    0.3,
+    2.5
+   ]
+  },
+  "reedstripe_pike": {
+   "name": "Reedstripe Pike",
+   "rarity": "uncommon",
+   "shape": "fish",
+   "tags": [
+    "predator"
+   ],
+   "food": true,
+   "nutrition": 5,
+   "saturation": 5.0,
+   "weight": [
+    1.0,
+    14.0
+   ]
+  },
+  "bristleback_puffer": {
+   "name": "Bristleback Puffer",
+   "rarity": "uncommon",
+   "shape": "fish",
+   "tags": [
+    "reef",
+    "puffer"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    0.3,
+    2.0
+   ]
+  },
+  "coralcrest_bream": {
+   "name": "Coralcrest Bream",
+   "rarity": "uncommon",
+   "shape": "fish",
+   "tags": [
+    "reef"
+   ],
+   "food": true,
+   "nutrition": 4,
+   "saturation": 4.0,
+   "weight": [
+    0.5,
+    3.5
+   ]
+  },
+  "snowveil_char": {
+   "name": "Snowveil Char",
+   "rarity": "uncommon",
+   "shape": "fish",
+   "tags": [],
+   "food": true,
+   "nutrition": 5,
+   "saturation": 5.0,
+   "weight": [
+    0.5,
+    6.0
+   ]
+  },
+  "amberback_sturgeon": {
+   "name": "Amberback Sturgeon",
+   "rarity": "uncommon",
+   "shape": "fish",
+   "tags": [
+    "bottom",
+    "deep"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    5.0,
+    45.0
+   ]
+  },
+  "bogskipper": {
+   "name": "Bogskipper",
+   "rarity": "uncommon",
+   "shape": "fish",
+   "tags": [],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    0.1,
+    0.6
+   ]
+  },
+  "stalactite_gar": {
+   "name": "Stalactite Gar",
+   "rarity": "uncommon",
+   "shape": "sword",
+   "tags": [
+    "deep",
+    "sword"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    1.0,
+    9.0
+   ]
+  },
+  "bellglow_jelly": {
+   "name": "Bellglow Jelly",
+   "rarity": "uncommon",
+   "shape": "fish",
+   "tags": [
+    "night",
+    "jelly"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    0.2,
+    3.0
+   ]
+  },
+  "squallrunner": {
+   "name": "Squallrunner",
+   "rarity": "uncommon",
+   "shape": "fish",
+   "tags": [],
+   "food": true,
+   "nutrition": 4,
+   "saturation": 4.0,
+   "weight": [
+    0.5,
+    3.0
+   ]
+  },
+  "bladebill_marlin": {
+   "name": "Bladebill Marlin",
+   "rarity": "rare",
+   "shape": "sword",
+   "tags": [
+    "predator",
+    "deep",
+    "sword"
+   ],
+   "food": true,
+   "nutrition": 6,
+   "saturation": 7.2,
+   "weight": [
+    30.0,
+    220.0
+   ]
+  },
+  "lanternjaw_angler": {
+   "name": "Lanternjaw Angler",
+   "rarity": "rare",
+   "shape": "fish",
+   "tags": [
+    "deep",
+    "night",
+    "predator",
+    "angler"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    2.0,
+    25.0
+   ]
+  },
+  "duskwing_ray": {
+   "name": "Duskwing Ray",
+   "rarity": "rare",
+   "shape": "fish",
+   "tags": [
+    "deep",
+    "ray"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    10.0,
+    120.0
+   ]
+  },
+  "mistveil_koi": {
+   "name": "Mistveil Koi",
+   "rarity": "rare",
+   "shape": "fish",
+   "tags": [
+    "night",
+    "koi"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    2.0,
+    12.0
+   ]
+  },
+  "geode_carp": {
+   "name": "Geode Carp",
+   "rarity": "rare",
+   "shape": "fish",
+   "tags": [
+    "deep"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    2.0,
+    14.0
+   ]
+  },
+  "thunderfin_tuna": {
+   "name": "Thunderfin Tuna",
+   "rarity": "rare",
+   "shape": "fish",
+   "tags": [
+    "predator"
+   ],
+   "food": true,
+   "nutrition": 7,
+   "saturation": 8.4,
+   "weight": [
+    20.0,
+    160.0
+   ]
+  },
+  "magma_eel": {
+   "name": "Magma Eel",
+   "rarity": "rare",
+   "shape": "eel",
+   "tags": [
+    "lava",
+    "eel"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    1.0,
+    9.0
+   ]
+  },
+  "cinderscale_carp": {
+   "name": "Cinderscale Carp",
+   "rarity": "rare",
+   "shape": "fish",
+   "tags": [
+    "lava"
+   ],
+   "food": true,
+   "nutrition": 6,
+   "saturation": 7.2,
+   "weight": [
+    2.0,
+    12.0
+   ]
+  },
+  "ironjaw_shark": {
+   "name": "Ironjaw Shark",
+   "rarity": "rare",
+   "shape": "fish",
+   "tags": [
+    "predator",
+    "deep",
+    "shark"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    60.0,
+    420.0
+   ]
+  },
+  "frostcoil_squid": {
+   "name": "Frostcoil Squid",
+   "rarity": "rare",
+   "shape": "fish",
+   "tags": [
+    "squid"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    2.0,
+    30.0
+   ]
+  },
+  "elder_lobefin": {
+   "name": "Elder Lobefin",
+   "rarity": "rare",
+   "shape": "fish",
+   "tags": [
+    "deep",
+    "bottom"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    20.0,
+    95.0
+   ]
+  },
+  "sunscale_emperor_koi": {
+   "name": "Sunscale Emperor Koi",
+   "rarity": "legendary",
+   "shape": "fish",
+   "tags": [
+    "koi"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    5.0,
+    25.0
+   ]
+  },
+  "moonveil_sunfish": {
+   "name": "Moonveil Sunfish",
+   "rarity": "legendary",
+   "shape": "fish",
+   "tags": [
+    "whale"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    80.0,
+    900.0
+   ]
+  },
+  "trench_gulper": {
+   "name": "Trench Gulper",
+   "rarity": "legendary",
+   "shape": "fish",
+   "tags": [
+    "deep",
+    "night",
+    "angler"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    8.0,
+    60.0
+   ]
+  },
+  "soulflame_pike": {
+   "name": "Soulflame Pike",
+   "rarity": "legendary",
+   "shape": "fish",
+   "tags": [
+    "lava",
+    "predator"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    4.0,
+    30.0
+   ]
+  },
+  "riftswimmer": {
+   "name": "Riftswimmer",
+   "rarity": "legendary",
+   "shape": "eel",
+   "tags": [
+    "void",
+    "eel"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    3.0,
+    40.0
+   ]
+  },
+  "coral_dragonet": {
+   "name": "Coral Dragonet",
+   "rarity": "legendary",
+   "shape": "fish",
+   "tags": [
+    "reef",
+    "seahorse"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    0.5,
+    6.0
+   ]
+  },
+  "stormcaller_sturgeon": {
+   "name": "Stormcaller Sturgeon",
+   "rarity": "legendary",
+   "shape": "fish",
+   "tags": [
+    "predator"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    40.0,
+    300.0
+   ]
+  },
+  "glacierheart_pike": {
+   "name": "Glacierheart Pike",
+   "rarity": "legendary",
+   "shape": "fish",
+   "tags": [
+    "deep"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    10.0,
+    70.0
+   ]
+  },
+  "krakenling": {
+   "name": "Krakenling",
+   "rarity": "mythical",
+   "shape": "fish",
+   "tags": [
+    "deep",
+    "night",
+    "squid"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    50.0,
+    600.0
+   ]
+  },
+  "phoenix_carp": {
+   "name": "Phoenix Carp",
+   "rarity": "mythical",
+   "shape": "fish",
+   "tags": [
+    "lava",
+    "koi"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    5.0,
+    40.0
+   ]
+  },
+  "starfall_ray": {
+   "name": "Starfall Ray",
+   "rarity": "mythical",
+   "shape": "fish",
+   "tags": [
+    "night",
+    "ray"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    30.0,
+    260.0
+   ]
+  },
+  "hollow_leviathan": {
+   "name": "Hollow Leviathan",
+   "rarity": "mythical",
+   "shape": "fish",
+   "tags": [
+    "void",
+    "whale"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    200.0,
+    1500.0
+   ]
+  },
+  "cloudwhisker_koi": {
+   "name": "Cloudwhisker Koi",
+   "rarity": "mythical",
+   "shape": "fish",
+   "tags": [
+    "koi"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    3.0,
+    20.0
+   ]
+  },
+  "tidebreaker_shark": {
+   "name": "Tidebreaker Shark",
+   "rarity": "mythical",
+   "shape": "fish",
+   "tags": [
+    "predator",
+    "deep",
+    "shark"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    300.0,
+    1800.0
+   ]
+  },
+  "ouroboros_eel": {
+   "name": "Ouroboros Eel",
+   "rarity": "exotic",
+   "shape": "eel",
+   "tags": [
+    "eel"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    20.0,
+    200.0
+   ]
+  },
+  "clockwork_carp": {
+   "name": "Clockwork Carp",
+   "rarity": "exotic",
+   "shape": "fish",
+   "tags": [],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    4.0,
+    30.0
+   ]
+  },
+  "celestine_koi": {
+   "name": "Celestine Koi",
+   "rarity": "exotic",
+   "shape": "fish",
+   "tags": [
+    "koi"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    6.0,
+    45.0
+   ]
+  },
+  "gilded_grandfather_pike": {
+   "name": "Gilded Grandfather Pike",
+   "rarity": "exotic",
+   "shape": "fish",
+   "tags": [],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    30.0,
+    140.0
+   ]
+  },
+  "ripplefin_bleak": {
+   "name": "Ripplefin Bleak",
+   "rarity": "common",
+   "shape": "fish",
+   "tags": [
+    "tiny"
+   ],
+   "food": true,
+   "nutrition": 1,
+   "saturation": 0.8,
+   "weight": [
+    0.05,
+    0.4
+   ]
+  },
+  "coalfin_goby": {
+   "name": "Coalfin Goby",
+   "rarity": "common",
+   "shape": "fish",
+   "tags": [
+    "bottom",
+    "tiny"
+   ],
+   "food": true,
+   "nutrition": 1,
+   "saturation": 1.0,
+   "weight": [
+    0.05,
+    0.5
+   ]
+  },
+  "honeycomb_grouper": {
+   "name": "Honeycomb Grouper",
+   "rarity": "uncommon",
+   "shape": "fish",
+   "tags": [
+    "reef",
+    "bottom"
+   ],
+   "food": true,
+   "nutrition": 5,
+   "saturation": 5.6,
+   "weight": [
+    3.0,
+    40.0
+   ]
+  },
+  "sporecap_carp": {
+   "name": "Sporecap Carp",
+   "rarity": "uncommon",
+   "shape": "fish",
+   "tags": [],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    1.0,
+    8.0
+   ]
+  },
+  "thornback_skate": {
+   "name": "Thornback Skate",
+   "rarity": "uncommon",
+   "shape": "fish",
+   "tags": [
+    "bottom",
+    "ray"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    1.0,
+    12.0
+   ]
+  },
+  "copperhead_darter": {
+   "name": "Copperhead Darter",
+   "rarity": "uncommon",
+   "shape": "fish",
+   "tags": [],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    0.1,
+    1.2
+   ]
+  },
+  "sculkfin": {
+   "name": "Sculkfin",
+   "rarity": "rare",
+   "shape": "fish",
+   "tags": [
+    "deep"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    2.0,
+    18.0
+   ]
+  },
+  "ashen_bonefish": {
+   "name": "Ashen Bonefish",
+   "rarity": "rare",
+   "shape": "fish",
+   "tags": [
+    "lava"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    1.0,
+    10.0
+   ]
+  },
+  "glassjaw_barracuda": {
+   "name": "Glassjaw Barracuda",
+   "rarity": "rare",
+   "shape": "fish",
+   "tags": [
+    "predator"
+   ],
+   "food": true,
+   "nutrition": 6,
+   "saturation": 7.0,
+   "weight": [
+    5.0,
+    40.0
+   ]
+  },
+  "amberlight_lanternfish": {
+   "name": "Amberlight Lanternfish",
+   "rarity": "rare",
+   "shape": "fish",
+   "tags": [
+    "night",
+    "deep"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    0.1,
+    0.8
+   ]
+  },
+  "duskwarden_arowana": {
+   "name": "Duskwarden Arowana",
+   "rarity": "legendary",
+   "shape": "fish",
+   "tags": [],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    4.0,
+    22.0
+   ]
+  },
+  "voidglass_jelly": {
+   "name": "Voidglass Jelly",
+   "rarity": "legendary",
+   "shape": "fish",
+   "tags": [
+    "void",
+    "jelly"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    0.5,
+    12.0
+   ]
+  },
+  "sunken_crown_crab": {
+   "name": "Sunken Crown Crab",
+   "rarity": "mythical",
+   "shape": "crab",
+   "tags": [
+    "deep",
+    "bottom",
+    "crab"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    4.0,
+    35.0
+   ]
+  },
+  "the_old_slapper": {
+   "name": "The Old Slapper",
+   "rarity": "exotic",
+   "shape": "fish",
+   "tags": [],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    60.0,
+    140.0
+   ]
+  },
+  "gillotine": {
+   "name": "Gillotine",
+   "rarity": "exotic",
+   "shape": "fish",
+   "tags": [],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    40.0,
+    110.0
+   ]
+  },
+  "aurora_koi": {
+   "name": "Aurora Koi",
+   "rarity": "exotic",
+   "shape": "fish",
+   "tags": [
+    "koi"
+   ],
+   "food": false,
+   "nutrition": 0,
+   "saturation": 0,
+   "weight": [
+    5.0,
+    40.0
+   ]
+  }
+ },
+ "meals": [
+  {
+   "id": "fisherman_stew",
+   "name": "Fisherman's Stew",
+   "rarity": "common",
+   "description": "Whatever the net brought in, a potato, and a carrot. Dock-side comfort.",
+   "hint": "A fish from the water, and two roots from the field.",
+   "ingredients": [
+    {
+     "item": "fish:any",
+     "count": 1
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 1
+    },
+    {
+     "item": "minecraft:carrot",
+     "count": 1
+    }
+   ],
+   "nutrition": 8,
+   "saturation": 9.6,
+   "seconds": 300,
+   "cook_ticks": 60,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "regen",
+     "amount": 0.3
+    }
+   ],
+   "feast": false,
+   "bowl": true,
+   "drink": false
+  },
+  {
+   "id": "fish_and_chips",
+   "name": "Fish and Chips",
+   "rarity": "common",
+   "description": "Wrapped in paper, salted with seaweed, eaten before it cools.",
+   "hint": "A fish, twice the potato, and something from the sea floor to season it.",
+   "ingredients": [
+    {
+     "item": "fish:any",
+     "count": 1
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 2
+    },
+    {
+     "item": "minecraft:kelp",
+     "count": 1
+    }
+   ],
+   "nutrition": 9,
+   "saturation": 10,
+   "seconds": 300,
+   "cook_ticks": 60,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "xp",
+     "amount": 0.15
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "hearty_mushroom_stew",
+   "name": "Hearty Mushroom Stew",
+   "rarity": "common",
+   "description": "Thick enough to stand a spoon in, and it does not skimp on the beets.",
+   "hint": "Two kinds of cap, a tuber and something red.",
+   "ingredients": [
+    {
+     "item": "tag:mushroom",
+     "count": 2
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 1
+    },
+    {
+     "item": "minecraft:beetroot",
+     "count": 1
+    }
+   ],
+   "nutrition": 7,
+   "saturation": 8,
+   "seconds": 300,
+   "cook_ticks": 60,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "max_health",
+     "amount": 4
+    }
+   ],
+   "feast": false,
+   "bowl": true,
+   "drink": false
+  },
+  {
+   "id": "honey_roll",
+   "name": "Honey Roll",
+   "rarity": "common",
+   "description": "A sticky spiral that makes every road feel a little shorter.",
+   "hint": "Grain, sweetness from the hive, and a handful of berries.",
+   "ingredients": [
+    {
+     "item": "minecraft:wheat",
+     "count": 2
+    },
+    {
+     "item": "minecraft:honey_bottle",
+     "count": 1
+    },
+    {
+     "item": "minecraft:sweet_berries",
+     "count": 1
+    }
+   ],
+   "nutrition": 6,
+   "saturation": 8,
+   "seconds": 240,
+   "cook_ticks": 60,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "speed",
+     "amount": 0.08
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "glowberry_tart",
+   "name": "Glowberry Tart",
+   "rarity": "common",
+   "description": "The berries stay faintly lit in the oven. Miners swear it clears the eyes.",
+   "hint": "Cave berries, flour and sugar, baked.",
+   "ingredients": [
+    {
+     "item": "minecraft:glow_berries",
+     "count": 3
+    },
+    {
+     "item": "minecraft:wheat",
+     "count": 2
+    },
+    {
+     "item": "minecraft:sugar",
+     "count": 1
+    }
+   ],
+   "nutrition": 5,
+   "saturation": 6,
+   "seconds": 360,
+   "cook_ticks": 60,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "night_vision",
+     "amount": 1
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "kelp_skewer",
+   "name": "Kelp-Wrapped Skewer",
+   "rarity": "common",
+   "description": "Salt-cured fish in a green jacket. Tastes like breathing underwater feels.",
+   "hint": "A fish and sea-greens on a stick.",
+   "ingredients": [
+    {
+     "item": "fish:any",
+     "count": 1
+    },
+    {
+     "item": "minecraft:dried_kelp",
+     "count": 2
+    },
+    {
+     "item": "minecraft:stick",
+     "count": 1
+    }
+   ],
+   "nutrition": 6,
+   "saturation": 7,
+   "seconds": 300,
+   "cook_ticks": 60,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "water_breathing",
+     "amount": 1
+    },
+    {
+     "type": "swim",
+     "amount": 0.4
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "farmhouse_roast",
+   "name": "Farmhouse Roast",
+   "rarity": "common",
+   "description": "Slow-roasted with roots and berries. You can lean on a wall of this.",
+   "hint": "A cut of meat, two roots and a handful of berries.",
+   "ingredients": [
+    {
+     "item": "tag:raw_meat",
+     "count": 1
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 1
+    },
+    {
+     "item": "minecraft:carrot",
+     "count": 1
+    },
+    {
+     "item": "minecraft:sweet_berries",
+     "count": 1
+    }
+   ],
+   "nutrition": 10,
+   "saturation": 12,
+   "seconds": 360,
+   "cook_ticks": 60,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "resist",
+     "amount": 0.06
+    },
+    {
+     "type": "knockback_resist",
+     "amount": 0.15
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "hunters_pie",
+   "name": "Hunter's Pie",
+   "rarity": "common",
+   "description": "A fist-sized pie with a double helping of meat. Every hunter's pocket has one.",
+   "hint": "Plenty of meat, flour and an egg to bind it.",
+   "ingredients": [
+    {
+     "item": "tag:raw_meat",
+     "count": 2
+    },
+    {
+     "item": "minecraft:wheat",
+     "count": 2
+    },
+    {
+     "item": "minecraft:egg",
+     "count": 1
+    }
+   ],
+   "nutrition": 9,
+   "saturation": 10,
+   "seconds": 300,
+   "cook_ticks": 60,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "damage",
+     "amount": 0.06
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "crispy_whitebait",
+   "name": "Crispy Whitebait",
+   "rarity": "common",
+   "description": "Tiny fish, fried whole, eaten by the fistful. Makes your feet itch to run.",
+   "hint": "Several of the very smallest fish, flour and a little sea salt.",
+   "ingredients": [
+    {
+     "item": "fish:tag:tiny",
+     "count": 2
+    },
+    {
+     "item": "minecraft:wheat",
+     "count": 1
+    },
+    {
+     "item": "minecraft:kelp",
+     "count": 1
+    }
+   ],
+   "nutrition": 5,
+   "saturation": 6,
+   "seconds": 240,
+   "cook_ticks": 60,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "speed",
+     "amount": 0.06
+    },
+    {
+     "type": "haste",
+     "amount": 0
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "pumpkin_soup",
+   "name": "Pumpkin Soup",
+   "rarity": "common",
+   "description": "Smooth, orange and warm all the way down.",
+   "hint": "A whole pumpkin, softened with roots.",
+   "ingredients": [
+    {
+     "item": "minecraft:pumpkin",
+     "count": 1
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 1
+    },
+    {
+     "item": "minecraft:carrot",
+     "count": 1
+    }
+   ],
+   "nutrition": 8,
+   "saturation": 9,
+   "seconds": 300,
+   "cook_ticks": 60,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "resist",
+     "amount": 0.04
+    },
+    {
+     "type": "knockback_resist",
+     "amount": 0.2
+    }
+   ],
+   "feast": false,
+   "bowl": true,
+   "drink": false
+  },
+  {
+   "id": "beetroot_borscht",
+   "name": "Beetroot Borscht",
+   "rarity": "common",
+   "description": "Purple as dusk, tangy, and surprisingly gentle on the wounded.",
+   "hint": "Beets, meat and a root to thicken it.",
+   "ingredients": [
+    {
+     "item": "minecraft:beetroot",
+     "count": 2
+    },
+    {
+     "item": "tag:raw_meat",
+     "count": 1
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 1
+    }
+   ],
+   "nutrition": 8,
+   "saturation": 9,
+   "seconds": 300,
+   "cook_ticks": 60,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "regen",
+     "amount": 0.4
+    },
+    {
+     "type": "resist",
+     "amount": 0.04
+    }
+   ],
+   "feast": false,
+   "bowl": true,
+   "drink": false
+  },
+  {
+   "id": "berry_cookies",
+   "name": "Chocolate Berry Cookies",
+   "rarity": "common",
+   "description": "Crumbly, dark and studded with fruit. The sugar gets into your hands.",
+   "hint": "Cocoa, flour and a little something sweet and red.",
+   "ingredients": [
+    {
+     "item": "minecraft:cocoa_beans",
+     "count": 2
+    },
+    {
+     "item": "minecraft:wheat",
+     "count": 2
+    },
+    {
+     "item": "minecraft:sweet_berries",
+     "count": 1
+    }
+   ],
+   "nutrition": 4,
+   "saturation": 5,
+   "seconds": 240,
+   "cook_ticks": 60,
+   "servings": 3,
+   "buffs": [
+    {
+     "type": "haste",
+     "amount": 0
+    },
+    {
+     "type": "xp",
+     "amount": 0.1
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "glowcap_soup",
+   "name": "Glowcap Soup",
+   "rarity": "uncommon",
+   "description": "A pale green broth that hums softly. Your eyes drink in the dark.",
+   "hint": "Glowing cave spores simmered with a mushroom and a root.",
+   "ingredients": [
+    {
+     "item": "eventyr:glowcap_spore",
+     "count": 2
+    },
+    {
+     "item": "tag:mushroom",
+     "count": 1
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 1
+    }
+   ],
+   "nutrition": 6,
+   "saturation": 7,
+   "seconds": 480,
+   "cook_ticks": 80,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "night_vision",
+     "amount": 1
+    },
+    {
+     "type": "haste",
+     "amount": 0
+    }
+   ],
+   "feast": false,
+   "bowl": true,
+   "drink": false
+  },
+  {
+   "id": "moonpetal_salad",
+   "name": "Moonpetal Salad",
+   "rarity": "uncommon",
+   "description": "Petals that open only in the lightless deep. Eat it and the stone gives up its secrets.",
+   "hint": "A glowing bloom from the lush caves, cave berries and seaweed.",
+   "ingredients": [
+    {
+     "item": "eventyr:lush_bloom",
+     "count": 1
+    },
+    {
+     "item": "minecraft:glow_berries",
+     "count": 2
+    },
+    {
+     "item": "minecraft:kelp",
+     "count": 1
+    }
+   ],
+   "nutrition": 6,
+   "saturation": 8,
+   "seconds": 480,
+   "cook_ticks": 80,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "night_vision",
+     "amount": 1
+    },
+    {
+     "type": "ore_glow",
+     "amount": 8
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "swamp_hotpot",
+   "name": "Swamp Hotpot",
+   "rarity": "uncommon",
+   "description": "The bog's heart gives it a bite. Nothing rattles you after a bowl.",
+   "hint": "A beating swamp heart, two caps and a fish.",
+   "ingredients": [
+    {
+     "item": "eventyr:bog_heart",
+     "count": 1
+    },
+    {
+     "item": "tag:mushroom",
+     "count": 2
+    },
+    {
+     "item": "fish:any",
+     "count": 1
+    }
+   ],
+   "nutrition": 10,
+   "saturation": 12,
+   "seconds": 480,
+   "cook_ticks": 80,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "resist",
+     "amount": 0.1
+    },
+    {
+     "type": "knockback_resist",
+     "amount": 0.25
+    }
+   ],
+   "feast": false,
+   "bowl": true,
+   "drink": false
+  },
+  {
+   "id": "magma_seared_steak",
+   "name": "Magma-Seared Steak",
+   "rarity": "uncommon",
+   "description": "Seared on a molten core until it spits. Lava starts to look like a hot tub.",
+   "hint": "Meat, and a molten stone to sear it on.",
+   "ingredients": [
+    {
+     "item": "tag:raw_meat",
+     "count": 2
+    },
+    {
+     "item": "eventyr:magma_core",
+     "count": 1
+    }
+   ],
+   "nutrition": 12,
+   "saturation": 14.4,
+   "seconds": 600,
+   "cook_ticks": 80,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "fire_immunity",
+     "amount": 1
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "cinder_chili",
+   "name": "Cinder Chili",
+   "rarity": "uncommon",
+   "description": "Ember-red and mean. Your blows land hotter for an hour of a battle.",
+   "hint": "Meat, a coal that burns without fuel, nether wart and a root.",
+   "ingredients": [
+    {
+     "item": "tag:raw_meat",
+     "count": 1
+    },
+    {
+     "item": "eventyr:infernal_cinder",
+     "count": 1
+    },
+    {
+     "item": "minecraft:nether_wart",
+     "count": 1
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 1
+    }
+   ],
+   "nutrition": 10,
+   "saturation": 12,
+   "seconds": 360,
+   "cook_ticks": 80,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "damage",
+     "amount": 0.1
+    }
+   ],
+   "feast": false,
+   "bowl": true,
+   "drink": false
+  },
+  {
+   "id": "resin_glazed_ribs",
+   "name": "Resin-Glazed Ribs",
+   "rarity": "uncommon",
+   "description": "Lacquered with briar sap. The pick bites into stone like it was cheese.",
+   "hint": "Ribs, sap from a briarling and a crisp apple.",
+   "ingredients": [
+    {
+     "item": "tag:raw_meat",
+     "count": 2
+    },
+    {
+     "item": "eventyr:verdant_resin",
+     "count": 1
+    },
+    {
+     "item": "minecraft:apple",
+     "count": 1
+    }
+   ],
+   "nutrition": 11,
+   "saturation": 13,
+   "seconds": 480,
+   "cook_ticks": 80,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "haste",
+     "amount": 1
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "fugu_sashimi",
+   "name": "Fugu Sashimi",
+   "rarity": "uncommon",
+   "description": "Cut by a steady hand, then dipped in just a drop of venom. Your strikes carry the sting.",
+   "hint": "A puffer, a venom gland, and seaweed to wrap it in.",
+   "ingredients": [
+    {
+     "item": "fish:bristleback_puffer",
+     "count": 1
+    },
+    {
+     "item": "eventyr:venom_gland",
+     "count": 1
+    },
+    {
+     "item": "minecraft:kelp",
+     "count": 1
+    }
+   ],
+   "nutrition": 4,
+   "saturation": 6,
+   "seconds": 420,
+   "cook_ticks": 80,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "venom",
+     "amount": 0.35
+    },
+    {
+     "type": "damage",
+     "amount": 0.04
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "warped_dumplings",
+   "name": "Warped Dumplings",
+   "rarity": "uncommon",
+   "description": "Teal inside, and they never quite land where you left them. Your legs feel spring-loaded.",
+   "hint": "Teal spores wrapped in dough and egg.",
+   "ingredients": [
+    {
+     "item": "eventyr:warped_spore",
+     "count": 1
+    },
+    {
+     "item": "minecraft:wheat",
+     "count": 2
+    },
+    {
+     "item": "minecraft:egg",
+     "count": 1
+    }
+   ],
+   "nutrition": 7,
+   "saturation": 8,
+   "seconds": 480,
+   "cook_ticks": 80,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "jump",
+     "amount": 0.25
+    },
+    {
+     "type": "safe_fall",
+     "amount": 4
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "anglers_breakfast",
+   "name": "Angler's Breakfast",
+   "rarity": "uncommon",
+   "description": "Eggs, toast and a fresh catch, eaten at the dock before the first cast.",
+   "hint": "Two eggs, bread and a fresh fish.",
+   "ingredients": [
+    {
+     "item": "minecraft:egg",
+     "count": 2
+    },
+    {
+     "item": "minecraft:bread",
+     "count": 1
+    },
+    {
+     "item": "fish:any",
+     "count": 1
+    }
+   ],
+   "nutrition": 10,
+   "saturation": 11,
+   "seconds": 600,
+   "cook_ticks": 80,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "fishing_luck",
+     "amount": 8
+    },
+    {
+     "type": "fishing_zone",
+     "amount": 0.03
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "scavengers_stew",
+   "name": "Scavenger's Stew",
+   "rarity": "uncommon",
+   "description": "Nothing goes to waste when you hunt for a living. Monsters seem to drop a little more around you.",
+   "hint": "Everything a monster leaves behind: meat, a spider eye, a rotten scrap and a cap.",
+   "ingredients": [
+    {
+     "item": "tag:raw_meat",
+     "count": 1
+    },
+    {
+     "item": "minecraft:spider_eye",
+     "count": 1
+    },
+    {
+     "item": "minecraft:rotten_flesh",
+     "count": 1
+    },
+    {
+     "item": "tag:mushroom",
+     "count": 1
+    }
+   ],
+   "nutrition": 8,
+   "saturation": 8,
+   "seconds": 480,
+   "cook_ticks": 80,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "mob_drops",
+     "amount": 0.2
+    }
+   ],
+   "feast": false,
+   "bowl": true,
+   "drink": false
+  },
+  {
+   "id": "golden_casserole",
+   "name": "Golden Casserole",
+   "rarity": "uncommon",
+   "description": "Rich, golden, and you will not be hungry again for a long time.",
+   "hint": "A golden carrot, double the potato, and an egg to set it.",
+   "ingredients": [
+    {
+     "item": "minecraft:golden_carrot",
+     "count": 1
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 2
+    },
+    {
+     "item": "minecraft:egg",
+     "count": 1
+    }
+   ],
+   "nutrition": 12,
+   "saturation": 16,
+   "seconds": 600,
+   "cook_ticks": 80,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "max_health",
+     "amount": 6
+    },
+    {
+     "type": "full_belly",
+     "amount": 0.4
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "honeycomb_grouper_steak",
+   "name": "Honeycomb Grouper Steak",
+   "rarity": "uncommon",
+   "description": "A thick steak glazed with honey, its scales still patterned like a comb.",
+   "hint": "A honeycomb grouper, honey and berries.",
+   "ingredients": [
+    {
+     "item": "fish:honeycomb_grouper",
+     "count": 1
+    },
+    {
+     "item": "minecraft:honey_bottle",
+     "count": 1
+    },
+    {
+     "item": "minecraft:sweet_berries",
+     "count": 1
+    }
+   ],
+   "nutrition": 11,
+   "saturation": 14,
+   "seconds": 600,
+   "cook_ticks": 80,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "max_health",
+     "amount": 4
+    },
+    {
+     "type": "regen",
+     "amount": 0.4
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "moonshell_crab_cakes",
+   "name": "Crab Cakes",
+   "rarity": "uncommon",
+   "description": "Sweet crab meat in a golden crust. Crabs only show their best side at night, and so will your eyes.",
+   "hint": "Crab, flour and egg, pressed and fried.",
+   "ingredients": [
+    {
+     "item": "fish:tag:crab",
+     "count": 1
+    },
+    {
+     "item": "minecraft:wheat",
+     "count": 1
+    },
+    {
+     "item": "minecraft:egg",
+     "count": 1
+    }
+   ],
+   "nutrition": 8,
+   "saturation": 10,
+   "seconds": 420,
+   "cook_ticks": 80,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "night_vision",
+     "amount": 1
+    },
+    {
+     "type": "resist",
+     "amount": 0.06
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "ashsmoked_eel_skewer",
+   "name": "Ashsmoked Eel Skewer",
+   "rarity": "uncommon",
+   "description": "Smoked over shrine ash until it turns the colour of a thundercloud.",
+   "hint": "An eel on a stick, smoked over holy ash.",
+   "ingredients": [
+    {
+     "item": "fish:tag:eel",
+     "count": 1
+    },
+    {
+     "item": "eventyr:sanctified_ash",
+     "count": 1
+    },
+    {
+     "item": "minecraft:stick",
+     "count": 1
+    }
+   ],
+   "nutrition": 6,
+   "saturation": 8,
+   "seconds": 420,
+   "cook_ticks": 80,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "damage",
+     "amount": 0.08
+    },
+    {
+     "type": "speed",
+     "amount": 0.05
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "squallrunner_skewers",
+   "name": "Squallrunner Skewers",
+   "rarity": "rare",
+   "description": "Light as the wind it races. You half expect to take off.",
+   "hint": "A fish that races storms, berries and honey.",
+   "ingredients": [
+    {
+     "item": "fish:squallrunner",
+     "count": 1
+    },
+    {
+     "item": "minecraft:sweet_berries",
+     "count": 2
+    },
+    {
+     "item": "minecraft:honey_bottle",
+     "count": 1
+    }
+   ],
+   "nutrition": 7,
+   "saturation": 9,
+   "seconds": 600,
+   "cook_ticks": 100,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "flight_energy",
+     "amount": 0.4
+    },
+    {
+     "type": "speed",
+     "amount": 0.06
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "stargazy_pie",
+   "name": "Stargazy Pie",
+   "rarity": "rare",
+   "description": "The fish heads poke out of the crust to gaze at the sky. It is a proper old dish.",
+   "hint": "Two good fish baked head-up in a crust.",
+   "ingredients": [
+    {
+     "item": "fish:rarity:uncommon+",
+     "count": 2
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 1
+    },
+    {
+     "item": "minecraft:egg",
+     "count": 1
+    },
+    {
+     "item": "minecraft:wheat",
+     "count": 1
+    }
+   ],
+   "nutrition": 11,
+   "saturation": 13,
+   "seconds": 600,
+   "cook_ticks": 100,
+   "servings": 3,
+   "buffs": [
+    {
+     "type": "xp",
+     "amount": 0.25
+    },
+    {
+     "type": "fishing_luck",
+     "amount": 5
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "lanternjaw_soup",
+   "name": "Lanternjaw Lantern Soup",
+   "rarity": "rare",
+   "description": "A bowl that glows from the inside. The dark drops its secrets and the walls their veins.",
+   "hint": "A deep-sea angler, an ink that glows, and a cap.",
+   "ingredients": [
+    {
+     "item": "fish:lanternjaw_angler",
+     "count": 1
+    },
+    {
+     "item": "minecraft:glow_ink_sac",
+     "count": 1
+    },
+    {
+     "item": "tag:mushroom",
+     "count": 1
+    }
+   ],
+   "nutrition": 8,
+   "saturation": 10,
+   "seconds": 720,
+   "cook_ticks": 100,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "night_vision",
+     "amount": 1
+    },
+    {
+     "type": "ore_glow",
+     "amount": 12
+    },
+    {
+     "type": "haste",
+     "amount": 0
+    }
+   ],
+   "feast": false,
+   "bowl": true,
+   "drink": false
+  },
+  {
+   "id": "starspice_cider",
+   "name": "Starspice Cider",
+   "rarity": "rare",
+   "description": "Hot, sweet, and prickling with arcane dust. Your spells come back quicker.",
+   "hint": "Apples, sugar, and a pinch of arcane dust.",
+   "ingredients": [
+    {
+     "item": "minecraft:apple",
+     "count": 2
+    },
+    {
+     "item": "minecraft:sugar",
+     "count": 1
+    },
+    {
+     "item": "eventyr:arcane_dust",
+     "count": 1
+    }
+   ],
+   "nutrition": 4,
+   "saturation": 6,
+   "seconds": 600,
+   "cook_ticks": 100,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "cooldown",
+     "amount": 0.1
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": true
+  },
+  {
+   "id": "shrine_broth",
+   "name": "Shrine Spirit Broth",
+   "rarity": "rare",
+   "description": "Clear, quiet and blessed with ash. Wounds close while you stand still.",
+   "hint": "A fish, kelp, a cap and a pinch of holy ash.",
+   "ingredients": [
+    {
+     "item": "eventyr:sanctified_ash",
+     "count": 1
+    },
+    {
+     "item": "fish:any",
+     "count": 1
+    },
+    {
+     "item": "minecraft:kelp",
+     "count": 1
+    },
+    {
+     "item": "tag:mushroom",
+     "count": 1
+    }
+   ],
+   "nutrition": 8,
+   "saturation": 11,
+   "seconds": 600,
+   "cook_ticks": 100,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "regen",
+     "amount": 0.8
+    },
+    {
+     "type": "resist",
+     "amount": 0.04
+    }
+   ],
+   "feast": false,
+   "bowl": true,
+   "drink": false
+  },
+  {
+   "id": "pearl_chowder",
+   "name": "Abyssal Pearl Chowder",
+   "rarity": "rare",
+   "description": "A pearl dissolved into cream and deep-sea fish. You will not need to surface for a while.",
+   "hint": "A pearl, a fish from the very deep, a root and seaweed.",
+   "ingredients": [
+    {
+     "item": "eventyr:abyssal_pearl",
+     "count": 1
+    },
+    {
+     "item": "fish:tag:deep",
+     "count": 1
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 1
+    },
+    {
+     "item": "minecraft:kelp",
+     "count": 1
+    }
+   ],
+   "nutrition": 9,
+   "saturation": 12,
+   "seconds": 720,
+   "cook_ticks": 100,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "water_breathing",
+     "amount": 1
+    },
+    {
+     "type": "swim",
+     "amount": 0.8
+    },
+    {
+     "type": "fishing_luck",
+     "amount": 6
+    }
+   ],
+   "feast": false,
+   "bowl": true,
+   "drink": false
+  },
+  {
+   "id": "koi_congee",
+   "name": "Koi Congee",
+   "rarity": "rare",
+   "description": "Silky pond-water porridge. The finer the koi, the longer it lasts.",
+   "hint": "Any koi, grain and egg.",
+   "ingredients": [
+    {
+     "item": "fish:tag:koi",
+     "count": 1
+    },
+    {
+     "item": "minecraft:wheat",
+     "count": 2
+    },
+    {
+     "item": "minecraft:egg",
+     "count": 1
+    }
+   ],
+   "nutrition": 8,
+   "saturation": 10,
+   "seconds": 720,
+   "cook_ticks": 100,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "fishing_luck",
+     "amount": 20
+    },
+    {
+     "type": "fishing_zone",
+     "amount": 0.06
+    }
+   ],
+   "feast": false,
+   "bowl": true,
+   "drink": false
+  },
+  {
+   "id": "marlin_steak",
+   "name": "Bladebill Marlin Steak",
+   "rarity": "rare",
+   "description": "Cut thick as a book and seared hard. Fights well on both sides of the plate.",
+   "hint": "The sword-snouted marlin, roots and berries.",
+   "ingredients": [
+    {
+     "item": "fish:bladebill_marlin",
+     "count": 1
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 2
+    },
+    {
+     "item": "minecraft:sweet_berries",
+     "count": 1
+    }
+   ],
+   "nutrition": 12,
+   "saturation": 15,
+   "seconds": 720,
+   "cook_ticks": 100,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "damage",
+     "amount": 0.1
+    },
+    {
+     "type": "max_health",
+     "amount": 4
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "thunderfin_tataki",
+   "name": "Thunderfin Tataki",
+   "rarity": "rare",
+   "description": "Seared a heartbeat per side and dressed with kelp. It crackles on the tongue.",
+   "hint": "Thunderfin tuna, seaweed and sugar.",
+   "ingredients": [
+    {
+     "item": "fish:thunderfin_tuna",
+     "count": 1
+    },
+    {
+     "item": "minecraft:dried_kelp",
+     "count": 1
+    },
+    {
+     "item": "minecraft:sugar",
+     "count": 1
+    }
+   ],
+   "nutrition": 8,
+   "saturation": 10,
+   "seconds": 600,
+   "cook_ticks": 100,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "cooldown",
+     "amount": 0.08
+    },
+    {
+     "type": "speed",
+     "amount": 0.08
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "cinderscale_roast",
+   "name": "Cinderscale Roast",
+   "rarity": "rare",
+   "description": "Glazed with molten stone. Eat it and the Nether is only a warm room.",
+   "hint": "Lava carp, nether wart and a molten core.",
+   "ingredients": [
+    {
+     "item": "fish:cinderscale_carp",
+     "count": 1
+    },
+    {
+     "item": "minecraft:nether_wart",
+     "count": 1
+    },
+    {
+     "item": "eventyr:magma_core",
+     "count": 1
+    }
+   ],
+   "nutrition": 10,
+   "saturation": 13,
+   "seconds": 720,
+   "cook_ticks": 100,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "fire_immunity",
+     "amount": 1
+    },
+    {
+     "type": "damage",
+     "amount": 0.08
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "ironjaw_chowder",
+   "name": "Ironjaw Chowder",
+   "rarity": "rare",
+   "description": "Thick, salty and iron-rich. Hits barely register.",
+   "hint": "A shark, two roots and a cap.",
+   "ingredients": [
+    {
+     "item": "fish:tag:shark",
+     "count": 1
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 2
+    },
+    {
+     "item": "tag:mushroom",
+     "count": 1
+    }
+   ],
+   "nutrition": 10,
+   "saturation": 13,
+   "seconds": 720,
+   "cook_ticks": 100,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "resist",
+     "amount": 0.12
+    },
+    {
+     "type": "knockback_resist",
+     "amount": 0.3
+    },
+    {
+     "type": "max_health",
+     "amount": 4
+    }
+   ],
+   "feast": false,
+   "bowl": true,
+   "drink": false
+  },
+  {
+   "id": "frostcoil_calamari",
+   "name": "Frostcoil Calamari",
+   "rarity": "rare",
+   "description": "Rings of cold, crisp batter. For a while the sea feels like a second home.",
+   "hint": "A squid, flour and its own ink.",
+   "ingredients": [
+    {
+     "item": "fish:tag:squid",
+     "count": 1
+    },
+    {
+     "item": "minecraft:wheat",
+     "count": 2
+    },
+    {
+     "item": "minecraft:ink_sac",
+     "count": 1
+    }
+   ],
+   "nutrition": 9,
+   "saturation": 11,
+   "seconds": 600,
+   "cook_ticks": 100,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "water_breathing",
+     "amount": 1
+    },
+    {
+     "type": "swim",
+     "amount": 0.6
+    },
+    {
+     "type": "night_vision",
+     "amount": 1
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "duskwing_gratin",
+   "name": "Duskwing Ray Gratin",
+   "rarity": "rare",
+   "description": "Wing meat under a golden crust. Spells flow and cuts close.",
+   "hint": "Any ray, a root, egg and ash.",
+   "ingredients": [
+    {
+     "item": "fish:tag:ray",
+     "count": 1
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 1
+    },
+    {
+     "item": "minecraft:egg",
+     "count": 1
+    },
+    {
+     "item": "eventyr:sanctified_ash",
+     "count": 1
+    }
+   ],
+   "nutrition": 9,
+   "saturation": 11,
+   "seconds": 720,
+   "cook_ticks": 100,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "cooldown",
+     "amount": 0.08
+    },
+    {
+     "type": "regen",
+     "amount": 0.4
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "sculkfin_consomme",
+   "name": "Sculkfin Consomme",
+   "rarity": "rare",
+   "description": "A clear, quiet soup from the deep dark. You see the vein behind the wall.",
+   "hint": "A fish of the deep dark, cave berries and a cap.",
+   "ingredients": [
+    {
+     "item": "fish:sculkfin",
+     "count": 1
+    },
+    {
+     "item": "minecraft:glow_berries",
+     "count": 1
+    },
+    {
+     "item": "tag:mushroom",
+     "count": 1
+    }
+   ],
+   "nutrition": 7,
+   "saturation": 9,
+   "seconds": 720,
+   "cook_ticks": 100,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "night_vision",
+     "amount": 1
+    },
+    {
+     "type": "ore_glow",
+     "amount": 14
+    },
+    {
+     "type": "haste",
+     "amount": 0
+    }
+   ],
+   "feast": false,
+   "bowl": true,
+   "drink": false
+  },
+  {
+   "id": "ashen_bone_broth",
+   "name": "Ashen Bone Broth",
+   "rarity": "rare",
+   "description": "Simmered a whole night over coals. The Nether feels like a warm room.",
+   "hint": "Bones, an ashen fish from the Nether, wart and a carrot.",
+   "ingredients": [
+    {
+     "item": "fish:ashen_bonefish",
+     "count": 1
+    },
+    {
+     "item": "minecraft:bone",
+     "count": 2
+    },
+    {
+     "item": "minecraft:nether_wart",
+     "count": 1
+    },
+    {
+     "item": "minecraft:carrot",
+     "count": 1
+    }
+   ],
+   "nutrition": 10,
+   "saturation": 12,
+   "seconds": 600,
+   "cook_ticks": 100,
+   "servings": 2,
+   "buffs": [
+    {
+     "type": "fire_immunity",
+     "amount": 1
+    },
+    {
+     "type": "regen",
+     "amount": 0.6
+    }
+   ],
+   "feast": false,
+   "bowl": true,
+   "drink": false
+  },
+  {
+   "id": "barracuda_grill",
+   "name": "Barracuda Grill",
+   "rarity": "rare",
+   "description": "Charred, fanged and fast. Strikes land quickly.",
+   "hint": "A barracuda, berries and a root.",
+   "ingredients": [
+    {
+     "item": "fish:glassjaw_barracuda",
+     "count": 1
+    },
+    {
+     "item": "minecraft:sweet_berries",
+     "count": 1
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 1
+    }
+   ],
+   "nutrition": 10,
+   "saturation": 12,
+   "seconds": 600,
+   "cook_ticks": 100,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "damage",
+     "amount": 0.12
+    },
+    {
+     "type": "speed",
+     "amount": 0.06
+    }
+   ],
+   "feast": false,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "emperors_koi_feast",
+   "name": "Emperor's Koi Feast",
+   "rarity": "legendary",
+   "description": "A golden koi fit for a pond emperor, laid out on gold and honey. Fortune sits at this table.",
+   "hint": "The golden koi that blesses its pond, with grain, gold and honey.",
+   "ingredients": [
+    {
+     "item": "fish:sunscale_emperor_koi",
+     "count": 1
+    },
+    {
+     "item": "minecraft:wheat",
+     "count": 2
+    },
+    {
+     "item": "minecraft:golden_carrot",
+     "count": 1
+    },
+    {
+     "item": "minecraft:honey_bottle",
+     "count": 1
+    }
+   ],
+   "nutrition": 14,
+   "saturation": 20,
+   "seconds": 720,
+   "cook_ticks": 140,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "fishing_luck",
+     "amount": 30
+    },
+    {
+     "type": "fishing_zone",
+     "amount": 0.08
+    },
+    {
+     "type": "fishing_double",
+     "amount": 0.08
+    },
+    {
+     "type": "xp",
+     "amount": 0.15
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "gulper_bisque",
+   "name": "Trench Gulper Bisque",
+   "rarity": "legendary",
+   "description": "A silky bisque from the pitch-black depths. Every sip hits like a wave.",
+   "hint": "The mouth of the trench, a pearl, a root and seaweed.",
+   "ingredients": [
+    {
+     "item": "fish:trench_gulper",
+     "count": 1
+    },
+    {
+     "item": "eventyr:abyssal_pearl",
+     "count": 1
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 1
+    },
+    {
+     "item": "minecraft:kelp",
+     "count": 1
+    }
+   ],
+   "nutrition": 13,
+   "saturation": 18,
+   "seconds": 720,
+   "cook_ticks": 140,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "water_breathing",
+     "amount": 1
+    },
+    {
+     "type": "swim",
+     "amount": 1.0
+    },
+    {
+     "type": "night_vision",
+     "amount": 1
+    },
+    {
+     "type": "damage",
+     "amount": 0.12
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "soulflame_roast",
+   "name": "Soulflame Pike Roast",
+   "rarity": "legendary",
+   "description": "Roasted over blue fire. It burns cold and tastes of stolen names.",
+   "hint": "The pike that burns blue, a soul ember, wart and a root.",
+   "ingredients": [
+    {
+     "item": "fish:soulflame_pike",
+     "count": 1
+    },
+    {
+     "item": "eventyr:soul_ember",
+     "count": 1
+    },
+    {
+     "item": "minecraft:nether_wart",
+     "count": 1
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 1
+    }
+   ],
+   "nutrition": 13,
+   "saturation": 18,
+   "seconds": 720,
+   "cook_ticks": 140,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "fire_immunity",
+     "amount": 1
+    },
+    {
+     "type": "damage",
+     "amount": 0.15
+    },
+    {
+     "type": "regen",
+     "amount": 0.5
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "stormcaller_toast",
+   "name": "Stormcaller Caviar Toast",
+   "rarity": "legendary",
+   "description": "Salty black pearls on warm bread. The air crackles and your spells with it.",
+   "hint": "The thunder sturgeon, bread, an egg and arcane dust.",
+   "ingredients": [
+    {
+     "item": "fish:stormcaller_sturgeon",
+     "count": 1
+    },
+    {
+     "item": "minecraft:bread",
+     "count": 2
+    },
+    {
+     "item": "eventyr:arcane_dust",
+     "count": 1
+    },
+    {
+     "item": "minecraft:egg",
+     "count": 1
+    }
+   ],
+   "nutrition": 12,
+   "saturation": 17,
+   "seconds": 720,
+   "cook_ticks": 140,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "cooldown",
+     "amount": 0.15
+    },
+    {
+     "type": "speed",
+     "amount": 0.1
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "moonveil_carpaccio",
+   "name": "Moonveil Sunfish Carpaccio",
+   "rarity": "legendary",
+   "description": "Paper-thin slices, silver as moonlight. It wraps you in a calm night.",
+   "hint": "The basking moon-giant, cave berries, honey and a cap.",
+   "ingredients": [
+    {
+     "item": "fish:moonveil_sunfish",
+     "count": 1
+    },
+    {
+     "item": "minecraft:glow_berries",
+     "count": 2
+    },
+    {
+     "item": "minecraft:honey_bottle",
+     "count": 1
+    },
+    {
+     "item": "tag:mushroom",
+     "count": 1
+    }
+   ],
+   "nutrition": 12,
+   "saturation": 17,
+   "seconds": 720,
+   "cook_ticks": 140,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "night_vision",
+     "amount": 1
+    },
+    {
+     "type": "regen",
+     "amount": 1.0
+    },
+    {
+     "type": "max_health",
+     "amount": 6
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "glacierheart_sorbet",
+   "name": "Glacierheart Sorbet",
+   "rarity": "legendary",
+   "description": "Flaked ice and a sliver of frozen heart. Nothing moves you for a while.",
+   "hint": "The pike frozen for a thousand years, a frost shard and sugar.",
+   "ingredients": [
+    {
+     "item": "fish:glacierheart_pike",
+     "count": 1
+    },
+    {
+     "item": "eventyr:rimeheart_shard",
+     "count": 1
+    },
+    {
+     "item": "minecraft:sweet_berries",
+     "count": 1
+    },
+    {
+     "item": "minecraft:sugar",
+     "count": 1
+    }
+   ],
+   "nutrition": 11,
+   "saturation": 16,
+   "seconds": 720,
+   "cook_ticks": 140,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "resist",
+     "amount": 0.15
+    },
+    {
+     "type": "knockback_resist",
+     "amount": 0.4
+    },
+    {
+     "type": "regen",
+     "amount": 0.8
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "riftswimmer_stew",
+   "name": "Riftswimmer Stew",
+   "rarity": "legendary",
+   "description": "A stew that is a little less here than it should be. So are you.",
+   "hint": "A void swimmer, a puff of void and chorus fruit.",
+   "ingredients": [
+    {
+     "item": "fish:riftswimmer",
+     "count": 1
+    },
+    {
+     "item": "eventyr:void_essence",
+     "count": 1
+    },
+    {
+     "item": "minecraft:chorus_fruit",
+     "count": 1
+    },
+    {
+     "item": "minecraft:honey_bottle",
+     "count": 1
+    }
+   ],
+   "nutrition": 11,
+   "saturation": 16,
+   "seconds": 720,
+   "cook_ticks": 140,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "flight_energy",
+     "amount": 0.6
+    },
+    {
+     "type": "jump",
+     "amount": 0.3
+    },
+    {
+     "type": "safe_fall",
+     "amount": 8
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "dragonet_platter",
+   "name": "Coral Dragonet Platter",
+   "rarity": "legendary",
+   "description": "The smallest dragon on the reef, served with its garden. Everything feels light and fast.",
+   "hint": "A reef dragon, berries, honey and seaweed.",
+   "ingredients": [
+    {
+     "item": "fish:coral_dragonet",
+     "count": 1
+    },
+    {
+     "item": "minecraft:sweet_berries",
+     "count": 2
+    },
+    {
+     "item": "minecraft:honey_bottle",
+     "count": 1
+    },
+    {
+     "item": "minecraft:kelp",
+     "count": 1
+    }
+   ],
+   "nutrition": 11,
+   "saturation": 16,
+   "seconds": 720,
+   "cook_ticks": 140,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "speed",
+     "amount": 0.12
+    },
+    {
+     "type": "haste",
+     "amount": 1
+    },
+    {
+     "type": "swim",
+     "amount": 1.0
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "arowana_roast",
+   "name": "Duskwarden Arowana Roast",
+   "rarity": "legendary",
+   "description": "A jungle river king in banana-leaf finery. It teaches you the quiet kill.",
+   "hint": "The jungle arowana with berries, wart and spice.",
+   "ingredients": [
+    {
+     "item": "fish:duskwarden_arowana",
+     "count": 1
+    },
+    {
+     "item": "minecraft:sweet_berries",
+     "count": 1
+    },
+    {
+     "item": "minecraft:nether_wart",
+     "count": 1
+    },
+    {
+     "item": "minecraft:carrot",
+     "count": 1
+    }
+   ],
+   "nutrition": 12,
+   "saturation": 16,
+   "seconds": 720,
+   "cook_ticks": 140,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "damage",
+     "amount": 0.14
+    },
+    {
+     "type": "venom",
+     "amount": 0.3
+    },
+    {
+     "type": "speed",
+     "amount": 0.06
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "voidglass_trifle",
+   "name": "Voidglass Jelly Trifle",
+   "rarity": "legendary",
+   "description": "Cold, clear and quivering. Every ability feels one beat sooner.",
+   "hint": "A glassy void jelly, sugar, egg and a chorus fruit.",
+   "ingredients": [
+    {
+     "item": "fish:voidglass_jelly",
+     "count": 1
+    },
+    {
+     "item": "minecraft:sugar",
+     "count": 2
+    },
+    {
+     "item": "minecraft:egg",
+     "count": 1
+    },
+    {
+     "item": "minecraft:chorus_fruit",
+     "count": 1
+    }
+   ],
+   "nutrition": 10,
+   "saturation": 15,
+   "seconds": 720,
+   "cook_ticks": 140,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "cooldown",
+     "amount": 0.16
+    },
+    {
+     "type": "xp",
+     "amount": 0.15
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "krakenling_calamari",
+   "name": "Krakenling Calamari Feast",
+   "rarity": "mythical",
+   "description": "A mountain of golden rings. Somewhere in the deep a mother is not amused.",
+   "hint": "The leviathan's calf, batter, ink and a hard scale.",
+   "ingredients": [
+    {
+     "item": "fish:krakenling",
+     "count": 1
+    },
+    {
+     "item": "minecraft:wheat",
+     "count": 2
+    },
+    {
+     "item": "minecraft:ink_sac",
+     "count": 1
+    },
+    {
+     "item": "eventyr:drowned_scale",
+     "count": 1
+    }
+   ],
+   "nutrition": 14,
+   "saturation": 22,
+   "seconds": 780,
+   "cook_ticks": 180,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "max_health",
+     "amount": 10
+    },
+    {
+     "type": "damage",
+     "amount": 0.12
+    },
+    {
+     "type": "water_breathing",
+     "amount": 1
+    },
+    {
+     "type": "swim",
+     "amount": 1.0
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "phoenix_flambe",
+   "name": "Phoenix Carp Flambe",
+   "rarity": "mythical",
+   "description": "Set alight at the table. It rises from the ashes of the last meal you ate.",
+   "hint": "The carp that is reborn in lava, two cinders, wart and honey.",
+   "ingredients": [
+    {
+     "item": "fish:phoenix_carp",
+     "count": 1
+    },
+    {
+     "item": "eventyr:infernal_cinder",
+     "count": 2
+    },
+    {
+     "item": "minecraft:nether_wart",
+     "count": 1
+    },
+    {
+     "item": "minecraft:honey_bottle",
+     "count": 1
+    }
+   ],
+   "nutrition": 14,
+   "saturation": 22,
+   "seconds": 780,
+   "cook_ticks": 180,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "fire_immunity",
+     "amount": 1
+    },
+    {
+     "type": "regen",
+     "amount": 1.0
+    },
+    {
+     "type": "damage",
+     "amount": 0.12
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "starfall_tasting",
+   "name": "Starfall Ray Tasting Menu",
+   "rarity": "mythical",
+   "description": "Seven small courses under one night sky. You learn faster and your magic obeys.",
+   "hint": "The ray with a night sky on its back, star dust, berries and honey.",
+   "ingredients": [
+    {
+     "item": "fish:starfall_ray",
+     "count": 1
+    },
+    {
+     "item": "eventyr:astral_dust",
+     "count": 1
+    },
+    {
+     "item": "minecraft:glow_berries",
+     "count": 2
+    },
+    {
+     "item": "minecraft:honey_bottle",
+     "count": 1
+    }
+   ],
+   "nutrition": 13,
+   "saturation": 20,
+   "seconds": 780,
+   "cook_ticks": 180,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "cooldown",
+     "amount": 0.15
+    },
+    {
+     "type": "xp",
+     "amount": 0.25
+    },
+    {
+     "type": "fishing_luck",
+     "amount": 20
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "cloudwhisker_nigiri",
+   "name": "Cloudwhisker Koi Nigiri",
+   "rarity": "mythical",
+   "description": "Sky-high fish on a pillow of rice. Your feet forget the ground.",
+   "hint": "The koi from the highest lake, grain, seaweed and honey.",
+   "ingredients": [
+    {
+     "item": "fish:cloudwhisker_koi",
+     "count": 1
+    },
+    {
+     "item": "minecraft:wheat",
+     "count": 2
+    },
+    {
+     "item": "minecraft:dried_kelp",
+     "count": 1
+    },
+    {
+     "item": "minecraft:honey_bottle",
+     "count": 1
+    }
+   ],
+   "nutrition": 12,
+   "saturation": 18,
+   "seconds": 780,
+   "cook_ticks": 180,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "flight_energy",
+     "amount": 0.6
+    },
+    {
+     "type": "speed",
+     "amount": 0.08
+    },
+    {
+     "type": "jump",
+     "amount": 0.2
+    },
+    {
+     "type": "safe_fall",
+     "amount": 6
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "tidebreaker_chowder",
+   "name": "Tidebreaker Chowder",
+   "rarity": "mythical",
+   "description": "A cauldron of the shark that stops ships. The ocean's blows are yours to give.",
+   "hint": "A giant shark, two roots, a cap and a hard scale.",
+   "ingredients": [
+    {
+     "item": "fish:tidebreaker_shark",
+     "count": 1
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 2
+    },
+    {
+     "item": "tag:mushroom",
+     "count": 1
+    },
+    {
+     "item": "eventyr:drowned_scale",
+     "count": 1
+    }
+   ],
+   "nutrition": 14,
+   "saturation": 20,
+   "seconds": 780,
+   "cook_ticks": 180,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "damage",
+     "amount": 0.16
+    },
+    {
+     "type": "resist",
+     "amount": 0.1
+    },
+    {
+     "type": "knockback_resist",
+     "amount": 0.35
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "crown_crab_boil",
+   "name": "Sunken Crown Crab Boil",
+   "rarity": "mythical",
+   "description": "A king's table, cracked open. You wear its shell for a quarter hour.",
+   "hint": "The crab that wears a crown, a pearl, corn-like roots and berries.",
+   "ingredients": [
+    {
+     "item": "fish:sunken_crown_crab",
+     "count": 1
+    },
+    {
+     "item": "eventyr:abyssal_pearl",
+     "count": 1
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 1
+    },
+    {
+     "item": "minecraft:sweet_berries",
+     "count": 1
+    }
+   ],
+   "nutrition": 14,
+   "saturation": 20,
+   "seconds": 780,
+   "cook_ticks": 180,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "max_health",
+     "amount": 8
+    },
+    {
+     "type": "resist",
+     "amount": 0.15
+    },
+    {
+     "type": "knockback_resist",
+     "amount": 0.4
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "grandfather_banquet",
+   "name": "Gilded Grandfather Pike Banquet",
+   "rarity": "exotic",
+   "description": "The banquet the village will talk about for generations. Nothing is missing from this plate.",
+   "hint": "The oldest pike in the world, gold, honey and bread.",
+   "ingredients": [
+    {
+     "item": "fish:gilded_grandfather_pike",
+     "count": 1
+    },
+    {
+     "item": "minecraft:golden_carrot",
+     "count": 1
+    },
+    {
+     "item": "minecraft:honey_bottle",
+     "count": 1
+    },
+    {
+     "item": "minecraft:bread",
+     "count": 1
+    }
+   ],
+   "nutrition": 16,
+   "saturation": 24,
+   "seconds": 840,
+   "cook_ticks": 200,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "damage",
+     "amount": 0.1
+    },
+    {
+     "type": "resist",
+     "amount": 0.08
+    },
+    {
+     "type": "max_health",
+     "amount": 6
+    },
+    {
+     "type": "regen",
+     "amount": 0.6
+    },
+    {
+     "type": "xp",
+     "amount": 0.15
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "clockwork_pie",
+   "name": "Clockwork Carp Pie",
+   "rarity": "exotic",
+   "description": "Ticks faintly in the crust. Time loosens: your hands work a second faster.",
+   "hint": "A carp wound by nobody, a cog, flour and an egg.",
+   "ingredients": [
+    {
+     "item": "fish:clockwork_carp",
+     "count": 1
+    },
+    {
+     "item": "eventyr:rustbound_cog",
+     "count": 1
+    },
+    {
+     "item": "minecraft:wheat",
+     "count": 2
+    },
+    {
+     "item": "minecraft:egg",
+     "count": 1
+    }
+   ],
+   "nutrition": 14,
+   "saturation": 20,
+   "seconds": 840,
+   "cook_ticks": 200,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "cooldown",
+     "amount": 0.2
+    },
+    {
+     "type": "haste",
+     "amount": 1
+    },
+    {
+     "type": "speed",
+     "amount": 0.08
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "aurora_koi_bowl",
+   "name": "Aurora Koi Bowl",
+   "rarity": "exotic",
+   "description": "Ribbons of green and violet in a bowl. The frozen sky comes to dinner.",
+   "hint": "The koi from the northern lights, frost, berries and honey.",
+   "ingredients": [
+    {
+     "item": "fish:aurora_koi",
+     "count": 1
+    },
+    {
+     "item": "eventyr:rimeheart_shard",
+     "count": 1
+    },
+    {
+     "item": "minecraft:sweet_berries",
+     "count": 1
+    },
+    {
+     "item": "minecraft:honey_bottle",
+     "count": 1
+    }
+   ],
+   "nutrition": 14,
+   "saturation": 20,
+   "seconds": 840,
+   "cook_ticks": 200,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "fishing_luck",
+     "amount": 35
+    },
+    {
+     "type": "fishing_zone",
+     "amount": 0.1
+    },
+    {
+     "type": "regen",
+     "amount": 0.8
+    },
+    {
+     "type": "resist",
+     "amount": 0.08
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  },
+  {
+   "id": "ouroboros_loop",
+   "name": "Ouroboros Eel Loop",
+   "rarity": "exotic",
+   "description": "An eel that eats its own tail, and so does this dish. It has no beginning.",
+   "hint": "The eel that bites its tail, a storm core, a cog and wart.",
+   "ingredients": [
+    {
+     "item": "fish:ouroboros_eel",
+     "count": 1
+    },
+    {
+     "item": "eventyr:tempest_core",
+     "count": 1
+    },
+    {
+     "item": "minecraft:nether_wart",
+     "count": 1
+    },
+    {
+     "item": "minecraft:honey_bottle",
+     "count": 1
+    }
+   ],
+   "nutrition": 14,
+   "saturation": 20,
+   "seconds": 840,
+   "cook_ticks": 200,
+   "servings": 1,
+   "buffs": [
+    {
+     "type": "cooldown",
+     "amount": 0.18
+    },
+    {
+     "type": "damage",
+     "amount": 0.12
+    },
+    {
+     "type": "flight_energy",
+     "amount": 0.4
+    },
+    {
+     "type": "speed",
+     "amount": 0.1
+    }
+   ],
+   "feast": true,
+   "bowl": false,
+   "drink": false
+  }
+ ]
+}

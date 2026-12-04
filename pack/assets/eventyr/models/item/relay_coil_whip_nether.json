@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/handheld",
+ "textures": {
+  "layer0": "eventyr:item/relay_coil_whip_nether"
+ }
+}

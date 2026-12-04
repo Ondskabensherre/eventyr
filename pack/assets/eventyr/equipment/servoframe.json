@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "eventyr:servoframe"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "eventyr:servoframe"
+   }
+  ]
+ }
+}

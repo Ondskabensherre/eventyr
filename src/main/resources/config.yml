@@ -1,0 +1,134 @@
+# Eventyr configuration. /eventyr reload content|pack|code|all applies changes live.
+
+border:
+  overworld_radius: 5000
+  nether_radius: 625
+  end_radius: 5000
+  warning_distance: 64
+
+mythics:
+  inactive_days: 14            # offline this long -> mythic returns to its boss/quest
+  killer_loot_minutes: 5       # only the killer may loot a mythic from a corpse for this long
+  heliarch_shots_per_player: 3
+  heliarch_beam: true          # Heliarch left-click: true = held sun-plasma beam (TASK70), false = old Pulse/Overload shots
+  ultimate_recharge_diamonds: 60   # legacy setting; ordinary ultimates are unlimited and need combat meter
+  ultimate_uses:                   # legacy counters ignored; only Heliarch Strike shots are limited
+    astraeons_verdict: 10
+    serpentcoil_whip: 10
+    eclipse_tome: 10
+    skyfire_scepter: 10
+    stillwatch_hourglass: 7
+    collapsing_star: 10
+    whisperwind: 10
+    gavel_of_the_last_judge: 10
+    the_fools_deck: 10
+    world_tree_branch: 10
+    gjallar_horn_of_ending: 10
+    shadowblade_of_the_monarch: 10
+  end_drops:                       # End mythics (2026-11-05, END_MYTHICS.md): one roll per Ender Dragon death
+    wyrmspine_glaive_dragon: 0.04    # killer's chance for the Wyrmspine Glaive
+    hollow_star_orrery_dragon: 0.015 # else this chance for the Orrery (it also drops 1% from Riftshell Sentinels)
+  heliarch_recharge_diamonds: 60   # diamonds to refill the uplink's shots once they are used up
+  heliarch_protected_radius: 64
+
+corpses:
+  ghost_after_minutes: 20
+
+resource_pack:
+  # Empty url = use the server's own pack (server.properties resource-pack / resource-pack-sha1, e.g. exaroton's
+  # resource pack setting). /eventyr reload pack then re-reads server.properties and makes everyone reload it.
+  url: ""                      # optional: a pack hosted elsewhere (e.g. a GitHub release asset), sent by the plugin
+  sha1: ""                     # filled in automatically by /eventyr reload pack when the plugin uploads it
+  local_zip: "plugins/Eventyr/Eventyr-pack.zip"   # zip that /eventyr reload pack hashes/uploads when url or github is set
+  required: true
+  prompt: "Eventyr needs its resource pack for textures and the journal map."
+  github:                      # optional: lets /eventyr reload pack upload the zip itself
+    token: ""
+    repo: ""                   # owner/name
+    tag: "eventyr-pack"
+
+stats:
+  # Wiki leaderboard. Empty = numbers stay in plugins/Eventyr/stats.json only. To show them live on the wiki, set
+  # url to https://eventyr-wiki.netlify.app/api/stats and key to the same secret as STATS_KEY in Netlify.
+  url: ""
+  key: ""
+
+hot_reload:
+  watch_content: false         # reload content automatically when a file in content/ changes
+
+access:
+  admins: [gabbycph2018]
+  limited_gamemode: [busyduckling932]
+
+# Waystones: players in the same group can use each other's placed waystones (no visit needed), at most team_max per group.
+# With no groups listed, the Holdene scoreboard teams are the groups. Natural waystones (villages, structures) are not counted.
+waystones:
+  free: true
+  team_max: 9
+  combat_seconds: 4   # no travel this long after a hit (was 10)
+  boss_range: 32      # no travel with a living boss this close (was 64)
+  share_groups:
+    - [gabbycph2018, BusyDuckling932]
+    - [ViggoHeyn, Laurber, Neomissen]
+
+world_events:
+  enabled: true
+  world: ""                       # empty = first loaded NORMAL world; other dimensions never used
+  interval_seconds: 10800          # 3 hours, persisted across reloads; clamped to 300..86400
+  minimum_players: 2               # survival/adventure players in the event world, clamped to 1..6
+  countdown_seconds: 60            # clamped to 10..300; countdown cancels if the group leaves
+  # Rotate these IDs without back-to-back repeats. Blood Moon waits for dusk (13000..16000).
+  events: [merchant_caravan]   # meteor_shower, blood_moon, treasure_hunt removed 2026-11-05; rift_surge removed 2026-11-06
+  blood_minimum_outside_seconds: 180  # also requires 75% outdoors, no deaths/disconnects/world changes
+  duration_seconds:                # timeouts, clamped to 60..1800; Blood Moon ends at natural dawn
+    meteor_shower: 300
+    merchant_caravan: 600
+    rift_surge: 300
+    treasure_hunt: 600
+
+# Logs startup stages and each module's duration in enable order. /eventyr perf works with debug off too.
+debug: false
+# The Pantheon (opened to players 2026-11-06). Entry: Hydra shard at the End fountain. false = admins only.
+pantheon:
+  enabled: true
+# The Ascend Forge (owner 2026-11-06): after beating Steve a player offers a written weapon idea at the altar; the
+# developers build it by hand as an "ascended" weapon within promise_hours. /ascend (players + owner), /ascendforge (owner).
+ascend_forge:
+  enabled: true
+  max_active_pacts: 1
+  min_chars: 60
+  max_chars: 12000
+  promise_hours: 12
+  # Each pact is mirrored here as <id>.md for Diablo (a failed write only logs a warning). Empty = off.
+  notes_dir: "C:/Users/kuku/Diablo/Eventyr/Ascend Pacts"
+  # "world,x,y,z" (floor centre) to raise the forge there once. Empty = once on open flat natural ground
+  # 40-150 blocks from the main world spawn when auto_place is true. /ascendforge place puts it where the owner stands.
+  location: ""
+  auto_place: true
+# Reserve defaults also live in bosses/worldbosses content, protecting older installations.
+# /eventyr boss enable|disable <id> persists an explicit per-id enabled override here.
+bosses:
+  reserve: []
+  enabled: {}
+worldbosses:
+  reserve: []
+  enabled: {}
+# The Watcher uses private /duel invitations, at most once per rolling real 24 hours per player.
+# Natural invitations require night and no other non-spectator player within 32 blocks.
+# /watcher <player> challenge bypasses night/chance/daily limits for testing, but never activity safety.
+scary:
+  watcher:
+    enabled: true
+    check_seconds: 60
+    chance: 0.35
+    victory_cooldown_seconds: 604800
+
+# Canonical world-boss interval. Persisted schedules migrate safely on enable.
+worldboss:
+  interval_minutes: 90
+
+# Tactical Nuke: radius includes a further 90-block blast margin at arm/release/impact.
+nuke:
+  blocks_per_tick: 128           # clamped 16..256, shared by blast and owner undo
+  no_zones:
+    - {world: world, x: -1400, z: -3000, radius: 400}

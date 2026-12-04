@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/handheld",
+ "textures": {
+  "layer0": "eventyr:item/hymn_of_the_deep_end"
+ }
+}

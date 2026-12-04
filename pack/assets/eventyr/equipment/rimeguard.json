@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "eventyr:rimeguard"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "eventyr:rimeguard"
+   }
+  ]
+ }
+}

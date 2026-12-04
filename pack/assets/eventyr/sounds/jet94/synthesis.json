@@ -1,0 +1,33 @@
+{
+  "revision": "turbofan94-v2",
+  "recipe": "f77f155406fc07d6a2272fdd5c5d7af83e8ba85dd2dd995b41dad73c2dfd7817",
+  "files": [
+    "idle_outside_0.ogg",
+    "idle_outside_1.ogg",
+    "idle_outside_2.ogg",
+    "idle_cockpit_0.ogg",
+    "idle_cockpit_1.ogg",
+    "idle_cockpit_2.ogg",
+    "cruise_outside_0.ogg",
+    "cruise_outside_1.ogg",
+    "cruise_outside_2.ogg",
+    "cruise_cockpit_0.ogg",
+    "cruise_cockpit_1.ogg",
+    "cruise_cockpit_2.ogg",
+    "high_outside_0.ogg",
+    "high_outside_1.ogg",
+    "high_outside_2.ogg",
+    "high_cockpit_0.ogg",
+    "high_cockpit_1.ogg",
+    "high_cockpit_2.ogg",
+    "burner_outside_0.ogg",
+    "burner_outside_1.ogg",
+    "burner_outside_2.ogg",
+    "burner_cockpit_0.ogg",
+    "burner_cockpit_1.ogg",
+    "burner_cockpit_2.ogg",
+    "startup.ogg",
+    "shutdown.ogg",
+    "sonic.ogg"
+  ]
+}

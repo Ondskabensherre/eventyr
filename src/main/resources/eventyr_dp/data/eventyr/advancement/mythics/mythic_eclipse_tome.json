@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:paper",
+      "components": {
+        "minecraft:item_model": "eventyr:eclipse_tome"
+      }
+    },
+    "title": "Tome of the Eclipse",
+    "description": "Hold Tome of the Eclipse, The Moon's Second Face",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "granted": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "eventyr:mythics/mythic_claim"
+}

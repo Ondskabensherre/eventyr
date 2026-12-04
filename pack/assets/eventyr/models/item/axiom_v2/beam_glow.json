@@ -1,0 +1,131 @@
+{
+ "textures": {
+  "0": "eventyr:item/axiom_v2/beam_glow",
+  "particle": "eventyr:item/axiom_v2/beam_glow"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    8,
+    0
+   ],
+   "to": [
+    16,
+    8,
+    16
+   ],
+   "light_emission": 15,
+   "faces": {
+    "up": {
+     "texture": "#0",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "tintindex": 0
+    },
+    "down": {
+     "texture": "#0",
+     "uv": [
+      0,
+      16,
+      16,
+      0
+     ],
+     "tintindex": 0
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    8,
+    0
+   ],
+   "to": [
+    16,
+    8,
+    16
+   ],
+   "light_emission": 15,
+   "faces": {
+    "up": {
+     "texture": "#0",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "tintindex": 0
+    },
+    "down": {
+     "texture": "#0",
+     "uv": [
+      0,
+      16,
+      16,
+      0
+     ],
+     "tintindex": 0
+    }
+   },
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": 45
+   }
+  },
+  {
+   "from": [
+    0,
+    8,
+    0
+   ],
+   "to": [
+    16,
+    8,
+    16
+   ],
+   "light_emission": 15,
+   "faces": {
+    "up": {
+     "texture": "#0",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "tintindex": 0
+    },
+    "down": {
+     "texture": "#0",
+     "uv": [
+      0,
+      16,
+      16,
+      0
+     ],
+     "tintindex": 0
+    }
+   },
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "z",
+    "angle": -45
+   }
+  }
+ ]
+}

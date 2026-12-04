@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "eventyr:vanguard_exosuit"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "eventyr:vanguard_exosuit"
+   }
+  ]
+ }
+}

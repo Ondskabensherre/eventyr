@@ -1,0 +1,369 @@
+{
+ "textures": {
+  "veh_brass": "eventyr:item/veh_brass",
+  "veh_darkwood": "eventyr:item/veh_darkwood",
+  "veh_flag": "eventyr:item/veh_flag",
+  "particle": "eventyr:item/veh_brass"
+ },
+ "elements": [
+  {
+   "from": [
+    7.52,
+    7.2,
+    7.52
+   ],
+   "to": [
+    8.48,
+    28.8,
+    8.48
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      1.0,
+      16.0
+     ],
+     "texture": "#veh_darkwood"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      1.0,
+      16.0
+     ],
+     "texture": "#veh_darkwood"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1.0,
+      16.0
+     ],
+     "texture": "#veh_darkwood"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      1.0,
+      16.0
+     ],
+     "texture": "#veh_darkwood"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      1.0,
+      1.0
+     ],
+     "texture": "#veh_darkwood"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      1.0,
+      1.0
+     ],
+     "texture": "#veh_darkwood"
+    }
+   }
+  },
+  {
+   "from": [
+    7.04,
+    28.8,
+    7.04
+   ],
+   "to": [
+    8.96,
+    30.72,
+    8.96
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      1.92,
+      1.92
+     ],
+     "texture": "#veh_brass"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      1.92,
+      1.92
+     ],
+     "texture": "#veh_brass"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1.92,
+      1.92
+     ],
+     "texture": "#veh_brass"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      1.92,
+      1.92
+     ],
+     "texture": "#veh_brass"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      1.92,
+      1.92
+     ],
+     "texture": "#veh_brass"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      1.92,
+      1.92
+     ],
+     "texture": "#veh_brass"
+    }
+   }
+  },
+  {
+   "from": [
+    7.84,
+    21.12,
+    3.2
+   ],
+   "to": [
+    8.16,
+    28.16,
+    7.68
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      1.0,
+      7.04
+     ],
+     "texture": "#veh_flag"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      1.0,
+      7.04
+     ],
+     "texture": "#veh_flag"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      4.48,
+      7.04
+     ],
+     "texture": "#veh_flag"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      4.48,
+      7.04
+     ],
+     "texture": "#veh_flag"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      1.0,
+      4.48
+     ],
+     "texture": "#veh_flag"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      1.0,
+      4.48
+     ],
+     "texture": "#veh_flag"
+    }
+   }
+  },
+  {
+   "from": [
+    7.84,
+    22.4,
+    -0.8
+   ],
+   "to": [
+    8.16,
+    26.88,
+    3.2
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      1.0,
+      4.48
+     ],
+     "texture": "#veh_flag"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      1.0,
+      4.48
+     ],
+     "texture": "#veh_flag"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      4.0,
+      4.48
+     ],
+     "texture": "#veh_flag"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      4.0,
+      4.48
+     ],
+     "texture": "#veh_flag"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      1.0,
+      4.0
+     ],
+     "texture": "#veh_flag"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      1.0,
+      4.0
+     ],
+     "texture": "#veh_flag"
+    }
+   }
+  },
+  {
+   "from": [
+    7.84,
+    23.68,
+    -4.0
+   ],
+   "to": [
+    8.16,
+    25.6,
+    -0.8
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      1.0,
+      1.92
+     ],
+     "texture": "#veh_flag"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      1.0,
+      1.92
+     ],
+     "texture": "#veh_flag"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      3.2,
+      1.92
+     ],
+     "texture": "#veh_flag"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      3.2,
+      1.92
+     ],
+     "texture": "#veh_flag"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      1.0,
+      3.2
+     ],
+     "texture": "#veh_flag"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      1.0,
+      3.2
+     ],
+     "texture": "#veh_flag"
+    }
+   }
+  }
+ ],
+ "display": {
+  "fixed": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ }
+}

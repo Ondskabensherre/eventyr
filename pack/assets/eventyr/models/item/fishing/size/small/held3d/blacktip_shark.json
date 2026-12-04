@@ -1,0 +1,107 @@
+{
+ "parent": "eventyr:item/fishing/held3d/blacktip_shark",
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    0.589749,
+    0.589749,
+    0.589749
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    65,
+    -12
+   ],
+   "translation": [
+    2,
+    -1,
+    -2
+   ],
+   "scale": [
+    0.51,
+    0.51,
+    0.51
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "translation": [
+    0,
+    3.579401,
+    0
+   ],
+   "scale": [
+    0.589749,
+    0.589749,
+    0.589749
+   ]
+  },
+  "head": {
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "translation": [
+    0,
+    13,
+    7
+   ],
+   "scale": [
+    0.589749,
+    0.589749,
+    0.589749
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    0.589749,
+    0.589749,
+    0.589749
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    -65,
+    12
+   ],
+   "translation": [
+    -2,
+    -1,
+    -2
+   ],
+   "scale": [
+    0.51,
+    0.51,
+    0.51
+   ]
+  }
+ }
+}

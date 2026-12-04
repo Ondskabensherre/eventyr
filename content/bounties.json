@@ -1,0 +1,289 @@
+{
+  "about": "Bounty boards and titles (BountyModule, TitleModule). Dailies are personal and drawn for the land around the last board you read; the weekly big bounty is the same for everyone. Rewards are indexed by difficulty 0/1/2. Titles: optional extra titles {id, name, color, how, when, group, secret}; 'when' uses the conditions in title/Conditions.java (e.g. \"stat:fish_caught:500\").",
+  "settings": {
+    "reset_hour": 6,
+    "weekly_reset_day": "MONDAY",
+    "daily_count": 3,
+    "rerolls_per_day": 1,
+    "assist_radius": 12,
+    "boss_radius": 64,
+    "custom_icons": true
+  },
+  "rewards": {
+    "emeralds": [
+      3,
+      5,
+      8
+    ],
+    "xp": [
+      40,
+      70,
+      110
+    ],
+    "rep": [
+      1,
+      2,
+      3
+    ],
+    "crate_chance": [
+      0.05,
+      0.1,
+      0.18
+    ],
+    "rare_crate_chance": [
+      0.0,
+      0.02,
+      0.05
+    ],
+    "all_daily_emeralds": 4,
+    "all_daily_rep": 1,
+    "all_daily_crate_chance": 0.25,
+    "weekly_emeralds": 24,
+    "weekly_xp": 400,
+    "weekly_rep": 8,
+    "weekly_crate": "loot_crate_rare",
+    "weekly_better_crate": "loot_crate_epic",
+    "weekly_better_crate_chance": 0.12
+  },
+  "ranks": [
+    {
+      "rep": 0,
+      "name": "Newcomer"
+    },
+    {
+      "rep": 10,
+      "name": "Bounty Hunter"
+    },
+    {
+      "rep": 40,
+      "name": "Tracker"
+    },
+    {
+      "rep": 100,
+      "name": "Bounty Master"
+    },
+    {
+      "rep": 200,
+      "name": "Legend of the Board"
+    }
+  ],
+  "daily_weights": {
+    "kill": 30,
+    "fish": 16,
+    "mine": 20,
+    "cook": 12,
+    "explore": 10,
+    "boss": 4
+  },
+  "kill": {
+    "exclude": [
+      "crypt_ghoul",
+      "bloodbound_acolyte",
+      "shrine_spirit",
+      "arcane_sentry",
+      "scrap_crawler",
+      "welder_drone",
+      "foundry_sentinel",
+      "archivist_unit",
+      "plasma_turret",
+      "sky_interceptor",
+      "deepsong_whale",
+      "gravelmaw_behemoth"
+    ],
+    "natural": [
+      "giant_squid",
+      "orca",
+      "great_white",
+      "lanternjaw",
+      "driftbell",
+      "barkhide_stag",
+      "sand_wyrm",
+      "rimeback_yeti",
+      "cragtalon_roc",
+      "jadecoil_serpent",
+      "bogjaw_crocodile",
+      "gutter_shanker",
+      "gutter_lobber",
+      "gutter_bruiser",
+      "rimebite_imp",
+      "rime_hexer",
+      "bogcap_sprout",
+      "bogcap_elder"
+    ],
+    "need_by_tier": [
+      8,
+      8,
+      6,
+      5,
+      4,
+      3,
+      2,
+      2,
+      1
+    ],
+    "max_tier_daily": 4
+  },
+  "fish": {
+    "need_common": 3,
+    "need_uncommon": 2,
+    "need_any": 6,
+    "need_rare": 1
+  },
+  "cook_need": 3,
+  "explore_need": 1,
+  "boss_need": 1,
+  "ores": [
+    {
+      "id": "coal",
+      "name": "Coal Ore",
+      "blocks": [
+        "COAL_ORE",
+        "DEEPSLATE_COAL_ORE"
+      ],
+      "need": 16,
+      "diff": 0
+    },
+    {
+      "id": "copper",
+      "name": "Copper Ore",
+      "blocks": [
+        "COPPER_ORE",
+        "DEEPSLATE_COPPER_ORE"
+      ],
+      "need": 16,
+      "diff": 0
+    },
+    {
+      "id": "iron",
+      "name": "Iron Ore",
+      "blocks": [
+        "IRON_ORE",
+        "DEEPSLATE_IRON_ORE"
+      ],
+      "need": 12,
+      "diff": 0
+    },
+    {
+      "id": "gold",
+      "name": "Gold Ore",
+      "blocks": [
+        "GOLD_ORE",
+        "DEEPSLATE_GOLD_ORE"
+      ],
+      "need": 6,
+      "diff": 1
+    },
+    {
+      "id": "redstone",
+      "name": "Redstone Ore",
+      "blocks": [
+        "REDSTONE_ORE",
+        "DEEPSLATE_REDSTONE_ORE"
+      ],
+      "need": 10,
+      "diff": 1
+    },
+    {
+      "id": "lapis",
+      "name": "Lapis Ore",
+      "blocks": [
+        "LAPIS_ORE",
+        "DEEPSLATE_LAPIS_ORE"
+      ],
+      "need": 6,
+      "diff": 1
+    },
+    {
+      "id": "diamond",
+      "name": "Diamond Ore",
+      "blocks": [
+        "DIAMOND_ORE",
+        "DEEPSLATE_DIAMOND_ORE"
+      ],
+      "need": 3,
+      "diff": 2
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald Ore",
+      "blocks": [
+        "EMERALD_ORE",
+        "DEEPSLATE_EMERALD_ORE"
+      ],
+      "need": 2,
+      "diff": 2,
+      "biomes": [
+        "peaks",
+        "slopes",
+        "meadow",
+        "grove",
+        "windswept",
+        "stony"
+      ]
+    },
+    {
+      "id": "magnetite",
+      "name": "Magnetite Ore",
+      "custom": "MAGNETITE",
+      "need": 6,
+      "diff": 1
+    },
+    {
+      "id": "blood_ruby",
+      "name": "Blood Ruby Ore",
+      "custom": "BLOOD_RUBY",
+      "need": 2,
+      "diff": 2
+    },
+    {
+      "id": "star",
+      "name": "Star Ore",
+      "custom": "STAR",
+      "need": 1,
+      "diff": 2,
+      "daily": false
+    }
+  ],
+  "weekly": [
+    {
+      "type": "kill",
+      "min_tier": 3,
+      "max_tier": 5,
+      "need": 12
+    },
+    {
+      "type": "kill",
+      "min_tier": 1,
+      "max_tier": 2,
+      "need": 25
+    },
+    {
+      "type": "boss",
+      "need": 2
+    },
+    {
+      "type": "fish",
+      "target": "rarity:rare",
+      "need": 3
+    },
+    {
+      "type": "explore",
+      "need": 4
+    },
+    {
+      "type": "mine",
+      "target": "diamond",
+      "need": 8
+    },
+    {
+      "type": "mine",
+      "target": "blood_ruby",
+      "need": 6
+    },
+    {
+      "type": "cook",
+      "need": 15
+    }
+  ],
+  "titles": []
+}

@@ -1,0 +1,39 @@
+{
+ "providers": [
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/scope.png",
+   "height": 32,
+   "ascent": 13,
+   "chars": [
+    "\ue200"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "eventyr:font/hud_icons.png",
+   "height": 8,
+   "ascent": 7,
+   "chars": [
+    "\ue201\ue202\ue203\ue204\ue205\ue206\ue207\ue208",
+    "\ue209\ue20a\ue20b\ue20c\ue20d\ue20e\ue20f\ue210",
+    "\ue211\ue212\ue213\ue214\ue215\ue216\ue217\ue218"
+   ]
+  },
+  {
+   "type": "space",
+   "advances": {
+    "\uf801": -1,
+    "\uf802": -2,
+    "\uf803": -4,
+    "\uf804": -8,
+    "\uf805": -16,
+    "\uf806": -32,
+    "\uf807": -64,
+    "\uf808": -128,
+    "\uf821": 1,
+    "\uf822": 2
+   }
+  }
+ ]
+}

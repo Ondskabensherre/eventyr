@@ -1,0 +1,22 @@
+{
+  "description": {
+    "text": "Angler's Fortune",
+    "color": "#B9A7FF"
+  },
+  "supported_items": "#eventyr:enchantable/fishing",
+  "weight": 2,
+  "max_level": 3,
+  "min_cost": {
+    "base": 15,
+    "per_level_above_first": 9
+  },
+  "max_cost": {
+    "base": 65,
+    "per_level_above_first": 9
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "mainhand"
+  ],
+  "primary_items": "#eventyr:enchantable/fishing"
+}

@@ -1,0 +1,78 @@
+{
+ "model": {
+  "type": "minecraft:condition",
+  "property": "minecraft:using_item",
+  "on_false": {
+   "type": "minecraft:select",
+   "property": "minecraft:context_dimension",
+   "cases": [
+    {
+     "when": "minecraft:the_nether",
+     "model": {
+      "type": "minecraft:model",
+      "model": "eventyr:item/photon_longbow_nether"
+     }
+    },
+    {
+     "when": "minecraft:the_end",
+     "model": {
+      "type": "minecraft:model",
+      "model": "eventyr:item/photon_longbow_end"
+     }
+    }
+   ],
+   "fallback": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:time",
+    "source": "daytime",
+    "wobble": false,
+    "scale": 1.0,
+    "entries": [
+     {
+      "threshold": 0.27,
+      "model": {
+       "type": "minecraft:model",
+       "model": "eventyr:item/photon_longbow_night"
+      }
+     },
+     {
+      "threshold": 0.73,
+      "model": {
+       "type": "minecraft:model",
+       "model": "eventyr:item/photon_longbow"
+      }
+     }
+    ],
+    "fallback": {
+     "type": "minecraft:model",
+     "model": "eventyr:item/photon_longbow"
+    }
+   }
+  },
+  "on_true": {
+   "type": "minecraft:range_dispatch",
+   "property": "minecraft:use_duration",
+   "scale": 0.05,
+   "entries": [
+    {
+     "threshold": 0.65,
+     "model": {
+      "type": "minecraft:model",
+      "model": "eventyr:item/photon_longbow_pulling_1"
+     }
+    },
+    {
+     "threshold": 0.9,
+     "model": {
+      "type": "minecraft:model",
+      "model": "eventyr:item/photon_longbow_pulling_2"
+     }
+    }
+   ],
+   "fallback": {
+    "type": "minecraft:model",
+    "model": "eventyr:item/photon_longbow_pulling_0"
+   }
+  }
+ }
+}

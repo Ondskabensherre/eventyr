@@ -1,0 +1,26 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:context_dimension",
+  "cases": [
+   {
+    "when": "minecraft:the_nether",
+    "model": {
+     "type": "minecraft:model",
+     "model": "eventyr:item/iron_kiln_pickaxe_nether"
+    }
+   },
+   {
+    "when": "minecraft:the_end",
+    "model": {
+     "type": "minecraft:model",
+     "model": "eventyr:item/iron_kiln_pickaxe_end"
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "eventyr:item/iron_kiln_pickaxe"
+  }
+ }
+}

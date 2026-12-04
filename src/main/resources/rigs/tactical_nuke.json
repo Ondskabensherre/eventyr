@@ -1,0 +1,1 @@
+{"id":"tactical_nuke","scale":1,"height":0.5,"conventions":"tasks/rig_format.md (model space = entity space: front = +Z south, left = +X east)","bones":[{"name":"body","parent":null,"pivot":[0.0,0.0,0.0],"model":"eventyr:rig_tactical_nuke_body","size":2.0}],"animations":{}}

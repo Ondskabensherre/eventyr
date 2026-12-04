@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "eventyr:bloodbound"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "eventyr:bloodbound"
+   }
+  ]
+ }
+}

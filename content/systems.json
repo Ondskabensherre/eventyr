@@ -1,0 +1,159 @@
+[
+  {
+    "id": "world_border",
+    "name": "World Border",
+    "summary": "The overworld is 10,000 by 10,000 blocks: 5,000 blocks out from 0, 0 in every direction. The Nether and the End are sized to match.",
+    "player_sees": [
+      "Overworld: border centered on 0, 0, reaching 5,000 blocks north, south, east and west (10,000 from edge to edge).",
+      "Nether: 625 blocks out from 0, 0 (1,250 across), which is the same area once you divide by 8, so every portal links back inside the overworld border.",
+      "End: 5,000 blocks out from 0, 0, so the outer islands with the End structures and bosses are reachable.",
+      "The further you go from spawn, the harder the bosses get. Early bosses can be anywhere, mid-game arenas start 800 blocks out, late-game ones at 1,600 and the end-game ones at 2,600, so the edge of the world is where the endgame is.",
+      "Each boss has at most 8 arenas in the world, at least 900 blocks apart, so finding one is an expedition but never impossible.",
+      "The journal's World map shows the border, and walking near it shows the vanilla border wall."
+    ],
+    "how": "On enable the plugin sets each dimension's world border (center 0, 0; overworld and End size 10000, Nether 1250; warning distance 64) from config.yml, and re-applies it if someone changes it. Structure placement checks the border, min_distance_from_spawn, min_spacing and max_per_world (counts kept in a world-level file) before building an arena. Map pre-generation inside the border is recommended (Chunky) so exploring does not lag.",
+    "toggle": "config.yml: border.overworld_radius 5000, border.nether_radius 625, border.end_radius 5000"
+  },
+  {
+    "id": "journal",
+    "name": "Wayfarer's Journal (wiki + map)",
+    "summary": "Everyone spawns with a book that is the wiki, the map and the waypoint list in one. It can never be lost, and /wiki opens it too.",
+    "player_sees": [
+      "Every player gets the Wayfarer's Journal the first time they join. It cannot be dropped, stored or lost: it stays in your inventory through death (the only thing that does) and is given back if it is ever missing. /wiki opens it from anywhere.",
+      "Map pages: the first pages are a map drawn in the book, freshly drawn every time you open it. It shows the terrain around you, your arrow, teammates, waypoints, your corpse and structures you have found.",
+      "Zoom by page: 'Nearby' (about 128 blocks across), 'Region' (512), 'Far' (2,048) and 'The World' (the whole 10,000-block world inside the border, with the explored parts filled in).",
+      "Hover over any spot on the map to see its coordinates and biome. Click a spot to drop a waypoint there.",
+      "Waypoints page: every waypoint with its distance and direction. Click one to track it (an arrow and distance on the action bar), share it with your team, or delete it.",
+      "Waypoints also show on the vanilla locator bar above the hotbar and as a beam in the world within 128 blocks. Your last death and boss arenas you have found are added automatically.",
+      "The rest of the journal is the wiki: items, sets, enemies, bosses, mythics and who holds them, quests and secrets. Undiscovered entries show as '???' with a hint until you find them."
+    ],
+    "how": [
+      "The book is generated per player each time it opens (Player#openBook with a fresh Adventure book), so the map is always current.",
+      "The map is drawn with text: the resource pack has tiny square pixel glyphs, one per row height, plus negative-space glyphs, so a book page can show a full colored image. Each pixel's color comes from the text color. No shaders are needed, so it works with Iris and any shader pack.",
+      "Each map cell carries a hover event (coordinates and biome) and a click event (/wp add at that spot). Cells are grouped so a page stays small.",
+      "Terrain colors come from an explored-chunk cache built asynchronously as chunks load, per player and optionally shared with the team (/map share on).",
+      "Locator bar: one hidden marker entity per waypoint with waypoint_transmit_range set, visible only to its owner or team."
+    ],
+    "limit": "The map is a page you open, not an overlay that is always on screen.",
+    "toggle": "/wiki, /wp add|list|remove|share|track, /map share on|off"
+  },
+  {
+    "id": "look_hud",
+    "name": "Look-at Info",
+    "summary": "Aim at any block or creature and a small bar at the top of the screen tells you what it is, like Jade/WAILA, for every player with no mods.",
+    "player_sees": [
+      "Blocks: icon + name, e.g. 'Deepslate Iron Ore', and what it needs: 'Needs an Iron-tier pickaxe' (red if your tool is too weak, green if it works).",
+      "Creatures: name, tier and health, e.g. 'Briarling · T1 · ❤ 18 / 24'. The bar itself fills with their health and is colored by threat.",
+      "Players: name, team, health. Mythic holders also show 'Holds Serpentcoil'.",
+      "Corpses: 'Corpse of Gabriel · 23 items · 4 min ago'.",
+      "Containers in structures you have not opened yet: 'Unopened · Barrow Crypt'.",
+      "A pickaxe can mine one ore tier above its own, so you can always reach the next ore."
+    ],
+    "how": "Raycast from the eye every 3 ticks (blocks 6 blocks, entities 24 blocks). Shown in a per-player BossBar whose title is the text and whose progress is the health ratio; hidden when nothing is targeted or when a boss bar is active. Block icons use text 'object' components (atlas sprite) so the real block texture shows next to the name. Cached per target so it does not rebuild text every tick.",
+    "toggle": "/hud look on|off, plus /hud position top|actionbar"
+  },
+  {
+    "id": "hot_reload",
+    "name": "Live Updates Without Restarting",
+    "summary": "Change items, abilities, textures or even the plugin code while the server is running. Players are asked to take the new resource pack straight away.",
+    "player_sees": [
+      "A title and chat prompt: 'Eventyr updated: new textures. Accept to continue.' The new pack downloads in a few seconds, and everyone keeps playing where they are.",
+      "Items in inventories, chests and corpses update to their new stats, names and models the next time they are seen."
+    ],
+    "how": [
+      "/eventyr reload content: re-reads every file in content/, validates it first (a broken file is rejected with the error and the old content stays live), rebuilds items, recipes, mobs, structures and the wiki. Items carry a content-version stamp in PDC and are rebuilt lazily when touched.",
+      "/eventyr reload pack: rebuilds the resource pack from pack/ + content, zips it, computes SHA-1, uploads it to the pack host and sends it to every online player with a prompt and a new UUID so clients replace the old pack instead of stacking it.",
+      "/eventyr reload code: Eventyr is split into a tiny loader that never changes and an engine jar in plugins/Eventyr/engine/. The loader saves all live state (cooldowns, flight energy, bonds, corpses, bosses in progress), unloads the old engine and its classloader, and starts the new jar. Commands and listeners are routed through the loader, so nothing has to be re-registered with the server.",
+      "/eventyr reload all: all three, in order. Optional file watcher (config) reloads content automatically when a file changes."
+    ],
+    "limit": "The resource pack must be downloadable from a URL. exaroton does not give an extra port for a built-in web server, so the pack is uploaded to a host (a GitHub release or similar) on each reload. That needs a one-time token in the config.",
+    "toggle": "/eventyr reload content|pack|code|all, /eventyr status"
+  },
+  {
+    "id": "clarity",
+    "name": "Easy to Pick Up",
+    "summary": "Deep, but never confusing: the game tells you what you need to know at the moment you need it, and hides the rest until you find it.",
+    "player_sees": [
+      "Same buttons everywhere: Right-click, Sneak + Right-click and F are always the weapon's 1st, 2nd and 3rd move. Mythics add combos and an ultimate on Sneak + F.",
+      "Short tooltips: name, one line of lore and one line per move, e.g. '[Right-click] Radiant Wave · 4s'. Everything else is in /wiki.",
+      "Cooldowns and meters on the action bar as small icons, never in chat.",
+      "Wrong tool? The action bar says which tier you need instead of the block silently refusing to break.",
+      "The Wayfarer's Journal (/wiki) starts mostly as '???' with a one-line hint. Entries unlock as you find, craft or kill things, so it doubles as your journal.",
+      "First time in a region, a title shows its name and how hard it is, e.g. 'Mirefen · Early game'. Bosses announce themselves only when you find their arena.",
+      "Toasts for firsts: first item of a new tier, first structure, first boss kill, first mythic sighting."
+    ]
+  },
+  {
+    "id": "watcher",
+    "name": "The Watcher",
+    "summary": "",
+    "player_sees": [
+      "It was on the hill again."
+    ]
+  },
+  {
+    "id": "armor_forge",
+    "name": "Armor Forge & Ward",
+    "summary": "Keep your favorite armor family as its protection grows.",
+    "player_sees": [
+      "Craft an Armor Forge with 5 iron ingots, a furnace, 2 Hellforged Ingots and an amethyst shard. Place it and right-click.",
+      "Select one of your worn armor pieces. The menu shows the exact next cost and armor, toughness, health and Ward gain before you forge.",
+      "Forging preserves the same armor family, gems, sockets, prefix, reforge count, enchantments, custom name and wear. Every family can reach Celestial strength.",
+      "Ward protects against magic and abilities in all combat, including PvP and duels. Four Infernal pieces give 15%, rising to 35% at Celestial strength. Mixed pieces add their own share. Combined percentage magic protection is capped at 40%; finite shields remain separate.",
+      "The first two eligible boss crates you open have three gear rolls instead of one. Each roll has a 15% chance; a crate can grant at most one complete four-piece set or one tool. Bosses without a gear family skip the roll.",
+      "Defeated structure bosses return Ascended when a previous victor summons them: 40% more health, 20% more damage, an extra phase move and a better crate. Structure bosses enrage after five minutes.",
+      "Daily boss bounties award Armor Tokens. In the Armor Forge, select a worn Eventyr armor slot and choose Guaranteed token upgrade: 3 tokens raise that same piece exactly one tier, up to T8, keeping its set, enchants, gems, reforges and name. No materials are needed for this option."
+    ]
+  },
+  {
+    "id": "boss_bounties",
+    "name": "Daily boss bounties",
+    "summary": "Two shared boss hunts each real day, with Armor Tokens for every contributor.",
+    "player_sees": [
+      "At 06:00 server time the group gets two random released bosses it has unlocked. Discover a structure boss arena or encounter a world boss to unlock it; past group victories count too. When fewer than two are unlocked, the remaining hunt fills as you discover more.",
+      "Read any Bounty Board or type /bounty to see the hunts, your claims and Armor Token balance. Gold markers on the locator bar point to a nearby target arena or a currently announced world boss in your dimension. Markers disappear after you earn that target's token.",
+      "Deal damage to a bounty boss to earn 1 Armor Token when it falls, in addition to normal rewards. Every positive damage contributor qualifies, including offline contributors. Each player can earn one token per target per day; practice fights do not count.",
+      "Tokens are a persistent personal balance, not tradeable items. Spend 3 in the Armor Forge for one guaranteed tier upgrade of the selected worn Eventyr armor piece, up to T8. Existing personal daily and weekly board bounties continue as before.",
+      "Scouting a structure boss nobody has defeated costs half the usual emerald price, rounded up. After the first real group kill, the normal price returns for everyone. Vanilla structure prices are unchanged."
+    ]
+  },
+  {
+    "id": "weapon_mastery",
+    "name": "Weapon mastery",
+    "summary": "Weapons improve through use, with ten mastery levels stored on each individual weapon.",
+    "player_sees": [
+      "Every public Eventyr weapon, including mythics, and vanilla swords, axes, spears, bows, crossbows, tridents and maces gains its own mastery. Armor and utility tools do not gain weapon mastery.",
+      "A kill earns 20 mastery XP; dealing 100 actual boss damage earns 1 XP. Mastery starts at level 1. Level L requires 75 * (L-1)^2 total XP; level 10 requires 6,075 XP. Item lore shows level and progress.",
+      "At level 5 a small particle trail appears while the weapon is held. At level 10 its name turns gold and its lore says Mastered.",
+      "Mastered spears and whips gain 1 block of melee reach. Other melee weapons gain 5% attack speed. Bows, crossbows, throwing weapons, staves, wands and tomes gain 5% ranged or spell damage. Mythics use the same small perk scale.",
+      "XP stays on the weapon through trading, death, repair and item refresh. Fired projectiles credit the original weapon, so switching weapons does not transfer their mastery XP. Practice fights and training dummies give no mastery."
+    ]
+  },
+  {
+    "id": "boss_loot",
+    "name": "Boss loot and victory crests",
+    "summary": "Forge supplies, boss-tier family armor and unique cosmetic trophies make boss expeditions rewarding.",
+    "player_sees": [
+      "Structure bosses and world bosses drop useful Armor Forge materials and their own Victory Crest, a cosmetic display item with no combat stats. Put crests in item frames to remember each victory.",
+      "Boss armor retains its themed family and arrives with Forge stats at the boss's reward tier. The same rule applies to boss treasure rooms and boss crates. Existing full-set crate rolls and catch-up rolls remain available.",
+      "Structure boss signature finds have better chances, and boss crates can award a signature weapon. World boss damage-share signature rewards remain independent of ordinary drops.",
+      "Common filler and under-tier weapons have been removed from boss reward pools. Early weapons and chipped gems remain available in easier exploration chests.",
+      "Mythics nobody has ever owned now have half their former normal drop chance. Previously owned mythics keep their normal odds if released back into the pool. Exactly one copy of each mythic can exist in the world."
+    ]
+  },
+  {
+    "id": "ascend_forge",
+    "name": "The Ascend Forge",
+    "summary": "After beating Steve, write the weapon you dream of in a book. The developers forge exactly that, by hand, within 12 hours: an Ascended weapon bound to you.",
+    "player_sees": [
+      "The Ascend Forge is a white-and-gold altar under two crossing arches, with rune rings turning above a lectern and light falling through an open crown. /ascend where shows where it stands.",
+      "Only players who have beaten Feral Steve (or are awakened) can write a pact. Everyone else may read the altar's guide.",
+      "Write your weapon in a Book and Quill: the weapon type, how it looks, and 2 to 4 abilities. No admin powers, no instakill-everything, no griefing. The owner may tune the balance.",
+      "Hold the book, right-click the altar, then right-click again within 10 seconds to seal the pact. The book rises into the rings, its words burn into runes and a beam of light goes to the sky.",
+      "You receive an Ascension Pact receipt. The weapon is promised within 12 hours. Right-click the altar or the receipt, or use /ascend pact, to see the countdown and any note from the developers.",
+      "One pact at a time. When it is ready, right-click the altar: light comes down from the sky and your Ascended weapon forms in the rings. A rejected pact gives your book back so you can rewrite it.",
+      "Ascended is a rarity of its own, above mythic: radiant white-gold names. Ascended weapons are never sold, crated or found in chests."
+    ],
+    "how": "AscendForge (dk.gabby.eventyr.ascend) stores pacts in plugins/Eventyr/ascend/pacts.json (fsync + atomic rename) and mirrors each to Diablo's notes. The altar is a journaled block plan (placement_journal/ascend) plus non-persistent displays. Owner: /ascend list|show|read|status|deliver|reject, /ascendforge place|remove|info."
+  }
+]

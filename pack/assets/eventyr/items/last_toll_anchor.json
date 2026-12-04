@@ -1,0 +1,1 @@
+{"model": {"type": "minecraft:select", "property": "minecraft:display_context", "cases": [{"when": ["gui", "ground", "fixed"], "model": {"type": "minecraft:model", "model": "eventyr:item/last_toll_anchor"}}], "fallback": {"type": "minecraft:model", "model": "eventyr:item/last_toll_anchor_hand"}}}

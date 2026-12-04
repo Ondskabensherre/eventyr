@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/spear_in_hand",
+ "textures": {
+  "layer0": "eventyr:item/welding_lance_in_hand"
+ }
+}

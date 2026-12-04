@@ -1,0 +1,6 @@
+{
+ "model": {
+  "type": "minecraft:model",
+  "model": "eventyr:item/thermal_drill_held"
+ }
+}

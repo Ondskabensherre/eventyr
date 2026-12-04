@@ -1,0 +1,576 @@
+{
+  "_doc": "Artifact slots, special powers, sets and drop chances. Items themselves live in items.json (type artifact). Specials and stats from every worn artifact add up; levels (merge two of the same) scale them by +30% per level.",
+  "drops": {
+    "mob": 0.004,
+    "custom_mob": 0.012,
+    "elite": 0.07,
+    "boss": 0.45,
+    "chest": 0.08,
+    "fishing": 0.03
+  },
+  "artifacts_lock_seconds": {
+    "cursed_idol": 300
+  },
+  "artifacts": [
+    {
+      "item": "delvers_cap",
+      "slot": "head",
+      "special": {
+        "ore_sense": 10
+      }
+    },
+    {
+      "item": "hawkeye_visor",
+      "slot": "head",
+      "special": {
+        "proj_damage": 0.4,
+        "straight_arrows": 1
+      }
+    },
+    {
+      "item": "thinking_cap",
+      "slot": "head",
+      "special": {
+        "cooldown_reduction": 0.2
+      }
+    },
+    {
+      "item": "crown_of_embers",
+      "slot": "head"
+    },
+    {
+      "item": "storm_halo",
+      "slot": "head",
+      "special": {
+        "storm_halo": 1,
+        "storm_halo_interval": 8
+      }
+    },
+    {
+      "item": "wanderers_locket",
+      "slot": "neck"
+    },
+    {
+      "item": "tidebreath_shell",
+      "slot": "neck"
+    },
+    {
+      "item": "thornheart_amulet",
+      "slot": "neck"
+    },
+    {
+      "item": "bloodfang_pendant",
+      "slot": "neck"
+    },
+    {
+      "item": "choker_of_fury",
+      "slot": "neck",
+      "special": {
+        "fury": 1.0
+      }
+    },
+    {
+      "item": "phoenix_plume",
+      "slot": "neck",
+      "special": {
+        "cheat_death": 1,
+        "cheat_death_cooldown": 600
+      }
+    },
+    {
+      "item": "miners_harness",
+      "slot": "belt"
+    },
+    {
+      "item": "gluttons_sash",
+      "slot": "belt",
+      "special": {
+        "autofeed": 1
+      }
+    },
+    {
+      "item": "quiver_belt",
+      "slot": "belt",
+      "special": {
+        "keep_arrow": 0.3,
+        "extra_arrow": 1
+      }
+    },
+    {
+      "item": "titans_cinch",
+      "slot": "belt"
+    },
+    {
+      "item": "cloudstep_belt",
+      "slot": "belt"
+    },
+    {
+      "item": "quickhand_wraps",
+      "slot": "hands"
+    },
+    {
+      "item": "venomclaw_gloves",
+      "slot": "hands"
+    },
+    {
+      "item": "frostbite_mitts",
+      "slot": "hands"
+    },
+    {
+      "item": "midas_grips",
+      "slot": "hands",
+      "special": {
+        "emerald_drop": 0.25
+      }
+    },
+    {
+      "item": "stormknuckles",
+      "slot": "hands"
+    },
+    {
+      "item": "earthbreaker_gauntlets",
+      "slot": "hands",
+      "special": {
+        "mine3x3": 1
+      }
+    },
+    {
+      "item": "featherfall_wraps",
+      "slot": "feet"
+    },
+    {
+      "item": "steppers_sandals",
+      "slot": "feet"
+    },
+    {
+      "item": "springheel_boots",
+      "slot": "feet",
+      "special": {
+        "multi_jump": 1
+      }
+    },
+    {
+      "item": "tidestriders",
+      "slot": "feet",
+      "special": {
+        "water_walk": 1
+      }
+    },
+    {
+      "item": "emberwalkers",
+      "slot": "feet",
+      "special": {
+        "lava_walk": 1
+      }
+    },
+    {
+      "item": "runeskates",
+      "slot": "feet",
+      "special": {
+        "momentum": 0.8
+      }
+    },
+    {
+      "item": "skyrunner_treads",
+      "slot": "feet",
+      "special": {
+        "multi_jump": 2
+      }
+    },
+    {
+      "item": "ring_of_vigor",
+      "slot": "ring"
+    },
+    {
+      "item": "ring_of_haste",
+      "slot": "ring"
+    },
+    {
+      "item": "ring_of_might",
+      "slot": "ring"
+    },
+    {
+      "item": "ring_of_warding",
+      "slot": "ring"
+    },
+    {
+      "item": "ring_of_fortune",
+      "slot": "ring",
+      "special": {
+        "double_drops": 0.15
+      }
+    },
+    {
+      "item": "ring_of_reach",
+      "slot": "ring"
+    },
+    {
+      "item": "ring_of_the_leech",
+      "slot": "ring"
+    },
+    {
+      "item": "ring_of_echoes",
+      "slot": "ring",
+      "special": {
+        "echo": 0.25
+      }
+    },
+    {
+      "item": "ring_of_giants",
+      "slot": "ring"
+    },
+    {
+      "item": "ring_of_pixies",
+      "slot": "ring"
+    },
+    {
+      "item": "four_leaf_charm",
+      "slot": "charm",
+      "special": {
+        "fish_luck": 0.2
+      }
+    },
+    {
+      "item": "lodestone_charm",
+      "slot": "charm",
+      "special": {
+        "magnet": 8
+      }
+    },
+    {
+      "item": "anglers_lucky_lure",
+      "slot": "charm",
+      "special": {
+        "fish_luck": 0.6
+      }
+    },
+    {
+      "item": "panic_bell",
+      "slot": "charm",
+      "special": {
+        "panic": 1,
+        "panic_cooldown": 60
+      }
+    },
+    {
+      "item": "bottled_thunderstorm",
+      "slot": "charm"
+    },
+    {
+      "item": "gravity_anchor",
+      "slot": "charm"
+    },
+    {
+      "item": "cursed_idol",
+      "slot": "charm",
+      "special": {
+        "damage_mult": 1.0,
+        "no_regen": 1
+      }
+    },
+    {
+      "item": "hourglass_shard",
+      "slot": "charm",
+      "special": {
+        "rewind": 1,
+        "rewind_cooldown": 90
+      }
+    },
+    {
+      "item": "shadow_clasp",
+      "slot": "charm",
+      "special": {
+        "shadow": 3
+      }
+    },
+    {
+      "item": "heart_of_the_mountain",
+      "slot": "charm"
+    },
+    {
+      "item": "wings_of_dawn",
+      "slot": "charm"
+    },
+    {
+      "item": "verdant_quarry_grips",
+      "slot": "hands",
+      "special": {
+        "peak_quarry": 0.35
+      }
+    },
+    {
+      "item": "horizon_marksman_visor",
+      "slot": "head",
+      "special": {
+        "peak_longshot": 0.65
+      }
+    },
+    {
+      "item": "bastion_emerald_cinch",
+      "slot": "belt",
+      "special": {
+        "peak_brace": 0.2
+      }
+    },
+    {
+      "item": "hunters_verdict_ring",
+      "slot": "ring",
+      "special": {
+        "peak_execute": 0.35
+      }
+    },
+    {
+      "item": "sovereign_shoal_lens",
+      "slot": "charm",
+      "special": {
+        "fish_giant_mult": 2.5,
+        "fish_lure": 20,
+        "fish_xp": 0.35
+      }
+    },
+    {
+      "item": "sandbound_signet",
+      "slot": "ring",
+      "special": {
+        "peak_execute": 0.08
+      }
+    },
+    {
+      "item": "retiarius_grips",
+      "slot": "hands",
+      "special": {
+        "peak_longshot": 0.2
+      }
+    },
+    {
+      "item": "crowdheart_pendant",
+      "slot": "neck",
+      "special": {
+        "peak_kill_heal": 2
+      }
+    },
+    {
+      "item": "sunbronze_circlet",
+      "slot": "head",
+      "special": {
+        "peak_brace": 0.1
+      }
+    },
+    {
+      "item": "imperial_stride",
+      "slot": "feet",
+      "special": {
+        "peak_kill_heal": 3
+      }
+    },
+    {
+      "item": "aurelian_warcord",
+      "slot": "belt",
+      "special": {
+        "peak_brace": 0.16
+      }
+    },
+    {
+      "item": "lionheart_signet",
+      "slot": "ring",
+      "special": {
+        "peak_execute": 0.25
+      }
+    },
+    {
+      "item": "sunken_emperor_seal",
+      "slot": "charm",
+      "special": {
+        "peak_kill_heal": 4
+      }
+    },
+    {
+      "item": "hundredth_sun_crown",
+      "slot": "head",
+      "special": {
+        "peak_longshot": 0.75
+      }
+    },
+    {
+      "item": "undying_ovation",
+      "slot": "neck",
+      "special": {
+        "peak_brace": 0.22
+      }
+    },
+    {
+      "item": "last_laurel_of_infinity",
+      "slot": "charm",
+      "special": {
+        "peak_execute": 0.45,
+        "peak_kill_heal": 5
+      }
+    },
+    {
+      "item": "leviathans_earbone",
+      "slot": "neck",
+      "special": {
+        "fish_giant_mult": 2,
+        "fish_control": 0.08
+      }
+    },
+    {
+      "item": "whalesong_spindle",
+      "slot": "hands",
+      "special": {
+        "fish_line": 0.1,
+        "fish_resilience": 0.12,
+        "fish_max_weight": 3000
+      }
+    },
+    {
+      "item": "abyssal_triplet_pearl",
+      "slot": "ring",
+      "special": {
+        "fish_triple": 0.08,
+        "fish_double": 0.1
+      }
+    },
+    {
+      "item": "greatwater_memory",
+      "slot": "charm",
+      "special": {
+        "fish_xp": 0.65,
+        "fish_luck_flat": 25,
+        "fish_trophy": 0.2
+      }
+    }
+  ],
+  "sets": [
+    {
+      "id": "storm",
+      "name": "Stormcaller",
+      "need": 3,
+      "text": "Storm Halo strikes twice as often, +10% speed",
+      "pieces": [
+        [
+          "storm_halo"
+        ],
+        [
+          "stormknuckles"
+        ],
+        [
+          "bottled_thunderstorm"
+        ]
+      ],
+      "bonus": {
+        "move_speed": 0.1
+      }
+    },
+    {
+      "id": "sky",
+      "name": "Skywalker",
+      "need": 3,
+      "text": "One more air jump and no fall damage",
+      "pieces": [
+        [
+          "springheel_boots",
+          "skyrunner_treads"
+        ],
+        [
+          "cloudstep_belt"
+        ],
+        [
+          "gravity_anchor"
+        ]
+      ],
+      "bonus": {
+        "multi_jump": 1,
+        "fall_damage": -1.0
+      }
+    },
+    {
+      "id": "shadow",
+      "name": "Nightstalker",
+      "need": 3,
+      "text": "+20% damage and +15% speed",
+      "pieces": [
+        [
+          "shadow_clasp"
+        ],
+        [
+          "panic_bell"
+        ],
+        [
+          "venomclaw_gloves"
+        ]
+      ],
+      "bonus": {
+        "damage_mult": 0.2,
+        "move_speed": 0.15
+      }
+    },
+    {
+      "id": "fortune",
+      "name": "Treasure Hunter",
+      "need": 3,
+      "text": "More double drops, more emeralds, +3 luck",
+      "pieces": [
+        [
+          "ring_of_fortune"
+        ],
+        [
+          "midas_grips"
+        ],
+        [
+          "four_leaf_charm",
+          "anglers_lucky_lure"
+        ]
+      ],
+      "bonus": {
+        "double_drops": 0.15,
+        "emerald_drop": 0.25,
+        "luck": 3
+      }
+    },
+    {
+      "id": "arena_ovation",
+      "name": "Unbroken Ovation",
+      "need": 3,
+      "pieces": [
+        [
+          "sandbound_signet"
+        ],
+        [
+          "retiarius_grips"
+        ],
+        [
+          "crowdheart_pendant"
+        ],
+        [
+          "sunbronze_circlet"
+        ],
+        [
+          "imperial_stride"
+        ],
+        [
+          "aurelian_warcord"
+        ],
+        [
+          "lionheart_signet"
+        ],
+        [
+          "sunken_emperor_seal"
+        ],
+        [
+          "hundredth_sun_crown"
+        ],
+        [
+          "undying_ovation"
+        ]
+      ],
+      "text": "Any 3 different arena artifacts: +8 HP, +4 damage, +10% speed, hostile kills heal 2 HP (shared 3s cooldown).",
+      "bonus": {
+        "max_health": 8,
+        "attack_damage": 4,
+        "move_speed": 0.1,
+        "peak_kill_heal": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "eventyr:starforged"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "eventyr:starforged"
+   }
+  ]
+ }
+}

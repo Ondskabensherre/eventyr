@@ -1,0 +1,936 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:custom_model_data",
+  "index": 2,
+  "cases": [
+   {
+    "when": "tiny",
+    "model": {
+     "type": "minecraft:composite",
+     "models": [
+      {
+       "type": "minecraft:select",
+       "property": "minecraft:custom_model_data",
+       "index": 0,
+       "cases": [
+        {
+         "when": "albino",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/tiny/held3d/magma_eel_albino"
+         }
+        }
+       ],
+       "fallback": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/size/tiny/held3d/magma_eel",
+        "tints": [
+         {
+          "type": "minecraft:custom_model_data",
+          "index": 0,
+          "default": -1
+         }
+        ]
+       }
+      },
+      {
+       "type": "minecraft:select",
+       "property": "minecraft:custom_model_data",
+       "index": 1,
+       "cases": [
+        {
+         "when": "sparkle",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/tiny/badge/sparkle"
+         }
+        },
+        {
+         "when": "glow",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/tiny/badge/glow"
+         }
+        },
+        {
+         "when": "giant",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/tiny/badge/giant"
+         }
+        },
+        {
+         "when": "frost",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/tiny/badge/frost"
+         }
+        },
+        {
+         "when": "flame",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/tiny/badge/flame"
+         }
+        },
+        {
+         "when": "abyss",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/tiny/badge/abyss"
+         }
+        },
+        {
+         "when": "void",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/tiny/badge/void"
+         }
+        },
+        {
+         "when": "bolt",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/tiny/badge/bolt"
+         }
+        },
+        {
+         "when": "moon",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/tiny/badge/moon"
+         }
+        },
+        {
+         "when": "ancient",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/tiny/badge/ancient"
+         }
+        },
+        {
+         "when": "leaf",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/tiny/badge/leaf"
+         }
+        },
+        {
+         "when": "ghost",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/tiny/badge/ghost"
+         }
+        },
+        {
+         "when": "gem",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/tiny/badge/gem"
+         }
+        },
+        {
+         "when": "sun",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/tiny/badge/sun"
+         }
+        },
+        {
+         "when": "crown",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/tiny/badge/crown"
+         }
+        },
+        {
+         "when": "prism",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/tiny/badge/prism"
+         }
+        }
+       ],
+       "fallback": {
+        "type": "minecraft:empty"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "when": "small",
+    "model": {
+     "type": "minecraft:composite",
+     "models": [
+      {
+       "type": "minecraft:select",
+       "property": "minecraft:custom_model_data",
+       "index": 0,
+       "cases": [
+        {
+         "when": "albino",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/small/held3d/magma_eel_albino"
+         }
+        }
+       ],
+       "fallback": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/size/small/held3d/magma_eel",
+        "tints": [
+         {
+          "type": "minecraft:custom_model_data",
+          "index": 0,
+          "default": -1
+         }
+        ]
+       }
+      },
+      {
+       "type": "minecraft:select",
+       "property": "minecraft:custom_model_data",
+       "index": 1,
+       "cases": [
+        {
+         "when": "sparkle",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/small/badge/sparkle"
+         }
+        },
+        {
+         "when": "glow",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/small/badge/glow"
+         }
+        },
+        {
+         "when": "giant",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/small/badge/giant"
+         }
+        },
+        {
+         "when": "frost",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/small/badge/frost"
+         }
+        },
+        {
+         "when": "flame",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/small/badge/flame"
+         }
+        },
+        {
+         "when": "abyss",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/small/badge/abyss"
+         }
+        },
+        {
+         "when": "void",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/small/badge/void"
+         }
+        },
+        {
+         "when": "bolt",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/small/badge/bolt"
+         }
+        },
+        {
+         "when": "moon",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/small/badge/moon"
+         }
+        },
+        {
+         "when": "ancient",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/small/badge/ancient"
+         }
+        },
+        {
+         "when": "leaf",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/small/badge/leaf"
+         }
+        },
+        {
+         "when": "ghost",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/small/badge/ghost"
+         }
+        },
+        {
+         "when": "gem",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/small/badge/gem"
+         }
+        },
+        {
+         "when": "sun",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/small/badge/sun"
+         }
+        },
+        {
+         "when": "crown",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/small/badge/crown"
+         }
+        },
+        {
+         "when": "prism",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/small/badge/prism"
+         }
+        }
+       ],
+       "fallback": {
+        "type": "minecraft:empty"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "when": "big",
+    "model": {
+     "type": "minecraft:composite",
+     "models": [
+      {
+       "type": "minecraft:select",
+       "property": "minecraft:custom_model_data",
+       "index": 0,
+       "cases": [
+        {
+         "when": "albino",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/big/held3d/magma_eel_albino"
+         }
+        }
+       ],
+       "fallback": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/size/big/held3d/magma_eel",
+        "tints": [
+         {
+          "type": "minecraft:custom_model_data",
+          "index": 0,
+          "default": -1
+         }
+        ]
+       }
+      },
+      {
+       "type": "minecraft:select",
+       "property": "minecraft:custom_model_data",
+       "index": 1,
+       "cases": [
+        {
+         "when": "sparkle",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/big/badge/sparkle"
+         }
+        },
+        {
+         "when": "glow",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/big/badge/glow"
+         }
+        },
+        {
+         "when": "giant",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/big/badge/giant"
+         }
+        },
+        {
+         "when": "frost",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/big/badge/frost"
+         }
+        },
+        {
+         "when": "flame",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/big/badge/flame"
+         }
+        },
+        {
+         "when": "abyss",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/big/badge/abyss"
+         }
+        },
+        {
+         "when": "void",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/big/badge/void"
+         }
+        },
+        {
+         "when": "bolt",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/big/badge/bolt"
+         }
+        },
+        {
+         "when": "moon",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/big/badge/moon"
+         }
+        },
+        {
+         "when": "ancient",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/big/badge/ancient"
+         }
+        },
+        {
+         "when": "leaf",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/big/badge/leaf"
+         }
+        },
+        {
+         "when": "ghost",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/big/badge/ghost"
+         }
+        },
+        {
+         "when": "gem",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/big/badge/gem"
+         }
+        },
+        {
+         "when": "sun",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/big/badge/sun"
+         }
+        },
+        {
+         "when": "crown",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/big/badge/crown"
+         }
+        },
+        {
+         "when": "prism",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/big/badge/prism"
+         }
+        }
+       ],
+       "fallback": {
+        "type": "minecraft:empty"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "when": "huge",
+    "model": {
+     "type": "minecraft:composite",
+     "models": [
+      {
+       "type": "minecraft:select",
+       "property": "minecraft:custom_model_data",
+       "index": 0,
+       "cases": [
+        {
+         "when": "albino",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/huge/held3d/magma_eel_albino"
+         }
+        }
+       ],
+       "fallback": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/size/huge/held3d/magma_eel",
+        "tints": [
+         {
+          "type": "minecraft:custom_model_data",
+          "index": 0,
+          "default": -1
+         }
+        ]
+       }
+      },
+      {
+       "type": "minecraft:select",
+       "property": "minecraft:custom_model_data",
+       "index": 1,
+       "cases": [
+        {
+         "when": "sparkle",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/huge/badge/sparkle"
+         }
+        },
+        {
+         "when": "glow",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/huge/badge/glow"
+         }
+        },
+        {
+         "when": "giant",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/huge/badge/giant"
+         }
+        },
+        {
+         "when": "frost",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/huge/badge/frost"
+         }
+        },
+        {
+         "when": "flame",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/huge/badge/flame"
+         }
+        },
+        {
+         "when": "abyss",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/huge/badge/abyss"
+         }
+        },
+        {
+         "when": "void",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/huge/badge/void"
+         }
+        },
+        {
+         "when": "bolt",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/huge/badge/bolt"
+         }
+        },
+        {
+         "when": "moon",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/huge/badge/moon"
+         }
+        },
+        {
+         "when": "ancient",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/huge/badge/ancient"
+         }
+        },
+        {
+         "when": "leaf",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/huge/badge/leaf"
+         }
+        },
+        {
+         "when": "ghost",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/huge/badge/ghost"
+         }
+        },
+        {
+         "when": "gem",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/huge/badge/gem"
+         }
+        },
+        {
+         "when": "sun",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/huge/badge/sun"
+         }
+        },
+        {
+         "when": "crown",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/huge/badge/crown"
+         }
+        },
+        {
+         "when": "prism",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/huge/badge/prism"
+         }
+        }
+       ],
+       "fallback": {
+        "type": "minecraft:empty"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "when": "colossal",
+    "model": {
+     "type": "minecraft:composite",
+     "models": [
+      {
+       "type": "minecraft:select",
+       "property": "minecraft:custom_model_data",
+       "index": 0,
+       "cases": [
+        {
+         "when": "albino",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/colossal/held3d/magma_eel_albino"
+         }
+        }
+       ],
+       "fallback": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/size/colossal/held3d/magma_eel",
+        "tints": [
+         {
+          "type": "minecraft:custom_model_data",
+          "index": 0,
+          "default": -1
+         }
+        ]
+       }
+      },
+      {
+       "type": "minecraft:select",
+       "property": "minecraft:custom_model_data",
+       "index": 1,
+       "cases": [
+        {
+         "when": "sparkle",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/colossal/badge/sparkle"
+         }
+        },
+        {
+         "when": "glow",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/colossal/badge/glow"
+         }
+        },
+        {
+         "when": "giant",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/colossal/badge/giant"
+         }
+        },
+        {
+         "when": "frost",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/colossal/badge/frost"
+         }
+        },
+        {
+         "when": "flame",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/colossal/badge/flame"
+         }
+        },
+        {
+         "when": "abyss",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/colossal/badge/abyss"
+         }
+        },
+        {
+         "when": "void",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/colossal/badge/void"
+         }
+        },
+        {
+         "when": "bolt",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/colossal/badge/bolt"
+         }
+        },
+        {
+         "when": "moon",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/colossal/badge/moon"
+         }
+        },
+        {
+         "when": "ancient",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/colossal/badge/ancient"
+         }
+        },
+        {
+         "when": "leaf",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/colossal/badge/leaf"
+         }
+        },
+        {
+         "when": "ghost",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/colossal/badge/ghost"
+         }
+        },
+        {
+         "when": "gem",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/colossal/badge/gem"
+         }
+        },
+        {
+         "when": "sun",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/colossal/badge/sun"
+         }
+        },
+        {
+         "when": "crown",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/colossal/badge/crown"
+         }
+        },
+        {
+         "when": "prism",
+         "model": {
+          "type": "minecraft:model",
+          "model": "eventyr:item/fishing/size/colossal/badge/prism"
+         }
+        }
+       ],
+       "fallback": {
+        "type": "minecraft:empty"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:composite",
+   "models": [
+    {
+     "type": "minecraft:select",
+     "property": "minecraft:custom_model_data",
+     "index": 0,
+     "cases": [
+      {
+       "when": "albino",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/held3d/magma_eel_albino"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "eventyr:item/fishing/held3d/magma_eel",
+      "tints": [
+       {
+        "type": "minecraft:custom_model_data",
+        "index": 0,
+        "default": -1
+       }
+      ]
+     }
+    },
+    {
+     "type": "minecraft:select",
+     "property": "minecraft:custom_model_data",
+     "index": 1,
+     "cases": [
+      {
+       "when": "sparkle",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/badge/sparkle"
+       }
+      },
+      {
+       "when": "glow",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/badge/glow"
+       }
+      },
+      {
+       "when": "giant",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/badge/giant"
+       }
+      },
+      {
+       "when": "frost",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/badge/frost"
+       }
+      },
+      {
+       "when": "flame",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/badge/flame"
+       }
+      },
+      {
+       "when": "abyss",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/badge/abyss"
+       }
+      },
+      {
+       "when": "void",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/badge/void"
+       }
+      },
+      {
+       "when": "bolt",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/badge/bolt"
+       }
+      },
+      {
+       "when": "moon",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/badge/moon"
+       }
+      },
+      {
+       "when": "ancient",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/badge/ancient"
+       }
+      },
+      {
+       "when": "leaf",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/badge/leaf"
+       }
+      },
+      {
+       "when": "ghost",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/badge/ghost"
+       }
+      },
+      {
+       "when": "gem",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/badge/gem"
+       }
+      },
+      {
+       "when": "sun",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/badge/sun"
+       }
+      },
+      {
+       "when": "crown",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/badge/crown"
+       }
+      },
+      {
+       "when": "prism",
+       "model": {
+        "type": "minecraft:model",
+        "model": "eventyr:item/fishing/badge/prism"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:empty"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "eventyr:voidscale"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "eventyr:voidscale"
+   }
+  ]
+ }
+}

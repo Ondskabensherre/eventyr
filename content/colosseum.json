@@ -1,0 +1,1692 @@
+{
+  "version": 3,
+  "name": "The Colosseum",
+  "summary": "A floating arena high above the world where the Herald pits you against endless waves of Eventyr's own monsters. Every wave is harder than the last. After every wave you choose: claim your spoils and leave, or fight on for more. Die, and your items are safe - but the spoils of that run are gone.",
+  "player_sees": [
+    "A golden light pillar rises from the Colosseum Gate on the ground. Right-click the gate to be lifted to the arena, about 200 blocks up. Teammates standing next to you come along.",
+    "The arena is a sand-and-quartz ring 60 blocks across with gilded columns, banners, fire braziers and spectator stands, resting on floating stone islands. The Descend sigil on the east edge takes you back down.",
+    "Everyone standing on the arena floor when someone right-clicks the Herald's Brazier in the middle joins the run (at most 6). A 10 second countdown starts and a barrier dome seals the arena.",
+    "Qualified fighters share one wave pool: 75% divided evenly, 25% by actual damage. Discrete gear rolls use the same shares. Only fighters who contributed qualify.",
+    "Enemies step out of eight summoning sigils around the rim. Each sigil glows and hums for a second and a half before anything comes through, so you always see where the next foe arrives.",
+    "From wave 6 a wave may carry an Arena Condition announced by the Herald (Blood Games, The Swarm, Night of Titans, Rain of Spears, Burning Sands, Frenzy, Elite Hunt, The Crowd's Favor). Harder conditions add extra spoils rolls.",
+    "Waves grow forever: more enemies, higher tiers, more health and damage. From wave 3 some enemies are Elites with affixes shown over their heads (Vampiric, Explosive, Shielded, Hasted, Splitting, Frozen Aura, Burning, Teleporter, Reflective, Juggernaut). Every 5th wave brings a mini-boss, every 10th wave a full boss.",
+    "After every wave there is a breather. Right-click the brazier or click [Continue] to fight on; click [Claim & Leave] or hold sneak to bank your spoils and leave. Nobody chooses for 30 seconds? You claim automatically.",
+    "A new Pool N unlocks at waves 10, 20, 30 and every ten forever. Each brings much richer materials. After 100 every new decade adds 25% of the final material template. No earlier-pool filler. A single material roll is capped at one million units to bound storage.",
+    "Dying keeps all your items (no corpse) and sends you to the gate below, but your pot is gone. If the whole party falls the run ends. The last survivor can still claim after a wave.",
+    "No cheese: no building, buckets, pearls, chorus fruit, teleport commands, elytra or flight inside a run; outsiders cannot enter or interfere; enemies cannot be pulled out or trapped; you only get spoils for waves you actually fought in, and spoils are handed over only when you claim.",
+    "Every 5th wave is a SET PIECE that changes the arena: the Crowd Vote (the stands offer three twists, every fighter clicks one), Lava Rings (the burning edge closes in - stay inside the orange ring), Siege Engines (golden ballista lines and catapult rings), Beast Gates (a gate horn, then beasts burst out), Lights Out (darkness except near four walking braziers) and Sandstorm (telegraphed gusts - sneak to brace).",
+    "Named champions with their own moves come at waves 10, 15, 20, 25, 30, 40 and 50: Varro Chainhand the beastmaster, Kassia Twinfang the retiarius (Duel of Champions: one fighter is challenged, the champion shrugs off the others' hits for a while), Ozmaran the Sand Colossus, Ignara the Pyre Dancer, Brutus Wallbreaker (dodge his charge and he is stunned), Rhaskar the Maned Terror (sneak to brace his roar) and Emperor Aurelion, who calls echoes of the others back from the sand.",
+    "The crowd's cheer meter fills with stylish kills (quick multi-kills, elites, champions, kills at low health or in mid-air). At full the crowd roars: +2 Laurel Tokens and +1 spoils roll for everyone. Waves without being hit by any telegraphed attack build an Untouchable streak worth extra laurels.",
+    "Laurel Tokens are the Colosseum's own currency: earned every wave, more on set pieces and champions. They sit in your spoils like everything else - claim to bank them, fall and they are lost. Spend them at the Laurel Shrine by the gate (/colosseum shop) on the Gladiator armor set, arena weapons, Gladiator's Draughts and titles. Champions also have rare trophies (2-5%) and the Emperor's Aquila exists only at wave 50 and beyond.",
+    "The gate shows the best runs. /colosseum shows your record, /colosseum top the leaderboard.",
+    "Friends can watch: using the gate during a run lifts you to the upper stands. Spectators cannot enter the ring or affect the fight, and the Descend sigil on the top tier takes them back down.",
+    "Claim delivers your own share inside decorated reward shulker boxes coloured by the deepest pool cleared. Place and open them normally. If full, /colosseum claim (outside a run too) or reconnect retries the saved queue.",
+    "Guaranteed arena artifacts at waves 10/20/30/40/50/60/75/100. Any three different pieces grant Unbroken Ovation. The Laurel Shrine also sells them after their depth is cleared.",
+    "One shared jackpot roll per cleared wave: 0.1%, rising by 0.0002 percentage points per wave, capped at 0.2%. Its two items exist nowhere else; the winner is announced server-wide. Claim to keep it."
+  ],
+  "location": {
+    "floor_y": 220,
+    "min_distance": 650,
+    "max_distance": 850,
+    "gate_offset": 58,
+    "clearance_above_terrain": 40
+  },
+  "party": {
+    "max_players": 6,
+    "countdown_seconds": 10
+  },
+  "timers": {
+    "breather_seconds": 8,
+    "auto_claim_seconds": 30,
+    "sneak_claim_ticks": 30,
+    "spawn_telegraph_ticks": 30,
+    "boss_telegraph_ticks": 60,
+    "stuck_seconds": 10
+  },
+  "waves": {
+    "base_enemies": 4,
+    "enemies_per_wave": 1.5,
+    "max_enemies": 70,
+    "party_count_factor": [
+      1.0,
+      1.45,
+      1.85,
+      2.2,
+      2.5,
+      2.8
+    ],
+    "party_health_factor": [
+      1.0,
+      1.15,
+      1.28,
+      1.4,
+      1.5,
+      1.6
+    ],
+    "party_alive_bonus": [
+      0,
+      2,
+      4,
+      6,
+      7,
+      8
+    ],
+    "max_alive": 14,
+    "tier": {
+      "start": 1,
+      "waves_per_tier": 4,
+      "cap": 8,
+      "spread": 2
+    },
+    "health": {
+      "linear": 0.06,
+      "quadratic": 0.0012
+    },
+    "damage": {
+      "linear": 0.035,
+      "quadratic": 0.0008
+    },
+    "speed": {
+      "per_wave": 0.004,
+      "cap": 0.22
+    },
+    "knockback_resistance": {
+      "per_wave": 0.01,
+      "cap": 0.4
+    },
+    "elite": {
+      "from_wave": 3,
+      "base_chance": 0.08,
+      "per_wave": 0.02,
+      "max_chance": 0.55,
+      "health_mult": 1.8,
+      "affix_waves": [
+        3,
+        12,
+        25,
+        40
+      ]
+    },
+    "miniboss_every": 5,
+    "boss_every": 10,
+    "miniboss": {
+      "boss_health_mult": 0.3,
+      "normal_share": 0.6,
+      "elite_pack": 3,
+      "champion_health_mult": 4.0,
+      "champion_scale": 1.3
+    },
+    "boss": {
+      "health_mult": 0.55,
+      "growth_exponent": 0.75,
+      "adds_share": 0.25,
+      "tier_cap_offset": 0,
+      "affix_from_wave": 30
+    },
+    "heal_after_boss": 0.5,
+    "excluded_mobs": [
+      "abyssal_lurker",
+      "wailing_soulghast",
+      "duskwing",
+      "brinewretch"
+    ],
+    "mob_weights": {
+      "voidmite": 0.5,
+      "hollow_broodling": 0.6,
+      "shardling": 0.6,
+      "scrap_crawler": 0.6,
+      "riftshell_sentinel": 0.5
+    }
+  },
+  "affixes": [
+    {
+      "id": "vampiric",
+      "name": "Vampiric",
+      "color": "#C2183A",
+      "min_wave": 3,
+      "weight": 10,
+      "boss_ok": true,
+      "params": {
+        "heal_percent": 0.35
+      },
+      "description": "Heals for 35% of the damage it deals."
+    },
+    {
+      "id": "explosive",
+      "name": "Explosive",
+      "color": "#FF6A1A",
+      "min_wave": 3,
+      "weight": 10,
+      "boss_ok": false,
+      "params": {
+        "radius": 4,
+        "damage": 10,
+        "fuse": 30
+      },
+      "description": "On death a fuse hisses for 1.5 s, then it blows up (does not break blocks). Step out of the red ring."
+    },
+    {
+      "id": "shielded",
+      "name": "Shielded",
+      "color": "#7FD3FF",
+      "min_wave": 4,
+      "weight": 9,
+      "boss_ok": true,
+      "params": {
+        "percent": 0.3,
+        "regen_delay": 100,
+        "regen_percent": 0.04
+      },
+      "description": "Carries a barrier worth 30% of its health that regenerates after 5 s without taking damage."
+    },
+    {
+      "id": "hasted",
+      "name": "Hasted",
+      "color": "#F4F48C",
+      "min_wave": 3,
+      "weight": 10,
+      "boss_ok": true,
+      "params": {
+        "speed": 0.35
+      },
+      "description": "Moves 35% faster."
+    },
+    {
+      "id": "splitting",
+      "name": "Splitting",
+      "color": "#8CE07A",
+      "min_wave": 6,
+      "weight": 7,
+      "boss_ok": false,
+      "params": {
+        "count": 2,
+        "health": 0.4,
+        "scale": 0.7
+      },
+      "description": "Splits into 2 smaller copies with 40% health when killed."
+    },
+    {
+      "id": "frozen_aura",
+      "name": "Frozen Aura",
+      "color": "#B8F0FF",
+      "min_wave": 5,
+      "weight": 8,
+      "boss_ok": true,
+      "params": {
+        "radius": 4,
+        "amplifier": 0,
+        "freeze": 30
+      },
+      "description": "Players within 4 blocks are slowed and slowly freeze."
+    },
+    {
+      "id": "burning",
+      "name": "Burning",
+      "color": "#FF3D00",
+      "min_wave": 4,
+      "weight": 9,
+      "boss_ok": true,
+      "params": {
+        "seconds": 4
+      },
+      "description": "Immune to fire. Every hit sets you on fire for 4 s."
+    },
+    {
+      "id": "teleporter",
+      "name": "Teleporter",
+      "color": "#B05CFF",
+      "min_wave": 7,
+      "weight": 7,
+      "boss_ok": false,
+      "params": {
+        "cooldown": 140,
+        "range": 6,
+        "telegraph": 15
+      },
+      "description": "Every 7 s, if you are far away, purple particles mark the spot behind you - then it is there."
+    },
+    {
+      "id": "reflective",
+      "name": "Reflective",
+      "color": "#E8E8E8",
+      "min_wave": 8,
+      "weight": 7,
+      "boss_ok": true,
+      "params": {
+        "percent": 0.15,
+        "cap": 8
+      },
+      "description": "Reflects 15% of the damage it takes back at the attacker (at most 4 hearts per hit)."
+    },
+    {
+      "id": "juggernaut",
+      "name": "Juggernaut",
+      "color": "#9A7B4F",
+      "min_wave": 6,
+      "weight": 7,
+      "boss_ok": false,
+      "params": {
+        "health": 1.5,
+        "scale": 1.35,
+        "speed": -0.1
+      },
+      "description": "Bigger, 50% more health, cannot be knocked back, a little slower."
+    },
+    {
+      "id": "venomous",
+      "name": "Venomous",
+      "color": "#6BBF2A",
+      "min_wave": 4,
+      "weight": 8,
+      "boss_ok": true,
+      "params": {
+        "seconds": 4,
+        "amplifier": 1
+      },
+      "description": "Every hit poisons you (Poison II for 4 s)."
+    },
+    {
+      "id": "enraged",
+      "name": "Enraged",
+      "color": "#FF2D2D",
+      "min_wave": 5,
+      "weight": 8,
+      "boss_ok": true,
+      "params": {
+        "below": 0.35,
+        "speed": 0.3,
+        "damage": 0.3
+      },
+      "description": "Below 35% health it flies into a rage: 30% faster and 30% more damage. Finish it fast."
+    },
+    {
+      "id": "warded",
+      "name": "Warded",
+      "color": "#5A8CFF",
+      "min_wave": 9,
+      "weight": 6,
+      "boss_ok": true,
+      "params": {
+        "reduction": 0.6,
+        "range": 5
+      },
+      "description": "A rune ward cuts damage from attackers more than 5 blocks away by 60%. Get close."
+    },
+    {
+      "id": "thundering",
+      "name": "Thundering",
+      "color": "#FFE45A",
+      "min_wave": 10,
+      "weight": 6,
+      "boss_ok": true,
+      "params": {
+        "cooldown": 120,
+        "damage": 8,
+        "telegraph": 25,
+        "radius": 1.8
+      },
+      "description": "Every 6 s a crackling ring marks your feet - 1.25 s later lightning strikes it. Keep moving."
+    },
+    {
+      "id": "summoner",
+      "name": "Summoner",
+      "color": "#C77DFF",
+      "min_wave": 8,
+      "weight": 6,
+      "boss_ok": false,
+      "params": {
+        "count": 2,
+        "at": 0.5
+      },
+      "description": "At half health it calls two lesser allies through the sigils."
+    },
+    {
+      "id": "magnetic",
+      "name": "Magnetic",
+      "color": "#8A8AFF",
+      "min_wave": 11,
+      "weight": 5,
+      "boss_ok": true,
+      "params": {
+        "cooldown": 160,
+        "radius": 10,
+        "strength": 1.1,
+        "telegraph": 20
+      },
+      "description": "Every 8 s a violet ring pulses around it and then yanks everyone within 10 blocks toward it."
+    }
+  ],
+  "rewards": {
+    "contribution_min": 0.04,
+    "party_reward_factor": [
+      1.3,
+      1.15,
+      1.05,
+      1.0,
+      0.95,
+      0.9
+    ],
+    "contribution_flat": 20,
+    "rolls": {
+      "base": 1,
+      "per_waves": 5,
+      "max": 6
+    },
+    "amount_scale_per_wave": 0,
+    "previous_bracket_chance": 0,
+    "xp": {
+      "base": 12,
+      "per_wave": 4
+    },
+    "brackets": [
+      {
+        "from": 1,
+        "to": 9,
+        "name": "Sand & Copper",
+        "color": "WHITE",
+        "entries": [
+          {
+            "item": "eventyr:verdant_resin",
+            "weight": 8,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:scarab_carapace",
+            "weight": 5,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "eventyr:linen_bandage",
+            "weight": 5,
+            "min": 1,
+            "max": 2
+          },
+          {
+            "item": "minecraft:emerald",
+            "weight": 6,
+            "min": 1,
+            "max": 2
+          }
+        ]
+      },
+      {
+        "from": 10,
+        "to": 19,
+        "name": "Deepsteel Dividend",
+        "color": "LIME",
+        "entries": [
+          {
+            "item": "eventyr:deepsteel_ingot",
+            "weight": 8,
+            "min": 2,
+            "max": 3
+          },
+          {
+            "item": "eventyr:blood_ruby",
+            "weight": 5,
+            "min": 2,
+            "max": 3
+          },
+          {
+            "item": "eventyr:power_cell",
+            "weight": 5,
+            "min": 2,
+            "max": 3
+          },
+          {
+            "item": "minecraft:emerald",
+            "weight": 6,
+            "min": 2,
+            "max": 4
+          }
+        ]
+      },
+      {
+        "from": 20,
+        "to": 29,
+        "name": "Hellforge Cache",
+        "color": "YELLOW",
+        "entries": [
+          {
+            "item": "eventyr:hellforged_ingot",
+            "weight": 8,
+            "min": 3,
+            "max": 4
+          },
+          {
+            "item": "eventyr:magma_core",
+            "weight": 5,
+            "min": 3,
+            "max": 4
+          },
+          {
+            "item": "eventyr:soul_ember",
+            "weight": 5,
+            "min": 3,
+            "max": 4
+          },
+          {
+            "item": "minecraft:emerald_block",
+            "weight": 6,
+            "min": 3,
+            "max": 6
+          }
+        ]
+      },
+      {
+        "from": 30,
+        "to": 39,
+        "name": "Abyssal Tribute",
+        "color": "CYAN",
+        "entries": [
+          {
+            "item": "eventyr:abyssal_pearl",
+            "weight": 8,
+            "min": 4,
+            "max": 6
+          },
+          {
+            "item": "eventyr:drowned_scale",
+            "weight": 5,
+            "min": 4,
+            "max": 6
+          },
+          {
+            "item": "eventyr:storm_glass",
+            "weight": 5,
+            "min": 4,
+            "max": 6
+          },
+          {
+            "item": "minecraft:emerald_block",
+            "weight": 6,
+            "min": 4,
+            "max": 8
+          }
+        ]
+      },
+      {
+        "from": 40,
+        "to": 49,
+        "name": "Rift Treasury",
+        "color": "PURPLE",
+        "entries": [
+          {
+            "item": "eventyr:void_essence",
+            "weight": 8,
+            "min": 5,
+            "max": 7
+          },
+          {
+            "item": "eventyr:ender_alloy",
+            "weight": 5,
+            "min": 5,
+            "max": 7
+          },
+          {
+            "item": "eventyr:gravitic_coil",
+            "weight": 5,
+            "min": 5,
+            "max": 7
+          },
+          {
+            "item": "minecraft:emerald_block",
+            "weight": 6,
+            "min": 5,
+            "max": 10
+          }
+        ]
+      },
+      {
+        "from": 50,
+        "to": 59,
+        "name": "Starfall Coffers",
+        "color": "BLUE",
+        "entries": [
+          {
+            "item": "eventyr:celestial_ingot",
+            "weight": 8,
+            "min": 6,
+            "max": 9
+          },
+          {
+            "item": "eventyr:astral_dust",
+            "weight": 5,
+            "min": 6,
+            "max": 9
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "weight": 5,
+            "min": 6,
+            "max": 9
+          },
+          {
+            "item": "minecraft:emerald_block",
+            "weight": 6,
+            "min": 6,
+            "max": 12
+          }
+        ]
+      },
+      {
+        "from": 60,
+        "to": 69,
+        "name": "Titan Remains",
+        "color": "ORANGE",
+        "entries": [
+          {
+            "item": "eventyr:celestial_ingot",
+            "weight": 8,
+            "min": 8,
+            "max": 12
+          },
+          {
+            "item": "eventyr:leviathan_scale",
+            "weight": 5,
+            "min": 8,
+            "max": 12
+          },
+          {
+            "item": "eventyr:tidal_heart",
+            "weight": 5,
+            "min": 8,
+            "max": 12
+          },
+          {
+            "item": "minecraft:emerald_block",
+            "weight": 6,
+            "min": 8,
+            "max": 16
+          }
+        ]
+      },
+      {
+        "from": 70,
+        "to": 79,
+        "name": "Tempest Regalia",
+        "color": "RED",
+        "entries": [
+          {
+            "item": "eventyr:celestial_ingot",
+            "weight": 8,
+            "min": 10,
+            "max": 15
+          },
+          {
+            "item": "eventyr:tempest_core",
+            "weight": 5,
+            "min": 10,
+            "max": 15
+          },
+          {
+            "item": "eventyr:void_heart",
+            "weight": 5,
+            "min": 10,
+            "max": 15
+          },
+          {
+            "item": "minecraft:emerald_block",
+            "weight": 6,
+            "min": 10,
+            "max": 20
+          }
+        ]
+      },
+      {
+        "from": 80,
+        "to": 89,
+        "name": "Celestial Hoard",
+        "color": "MAGENTA",
+        "entries": [
+          {
+            "item": "eventyr:celestial_ingot",
+            "weight": 8,
+            "min": 12,
+            "max": 18
+          },
+          {
+            "item": "eventyr:war_engine_core",
+            "weight": 5,
+            "min": 12,
+            "max": 18
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "weight": 5,
+            "min": 12,
+            "max": 18
+          },
+          {
+            "item": "minecraft:emerald_block",
+            "weight": 6,
+            "min": 12,
+            "max": 24
+          }
+        ]
+      },
+      {
+        "from": 90,
+        "to": 99,
+        "name": "Imperial Vault",
+        "color": "PINK",
+        "entries": [
+          {
+            "item": "eventyr:celestial_ingot",
+            "weight": 8,
+            "min": 16,
+            "max": 24
+          },
+          {
+            "item": "eventyr:void_heart",
+            "weight": 5,
+            "min": 16,
+            "max": 24
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "weight": 5,
+            "min": 16,
+            "max": 24
+          },
+          {
+            "item": "minecraft:emerald_block",
+            "weight": 6,
+            "min": 16,
+            "max": 32
+          }
+        ]
+      },
+      {
+        "from": 100,
+        "to": 109,
+        "name": "Hundredth Sun",
+        "color": "BLACK",
+        "entries": [
+          {
+            "item": "eventyr:celestial_ingot",
+            "weight": 8,
+            "min": 24,
+            "max": 36
+          },
+          {
+            "item": "eventyr:star_fragment",
+            "weight": 5,
+            "min": 24,
+            "max": 36
+          },
+          {
+            "item": "eventyr:void_heart",
+            "weight": 5,
+            "min": 24,
+            "max": 36
+          },
+          {
+            "item": "minecraft:emerald_block",
+            "weight": 6,
+            "min": 24,
+            "max": 48
+          }
+        ]
+      }
+    ],
+    "gear": {
+      "base_chance": 0.12,
+      "per_wave": 0.012,
+      "max_chance": 0.6,
+      "tier_window": 1,
+      "rarity_weights": {
+        "common": [
+          50,
+          -2.5
+        ],
+        "uncommon": [
+          30,
+          -0.4
+        ],
+        "rare": [
+          8,
+          1.0
+        ],
+        "epic": [
+          1,
+          0.6
+        ],
+        "legendary": [
+          0,
+          0.18
+        ]
+      },
+      "excluded_sources": [
+        "boss",
+        "quest",
+        "secret"
+      ],
+      "excluded_types": [
+        "summon",
+        "consumable"
+      ]
+    },
+    "lucky": [
+      {
+        "id": "double_pot",
+        "name": "Fortune Doubles This Wave",
+        "min_wave": 4,
+        "chance": 0.02,
+        "per_wave": 0,
+        "max_chance": 0.02,
+        "max_per_run": 1,
+        "text": "Doubles this wave's shared materials and XP, once per run. Gear is never doubled."
+      },
+      {
+        "id": "golden_roll",
+        "name": "Golden Roll",
+        "min_wave": 3,
+        "chance": 0.05,
+        "per_wave": 0.001,
+        "max_chance": 0.1,
+        "max_per_run": 99,
+        "text": "An extra gear roll one rarity higher than normal."
+      },
+      {
+        "id": "relic",
+        "name": "Relic of a Fallen Titan",
+        "min_wave": 15,
+        "chance": 0.02,
+        "per_wave": 0.0005,
+        "max_chance": 0.04,
+        "max_per_run": 2,
+        "text": "A boss core from a titan you have the tier for.",
+        "items": [
+          "eventyr:skarnveil_fang",
+          "eventyr:everfrost_core",
+          "eventyr:resonant_heart",
+          "eventyr:echoing_heart",
+          "eventyr:forge_heart",
+          "eventyr:cinder_crown_shard",
+          "eventyr:leviathan_scale",
+          "eventyr:tidal_heart",
+          "eventyr:tempest_core",
+          "eventyr:voidfang",
+          "eventyr:void_heart",
+          "eventyr:war_engine_core",
+          "eventyr:targeting_array",
+          "eventyr:star_fragment"
+        ]
+      }
+    ],
+    "exclusives": [
+      {
+        "item": "bloodsand_gladius",
+        "min_wave": 10,
+        "milestone_chance": 0.2,
+        "chance": 0.03,
+        "per_wave": 0.002,
+        "max_chance": 0.08
+      },
+      {
+        "item": "heralds_clarion",
+        "min_wave": 15,
+        "milestone_chance": 0.18,
+        "chance": 0.03,
+        "per_wave": 0.002,
+        "max_chance": 0.08
+      },
+      {
+        "item": "crowdroar_greatsword",
+        "min_wave": 20,
+        "milestone_chance": 0.16,
+        "chance": 0.025,
+        "per_wave": 0.002,
+        "max_chance": 0.07
+      },
+      {
+        "item": "netcasters_spear",
+        "min_wave": 25,
+        "milestone_chance": 0.15,
+        "chance": 0.025,
+        "per_wave": 0.002,
+        "max_chance": 0.07
+      },
+      {
+        "item": "crowds_verdict",
+        "min_wave": 30,
+        "milestone_chance": 0.14,
+        "chance": 0.02,
+        "per_wave": 0.0015,
+        "max_chance": 0.06
+      },
+      {
+        "item": "amulet_of_the_unbowed",
+        "min_wave": 40,
+        "milestone_chance": 0.12,
+        "chance": 0.02,
+        "per_wave": 0.0015,
+        "max_chance": 0.05
+      },
+      {
+        "item": "sovereigns_edict",
+        "min_wave": 50,
+        "milestone_chance": 0.1,
+        "chance": 0.015,
+        "per_wave": 0.001,
+        "max_chance": 0.04
+      }
+    ],
+    "trophy": {
+      "item": "champions_laurel",
+      "wave": 30
+    },
+    "damage_share": 0.25,
+    "infinite_pool_growth": 0.25,
+    "milestones": [
+      {
+        "wave": 10,
+        "items": [
+          "sandbound_signet"
+        ]
+      },
+      {
+        "wave": 20,
+        "items": [
+          "retiarius_grips"
+        ]
+      },
+      {
+        "wave": 30,
+        "items": [
+          "crowdheart_pendant"
+        ]
+      },
+      {
+        "wave": 40,
+        "items": [
+          "sunbronze_circlet"
+        ]
+      },
+      {
+        "wave": 50,
+        "items": [
+          "imperial_stride"
+        ]
+      },
+      {
+        "wave": 60,
+        "items": [
+          "aurelian_warcord"
+        ]
+      },
+      {
+        "wave": 75,
+        "items": [
+          "lionheart_signet",
+          "sunken_emperor_seal"
+        ]
+      },
+      {
+        "wave": 100,
+        "items": [
+          "hundredth_sun_crown",
+          "undying_ovation"
+        ]
+      }
+    ],
+    "jackpot": {
+      "chance": 0.001,
+      "per_wave": 2e-06,
+      "max_chance": 0.002,
+      "min_wave": 1,
+      "items": [
+        "arena_last_word",
+        "last_laurel_of_infinity"
+      ]
+    }
+  },
+  "titles": [
+    {
+      "wave": 10,
+      "title": "Gladiator",
+      "color": "#C9A15A"
+    },
+    {
+      "wave": 20,
+      "title": "Veteran",
+      "color": "#D9D9D9"
+    },
+    {
+      "wave": 30,
+      "title": "Champion",
+      "color": "#FFC94A"
+    },
+    {
+      "wave": 50,
+      "title": "Grand Champion",
+      "color": "#FF4D6D"
+    }
+  ],
+  "advancement_events": {
+    "10": "colosseum_wave_10",
+    "25": "colosseum_wave_25",
+    "50": "colosseum_wave_50"
+  },
+  "allowed_commands": [
+    "colosseum",
+    "msg",
+    "tell",
+    "w",
+    "r",
+    "me",
+    "list",
+    "wiki",
+    "journal",
+    "help",
+    "teammsg",
+    "tm"
+  ],
+  "music": {
+    "start": "colosseum",
+    "high_waves": "colosseum_high_waves",
+    "high_wave": 25
+  },
+  "modifiers": {
+    "from_wave": 6,
+    "chance": 0.35,
+    "boss_waves": false,
+    "list": [
+      {
+        "id": "blood_games",
+        "name": "Blood Games",
+        "color": "#C2183A",
+        "weight": 10,
+        "bonus_rolls": 1,
+        "params": {
+          "damage": 0.15
+        },
+        "text": "The crowd wants blood: enemies deal 15% more damage. +1 spoils roll."
+      },
+      {
+        "id": "swarm",
+        "name": "The Swarm",
+        "color": "#8CE07A",
+        "weight": 8,
+        "bonus_rolls": 1,
+        "params": {
+          "count": 1.5,
+          "health": 0.6
+        },
+        "text": "Half again as many enemies, each with 40% less health. +1 spoils roll."
+      },
+      {
+        "id": "titans",
+        "name": "Night of Titans",
+        "color": "#9A7B4F",
+        "weight": 7,
+        "bonus_rolls": 1,
+        "params": {
+          "count": 0.5,
+          "health": 2.1,
+          "scale": 1.25
+        },
+        "text": "Half as many enemies, but each is a giant with double health. +1 spoils roll."
+      },
+      {
+        "id": "rain_of_spears",
+        "name": "Rain of Spears",
+        "color": "#FFC94A",
+        "weight": 8,
+        "bonus_rolls": 2,
+        "params": {
+          "interval": 80,
+          "strikes": 3,
+          "damage": 6,
+          "radius": 1.6,
+          "telegraph": 24
+        },
+        "text": "The stands throw spears: golden rings mark where they land. +2 spoils rolls."
+      },
+      {
+        "id": "burning_sands",
+        "name": "Burning Sands",
+        "color": "#FF6A1A",
+        "weight": 7,
+        "bonus_rolls": 2,
+        "params": {
+          "interval": 100,
+          "radius": 5,
+          "damage": 5,
+          "telegraph": 30,
+          "fire": 3
+        },
+        "text": "Patches of sand heat up and erupt in flame. Watch for orange rings. +2 spoils rolls."
+      },
+      {
+        "id": "frenzy",
+        "name": "Frenzy",
+        "color": "#F4F48C",
+        "weight": 8,
+        "bonus_rolls": 1,
+        "params": {
+          "speed": 0.2
+        },
+        "text": "Every enemy is 20% faster. +1 spoils roll."
+      },
+      {
+        "id": "elite_hunt",
+        "name": "Elite Hunt",
+        "color": "#FFD45A",
+        "weight": 6,
+        "bonus_rolls": 2,
+        "params": {
+          "elite_chance": 0.35
+        },
+        "text": "Far more elites than usual. +2 spoils rolls."
+      },
+      {
+        "id": "crowds_favor",
+        "name": "The Crowd's Favor",
+        "color": "#7FFF9A",
+        "weight": 6,
+        "bonus_rolls": 0,
+        "params": {
+          "amplifier": 0
+        },
+        "text": "The crowd loves you: Regeneration I for the whole wave."
+      }
+    ]
+  },
+  "herald": {
+    "start": [
+      "Citizens of the sky! Fresh blood steps onto the sands!",
+      "Let the games begin!",
+      "The sands are thirsty. Do not disappoint them."
+    ],
+    "wave": [
+      "Again!",
+      "More! The crowd demands more!",
+      "Send in the next!",
+      "Is that all they have? Bring the beasts!",
+      "The sands remember every fall."
+    ],
+    "boss": [
+      "Behold - a champion of old!",
+      "Kneel, or bleed!",
+      "From the deep vaults beneath the arena: a legend returns!"
+    ],
+    "cleared": [
+      "The crowd roars!",
+      "Magnificent!",
+      "They live... for now.",
+      "Gold for the victors - if they dare to keep it."
+    ],
+    "fallen": [
+      "The sands claim another.",
+      "A fine death. The crowd approves.",
+      "Carry them out."
+    ],
+    "claim": [
+      "A wise gladiator knows when to leave.",
+      "Take your gold and go, coward... I mean, champion."
+    ],
+    "roar": [
+      "LISTEN TO THEM!",
+      "The stands are on their feet!",
+      "Again! AGAIN!"
+    ],
+    "champion_slain": [
+      "A champion falls! Who will they sing of tomorrow?",
+      "The sand drinks a legend tonight!"
+    ]
+  },
+  "spectators": {
+    "min_distance": 37.5,
+    "text": "Run in progress: outsiders watch from the upper stands and cannot interfere."
+  },
+  "set_pieces": {
+    "every": 5,
+    "rotation": [
+      "crowd_vote",
+      "lava_rings",
+      "siege",
+      "beast_gates",
+      "darkness",
+      "sandstorm"
+    ],
+    "list": [
+      {
+        "id": "crowd_vote",
+        "name": "The Crowd Decides",
+        "color": "#FFC94A",
+        "bonus_rolls": 2,
+        "laurels": 3,
+        "text": "The stands offer three twists. Click one in chat within 8 seconds; the majority wins. +2 spoils rolls.",
+        "herald": [
+          "Citizens! You choose how they suffer!",
+          "The crowd will decide - vote!"
+        ],
+        "params": {
+          "vote_seconds": 8
+        }
+      },
+      {
+        "id": "lava_rings",
+        "name": "The Sands Burn",
+        "color": "#FF6A1A",
+        "bonus_rolls": 2,
+        "laurels": 4,
+        "text": "The edge of the arena catches fire and closes in, then opens again. Stay inside the orange ring. +2 spoils rolls.",
+        "herald": [
+          "Light the sands!",
+          "Let the edge of the world burn!"
+        ],
+        "params": {
+          "period": 240,
+          "r1": 21,
+          "r2": 14,
+          "damage": 3
+        }
+      },
+      {
+        "id": "siege",
+        "name": "Siege Engines",
+        "color": "#FFC94A",
+        "bonus_rolls": 2,
+        "laurels": 4,
+        "text": "Ballistae fire across the arena (golden lines) and every third volley the catapults throw stones (brown rings). +2 spoils rolls.",
+        "herald": [
+          "Wheel in the engines!",
+          "Ballistae - loose!"
+        ],
+        "params": {
+          "interval": 110,
+          "bolt_damage": 8,
+          "stone_damage": 7
+        }
+      },
+      {
+        "id": "beast_gates",
+        "name": "Release the Beasts",
+        "color": "#C23A2B",
+        "bonus_rolls": 1,
+        "laurels": 3,
+        "text": "A gate horn sounds, a red ring glows at that gate, then beasts burst out. +1 spoils roll.",
+        "herald": [
+          "Open the gates!",
+          "The kennels are hungry tonight!"
+        ],
+        "params": {
+          "interval": 200,
+          "per_gate": 2,
+          "max": 8
+        }
+      },
+      {
+        "id": "darkness",
+        "name": "Lights Out",
+        "color": "#6A5ACD",
+        "bonus_rolls": 2,
+        "laurels": 4,
+        "text": "The arena goes dark. Only the four walking braziers give light - fight inside their rings. +2 spoils rolls.",
+        "herald": [
+          "Douse the lights!",
+          "Let us see who fights in the dark!"
+        ],
+        "params": {
+          "light_radius": 6,
+          "turn_per_second": 0.03
+        }
+      },
+      {
+        "id": "sandstorm",
+        "name": "Sandstorm",
+        "color": "#D9B26A",
+        "bonus_rolls": 1,
+        "laurels": 3,
+        "text": "Gusts sweep the arena. When the sand streaks show the wind, sneak to brace or be thrown. +1 spoils roll.",
+        "herald": [
+          "The desert wind answers!",
+          "Hold your ground - if you can!"
+        ],
+        "params": {
+          "interval": 160,
+          "strength": 1.6
+        }
+      },
+      {
+        "id": "duel",
+        "name": "Duel of Champions",
+        "color": "#5AD2E0",
+        "bonus_rolls": 2,
+        "laurels": 4,
+        "text": "With two or more fighters, one is challenged: the champion takes only 25% damage from the others for 35 s or until it drops below half health. +2 spoils rolls.",
+        "herald": [
+          "One of you will face the champion alone!",
+          "A duel! The crowd loves a duel!"
+        ],
+        "params": {
+          "duel_seconds": 35,
+          "ends_below": 0.5,
+          "others_mult": 0.25
+        }
+      }
+    ]
+  },
+  "champions": [
+    {
+      "id": "varro",
+      "name": "Varro Chainhand",
+      "title": "the Beastmaster",
+      "wave": 10,
+      "base": "VINDICATOR",
+      "health": 7000,
+      "damage": 14,
+      "scale": 1.35,
+      "speed": 0.33,
+      "armor": 12,
+      "color": "#C9A15A",
+      "set_piece": "beast_gates",
+      "laurels": 10,
+      "rare_drop": "trophy_varro",
+      "rare_chance": 0.05,
+      "title_id": "colosseum_chainbreaker",
+      "title_name": "Chainbreaker",
+      "title_color": "#C9A15A",
+      "equipment": {
+        "mainhand": "minecraft:iron_axe",
+        "head": "minecraft:chainmail_helmet",
+        "chest": "minecraft:chainmail_chestplate"
+      },
+      "intro": [
+        "Varro Chainhand! He has fed more fighters to his hounds than you have eaten meals!"
+      ],
+      "params": {
+        "hook_cd": 7,
+        "cleave_cd": 5,
+        "hounds": 2,
+        "hound_health": 40,
+        "adds_share": 0.35
+      }
+    },
+    {
+      "id": "kassia",
+      "name": "Kassia Twinfang",
+      "title": "the Retiarius",
+      "wave": 15,
+      "base": "DROWNED",
+      "health": 9000,
+      "damage": 16,
+      "scale": 1.2,
+      "speed": 0.32,
+      "armor": 10,
+      "color": "#5AD2E0",
+      "set_piece": "duel",
+      "laurels": 12,
+      "rare_drop": "trophy_kassia",
+      "rare_chance": 0.05,
+      "title_id": "colosseum_netbreaker",
+      "title_name": "Netbreaker",
+      "title_color": "#5AD2E0",
+      "equipment": {
+        "mainhand": "minecraft:trident",
+        "legs": "minecraft:chainmail_leggings"
+      },
+      "intro": [
+        "Kassia Twinfang - net in one hand, death in the other!"
+      ],
+      "params": {
+        "net_cd": 8,
+        "net_radius": 2.6,
+        "net_seconds": 2.5,
+        "flurry_cd": 6,
+        "adds_share": 0.35
+      }
+    },
+    {
+      "id": "ozmaran",
+      "name": "Ozmaran",
+      "title": "the Sand Colossus",
+      "wave": 20,
+      "base": "HUSK",
+      "health": 15000,
+      "damage": 20,
+      "scale": 2.4,
+      "speed": 0.24,
+      "armor": 16,
+      "color": "#D9B26A",
+      "set_piece": "sandstorm",
+      "laurels": 15,
+      "rare_drop": "trophy_ozmaran",
+      "rare_chance": 0.04,
+      "title_id": "colosseum_sandbreaker",
+      "title_name": "Sandbreaker",
+      "title_color": "#D9B26A",
+      "equipment": {},
+      "intro": [
+        "The arena floor itself stands up! Ozmaran, the Sand Colossus!"
+      ],
+      "params": {
+        "slam_cd": 9,
+        "pit_cd": 12,
+        "adds_share": 0.3
+      }
+    },
+    {
+      "id": "ignara",
+      "name": "Ignara",
+      "title": "the Pyre Dancer",
+      "wave": 25,
+      "base": "WITHER_SKELETON",
+      "health": 20000,
+      "damage": 22,
+      "scale": 1.3,
+      "speed": 0.3,
+      "armor": 14,
+      "color": "#FF6A1A",
+      "set_piece": "lava_rings",
+      "laurels": 18,
+      "rare_drop": "trophy_ignara",
+      "rare_chance": 0.04,
+      "title_id": "colosseum_pyrewalker",
+      "title_name": "Pyrewalker",
+      "title_color": "#FF6A1A",
+      "equipment": {
+        "mainhand": "minecraft:golden_sword",
+        "head": "minecraft:golden_helmet"
+      },
+      "intro": [
+        "She danced on the pyre and the pyre went out! Ignara!"
+      ],
+      "params": {
+        "spokes_cd": 11,
+        "spoke_length": 14,
+        "embers_cd": 7,
+        "rebirth_heal": 0.15,
+        "adds_share": 0.3
+      }
+    },
+    {
+      "id": "brutus",
+      "name": "Brutus Wallbreaker",
+      "title": "the Siege Bull",
+      "wave": 30,
+      "base": "RAVAGER",
+      "health": 30000,
+      "damage": 26,
+      "scale": 1.2,
+      "speed": 0.3,
+      "armor": 20,
+      "color": "#9A7B4F",
+      "set_piece": "siege",
+      "laurels": 22,
+      "rare_drop": "trophy_brutus",
+      "rare_chance": 0.03,
+      "title_id": "colosseum_wallbreaker",
+      "title_name": "Wallbreaker",
+      "title_color": "#9A7B4F",
+      "equipment": {},
+      "intro": [
+        "He broke the gates of three cities. Tonight he breaks you. Brutus!"
+      ],
+      "params": {
+        "charge_cd": 8,
+        "stun_seconds": 2.5,
+        "volley_cd": 13,
+        "adds_share": 0.3
+      }
+    },
+    {
+      "id": "rhaskar",
+      "name": "Rhaskar",
+      "title": "the Maned Terror",
+      "wave": 40,
+      "base": "HOGLIN",
+      "health": 42000,
+      "damage": 30,
+      "scale": 1.9,
+      "speed": 0.32,
+      "armor": 18,
+      "color": "#E8A23A",
+      "set_piece": "darkness",
+      "laurels": 28,
+      "rare_drop": "trophy_rhaskar",
+      "rare_chance": 0.03,
+      "title_id": "colosseum_lionheart",
+      "title_name": "Lionheart",
+      "title_color": "#E8A23A",
+      "equipment": {},
+      "intro": [
+        "Douse the lights and loose the king of beasts! RHASKAR!"
+      ],
+      "params": {
+        "pounce_cd": 6,
+        "roar_cd": 15,
+        "cub_health": 80,
+        "adds_share": 0.25
+      }
+    },
+    {
+      "id": "aurelion",
+      "name": "Emperor Aurelion",
+      "title": "the Undying",
+      "wave": 50,
+      "base": "PIGLIN_BRUTE",
+      "health": 60000,
+      "damage": 34,
+      "scale": 1.6,
+      "speed": 0.3,
+      "armor": 22,
+      "color": "#FFD45A",
+      "set_piece": "crowd_vote",
+      "laurels": 40,
+      "rare_drop": "emperors_aquila",
+      "rare_chance": 0.025,
+      "title_id": "colosseum_emperors_bane",
+      "title_name": "Emperor's Bane",
+      "title_color": "#FFD45A",
+      "equipment": {
+        "mainhand": "minecraft:golden_axe",
+        "head": "minecraft:golden_helmet",
+        "chest": "minecraft:golden_chestplate",
+        "legs": "minecraft:golden_leggings",
+        "feet": "minecraft:golden_boots"
+      },
+      "intro": [
+        "All rise! The Emperor himself descends to the sands!",
+        "Aurelion the Undying! Every champion you killed answers to him!"
+      ],
+      "params": {
+        "edict_cd": 8,
+        "echo_share": 0.12,
+        "adds_share": 0.25
+      }
+    }
+  ],
+  "laurels": {
+    "per_wave_base": 1,
+    "per_waves": 5,
+    "max_per_wave": 12,
+    "roar": 2,
+    "untouchable_cap": 5,
+    "emperor_chance_per_wave": 0.003,
+    "emperor_chance_max": 0.01,
+    "emperor_from_wave": 51,
+    "emperor_item": "emperors_aquila"
+  },
+  "cheer": {
+    "per_kill": 2,
+    "multikill": 6,
+    "multikill_window_ticks": 60,
+    "elite": 8,
+    "champion": 40,
+    "low_health": 10,
+    "low_health_below": 0.3,
+    "airborne": 4,
+    "decay_per_second": 1.5,
+    "roar_at": 100,
+    "roar_bonus_rolls": 1
+  },
+  "shop": [
+    {
+      "id": "galea",
+      "item": "gladiator_helmet",
+      "price": 150,
+      "min_wave": 15,
+      "note": "Gladiator set: Crowd's Champion bonus"
+    },
+    {
+      "id": "lorica",
+      "item": "gladiator_chestplate",
+      "price": 230,
+      "min_wave": 20,
+      "note": "Gladiator set: Crowd's Champion bonus"
+    },
+    {
+      "id": "greaves",
+      "item": "gladiator_leggings",
+      "price": 190,
+      "min_wave": 20,
+      "note": "Gladiator set: Crowd's Champion bonus"
+    },
+    {
+      "id": "caligae",
+      "item": "gladiator_boots",
+      "price": 130,
+      "min_wave": 15,
+      "note": "Gladiator set: Crowd's Champion bonus"
+    },
+    {
+      "id": "draught",
+      "item": "gladiators_draught",
+      "amount": 4,
+      "price": 15,
+      "min_wave": 5,
+      "note": "4 draughts"
+    },
+    {
+      "id": "gladius",
+      "item": "bloodsand_gladius",
+      "price": 260,
+      "min_wave": 10
+    },
+    {
+      "id": "clarion",
+      "item": "heralds_clarion",
+      "price": 300,
+      "min_wave": 15
+    },
+    {
+      "id": "greatsword",
+      "item": "crowdroar_greatsword",
+      "price": 380,
+      "min_wave": 20
+    },
+    {
+      "id": "spear",
+      "item": "netcasters_spear",
+      "price": 380,
+      "min_wave": 25
+    },
+    {
+      "id": "t_favourite",
+      "title_id": "colosseum_crowd_favourite",
+      "title_name": "Crowd Favourite",
+      "title_color": "#9FE07A",
+      "price": 100,
+      "min_wave": 10
+    },
+    {
+      "id": "t_sands",
+      "title_id": "colosseum_lord_of_sands",
+      "title_name": "Lord of the Sands",
+      "title_color": "#D9B26A",
+      "price": 500,
+      "min_wave": 30
+    },
+    {
+      "id": "t_chosen",
+      "title_id": "colosseum_emperors_chosen",
+      "title_name": "Emperor's Chosen",
+      "title_color": "#FFD45A",
+      "price": 1500,
+      "min_wave": 50
+    },
+    {
+      "id": "gladiator_owlet",
+      "pet": "gladiator_owlet",
+      "price": 200,
+      "min_wave": 10,
+      "note": "Owner-bound companion. One active pet; waits outside the arena."
+    },
+    {
+      "id": "peak89_sandbound_signet",
+      "item": "sandbound_signet",
+      "price": 400,
+      "min_wave": 10,
+      "note": "Unbroken Ovation artifact; also guaranteed when this wave is cleared."
+    },
+    {
+      "id": "peak89_retiarius_grips",
+      "item": "retiarius_grips",
+      "price": 800,
+      "min_wave": 20,
+      "note": "Unbroken Ovation artifact; also guaranteed when this wave is cleared."
+    },
+    {
+      "id": "peak89_crowdheart_pendant",
+      "item": "crowdheart_pendant",
+      "price": 1200,
+      "min_wave": 30,
+      "note": "Unbroken Ovation artifact; also guaranteed when this wave is cleared."
+    },
+    {
+      "id": "peak89_sunbronze_circlet",
+      "item": "sunbronze_circlet",
+      "price": 1600,
+      "min_wave": 40,
+      "note": "Unbroken Ovation artifact; also guaranteed when this wave is cleared."
+    },
+    {
+      "id": "peak89_imperial_stride",
+      "item": "imperial_stride",
+      "price": 2000,
+      "min_wave": 50,
+      "note": "Unbroken Ovation artifact; also guaranteed when this wave is cleared."
+    },
+    {
+      "id": "peak89_aurelian_warcord",
+      "item": "aurelian_warcord",
+      "price": 2400,
+      "min_wave": 60,
+      "note": "Unbroken Ovation artifact; also guaranteed when this wave is cleared."
+    },
+    {
+      "id": "peak89_lionheart_signet",
+      "item": "lionheart_signet",
+      "price": 3000,
+      "min_wave": 75,
+      "note": "Unbroken Ovation artifact; also guaranteed when this wave is cleared."
+    },
+    {
+      "id": "peak89_sunken_emperor_seal",
+      "item": "sunken_emperor_seal",
+      "price": 3000,
+      "min_wave": 75,
+      "note": "Unbroken Ovation artifact; also guaranteed when this wave is cleared."
+    },
+    {
+      "id": "peak89_hundredth_sun_crown",
+      "item": "hundredth_sun_crown",
+      "price": 4000,
+      "min_wave": 100,
+      "note": "Unbroken Ovation artifact; also guaranteed when this wave is cleared."
+    },
+    {
+      "id": "peak89_undying_ovation",
+      "item": "undying_ovation",
+      "price": 4000,
+      "min_wave": 100,
+      "note": "Unbroken Ovation artifact; also guaranteed when this wave is cleared."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "textures": { "gold": "minecraft:block/gold_block", "dark": "minecraft:block/black_concrete", "particle": "minecraft:block/black_concrete" },
+  "elements": [
+    { "from": [5, 0, 7.7], "to": [11, 16, 8.3], "faces": { "north": { "texture": "#gold" }, "south": { "texture": "#gold" } } },
+    { "from": [2, 2, 7.7], "to": [14, 14, 8.3], "faces": { "north": { "texture": "#gold" }, "south": { "texture": "#gold" } } },
+    { "from": [0, 5, 7.7], "to": [16, 11, 8.3], "faces": { "north": { "texture": "#gold" }, "south": { "texture": "#gold" } } },
+    { "from": [5.3, 0.8, 7.6], "to": [10.7, 15.2, 8.4], "faces": { "north": { "texture": "#dark" }, "south": { "texture": "#dark" } } },
+    { "from": [2.8, 2.8, 7.6], "to": [13.2, 13.2, 8.4], "faces": { "north": { "texture": "#dark" }, "south": { "texture": "#dark" } } },
+    { "from": [0.8, 5.3, 7.6], "to": [15.2, 10.7, 8.4], "faces": { "north": { "texture": "#dark" }, "south": { "texture": "#dark" } } }
+  ]
+}

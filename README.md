@@ -7,8 +7,21 @@
 **A full RPG overhaul for Paper servers: hundreds of custom weapons, bosses with real models, a pantheon of gods to
 challenge, and a world that generates its own dungeons.**
 
-One plugin plus one resource pack. No mods on the client: players join with vanilla Minecraft and get the resource
-pack automatically.
+**No mod loader. No mods. No modpack.** Players join with plain vanilla Minecraft, and the resource pack downloads
+by itself when they connect.
+
+## Mod-level content, without the mods
+
+Content this size usually means a modpack: Forge or Fabric, the right loader version, a launcher profile, and every
+player installing the same files. Eventyr does it with one server plugin and a resource pack.
+
+| | Typical RPG modpack | Eventyr |
+|---|---|---|
+| What players install | A mod loader, the mods, often a launcher | Nothing. Vanilla Minecraft. |
+| Joining a server | Same pack, same versions on every client | Click Join. The pack downloads automatically. |
+| Updates | Every player updates their files | The server updates once. Players get it on their next join. |
+| Friends who "just want to play" | Need help installing the pack first | Anyone with Java Edition can join right away |
+| Custom models, animations, sounds | Yes | Yes: real 3D models, keyframe animations and custom sounds through the resource pack |
 
 ## What's in it
 

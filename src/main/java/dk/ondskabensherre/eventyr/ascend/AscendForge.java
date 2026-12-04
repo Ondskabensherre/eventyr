@@ -78,7 +78,7 @@ import org.bukkit.scheduler.BukkitTask;
  * forge should be insane cool with altar with book"; "then we get 12 hours to make every ascended weapon they choose").
  *
  * After the endgame (Steve beaten, or awakened) a player writes their dream weapon in a Book and Quill and offers it
- * at the altar. The pact is stored durably and mirrored to Diablo's notes; the developers build the weapon by hand
+ * at the altar. The pact is stored durably and mirrored to plugins/Eventyr/pacts; the developers build the weapon by hand
  * as an "ascended" rarity item, the owner approves it, and /ascend deliver hands it back at the altar in a second
  * ceremony. The server never invents code: in game there is only the submission, the queue and the delivery.
  */

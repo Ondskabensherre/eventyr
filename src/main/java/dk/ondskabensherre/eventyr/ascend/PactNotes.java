@@ -11,8 +11,8 @@ import java.time.format.DateTimeFormatter;
 import org.bukkit.Bukkit;
 
 /**
- * Mirrors each pact as markdown into Diablo's Obsidian vault (C:\Users\kuku\Diablo\Eventyr\Ascend Pacts\<id>.md by
- * default, config ascend_forge.notes_dir) so the developers see new requests. Written off the main thread from a
+ * Mirrors each pact as markdown into plugins/Eventyr/pacts/<id>.md (config ascend_forge.notes_dir; empty turns it off)
+ * so the server owner can read new requests. Written off the main thread from a
  * snapshot; a failure is only a warning, never a lost pact (the ledger is the source of truth).
  */
 final class PactNotes {
@@ -25,8 +25,9 @@ final class PactNotes {
     }
 
     static void write(AscendStore.Pact p) {
-        String dir = Eventyr.get().getConfig().getString("ascend_forge.notes_dir", "C:/Users/kuku/Diablo/Eventyr/Ascend Pacts");
-        if (dir == null || dir.isBlank()) return;
+        String raw = Eventyr.get().getConfig().getString("ascend_forge.notes_dir", "pacts");
+        if (raw == null || raw.isBlank()) return;
+        String dir = Path.of(raw).isAbsolute() ? raw : Eventyr.get().getDataFolder().toPath().resolve(raw).toString();
         String id = p.id;
         String body = render(p);
         Bukkit.getScheduler().runTaskAsynchronously(Eventyr.get(), () -> {

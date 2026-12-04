@@ -154,6 +154,6 @@
       "One pact at a time. When it is ready, right-click the altar: light comes down from the sky and your Ascended weapon forms in the rings. A rejected pact gives your book back so you can rewrite it.",
       "Ascended is a rarity of its own, above mythic: radiant white-gold names. Ascended weapons are never sold, crated or found in chests."
     ],
-    "how": "AscendForge (dk.ondskabensherre.eventyr.ascend) stores pacts in plugins/Eventyr/ascend/pacts.json (fsync + atomic rename) and mirrors each to Diablo's notes. The altar is a journaled block plan (placement_journal/ascend) plus non-persistent displays. Owner: /ascend list|show|read|status|deliver|reject, /ascendforge place|remove|info."
+    "how": "AscendForge (dk.ondskabensherre.eventyr.ascend) stores pacts in plugins/Eventyr/ascend/pacts.json (fsync + atomic rename) and mirrors each to plugins/Eventyr/pacts as markdown. The altar is a journaled block plan (placement_journal/ascend) plus non-persistent displays. Owner: /ascend list|show|read|status|deliver|reject, /ascendforge place|remove|info."
   }
 ]

@@ -98,8 +98,8 @@ ascend_forge:
   min_chars: 60
   max_chars: 12000
   promise_hours: 12
-  # Each pact is mirrored here as <id>.md for Diablo (a failed write only logs a warning). Empty = off.
-  notes_dir: "C:/Users/kuku/Diablo/Eventyr/Ascend Pacts"
+  # Each pact is mirrored here as <id>.md for the server owner (a failed write only logs a warning). Empty = off.
+  notes_dir: "pacts"            # relative to plugins/Eventyr; empty = off
   # "world,x,y,z" (floor centre) to raise the forge there once. Empty = once on open flat natural ground
   # 40-150 blocks from the main world spawn when auto_place is true. /ascendforge place puts it where the owner stands.
   location: ""

@@ -3,11 +3,11 @@
     "icon": {
       "id": "minecraft:paper",
       "components": {
-        "minecraft:item_model": "eventyr:titans_grasp"
+        "minecraft:item_model": "eventyr:gungnir"
       }
     },
-    "title": "Titan's Grasp",
-    "description": "The strongest grip is earned without a weapon.",
+    "title": "Gungnir",
+    "description": "Something that never misses wants to meet someone who never missed.",
     "frame": "goal",
     "show_toast": true,
     "announce_to_chat": true,
@@ -18,5 +18,5 @@
       "trigger": "minecraft:impossible"
     }
   },
-  "parent": "eventyr:laurits/laurits_root"
+  "parent": "eventyr:exile/exile_root"
 }

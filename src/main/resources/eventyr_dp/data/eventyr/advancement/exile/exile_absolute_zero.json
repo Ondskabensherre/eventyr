@@ -3,11 +3,11 @@
     "icon": {
       "id": "minecraft:paper",
       "components": {
-        "minecraft:item_model": "eventyr:zeus_repeater"
+        "minecraft:item_model": "eventyr:absolute_zero"
       }
     },
-    "title": "Zeus' Repeater",
-    "description": "Hold a crossbow up to the storm and wait for an answer.",
+    "title": "Absolute Zero",
+    "description": "Let the cold all the way in. Something in it is waiting.",
     "frame": "goal",
     "show_toast": true,
     "announce_to_chat": true,
@@ -18,5 +18,5 @@
       "trigger": "minecraft:impossible"
     }
   },
-  "parent": "eventyr:laurits/laurits_root"
+  "parent": "eventyr:exile/exile_root"
 }

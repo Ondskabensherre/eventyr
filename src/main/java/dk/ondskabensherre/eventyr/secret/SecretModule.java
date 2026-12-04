@@ -63,7 +63,7 @@ import java.util.UUID;
 import java.util.concurrent.ThreadLocalRandom;
 
 /**
- * Laurits' 14 secret weapons. Each item in items.json with source {"secret":{id, how, hint, chance}} unlocks once ever
+ * the Exile's 14 secret weapons. Each item in items.json with source {"secret":{id, how, hint, chance}} unlocks once ever
  * per player when its hidden condition happens ("chance" is the roll per qualifying event). Unlocking gives the item
  * (dropped at the feet if the inventory is full), a big reveal and a server-wide announcement.
  */
@@ -121,7 +121,7 @@ public final class SecretModule implements Module, Listener {
             if (!o.has("id")) continue;
             double chance = o.has("chance") ? o.get("chance").getAsDouble() : 1.0;
             secrets.put(o.get("id").getAsString(), new Secret(o.get("id").getAsString(), d.id, d.name, chance,
-                    d.credit == null ? "Laurits" : d.credit));
+                    d.credit == null ? "the Exile" : d.credit));
         }
     }
 

@@ -990,20 +990,20 @@
     "criterion": "kill_boss:malgraven"
   },
   {
-    "id": "laurits_root",
+    "id": "exile_root",
     "parent": null,
-    "tab": "laurits",
-    "title": "Laurits' Armory",
-    "description": "Fourteen secret weapons dreamed up by Laurits, each found in its own strange way. Find one.",
+    "tab": "exile",
+    "title": "The Exile's Arsenal",
+    "description": "Fourteen secret weapons left behind by a forgotten exile, each found in its own strange way. Find one.",
     "icon": "eventyr:inferno_minigun_bow",
     "frame": "task",
     "hidden": false,
-    "criterion": "stat:laurits_weapons:1"
+    "criterion": "stat:exile_weapons:1"
   },
   {
-    "id": "laurits_inferno_minigun_bow",
-    "parent": "laurits_root",
-    "tab": "laurits",
+    "id": "exile_inferno_minigun_bow",
+    "parent": "exile_root",
+    "tab": "exile",
     "title": "Inferno",
     "description": "Some say the hottest bow is found by an archer who is burning too.",
     "icon": "eventyr:inferno_minigun_bow",
@@ -1012,9 +1012,9 @@
     "criterion": "obtain:inferno_minigun_bow"
   },
   {
-    "id": "laurits_singularity_crossbow",
-    "parent": "laurits_root",
-    "tab": "laurits",
+    "id": "exile_singularity_crossbow",
+    "parent": "exile_root",
+    "tab": "exile",
     "title": "Singularity Crossbow",
     "description": "What falls into the End's void does not always stay there.",
     "icon": "eventyr:singularity_crossbow",
@@ -1023,9 +1023,9 @@
     "criterion": "obtain:singularity_crossbow"
   },
   {
-    "id": "laurits_zeus_repeater",
-    "parent": "laurits_root",
-    "tab": "laurits",
+    "id": "exile_zeus_repeater",
+    "parent": "exile_root",
+    "tab": "exile",
     "title": "Zeus' Repeater",
     "description": "Hold a crossbow up to the storm and wait for an answer.",
     "icon": "eventyr:zeus_repeater",
@@ -1034,9 +1034,9 @@
     "criterion": "obtain:zeus_repeater"
   },
   {
-    "id": "laurits_frostbite_sniper",
-    "parent": "laurits_root",
-    "tab": "laurits",
+    "id": "exile_frostbite_sniper",
+    "parent": "exile_root",
+    "tab": "exile",
     "title": "Frostbite",
     "description": "In the snow, a patient shot from very far away is remembered.",
     "icon": "eventyr:frostbite_sniper",
@@ -1045,9 +1045,9 @@
     "criterion": "obtain:frostbite_sniper"
   },
   {
-    "id": "laurits_meteorite_hammer",
-    "parent": "laurits_root",
-    "tab": "laurits",
+    "id": "exile_meteorite_hammer",
+    "parent": "exile_root",
+    "tab": "exile",
     "title": "Meteorite",
     "description": "Fall from the sky and live, and the sky may fall with you.",
     "icon": "eventyr:meteorite_hammer",
@@ -1056,9 +1056,9 @@
     "criterion": "obtain:meteorite_hammer"
   },
   {
-    "id": "laurits_absolute_zero",
-    "parent": "laurits_root",
-    "tab": "laurits",
+    "id": "exile_absolute_zero",
+    "parent": "exile_root",
+    "tab": "exile",
     "title": "Absolute Zero",
     "description": "Let the cold all the way in. Something in it is waiting.",
     "icon": "eventyr:absolute_zero",
@@ -1067,9 +1067,9 @@
     "criterion": "obtain:absolute_zero"
   },
   {
-    "id": "laurits_titans_grasp",
-    "parent": "laurits_root",
-    "tab": "laurits",
+    "id": "exile_titans_grasp",
+    "parent": "exile_root",
+    "tab": "exile",
     "title": "Titan's Grasp",
     "description": "The strongest grip is earned without a weapon.",
     "icon": "eventyr:titans_grasp",
@@ -1078,9 +1078,9 @@
     "criterion": "obtain:titans_grasp"
   },
   {
-    "id": "laurits_gungnir",
-    "parent": "laurits_root",
-    "tab": "laurits",
+    "id": "exile_gungnir",
+    "parent": "exile_root",
+    "tab": "exile",
     "title": "Gungnir",
     "description": "Something that never misses wants to meet someone who never missed.",
     "icon": "eventyr:gungnir",
@@ -1089,9 +1089,9 @@
     "criterion": "obtain:gungnir"
   },
   {
-    "id": "laurits_tempest_spear",
-    "parent": "laurits_root",
-    "tab": "laurits",
+    "id": "exile_tempest_spear",
+    "parent": "exile_root",
+    "tab": "exile",
     "title": "Tempest",
     "description": "Spend enough time riding the wind and it gives you something back.",
     "icon": "eventyr:tempest_spear",
@@ -1100,9 +1100,9 @@
     "criterion": "obtain:tempest_spear"
   },
   {
-    "id": "laurits_soul_piercer",
-    "parent": "laurits_root",
-    "tab": "laurits",
+    "id": "exile_soul_piercer",
+    "parent": "exile_root",
+    "tab": "exile",
     "title": "Soul Piercer",
     "description": "Under a full moon, the soul valleys keep strange hours.",
     "icon": "eventyr:soul_piercer",
@@ -1111,9 +1111,9 @@
     "criterion": "obtain:soul_piercer"
   },
   {
-    "id": "laurits_reality_splitter",
-    "parent": "laurits_root",
-    "tab": "laurits",
+    "id": "exile_reality_splitter",
+    "parent": "exile_root",
+    "tab": "exile",
     "title": "Reality Splitter",
     "description": "Step between worlds fast enough and you might tear one.",
     "icon": "eventyr:reality_splitter",
@@ -1122,9 +1122,9 @@
     "criterion": "obtain:reality_splitter"
   },
   {
-    "id": "laurits_solstice",
-    "parent": "laurits_root",
-    "tab": "laurits",
+    "id": "exile_solstice",
+    "parent": "exile_root",
+    "tab": "exile",
     "title": "Solstice",
     "description": "At noon, from the very top of the world, look the sun in the eye.",
     "icon": "eventyr:solstice",
@@ -1133,9 +1133,9 @@
     "criterion": "obtain:solstice"
   },
   {
-    "id": "laurits_apocalypse",
-    "parent": "laurits_root",
-    "tab": "laurits",
+    "id": "exile_apocalypse",
+    "parent": "exile_root",
+    "tab": "exile",
     "title": "Apocalypse",
     "description": "Count your kills. Do not die. Keep counting.",
     "icon": "eventyr:apocalypse",
@@ -1144,9 +1144,9 @@
     "criterion": "obtain:apocalypse"
   },
   {
-    "id": "laurits_poseidons_wrath",
-    "parent": "laurits_root",
-    "tab": "laurits",
+    "id": "exile_poseidons_wrath",
+    "parent": "exile_root",
+    "tab": "exile",
     "title": "Poseidon's Wrath",
     "description": "The sea gives its best gifts in its worst weather.",
     "icon": "eventyr:poseidons_wrath",
@@ -1155,15 +1155,15 @@
     "criterion": "obtain:poseidons_wrath"
   },
   {
-    "id": "laurits_all",
-    "parent": "laurits_root",
-    "tab": "laurits",
-    "title": "Thanks, Laurits",
-    "description": "Own all fourteen of Laurits' weapons",
+    "id": "exile_all",
+    "parent": "exile_root",
+    "tab": "exile",
+    "title": "Heir of the Exile",
+    "description": "Own all fourteen of the Exile's weapons",
     "icon": "minecraft:nether_star",
     "frame": "challenge",
     "hidden": false,
-    "criterion": "stat:laurits_weapons:14"
+    "criterion": "stat:exile_weapons:14"
   },
   {
     "id": "pastimes_root",

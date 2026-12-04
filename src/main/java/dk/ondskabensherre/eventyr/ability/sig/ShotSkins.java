@@ -24,7 +24,7 @@ import java.util.Set;
 import java.util.UUID;
 
 /**
- * Element skins for the real arrows of Laurits' secret bows and crossbows (Inferno, Frostbite, Zeus' Repeater,
+ * Element skins for the real arrows of the Exile's secret bows and crossbows (Inferno, Frostbite, Zeus' Repeater,
  * Singularity Crossbow): the vanilla arrow is hidden and an elongated glowing bolt display of the element rides it,
  * with a tracer streak and an element burst where it lands. Damage stays the arrow's own (tagged by the ability
  * module). Budget: at most {@value #MAX_LIVE} bolt displays per shooter; arrows beyond that get the streak only.

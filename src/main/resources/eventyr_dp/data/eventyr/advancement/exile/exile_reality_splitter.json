@@ -3,11 +3,11 @@
     "icon": {
       "id": "minecraft:paper",
       "components": {
-        "minecraft:item_model": "eventyr:gungnir"
+        "minecraft:item_model": "eventyr:reality_splitter"
       }
     },
-    "title": "Gungnir",
-    "description": "Something that never misses wants to meet someone who never missed.",
+    "title": "Reality Splitter",
+    "description": "Step between worlds fast enough and you might tear one.",
     "frame": "goal",
     "show_toast": true,
     "announce_to_chat": true,
@@ -18,5 +18,5 @@
       "trigger": "minecraft:impossible"
     }
   },
-  "parent": "eventyr:laurits/laurits_root"
+  "parent": "eventyr:exile/exile_root"
 }

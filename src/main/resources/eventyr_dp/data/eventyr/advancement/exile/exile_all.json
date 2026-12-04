@@ -3,8 +3,8 @@
     "icon": {
       "id": "minecraft:nether_star"
     },
-    "title": "Thanks, Laurits",
-    "description": "Own all fourteen of Laurits' weapons",
+    "title": "Heir of the Exile",
+    "description": "Own all fourteen of the Exile's weapons",
     "frame": "challenge",
     "show_toast": true,
     "announce_to_chat": true,
@@ -15,5 +15,5 @@
       "trigger": "minecraft:impossible"
     }
   },
-  "parent": "eventyr:laurits/laurits_root"
+  "parent": "eventyr:exile/exile_root"
 }

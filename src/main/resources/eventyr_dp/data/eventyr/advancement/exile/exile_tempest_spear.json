@@ -3,11 +3,11 @@
     "icon": {
       "id": "minecraft:paper",
       "components": {
-        "minecraft:item_model": "eventyr:poseidons_wrath"
+        "minecraft:item_model": "eventyr:tempest_spear"
       }
     },
-    "title": "Poseidon's Wrath",
-    "description": "The sea gives its best gifts in its worst weather.",
+    "title": "Tempest",
+    "description": "Spend enough time riding the wind and it gives you something back.",
     "frame": "goal",
     "show_toast": true,
     "announce_to_chat": true,
@@ -18,5 +18,5 @@
       "trigger": "minecraft:impossible"
     }
   },
-  "parent": "eventyr:laurits/laurits_root"
+  "parent": "eventyr:exile/exile_root"
 }

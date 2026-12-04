@@ -10,7 +10,7 @@ import org.bukkit.event.entity.EntityDamageEvent;
 import org.bukkit.event.server.PluginDisableEvent;
 
 /**
- * Signature abilities, part two (magnetic_salvo … wingshadow, plus Laurits' secret weapons). The handlers live in
+ * Signature abilities, part two (magnetic_salvo … wingshadow, plus the Exile's secret weapons). The handlers live in
  * the Two* classes grouped by theme; this class wires them into the ability module and owns the shared listeners:
  * invulnerability during sequences, fall-damage protection after movement signatures and cleanup on disable.
  */
@@ -23,8 +23,8 @@ public final class SigPartTwo implements Listener {
         pm.registerEvents(new TwoHold(), pl);
         pm.registerEvents(new TwoLoan(), pl);
         pm.registerEvents(new TwoBlocks(), pl);
-        TwoLaurits.register(m);
-        TwoLauritsMelee.register(m);
+        TwoExile.register(m);
+        TwoExileMelee.register(m);
         TwoPocket.register(m);
         TwoRanged.register(m);
         TwoMelee.register(m);

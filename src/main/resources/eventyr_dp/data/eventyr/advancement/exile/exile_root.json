@@ -6,8 +6,8 @@
         "minecraft:item_model": "eventyr:inferno_minigun_bow"
       }
     },
-    "title": "Laurits' Armory",
-    "description": "Fourteen secret weapons dreamed up by Laurits, each found in its own strange way. Find one.",
+    "title": "The Exile's Arsenal",
+    "description": "Fourteen secret weapons left behind by a forgotten exile, each found in its own strange way. Find one.",
     "frame": "task",
     "show_toast": true,
     "announce_to_chat": false,

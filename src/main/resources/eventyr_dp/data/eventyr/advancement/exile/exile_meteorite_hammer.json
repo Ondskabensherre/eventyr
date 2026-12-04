@@ -3,11 +3,11 @@
     "icon": {
       "id": "minecraft:paper",
       "components": {
-        "minecraft:item_model": "eventyr:solstice"
+        "minecraft:item_model": "eventyr:meteorite_hammer"
       }
     },
-    "title": "Solstice",
-    "description": "At noon, from the very top of the world, look the sun in the eye.",
+    "title": "Meteorite",
+    "description": "Fall from the sky and live, and the sky may fall with you.",
     "frame": "goal",
     "show_toast": true,
     "announce_to_chat": true,
@@ -18,5 +18,5 @@
       "trigger": "minecraft:impossible"
     }
   },
-  "parent": "eventyr:laurits/laurits_root"
+  "parent": "eventyr:exile/exile_root"
 }

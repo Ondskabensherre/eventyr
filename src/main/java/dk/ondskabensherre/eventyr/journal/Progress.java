@@ -69,7 +69,7 @@ final class Progress {
             else if (c.startsWith("kill_boss:")) bosses.add(id);
             else if (c.startsWith("structure:")) structures.add(id);
             else if (c.startsWith("quest:")) quests.add(id);
-            else if (c.startsWith("obtain:") && "laurits".equals(a.tab)) secrets.add(id);
+            else if (c.startsWith("obtain:") && "exile".equals(a.tab)) secrets.add(id);
         }
         for (ItemStack s : p.getInventory().getContents()) {
             ItemDef d = ItemModule.defOf(s);

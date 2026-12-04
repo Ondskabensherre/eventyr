@@ -3,11 +3,11 @@
     "icon": {
       "id": "minecraft:paper",
       "components": {
-        "minecraft:item_model": "eventyr:inferno_minigun_bow"
+        "minecraft:item_model": "eventyr:zeus_repeater"
       }
     },
-    "title": "Inferno",
-    "description": "Some say the hottest bow is found by an archer who is burning too.",
+    "title": "Zeus' Repeater",
+    "description": "Hold a crossbow up to the storm and wait for an answer.",
     "frame": "goal",
     "show_toast": true,
     "announce_to_chat": true,
@@ -18,5 +18,5 @@
       "trigger": "minecraft:impossible"
     }
   },
-  "parent": "eventyr:laurits/laurits_root"
+  "parent": "eventyr:exile/exile_root"
 }

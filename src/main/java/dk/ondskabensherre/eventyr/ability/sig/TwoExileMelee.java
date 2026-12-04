@@ -54,10 +54,10 @@ import java.util.Set;
 import java.util.UUID;
 
 /**
- * Laurits' secret melee weapons: Absolute Zero (shatterpoint), Soul Piercer (reapers_mark), Apocalypse
+ * the Exile's secret melee weapons: Absolute Zero (shatterpoint), Soul Piercer (reapers_mark), Apocalypse
  * (reckoning), Solstice (the_sun_god), Tempest (skewer_rush) and Gungnir (unerring_throw).
  */
-final class TwoLauritsMelee implements Listener {
+final class TwoExileMelee implements Listener {
 
     private static final Color ICE = Color.fromRGB(0xA8E8FF);
     private static final Color SOUL = Color.fromRGB(0x5FF0E6);
@@ -70,14 +70,14 @@ final class TwoLauritsMelee implements Listener {
     private static final NamespacedKey ABSORB_MOD = Keys.key("soul_absorb");
 
     static void register(AbilityModule m) {
-        Bukkit.getPluginManager().registerEvents(new TwoLauritsMelee(), Eventyr.get());
-        TwoFx.onShutdown(TwoLauritsMelee::shutdown);
-        m.registerSignature("shatterpoint", TwoLauritsMelee::shatter);
-        m.registerSignature("reapers_mark", TwoLauritsMelee::reapersMark);
+        Bukkit.getPluginManager().registerEvents(new TwoExileMelee(), Eventyr.get());
+        TwoFx.onShutdown(TwoExileMelee::shutdown);
+        m.registerSignature("shatterpoint", TwoExileMelee::shatter);
+        m.registerSignature("reapers_mark", TwoExileMelee::reapersMark);
         Apocalypse.register(m);
-        m.registerSignature("the_sun_god", TwoLauritsMelee::sunGod);
-        m.registerSignature("skewer_rush", TwoLauritsMelee::skewerRush);
-        m.registerSignature("unerring_throw", TwoLauritsMelee::unerringThrow);
+        m.registerSignature("the_sun_god", TwoExileMelee::sunGod);
+        m.registerSignature("skewer_rush", TwoExileMelee::skewerRush);
+        m.registerSignature("unerring_throw", TwoExileMelee::unerringThrow);
     }
 
     // ------------------------------------------------------------------ shared hit listener

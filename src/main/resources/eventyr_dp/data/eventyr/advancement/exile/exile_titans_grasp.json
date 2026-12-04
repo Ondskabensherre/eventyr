@@ -3,11 +3,11 @@
     "icon": {
       "id": "minecraft:paper",
       "components": {
-        "minecraft:item_model": "eventyr:meteorite_hammer"
+        "minecraft:item_model": "eventyr:titans_grasp"
       }
     },
-    "title": "Meteorite",
-    "description": "Fall from the sky and live, and the sky may fall with you.",
+    "title": "Titan's Grasp",
+    "description": "The strongest grip is earned without a weapon.",
     "frame": "goal",
     "show_toast": true,
     "announce_to_chat": true,
@@ -18,5 +18,5 @@
       "trigger": "minecraft:impossible"
     }
   },
-  "parent": "eventyr:laurits/laurits_root"
+  "parent": "eventyr:exile/exile_root"
 }

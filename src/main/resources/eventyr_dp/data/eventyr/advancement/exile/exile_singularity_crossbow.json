@@ -3,11 +3,11 @@
     "icon": {
       "id": "minecraft:paper",
       "components": {
-        "minecraft:item_model": "eventyr:absolute_zero"
+        "minecraft:item_model": "eventyr:singularity_crossbow"
       }
     },
-    "title": "Absolute Zero",
-    "description": "Let the cold all the way in. Something in it is waiting.",
+    "title": "Singularity Crossbow",
+    "description": "What falls into the End's void does not always stay there.",
     "frame": "goal",
     "show_toast": true,
     "announce_to_chat": true,
@@ -18,5 +18,5 @@
       "trigger": "minecraft:impossible"
     }
   },
-  "parent": "eventyr:laurits/laurits_root"
+  "parent": "eventyr:exile/exile_root"
 }

@@ -178,7 +178,7 @@ public final class AdvancementModule implements Module, Listener {
         ItemDef d = Eventyr.get().content().items.get(id);
         if (d == null) return;
         criterion(p, "tier:" + d.tier);
-        if ("Laurits".equals(d.credit)) addUnique(p, "laurits_weapons", id);
+        if ("the Exile".equals(d.credit)) addUnique(p, "exile_weapons", id);
         if (d.isMythic()) event(p, "mythic_seen");
     }
 

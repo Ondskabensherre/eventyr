@@ -356,7 +356,7 @@ final class Wiki {
         List<ItemDef> list = new ArrayList<>();
         for (ItemDef i : c.items.values()) if (("secret".equals(i.rarity) || "immortal".equals(i.rarity))) list.add(i);
         if (list.isEmpty()) return null;
-        Doc d = new Doc().introText("Weapons dreamed up by Laurits. Each is found by doing something strange. "
+        Doc d = new Doc().introText("Weapons dreamed up by the Exile. Each is found by doing something strange. "
                 + "Until you own one it stays a riddle.", Tip.MUTED);
         d.intro(counterLine("Found:", counter("secret")));
         d.section("");

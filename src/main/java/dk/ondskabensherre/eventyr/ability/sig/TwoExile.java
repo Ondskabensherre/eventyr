@@ -46,10 +46,10 @@ import java.util.Set;
 import java.util.UUID;
 
 /**
- * Laurits' secret ranged weapons: Inferno (minigun_draw), Zeus' Repeater (thunder_lock) and the Singularity
+ * the Exile's secret ranged weapons: Inferno (minigun_draw), Zeus' Repeater (thunder_lock) and the Singularity
  * Crossbow (singularity_bolt).
  */
-final class TwoLaurits implements Listener {
+final class TwoExile implements Listener {
 
     private static final NamespacedKey STREAM = Keys.key("inferno_stream");
     private static final NamespacedKey VOLLEYS = Keys.key("zeus_volleys");
@@ -59,13 +59,13 @@ final class TwoLaurits implements Listener {
     private static final Color VIOLET = Color.fromRGB(0x9B3BFF);
 
     static void register(AbilityModule m) {
-        org.bukkit.Bukkit.getPluginManager().registerEvents(new TwoLaurits(), dk.ondskabensherre.eventyr.Eventyr.get());
+        org.bukkit.Bukkit.getPluginManager().registerEvents(new TwoExile(), dk.ondskabensherre.eventyr.Eventyr.get());
         org.bukkit.Bukkit.getPluginManager().registerEvents(new ShotSkins(), dk.ondskabensherre.eventyr.Eventyr.get());
-        TwoFx.onShutdown(TwoLaurits::shutdown);
+        TwoFx.onShutdown(TwoExile::shutdown);
         TwoFx.onShutdown(ShotSkins::shutdown);
-        m.registerSignature("minigun_draw", TwoLaurits::minigunShot);
-        m.registerSignature("thunder_lock", TwoLaurits::thunderLock);
-        m.registerSignature("singularity_bolt", TwoLaurits::singularity);
+        m.registerSignature("minigun_draw", TwoExile::minigunShot);
+        m.registerSignature("thunder_lock", TwoExile::thunderLock);
+        m.registerSignature("singularity_bolt", TwoExile::singularity);
     }
 
     // ================================================================== Inferno (minigun_draw)

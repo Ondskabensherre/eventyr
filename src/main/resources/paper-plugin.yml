@@ -1,7 +1,7 @@
 name: Eventyr
 version: '${version}'
-main: dk.gabby.eventyr.Eventyr
-bootstrapper: dk.gabby.eventyr.EventyrBootstrap
+main: dk.ondskabensherre.eventyr.Eventyr
+bootstrapper: dk.ondskabensherre.eventyr.EventyrBootstrap
 api-version: '26.3'
 description: RPG overhaul - custom weapons, armor, bosses, structures, mythics and more.
-authors: [gabby]
+authors: [Ondskabensherre]

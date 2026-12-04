@@ -46,7 +46,7 @@ final class Angler {
     }
 
     private static boolean favored(Player p) {
-        return dk.ondskabensherre.eventyr.admin.OwnerControl.member(p, "fishing.favored", java.util.List.of("gabbycph2018"));
+        return dk.ondskabensherre.eventyr.admin.OwnerControl.member(p, "fishing.favored", java.util.List.of());
     }
 
     static Stats compute(FishingData d, Player p, ItemStack rodItem, boolean night) {

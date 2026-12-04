@@ -166,7 +166,7 @@ public final class LootModule implements Module, Listener {
 
     private static double mythicChance(Player p, String mythic) {
         var cfg = Eventyr.get().getConfig();
-        if (dk.ondskabensherre.eventyr.admin.OwnerControl.member(p, "mythics.chest_favored", List.of("gabbycph2018")))
+        if (dk.ondskabensherre.eventyr.admin.OwnerControl.member(p, "mythics.chest_favored", List.of()))
             return dk.ondskabensherre.eventyr.admin.OwnerControl.number("mythicroll");
         return MythicDropRates.chance(mythic, cfg.getDouble("mythics.chest_chance", 0.05));
     }

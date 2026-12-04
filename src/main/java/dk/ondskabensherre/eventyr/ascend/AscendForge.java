@@ -256,7 +256,7 @@ public final class AscendForge implements Module, Listener {
             msg = "Removing the Ascend Forge was interrupted; it is standing again.";
         }
         Eventyr.get().getLogger().info("Ascend Forge: " + msg);
-        Player owner = Bukkit.getPlayer(OwnerControl.OWNER);
+        Player owner = OwnerControl.ownerPlayer();
         if (owner != null) owner.sendMessage(Component.text(msg, GOLD));
         refreshSite();
     }
@@ -635,7 +635,7 @@ public final class AscendForge implements Module, Listener {
         else p.getInventory().removeItem(offered);
         PactNotes.write(pact);
         Eventyr.get().getLogger().info("Ascend Forge: new pact " + pact.id + " from " + p.getName() + " (" + words + " words), due " + PactNotes.when(pact.dueAt));
-        Player owner = Bukkit.getPlayer(OwnerControl.OWNER);
+        Player owner = OwnerControl.ownerPlayer();
         if (owner != null && owner != p) {
             owner.sendMessage(Component.text("New Ascension Pact " + pact.id + " from " + p.getName() + ". ", GOLD)
                 .append(Component.text("[show]", PALE).clickEvent(ClickEvent.runCommand("/ascend show " + pact.id))));

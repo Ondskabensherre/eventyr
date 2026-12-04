@@ -15,7 +15,7 @@ import java.util.Locale;
 import java.util.Set;
 
 /**
- * Players listed under access.limited_gamemode (BusyDuckling932) are op only for the F3+F4 game mode switcher. They may
+ * Players listed under access.limited_gamemode are op only for the F3+F4 game mode switcher. They may
  * switch themselves between survival, adventure and spectator (never creative, unless access.limited_creative), /give
  * themselves plain Minecraft items (see {@link #giveRefusal}) and use every normal player command. Other vanilla op commands (tp, kill, summon, ...) are
  * blocked by {@link #DENIED} and Eventyr admin commands by a permission override on join. Only the owner is a full op.

@@ -153,7 +153,7 @@ public final class WatcherModule implements Module, Listener {
    }
 
    private static boolean allowed(CommandSender sender) {
-      return sender instanceof Player p ? OwnerControl.member(p, "access.watcher", List.of("gabbycph2018")) : true;
+      return sender instanceof Player p ? OwnerControl.member(p, "access.watcher", List.of()) : true;
    }
 
    private int target(CommandSender sender, String name, boolean clear) {

@@ -71,7 +71,7 @@ final class NukeTerrain {
                 "y",Double.toString(p.at.getY()),"z",Double.toString(p.at.getZ())),p.cells,new ArrayList<>(p.chunks));
         if(journal.submit(job)) {
             Eventyr.get().getLogger().info("Nuke crater journal "+job.id+" ("+p.cells.size()+" blocks)");
-            var owner=Bukkit.getPlayer(dk.ondskabensherre.eventyr.admin.OwnerControl.OWNER);
+            var owner=dk.ondskabensherre.eventyr.admin.OwnerControl.ownerPlayer();
             if(owner!=null)VFx.tell(owner,"Crater recorded: /nuke undo "+job.id,0xFFCC88);
         }
     }

@@ -85,7 +85,6 @@ import org.bukkit.scheduler.BukkitTask;
  */
 public final class PantheonModule implements Module, Listener {
    public static final String WORLD = "eventyr_pantheon";
-   public static final UUID OWNER = UUID.fromString("4c66514d-8090-40b1-af68-980c25040c62");
    static final NamespacedKey RETURN = Keys.key("pantheon_return");
    static final NamespacedKey RECENT_DEATH = Keys.key("pantheon_recent_death");
    public static final String PROP = "eventyr_pantheon_prop";
@@ -110,7 +109,7 @@ public final class PantheonModule implements Module, Listener {
    final GodSignatures signatures = new GodSignatures();
 
    public static boolean owner(CommandSender sender) {
-      return sender instanceof Player p && OWNER.equals(p.getUniqueId());
+      return dk.ondskabensherre.eventyr.admin.OwnerControl.owner(sender);
    }
 
    /** Review/test commands: the owner or anyone holding eventyr.admin. */

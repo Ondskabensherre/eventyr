@@ -45,7 +45,7 @@
       "Blocks: icon + name, e.g. 'Deepslate Iron Ore', and what it needs: 'Needs an Iron-tier pickaxe' (red if your tool is too weak, green if it works).",
       "Creatures: name, tier and health, e.g. 'Briarling · T1 · ❤ 18 / 24'. The bar itself fills with their health and is colored by threat.",
       "Players: name, team, health. Mythic holders also show 'Holds Serpentcoil'.",
-      "Corpses: 'Corpse of Gabriel · 23 items · 4 min ago'.",
+      "Corpses: 'Corpse of Steve · 23 items · 4 min ago'.",
       "Containers in structures you have not opened yet: 'Unopened · Barrow Crypt'.",
       "A pickaxe can mine one ore tier above its own, so you can always reach the next ore."
     ],
@@ -154,6 +154,6 @@
       "One pact at a time. When it is ready, right-click the altar: light comes down from the sky and your Ascended weapon forms in the rings. A rejected pact gives your book back so you can rewrite it.",
       "Ascended is a rarity of its own, above mythic: radiant white-gold names. Ascended weapons are never sold, crated or found in chests."
     ],
-    "how": "AscendForge (dk.gabby.eventyr.ascend) stores pacts in plugins/Eventyr/ascend/pacts.json (fsync + atomic rename) and mirrors each to Diablo's notes. The altar is a journaled block plan (placement_journal/ascend) plus non-persistent displays. Owner: /ascend list|show|read|status|deliver|reject, /ascendforge place|remove|info."
+    "how": "AscendForge (dk.ondskabensherre.eventyr.ascend) stores pacts in plugins/Eventyr/ascend/pacts.json (fsync + atomic rename) and mirrors each to Diablo's notes. The altar is a journaled block plan (placement_journal/ascend) plus non-persistent displays. Owner: /ascend list|show|read|status|deliver|reject, /ascendforge place|remove|info."
   }
 ]

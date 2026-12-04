@@ -17,7 +17,7 @@ import java.util.List;
 
 /**
  * /repair: fully repairs the item in your main hand (owner 2026-11-03: "command for repairing held item for
- * gabbycph"). Only the names in access.repair may use it; everyone else does not even see the command.
+ * the owner"). Only the names in access.repair may use it; everyone else does not even see the command.
  */
 public final class RepairModule implements Module {
 
@@ -42,6 +42,6 @@ public final class RepairModule implements Module {
 
     private static boolean allowed(CommandSender s) {
         if (!(s instanceof Player p)) return false;
-        return OwnerControl.member(p, "access.repair", List.of("gabbycph2018"));
+        return OwnerControl.member(p, "access.repair", List.of());
     }
 }

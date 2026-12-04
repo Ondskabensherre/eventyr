@@ -1,5 +1,5 @@
 {
-  "_note": "The Wandering Mage (dk.gabby.eventyr.mage). Hot-reloadable with /eventyr reload content. Prices are in emeralds; 1 emerald block = 9 emeralds, the shop takes both and gives change. Never list mythics here.",
+  "_note": "The Wandering Mage (dk.ondskabensherre.eventyr.mage). Hot-reloadable with /eventyr reload content. Prices are in emeralds; 1 emerald block = 9 emeralds, the shop takes both and gives change. Never list mythics here.",
   "settings": {
     "check_seconds": 60,
     "chance_per_check": 0.035,

@@ -48,8 +48,8 @@ resource_pack:
     tag: "eventyr-pack"
 
 stats:
-  # Wiki leaderboard. Empty = numbers stay in plugins/Eventyr/stats.json only. To show them live on the wiki, set
-  # url to https://eventyr-wiki.netlify.app/api/stats and key to the same secret as STATS_KEY in Netlify.
+  # Optional leaderboard endpoint. Empty = numbers stay in plugins/Eventyr/stats.json only. To post them to your own
+  # site, set url to its stats endpoint and key to the shared secret it expects.
   url: ""
   key: ""
 
@@ -57,8 +57,9 @@ hot_reload:
   watch_content: false         # reload content automatically when a file in content/ changes
 
 access:
-  admins: [gabbycph2018]
-  limited_gamemode: [busyduckling932]
+  owner: ""                    # your Minecraft UUID: owner-only tools (nuke, Pantheon review) accept you, the console and RCON
+  admins: []                   # names or UUIDs that get every Eventyr admin command
+  limited_gamemode: []
 
 # Waystones: players in the same group can use each other's placed waystones (no visit needed), at most team_max per group.
 # With no groups listed, the Holdene scoreboard teams are the groups. Natural waystones (villages, structures) are not counted.
@@ -67,9 +68,7 @@ waystones:
   team_max: 9
   combat_seconds: 4   # no travel this long after a hit (was 10)
   boss_range: 32      # no travel with a living boss this close (was 64)
-  share_groups:
-    - [gabbycph2018, BusyDuckling932]
-    - [ViggoHeyn, Laurber, Neomissen]
+  share_groups: []              # e.g. [[PlayerOne, PlayerTwo]]: players in one group share discovered waystones
 
 world_events:
   enabled: true

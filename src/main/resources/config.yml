@@ -35,10 +35,11 @@ corpses:
   ghost_after_minutes: 20
 
 resource_pack:
-  # Empty url = use the server's own pack (server.properties resource-pack / resource-pack-sha1, e.g. exaroton's
-  # resource pack setting). /eventyr reload pack then re-reads server.properties and makes everyone reload it.
-  url: ""                      # optional: a pack hosted elsewhere (e.g. a GitHub release asset), sent by the plugin
-  sha1: ""                     # filled in automatically by /eventyr reload pack when the plugin uploads it
+  # By default Eventyr sends the official pack from its GitHub release to every player on join: nothing to set up.
+  # To use your own copy instead, set url to "" and set resource-pack / resource-pack-sha1 in server.properties
+  # (or your host's resource pack option).
+  url: "https://github.com/Ondskabensherre/eventyr/releases/download/v1.0.0/Eventyr-pack.zip"
+  sha1: "d275b04f3ef0ff992a683d4b6ca9c7299c6ad1fe"
   local_zip: "plugins/Eventyr/Eventyr-pack.zip"   # zip that /eventyr reload pack hashes/uploads when url or github is set
   required: true
   prompt: "Eventyr needs its resource pack for textures and the journal map."

@@ -47,9 +47,8 @@ player installing the same files. Eventyr does it with one server plugin and a r
 ## Install
 
 1. Paper **26.3**, Java 25, a **new world**.
-2. Put `Eventyr.jar` in `plugins/`.
-3. Make `Eventyr-pack.zip` the server's required resource pack.
-4. Start the server, then run `structure ensure` in the console.
+2. Put `Eventyr.jar` in `plugins/`. That's it for files: the resource pack is sent to players automatically.
+3. Start the server, then run `structure ensure` in the console.
 
 Full setup, config and every admin command: **[SERVER_GUIDE.md](SERVER_GUIDE.md)**.
 

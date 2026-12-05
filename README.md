@@ -29,7 +29,7 @@ player installing the same files. Eventyr does it with one server plugin and a r
 |---|---|
 | **847 items, 141 materials** | Weapons, armor, tools, artifacts and backpacks, each with its own model and texture |
 | **227 signature abilities** | Every special weapon has its own move: beams, summons, dashes, storms, black holes |
-| **30 bosses, 4 world bosses** | Custom models and animations, phases, telegraphed attacks and their own arenas |
+| **30 bosses, 4 world bosses** | Custom models and animations, phases, telegraphed attacks and their own arenas. Wake a boss with its crafted summon item, or pay 10 emeralds at its altar |
 | **The Pantheon** | Six gods (Zeus, Thor, Poseidon, Anubis, Hel, Ra) fought weakest first in their own realm |
 | **57 structures** | Dungeons, ruins and boss lairs generated into new chunks |
 | **92 custom mobs** | Including gangs with their own camps and pets |
@@ -48,7 +48,8 @@ player installing the same files. Eventyr does it with one server plugin and a r
 
 1. Paper **26.3**, Java 25, a **new world**.
 2. Put `Eventyr.jar` in `plugins/`. That's it for files: the resource pack is sent to players automatically.
-3. Start the server, then run `structure ensure` in the console.
+3. Start the server.
+4. **Run `structure ensure` once.** Type it in the server console (or `/structure ensure` in game as an operator). It builds every missing boss arena, so all bosses can be found from day one, and answers with `Boss arenas: X already there, Y built, 0 failed`; 0 failed means it worked. Skip it and arenas only appear as players explore new land.
 
 Full setup, config and every admin command: **[SERVER_GUIDE.md](SERVER_GUIDE.md)**.
 

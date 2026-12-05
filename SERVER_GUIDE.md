@@ -19,8 +19,10 @@ Everything you need to run Eventyr on your own server: install, first start, the
    host's resource pack option or `resource-pack` / `resource-pack-sha1` in `server.properties`.
 3. Start the server once. The console should say `Eventyr enabled with 94 modules` and show no errors.
 4. Stop the server, open `plugins/Eventyr/config.yml` and set yourself as owner (see below). Start it again.
-5. In the console, run `structure ensure`. It builds every boss arena that does not exist yet, so all bosses can be
-   reached from day one.
+5. **Do not skip this one.** In the console, run `structure ensure` (in game as an operator: `/structure ensure`).
+   It builds every boss arena that does not exist yet, so all bosses can be reached from day one. It answers with
+   `Boss arenas: X already there, Y built, 0 failed`. Without it, arenas only appear in chunks players explore, and
+   some bosses can take a very long time to find. Running it again is safe: it only builds what is missing.
 6. Optional but recommended: run `pregen start`. It generates every chunk inside the world border so structures and
    ores are placed before anyone explores. It slows down when the server is busy, shows progress to admins, and
    continues after a restart. `pregen status` shows progress, `pregen stop` pauses. You can play while it runs.
@@ -53,6 +55,7 @@ All in `plugins/Eventyr/config.yml`. After editing, run `/eventyr reload all` (o
 | `border.overworld_radius` | 5000 | World border, set automatically (Nether 625, End 5000) |
 | `mythics.inactive_days` | 14 | A mythic weapon returns to its boss if its holder is offline this long |
 | `corpses.ghost_after_minutes` | 20 | When a death corpse becomes lootable by others |
+| `bosses.altar_emeralds` | 10 | Emeralds a player pays at a boss altar instead of the summon item (right-click twice). 0 = free. Not in the default file; add it under `bosses:` to change it |
 | `waystones.free` | true | Waystone travel costs nothing |
 | `waystones.share_groups` | `[]` | Groups of players who share waystones, e.g. `[[Alex, Sam]]`. Empty: scoreboard teams are the groups |
 | `world_events.enabled` | true | Night events (Blood Moon, Starfall, Duelist) |
